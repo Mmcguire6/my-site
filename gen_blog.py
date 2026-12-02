@@ -500,6 +500,10 @@ def write_post(p: dict) -> Path:
     cta_title = p.get("cta_title", "Want a site that's <em>fast by default?</em>")
     cta_body = (p.get("cta_lead", "") + " " + CTA_OFFER).strip()
     cover_svg = COVER_ICONS.get(p.get("category", "").strip(), COVER_ICONS["_default"])
+    # Visible dates: "Published" always, "Updated" only when the post was revised after publishing.
+    modified = p.get("modified", "").strip()
+    updated_html = (f'<span>Updated <time datetime="{modified}">{pretty_date(modified)}</time></span>'
+                    if modified and modified != p["date"] else "")
     body = f"""{nav_html()}
 <main id="main">
 <article>
@@ -509,7 +513,7 @@ def write_post(p: dict) -> Path:
     <div class="wrap">
         <span class="eyebrow">{html.escape(p.get('category','Article'))}</span>
         <h1>{html.escape(p['title'])}</h1>
-        <p class="post-meta"><span>{pretty_date(p['date'])}</span><span>{p['read_time']} min read</span><span>By {AUTHOR}</span></p>
+        <p class="post-meta"><span>Published <time datetime="{p['date']}">{pretty_date(p['date'])}</time></span>{updated_html}<span>{p['read_time']} min read</span><span>By {AUTHOR}</span></p>
     </div>
 </header>
 <section class="bcover"><div class="wrap"><div class="bcover-inner">

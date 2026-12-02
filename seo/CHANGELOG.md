@@ -33,8 +33,20 @@ Positioning sentence (use verbatim everywhere):
 | 2026-12-01 | netlify.toml | Forced 404s for /seo/*, /blog_posts/* (the raw post Markdown was served at 200), /credits.md and the 7 root .py scripts (served at 200). Dotfiles and netlify.toml were already 404. | Keeps source files and working notes off the public site; the raw Markdown duplicated every blog post. | — |
 | 2026-12-01 | all pages | Location confirmed as Edmonton, Alberta. Google Business Profile is a service-area business with no public address. Structured data is addressLocality Edmonton, addressRegion AB, addressCountry CA, with no street address or postal code, and areaServed is Canada. | One consistent location everywhere. | — |
 
+## 2026-12-01: Task 2, missed-calls post refresh
+
+| Date | URL | What changed | Why | Target query |
+|---|---|---|---|---|
+| 2026-12-01 | /blog/stop-losing-jobs-to-missed-calls | `<title>` changed from "5 Ways to Stop Losing Jobs to Missed Calls" to "How to Stop Losing Jobs to Missed Calls (On Site & After Hours)". H1 is now "How to Stop Losing Jobs to Missed Calls (On the Job and After Hours)". The meta description was rewritten from the cluster 1 query wording. | Cluster 1 queries rank at positions 1–13 with zero clicks, so the title and description need to match what people type. | how can a tradesperson stop losing jobs from missed calls while on site; i keep missing calls when i'm on a job |
+| 2026-12-01 | /blog/stop-losing-jobs-to-missed-calls | Four question H2s, each answered in its first two sentences: on site; booking after a missed call; after hours without a night receptionist ("text back within seconds of the missed call, any hour of the day"); recovering missed calls without hiring (the five methods). The old "5 ways", "why the phone rings" and voicemail sections are merged in. A new "How Northern Peak Systems handles missed calls" section uses the positioning sentence. | Question-and-answer structure that AI answers and featured snippets can quote. | how can service businesses book jobs after a missed phone call; how to stop losing inbound leads after business hours; what are the best ways to recover missed calls for a home service business without hiring |
+| 2026-12-01 | /blog/stop-losing-jobs-to-missed-calls | Every external stat now has an inline source link and year: Invoca 2024, Lead Response Management Study 2007, HBR 2011. The 2007 and 2011 figures are framed as dated. The HBR attribution is corrected: 7× and 60× come from HBR's lead-response analysis, and the 42-hour average from its audit of 2,241 US companies (the old post credited 7× to the audit). | Accuracy; the sourced-or-cut rule. | — |
+| 2026-12-01 | /blog/stop-losing-jobs-to-missed-calls | FAQ is now 5 questions: two kept, "What is missed-call text-back?" (in seconds), "Is a missed-call text-back better than an answering service?" (to link to the Task 9 page later), and "Does this work for HVAC, plumbing and electrical companies?". The cost FAQ is held. FAQPage schema regenerated. | FAQ matches the new sections; no duplicate questions. | i keep missing calls after hours at my hvac company…; our electricians miss calls after hours… |
+| 2026-12-01 | /blog/* (all published posts) | The byline now shows "Published <date>" and, if the post was revised, "Updated <date>", with `<time datetime>` (gen_blog.py). | Visible freshness dates. | — |
+| 2026-12-01 | /sitemap.xml, /blog/ | Blog `lastmod` now comes from each post's `modified` date, matching the visible "Updated" date and the JSON-LD `dateModified`. The blog index card shows the new title and description. | Consistent dates. | — |
+
 ### Held: waiting on Matt to confirm the facts (search the code for `TODO(fact-check`)
 
+- Missed-calls post FAQ "How much does missed-call text-back cost?" (held in the post's front matter, `held_faq_cost`), tied to the pricing hold below
 - "$97 or $297 a month, no contract" (/pricing final CTA)
 - "15-minute demo" (/ working-with-us lede, /platform final CTA)
 - "Five steps from sign-up to your first texted-back call" (/ working-with-us H2)
