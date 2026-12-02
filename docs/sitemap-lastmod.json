@@ -1,23 +1,23 @@
 {
  "/": {
   "date": "2026-12-01",
-  "key": "ecdc9ed1feec8bcfa4c17f80ec3ec5c620d656b0"
+  "key": "bbd935af49a6d7f11e63d5b46afd4c55dcc1c92a"
  },
  "/about": {
   "date": "2026-12-01",
-  "key": "477c45d1d8631d0035273a094595c5ac96ddccdc"
+  "key": "6b79564f9d2beee3f2f1f7a906f9033349468780"
  },
  "/book": {
-  "date": "2026-10-21",
-  "key": "3e0fffeec06c48bd729472b9f3080e2ab7be9973"
+  "date": "2026-12-01",
+  "key": "9a51c13321993406a7c0242aa12dd9d23efa4dad"
  },
  "/contact": {
-  "date": "2026-11-06",
-  "key": "09170bdabb0f21dd7a7eee3d91f129044cbf9905"
+  "date": "2026-12-01",
+  "key": "a045eac4a0e4d3d92e024abfd15b8d67ed94119a"
  },
  "/faq": {
   "date": "2026-12-01",
-  "key": "2de910588dc3a7ae45afabcf86f3e32de1f219ba"
+  "key": "bf06ac7c6beb820ea81abdb4ee6740a10a4ec5fa"
  },
  "/features/crm-and-booking": {
   "date": "2026-12-01",
@@ -25,7 +25,7 @@
  },
  "/features/lead-follow-up": {
   "date": "2026-12-01",
-  "key": "d9208c973d684db92e675e0369f352a94637411a"
+  "key": "d9939ccc8e0a93edf29d42c33b125598297e134d"
  },
  "/features/marketing-campaigns": {
   "date": "2026-12-01",
@@ -33,7 +33,7 @@
  },
  "/features/missed-call-text-back": {
   "date": "2026-12-01",
-  "key": "7e7e8ef95089ca9edc4d2a4dcdc4cc194414a49d"
+  "key": "e7384cc117316859b7e59ca28b3bca7bfc9d4741"
  },
  "/features/review-automation": {
   "date": "2026-12-01",
@@ -45,58 +45,70 @@
  },
  "/how": {
   "date": "2026-12-01",
-  "key": "9961ff8da79ce50599b02235a4060a7531bff7b8"
+  "key": "f68d62809efd2089f595cbc49587e746a01339c5"
  },
  "/locations": {
   "date": "2026-12-01",
-  "key": "0c73697b5cae8c267b41af158dce1210fa40b7da"
+  "key": "8dadc7010408d78ad6dab9dad004491113af443f"
  },
  "/locations/airdrie": {
-  "date": "2026-11-06",
-  "key": "c95d71a5a9acaa55b9c13afc60b15a770db03188"
+  "date": "2026-12-01",
+  "key": "128c964d8181374717b49a52ffbe16f9ec4e413b"
  },
  "/locations/beaumont": {
-  "date": "2026-11-06",
-  "key": "060b72424a86fa3b8a2fa29747c980b5232da427"
+  "date": "2026-12-01",
+  "key": "bf2fe57a136b50e627b5df0df7085497b4142759"
  },
  "/locations/calgary": {
-  "date": "2026-11-06",
-  "key": "c9b28d9b72fa8f46f5e0bb5135f7c66ecec6c0ab"
+  "date": "2026-12-01",
+  "key": "de43a0483f8a41b2f3b8435cb21ff87114f2b69e"
  },
  "/locations/edmonton": {
-  "date": "2026-11-06",
-  "key": "58b9ecd85b15100a9a1efdb0f2567a97dfc6e63f"
+  "date": "2026-12-01",
+  "key": "4ccdd28a19006694f6f6009a517f3ac3d0ab1fde"
  },
  "/locations/fort-saskatchewan": {
-  "date": "2026-11-06",
-  "key": "972fd63df4bbe7bad7efd038e1ff883e8b52a936"
+  "date": "2026-12-01",
+  "key": "8719605c6334d28ff62bfe2c66bd03080d9c2747"
  },
  "/locations/leduc": {
-  "date": "2026-11-06",
-  "key": "fd5519ae4b8d04393cdb3fe408f29d4a79f83dc4"
+  "date": "2026-12-01",
+  "key": "774f693e2a83116920d0efac2aeec729b6820ff3"
  },
  "/locations/red-deer": {
-  "date": "2026-11-06",
-  "key": "262fb25ef06331c0866778fd025abef8d456dc60"
+  "date": "2026-12-01",
+  "key": "bf699b6db0a3295afe73dd136f5cff62fc8b8d1f"
  },
  "/locations/sherwood-park": {
-  "date": "2026-11-06",
-  "key": "e166681470d23350c676cc022b61e2444246e0df"
+  "date": "2026-12-01",
+  "key": "57282641043fef2cf4a690f17d51b789593dccc3"
  },
  "/locations/spruce-grove": {
-  "date": "2026-11-06",
-  "key": "2c93668fd3550fcc1c027e39ca9ad3f78c1d0a92"
+  "date": "2026-12-01",
+  "key": "68b0fbb02552fdcf75cd5fbd40553078fc944544"
  },
  "/locations/st-albert": {
-  "date": "2026-11-06",
-  "key": "4c3648bb78354f373db6695365832882ca0a0e92"
+  "date": "2026-12-01",
+  "key": "1336f61cd1d57c4cc24d07c2dda0e1fdae312805"
  },
  "/platform": {
   "date": "2026-12-01",
-  "key": "dcf78b24c00db976e0068a1f8307133b8c4a5f55"
+  "key": "947cec5598691f540dbc14e00e2c0734d6a6c1dd"
  },
  "/pricing": {
   "date": "2026-12-01",
-  "key": "896a1898d16fbbb808189dacd72447d9b514b469"
+  "key": "f2cf4d2c8da72107146f1d87f708ad9d3272e5b5"
+ },
+ "/trades/electrical": {
+  "date": "2026-12-01",
+  "key": "275586ced0afd3f5a38527ba745008e6406f075f"
+ },
+ "/trades/hvac": {
+  "date": "2026-12-01",
+  "key": "4a138aafafa3dd97ec0938897b678cc6d1be1808"
+ },
+ "/trades/plumbing": {
+  "date": "2026-12-01",
+  "key": "f9a0e365463a846356418231ad38461f87a7512f"
  }
 }

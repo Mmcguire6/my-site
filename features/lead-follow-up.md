@@ -51,7 +51,7 @@ Their reply lands in [the same inbox as your missed-call texts](https://northern
 
 **Does it work with my current estimating software?**
 
-Estimates you send from The Peak System start follow-ups on their own. If you quote in another program, you can mark the estimate as sent in your pipeline and the follow-ups start from there. Bring your software up on your demo call and we’ll show you how it fits.
+Estimates you send from The Peak System start follow-ups on their own. If you quote in another program, you can mark the estimate as sent in your pipeline and the follow-ups start from there. Tell us what software you use on the call and we’ll tell you straight how it fits.
 
 **Will it send too many messages?**
 
@@ -59,4 +59,4 @@ No. Follow-ups only go out on the schedule you set — usually a couple of frien
 
 ## You’ve already done the hard part. Let us handle the follow‑up.
 
-Book a short demo and we’ll show you how The Peak System can help you close more of the estimates you send. Estimate follow-up is [included in The Peak System at $297/month](https://northernpeaksystems.ca/pricing).
+Book a free 15-minute call. We’ll send you a short walkthrough video first, so the call is all about closing more of the estimates you send. Estimate follow-up is [included in The Peak System at $297/month](https://northernpeaksystems.ca/pricing).

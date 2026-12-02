@@ -5,7 +5,7 @@
 Northern Peak Systems · https://northernpeaksystems.ca/pricing · Markdown copy of the page · Updated 2026-12-01
 
 ---
-Subscribe online in minutes and we handle the setup, or book a free demo first. We build your custom website free either way. No setup fees, no contracts, cancel with 30 days’ notice.
+Subscribe online in minutes and we handle the setup, or book a free 15-minute call first. We build your custom website free either way. No setup fees, no contracts, cancel with 30 days’ notice.
 
 ### Base System
 
@@ -44,11 +44,11 @@ Not sure which fits? [Book a Demo](https://northernpeaksystems.ca/book) and we�
 
 Our team builds and connects everything for you. Both plans are fully managed.
 
-1. **Subscribe** Pick a plan and check out securely with Stripe in minutes, or after a quick demo. Your first month is charged at checkout, then monthly.
+1. **Subscribe** Pick a plan and check out securely with Stripe in minutes, or after a free 15-minute call. Your first month is charged at checkout, then monthly.
 2. **Set up** Tell us about your business and share your logo and photos in your Client Hub. No passwords and no technical questions.
 3. **Build & launch** We build your website and configure your system, walk you through it and make your changes, then launch. Most businesses are live within 7–10 days of completing setup.
 
-Prefer to talk first? [Book a free demo](https://northernpeaksystems.ca/book) — a quick 15-minute conversation where we show you the system, answer your questions and recommend the right plan.
+Prefer to talk first? [Book a free 15-minute call](https://northernpeaksystems.ca/book) — we’ll send you a short walkthrough video first, so the call is all about your questions and which plan fits.
 
 ## Pricing questions
 
@@ -68,7 +68,7 @@ You tell us about your business and share your logo and photos in your Client Hu
 
 **Can I talk to someone before I subscribe?**
 
-Of course. [Book a free 15-minute demo](https://northernpeaksystems.ca/book) and we’ll show you the system and tell you straight which plan fits.
+Of course. [Book a free 15-minute call](https://northernpeaksystems.ca/book). We’ll send you a short walkthrough video first, so the call is all about your questions, and we’ll tell you straight which plan fits.
 
 **What does the $97/month actually cover?**
 
@@ -92,4 +92,4 @@ No. Both plans are flat. We'd rather keep you for years at a fair rate than nick
 
 ## Two plans: $97 or $297 a month, no contract.
 
-Subscribe online in minutes and we handle the setup, or book a free 15-minute demo and we’ll tell you straight which plan fits.
+Subscribe online in minutes and we handle the setup, or book a free 15-minute call and we’ll tell you straight which plan fits.

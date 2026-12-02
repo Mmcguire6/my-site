@@ -102,7 +102,7 @@ Explore the systems working behind your business. Each feature works as part of 
 
 Still deciding? [The FAQ](https://northernpeaksystems.ca/faq) has the short answers on pricing, contracts and setup.
 
-## See it on your own business in a 15-minute demo.
+## Book a free 15-minute call. We’ll send the walkthrough video first.
 
 Discover how The Peak System can help you capture more opportunities, reduce manual follow-ups, and stay connected with your customers. [Subscribe online in minutes.](https://northernpeaksystems.ca/pricing) We handle the setup.
 

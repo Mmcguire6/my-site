@@ -27,7 +27,7 @@ We connect everything that matters into [one system](https://northernpeaksystems
 
 ## Our process, *step by step.*
 
-1 **Subscribe** [Online in minutes](https://northernpeaksystems.ca/pricing), or after a free 15-minute demo where we show you the system, answer your questions and recommend the right plan.
+1 **Subscribe** [Online in minutes](https://northernpeaksystems.ca/pricing), or after a free 15-minute call. We send you a short walkthrough video first, so the call is all about your questions and which plan fits.
 
 2 **Set up** Tell us about your business and share your logo and photos in your Client Hub.
 
@@ -59,7 +59,7 @@ Our promise
 
 ## Let’s turn more of your calls *into booked jobs.*
 
-Book a free 15-minute demo — we’ll show you the system running and tell you straight if it fits your business.
+Book a free 15-minute call. We’ll send you a short walkthrough video first, so the call is all about your questions, and we’ll tell you straight if it fits your business.
 
 - No obligation
 - No setup fees

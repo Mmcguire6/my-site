@@ -80,10 +80,10 @@ From independent contractors to growing service companies, The Peak System conne
 - **Across Canada** Working with trades across Canada.
 - **Made for 1–5 truck businesses.** Designed for owner-operated companies and growing crews.
 - **Roofers** More leads. More estimates. More roofs.
-- **Electricians** Fill your schedule with high‑quality jobs.
-- **Plumbers** Turn more inquiries into booked service calls.
+- [**Electricians**](https://northernpeaksystems.ca/trades/electrical) Fill your schedule with high‑quality jobs.
+- [**Plumbers**](https://northernpeaksystems.ca/trades/plumbing) Turn more inquiries into booked service calls.
 - **Carpenters & Builders** Keep a steady pipeline of new projects.
-- **HVAC** Get more installs, maintenance and service calls.
+- [**HVAC**](https://northernpeaksystems.ca/trades/hvac) Get more installs, maintenance and service calls.
 - **Landscaping** Bring in more seasonal and recurring work.
 - **Concrete** More quote requests for patios, driveways and more.
 - **Handyman Services** A simple system to get more local jobs.
@@ -99,17 +99,17 @@ From independent contractors to growing service companies, The Peak System conne
 
 ## Five steps from sign-up to your first texted-back call.
 
-Book a 15-minute demo or subscribe online. We do the setup and launch it with you.
+Book a free 15-minute call or subscribe online. We do the setup and launch it with you.
 
-1. **Subscribe** Subscribe online in minutes, or book a quick 15-minute demo first. We’ll show you the system and help you pick the right plan.
+1. **Subscribe** Subscribe online in minutes, or book a free 15-minute call first. We’ll send you a short walkthrough video before it, so the call is all about your questions and the right plan.
 2. **Set Up** Tell us about your business and share your logo and photos in your Client Hub. It saves as you go.
 3. **Build & Review** We build your website and configure your automations, then walk you through everything and make your changes.
 4. **Go Live** Once you’re happy, we launch your system. Most businesses are live within 7–10 days of completing setup, and we handle the tech and integrations.
 5. **Grow & Scale** We monitor performance, keep optimizing, and help you turn more leads into booked jobs — so you can focus on doing the work you love.
 
-See the system in action before you commit.
+Watch the walkthrough, then ask us anything on a 15-minute call.
 
-- **Free 15-Minute Demo** See the system, get straight answers.
+- **Free 15-Minute Call** Walkthrough video first, then your questions.
 - **No Long-Term Contracts** Stay because it works.
 - **Fast Setup** Most businesses live 7–10 days after setup.
 - **Ongoing Support** We handle the tech, you grow the business.

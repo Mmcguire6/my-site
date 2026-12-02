@@ -37,8 +37,8 @@ OG_IMAGE = SITE + "/img/og-image.jpg"   # 1200x630
 BOOK_URL = "../book.html"               # live calendar page
 
 # One offer, stated the same way on every post (owner decision, Oct 2026).
-CTA_OFFER = ("Subscribe online in minutes, or book a free 15-minute demo and we'll show you the "
-             "system, answer your questions and recommend the right plan. The Peak System is "
+CTA_OFFER = ("Subscribe online in minutes, or book a free 15-minute call: we'll send you a short "
+             "walkthrough video first, so the call is all about your questions. The Peak System is "
              "$297/month flat, and most businesses are live within 7–10 days of completing setup. "
              "No contracts · no setup fees.")
 CTA_BUTTON = f'<a href="{BOOK_URL}" class="btn btn-gold">Book a Demo <span class="arr">→</span></a>'

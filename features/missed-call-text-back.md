@@ -58,6 +58,6 @@ Their reply lands in your Peak System inbox and you get an alert on your phone, 
 
 The first text goes out automatically, within seconds of the missed call. After that, you or anyone on your team can reply from the app on your phone or from a computer — whoever is free.
 
-## Stop losing jobs. See it in action.
+## Stop losing jobs. Book a free 15-minute call.
 
-Book a short demo and we’ll show you exactly how The Peak System can help your business capture more opportunities.
+We’ll send you a short walkthrough video first, so the call is all about how The Peak System fits your business.

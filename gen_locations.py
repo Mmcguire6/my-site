@@ -679,7 +679,7 @@ CITY_PAGE = """<!DOCTYPE html>
     <div class="wrap">
         <span class="eyebrow">Start a project</span>
         <h2>Ready when <em>you are.</em></h2>
-        <p>Subscribe online in minutes and we handle the setup, or book a free 15-minute demo and we&rsquo;ll show you the system, answer your questions and recommend the right plan.</p>
+        <p>Subscribe online in minutes and we handle the setup, or book a free 15-minute call. We&rsquo;ll send you a short walkthrough video first, so the call is all about your questions.</p>
         <div class="hcta-actions">
             <a href="../pricing.html#plans" class="btn btn-gold" data-cta-loc="city-cta">Get Started <span class="arr">→</span></a>
             <a href="../book.html" class="btn btn-dark" data-cta-loc="city-cta">Book a Free Demo</a>
@@ -1182,7 +1182,7 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
             Alberta trades don't need a big-agency retainer or a slow, template-heavy website. They need a fast site that shows up when people in their own town search, and a system that answers the leads it brings in. That's what we build: hand-coded websites tuned for local search, paired with missed call recovery, estimate follow-up, lead management and booking, reputation management, and customer retention &mdash; all from our team right here in Edmonton.
         </p>
         <p class="section-body">
-            You get the same connected system whether you're a roofer in Red Deer, an HVAC company in Calgary, or a landscaper in St. Albert &mdash; built to load fast, show up for &ldquo;your service + your city&rdquo; searches, and turn visitors into booked jobs. Flat pricing from $97/month, no setup fees, no contracts, and you can subscribe online in minutes or after a free 15-minute demo.
+            You get the same connected system whether you're a roofer in Red Deer, an HVAC company in Calgary, or a landscaper in St. Albert &mdash; built to load fast, show up for &ldquo;your service + your city&rdquo; searches, and turn visitors into booked jobs. Flat pricing from $97/month, no setup fees, no contracts, and you can subscribe online in minutes or after a free 15-minute call.
         </p>
     </div>
 </section>
@@ -1192,7 +1192,7 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
     <div class="wrap">
         <span class="eyebrow">Start a project</span>
         <h2>Don't see your city? <em>We work across Canada.</em></h2>
-        <p>Based in Edmonton, we work with home service businesses across Alberta and the rest of Canada. Book a free 15-minute demo and we&rsquo;ll show you the system, answer your questions and recommend the right plan.</p>
+        <p>Based in Edmonton, we work with home service businesses across Alberta and the rest of Canada. Book a free 15-minute call. We&rsquo;ll send you a short walkthrough video first, so the call is all about your questions.</p>
         <div class="hcta-actions">
             <a href="book.html" class="btn btn-gold">Book a Demo <span class="arr">→</span></a>
             <a href="pricing.html" class="btn btn-dark">See pricing</a>
@@ -1273,6 +1273,7 @@ PRIORITY = {
     "/features/website": 0.75, "/features/missed-call-text-back": 0.75,
     "/features/review-automation": 0.75, "/features/lead-follow-up": 0.7,
     "/features/marketing-campaigns": 0.7, "/features/crm-and-booking": 0.7,
+    "/trades/hvac": 0.75, "/trades/plumbing": 0.75, "/trades/electrical": 0.75,
 }
 # /work is intentionally unlinked; /features/local-seo 301s to /features/website.
 SITEMAP_EXCLUDE = {"/work", "/features/local-seo"}
@@ -1393,6 +1394,7 @@ def _sitemap_files() -> list[Path]:
     files += sorted(p for p in ROOT.glob("*.html") if p.name not in ROOT_ORDER)
     files += [feats / f"{s}.html" for s in FEATURE_ORDER]
     files += sorted(p for p in feats.glob("*.html") if p.stem not in FEATURE_ORDER)
+    files += sorted((ROOT / "trades").glob("*.html"))  # gen_trades.py pages
     files += [OUT / f"{slug}.html" for _p, _a, cities in CITIES for slug, _n, _i in cities]
     files += [blog / "index.html"]
     posts = _post_dates()  # newest post first, the order gen_blog.py writes

@@ -1,25 +1,25 @@
 # How we set you up, *step by step.*
 
-> Subscribe online in minutes or after a free 15-minute demo. We build your website and system — missed call text-back, estimate follow-up, booking, and review requests. Most businesses are live within 7–10 days of completing setup.
+> Subscribe online in minutes or after a free 15-minute call. We build your website and system — missed call text-back, estimate follow-up, booking, and review requests. Most businesses are live within 7–10 days of completing setup.
 
 Northern Peak Systems · https://northernpeaksystems.ca/how · Markdown copy of the page · Updated 2026-12-01
 
 ---
-No long sales process and no complicated onboarding. Subscribe online in minutes, or book a free 15-minute demo first — we show you the system, answer your questions and recommend the right plan. Then we build your website, set up your system around your business, get you live, and keep it sharp.
+No long sales process and no complicated onboarding. Subscribe online in minutes, or book a free 15-minute call first — we’ll send you a short walkthrough video before it, so the call is all about your questions. Then we build your website, set up your system around your business, get you live, and keep it sharp.
 
-## What happens on *the demo call?*
+## What happens on *the call?*
 
 01
 
-**See the system**
+**Watch the walkthrough**
 
-A free 15-minute conversation. We show you the system working — how it [texts back missed calls](https://northernpeaksystems.ca/features/missed-call-text-back), [follows up on estimates](https://northernpeaksystems.ca/features/lead-follow-up), and books jobs. Not a slideshow, not a sales pitch.
+After you book, we email you a short walkthrough video. It shows how the system [texts back missed calls](https://northernpeaksystems.ca/features/missed-call-text-back), [follows up on estimates](https://northernpeaksystems.ca/features/lead-follow-up), and books jobs, so you arrive knowing what it does.
 
 02
 
 **Get straight answers**
 
-Ask us anything. We answer your questions and recommend the right plan for your business — no pressure, no awkward sales call.
+The free 15-minute call is all about your questions. We answer them and recommend the right plan for your business — no pressure, no awkward sales pitch.
 
 03
 
@@ -35,7 +35,7 @@ Every build follows the same simple path — from subscribing to your site and s
 
 ### Subscribe
 
-Subscribe online in minutes, or after a quick free demo. On the demo we show you the system, answer your questions and recommend the right plan for your business. No runaround and no jargon.
+Subscribe online in minutes, or after a free 15-minute call. We send you a short walkthrough video first, so the call is all about your questions and which plan fits your business. No runaround and no jargon.
 
 2
 
@@ -90,4 +90,4 @@ Your site and system go live, so no lead slips through the cracks. Most business
 
 ## Questions first? *Let’s talk.*
 
-Book a free 15-minute demo and we’ll show you the system, answer your questions and recommend the right plan. Or see pricing and subscribe online in minutes. [The FAQ](https://northernpeaksystems.ca/faq) covers the most common ones.
+Book a free 15-minute call. We’ll send you a short walkthrough video first, so the call is all about your questions. Or see pricing and subscribe online in minutes. [The FAQ](https://northernpeaksystems.ca/faq) covers the most common ones.

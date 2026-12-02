@@ -93,7 +93,7 @@ It depends on your calls. An answering service puts a live person on the line, w
 
 ### Does this work for HVAC, plumbing and electrical companies?
 
-Yes. Any trade that gets new work by phone can use it, because the text goes out whenever a call is missed, whatever the job. If you take after-hours emergency calls, pair it with a plan for the calls that can't wait until morning (see the after-hours section above).
+Yes. Any trade that gets new work by phone can use it, because the text goes out whenever a call is missed, whatever the job. If you take after-hours emergency calls, pair it with a plan for the calls that can't wait until morning (see the after-hours section above). We have a page for each trade: [HVAC](https://northernpeaksystems.ca/trades/hvac), [plumbing](https://northernpeaksystems.ca/trades/plumbing) and [electrical](https://northernpeaksystems.ca/trades/electrical).
 
 ### How much does missed-call text-back cost?
 

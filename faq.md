@@ -1,11 +1,11 @@
 # Things people *ask first.*
 
-> Answers to common questions about Northern Peak Systems — the free demo, pricing, The Peak System, websites, ownership, and how we build.
+> Answers to common questions about Northern Peak Systems — the free 15-minute call, pricing, The Peak System, websites, ownership, and how we build.
 
 Northern Peak Systems · https://northernpeaksystems.ca/faq · Markdown copy of the page · Updated 2026-12-01
 
 ---
-Straight answers about the demo, pricing, what we build, and how it all works. Still stuck? We’re a message away.
+Straight answers about the call, pricing, what we build, and how it all works. Still stuck? We’re a message away.
 
 ## What do people ask *before signing up?*
 
@@ -17,13 +17,13 @@ Getting started
 
 We help home service businesses answer every lead and book more jobs. The Peak System is a fast website plus missed call text-back, estimate follow-up, lead management and booking, review requests, and customer retention — all connected. Instead of a pile of disconnected apps that don’t talk to each other, you get one system where everything works together.
 
-**What happens on the demo?**
+**What happens on the call?**
 
-It’s a free 15-minute conversation. We learn about your business, show you the system running, answer your questions, and recommend the right plan. If it’s a fit, you subscribe, tell us about your business in your Client Hub, and we build your website and system — most businesses are live within 7–10 days of completing setup. [Book a Demo](https://northernpeaksystems.ca/book) whenever you’re ready.
+It’s a free 15-minute conversation. After you book, we email you a short walkthrough video, so the call is all about your questions. We answer them and recommend the right plan. If it’s a fit, you subscribe, tell us about your business in your Client Hub, and we build your website and system — most businesses are live within 7–10 days of completing setup. [Book a Demo](https://northernpeaksystems.ca/book) whenever you’re ready.
 
-**Is the demo really free?**
+**Is the call really free?**
 
-Yes — the demo costs nothing and there’s no commitment. We’d rather show you what the system does than pressure you into it.
+Yes — the call costs nothing and there’s no commitment. We’d rather you watch the walkthrough and ask your questions than feel pressured into anything.
 
 **How do I get started?**
 
@@ -41,7 +41,7 @@ No. There are no setup fees and no upfront build cost. You pay one flat monthly 
 
 **Can I sign up online?**
 
-Yes. Choose a plan on the [pricing page](https://northernpeaksystems.ca/pricing#plans) and subscribe online in a few minutes. Your first month is charged at checkout, then you tell us about your business in your Client Hub and our team handles the rest. Prefer to talk first? [Book a free demo](https://northernpeaksystems.ca/book).
+Yes. Choose a plan on the [pricing page](https://northernpeaksystems.ca/pricing#plans) and subscribe online in a few minutes. Your first month is charged at checkout, then you tell us about your business in your Client Hub and our team handles the rest. Prefer to talk first? [Book a free 15-minute call](https://northernpeaksystems.ca/book).
 
 **Are there long-term contracts?**
 
@@ -97,4 +97,4 @@ No contracts means no hassle. If it’s not working for you, just email us with 
 
 ## Let’s get you an *answer.*
 
-Ask us anything, or skip ahead and book a free 15-minute demo to see what the system could do for your business — no cost, no obligation.
+Ask us anything, or skip ahead and book a free 15-minute call. We’ll send you a short walkthrough video first, so the call is all about your questions — no cost, no obligation.

@@ -39,6 +39,9 @@ MD_PAGES: dict[str, tuple[str, str]] = {
     "/pricing": ("pricing.html", "pricing.md"),
     "/features/missed-call-text-back": ("features/missed-call-text-back.html", "features/missed-call-text-back.md"),
     "/features/lead-follow-up": ("features/lead-follow-up.html", "features/lead-follow-up.md"),
+    "/trades/hvac": ("trades/hvac.html", "trades/hvac.md"),
+    "/trades/plumbing": ("trades/plumbing.html", "trades/plumbing.md"),
+    "/trades/electrical": ("trades/electrical.html", "trades/electrical.md"),
     "/faq": ("faq.html", "faq.md"),
     "/locations": ("locations.html", "locations.md"),
     "/about": ("about.html", "about.md"),
@@ -49,21 +52,25 @@ MD_PAGES: dict[str, tuple[str, str]] = {
                                                   "blog/why-isnt-my-business-on-google-maps.md"),
 }
 GUIDES = {"/blog/stop-losing-jobs-to-missed-calls", "/blog/why-isnt-my-business-on-google-maps"}
+TRADES = {"/trades/hvac", "/trades/plumbing", "/trades/electrical"}
 
 # One line per page for llms.txt (facts only; descriptions mirror the pages).
 PAGE_NOTES = {
     "/": ("Home", "what the system does for a trades business: missed-call text-back, estimate follow-up, "
                   "booking, review requests and past-customer reminders, with a payback calculator"),
     "/platform": ("The Peak System", "each customer's calls, texts, estimates and bookings in one record; who it is and isn't for"),
-    "/how": ("How it works", "subscribe online or book a free 15-minute demo, then the team builds the website and system; "
+    "/how": ("How it works", "subscribe online or book a free 15-minute call (a short walkthrough video is sent first), then the team builds the website and system; "
                              "most businesses are live within 7–10 days of completing setup"),
     "/pricing": ("Pricing", "the two plans, what each covers, and the pricing FAQ"),
     "/features/missed-call-text-back": ("Missed-call text-back", "the caller gets a text back in seconds and the inquiry is kept organized"),
     "/features/lead-follow-up": ("Estimate follow-up", "automatic check-ins on outstanding estimates that stop when the customer replies"),
+    "/trades/hvac": ("Missed-call text-back for HVAC companies", "what happens when an HVAC company misses a call, with an example after-hours timeline, when a live answer is the right tool, and an HVAC FAQ"),
+    "/trades/plumbing": ("Missed-call text-back for plumbing companies", "the same for plumbers: example early-morning call, quotes that go quiet, emergencies that need a live answer"),
+    "/trades/electrical": ("Missed-call text-back for electrical contractors", "the same for electricians: example evening call, panel and EV-charger quotes, sparking and burning-smell calls go to the utility or 911"),
     "/faq": ("FAQ", "straight answers on pricing, contracts, setup time, phone numbers, websites and results"),
     "/locations": ("Service areas", "the Alberta cities with their own pages, and how we work with trades across Canada"),
     "/about": ("About", "who runs Northern Peak Systems, and where"),
-    "/contact": ("Contact and book a demo", "tell us about your business and book a free 15-minute demo"),
+    "/contact": ("Contact and book a call", "tell us about your business and book a free 15-minute call; a short walkthrough video is sent first"),
     "/blog/stop-losing-jobs-to-missed-calls": ("How to stop losing jobs to missed calls",
         "booking jobs after a missed call, catching after-hours leads, recovering missed calls without hiring"),
     "/blog/why-isnt-my-business-on-google-maps": ("Why isn't my business showing up on Google Maps?",
@@ -417,7 +424,7 @@ LLMS_PLANS = [
     "not a rebuild. Billed monthly in Canadian dollars.",
 ]
 LLMS_START = [
-    f"Subscribe online in minutes, or book a free 15-minute demo first ({SITE}/book). Five steps from sign-up to your first "
+    f"Subscribe online in minutes, or book a free 15-minute call first ({SITE}/book): we send you a short walkthrough video before the call, so the call is all about your questions. Five steps from sign-up to your first "
     "texted-back call: subscribe; set up (share your business details, logo and photos in the Client Hub); build and review; "
     "go live; then ongoing support. Most businesses are live within 7–10 days of completing setup.",
 ]
@@ -433,10 +440,15 @@ def llms_txt() -> str:
     lines += ["", "## Pages", "", "Each link is a Markdown copy of the page; the HTML page is the same URL without .md "
               "(the homepage is /).", ""]
     for path in MD_PAGES:
-        if path in GUIDES:
+        if path in GUIDES or path in TRADES:
             continue
         name, note = PAGE_NOTES[path]
         lines.append(f"- [{name}]({md_url(path)}): {note}")
+    lines += ["", "## Trades", ""]
+    for path in MD_PAGES:
+        if path in TRADES:
+            name, note = PAGE_NOTES[path]
+            lines.append(f"- [{name}]({md_url(path)}): {note}")
     lines += ["", "## Guides", ""]
     for path in MD_PAGES:
         if path in GUIDES:

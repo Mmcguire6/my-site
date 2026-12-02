@@ -2,13 +2,13 @@
 
 > Tell us about your business and goals. We
 
-Northern Peak Systems · https://northernpeaksystems.ca/contact · Markdown copy of the page · Updated 2026-11-06
+Northern Peak Systems · https://northernpeaksystems.ca/contact · Markdown copy of the page · Updated 2026-12-01
 
 ---
 Tell us about your business and what you’re looking to achieve. We’ll review your website, systems, and goals and come back with recommendations and a clear plan.
 
 - No obligation
-- A free 15-minute demo of the system
+- A free 15-minute call, with a short walkthrough video sent first
 - Clear recommendations and next steps
 - Usually responds within one business day
 
@@ -30,7 +30,7 @@ Within one business day, you’ll get a personal email back — no auto-replies.
 
 **A real *conversation.***
 
-A free 15-minute demo. We show you the system running, answer your questions and tell you straight which plan fits your business.
+A free 15-minute call. We send you a short walkthrough video first, so the call is all about your questions, and we tell you straight which plan fits your business.
 
 3
 
@@ -44,6 +44,6 @@ Prefer a different way to connect? Reach out anytime — every message gets a pe
 
 [Phone · Open 24/7 **(587) 200-5649**](tel:+15872005649) [Email **matt@northernpeaksystems.ca**](mailto:matt@northernpeaksystems.ca) [LinkedIn **linkedin.com/in/matthew-mcguire**](https://www.linkedin.com/in/matthew-mcguire-44666b389)
 
-## Ready to see the system in action?
+## Ready to book your 15-minute call?
 
-Book a free 15-minute demo and we’ll show you the system, answer your questions and recommend the right plan.
+Book a free 15-minute call. We’ll send you a short walkthrough video first, so the call is all about your questions.
