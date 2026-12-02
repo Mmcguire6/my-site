@@ -13,12 +13,12 @@ When you can’t answer, The Peak System instantly texts the caller, starts a co
 
 ## How does missed-call text-back work?
 
-When you can’t pick up, the caller gets a text back automatically and the conversation lands in your inbox, so you can reply or book them when you’re free. The Peak System handles the follow-up for you in seconds.
+When you can’t pick up, the caller gets a text back automatically and the conversation lands in your inbox, so you can reply or book them when you’re free. [The Peak System](https://northernpeaksystems.ca/platform) handles the follow-up for you in seconds.
 
 1. **1. Missed call** A potential customer calls your business and you can’t answer.
 2. **2. Automatic text** We instantly send a personalized text to the caller.
 3. **3. Conversation** The customer replies and the conversation lands in your inbox, ready for you to pick up.
-4. **4. Job gets booked** You (or your team) respond, provide a quote, and turn the inquiry into a paying job.
+4. **4. Job gets booked** You (or your team) respond, [provide a quote](https://northernpeaksystems.ca/features/lead-follow-up), and turn the inquiry into a paying job.
 
 ## Every missed call shows up in your inbox.
 
@@ -30,7 +30,7 @@ Text responses, call details, and customer information are automatically added t
 
 ## Every minute you wait, the lead gets colder.
 
-When someone reaches out, the clock starts. The research on lead response is clear: the faster you get back to them, the better your odds of a real conversation — and of winning the work.
+When someone reaches out, the clock starts. [The research on lead response](https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls) is clear: the faster you get back to them, the better your odds of a real conversation — and of winning the work.
 
 ## Every missed caller gets a reply, even when you’re on a job.
 
@@ -39,6 +39,8 @@ When someone reaches out, the clock starts. The research on lead response is cle
 - **Save Time** No more checking voicemails or manually following up.
 
 ## Got questions? We’ve got answers.
+
+Pricing, contracts and setup time are covered in [the FAQ](https://northernpeaksystems.ca/faq).
 
 **What does the text message say?**
 

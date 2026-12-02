@@ -24,7 +24,7 @@ One flat monthly price. No setup fee.
 
 ## What happens when I miss a call?
 
-The caller gets a text back in seconds. Whether you’re on a jobsite or finished for the day, The Peak System starts the conversation and keeps their inquiry organized.
+[The caller gets a text back in seconds.](https://northernpeaksystems.ca/features/missed-call-text-back) Whether you’re on a jobsite or finished for the day, The Peak System starts the conversation and keeps their inquiry organized. Here’s [how trades stop losing jobs to missed calls](https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls).
 
 - **Instant Missed-Call Recovery** Customers receive a text when you can’t answer.
 - **Turn Inquiries Into Conversations** Start a real conversation within seconds.
@@ -32,7 +32,7 @@ The caller gets a text back in seconds. Whether you’re on a jobsite or finishe
 
 ## Every estimate gets a follow‑up until the customer replies.
 
-Turn more outstanding estimates into paying jobs with timely, automated follow-ups that keep your business top of mind.
+Turn more outstanding estimates into paying jobs with timely, [automated follow-ups](https://northernpeaksystems.ca/features/lead-follow-up) that keep your business top of mind.
 
 - **Automated Follow-Up Sequences** Send friendly reminders at the right time.
 - **More Estimates Turned Into Jobs** Recover opportunities that would otherwise go cold.
@@ -44,7 +44,7 @@ A fast website built for your trade, with every form and call in one inbox.
 
 - **Built for Home Service Businesses** Designed to convert visitors into real inquiries.
 - **Optimized for Local Search** Built to help you get found by customers in your area.
-- **Connected to Your Pipeline** Every form, call and chat goes straight into The Peak System.
+- **Connected to Your Pipeline** Every form, call and chat goes straight into [The Peak System](https://northernpeaksystems.ca/platform).
 
 ## Every enquiry, quote and booking in one list.
 
@@ -116,7 +116,7 @@ See the system in action before you commit.
 
 ## We’ve got answers.
 
-Check out our FAQ for answers to the most common questions.
+Check out [our FAQ](https://northernpeaksystems.ca/faq) for answers to the most common questions.
 
 **What do I actually get for $297?**
 

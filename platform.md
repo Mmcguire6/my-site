@@ -56,7 +56,7 @@ Open The Peak System and see exactly what’s happening across your business. Le
 
 Not every task needs your attention. **The Peak System** handles repetitive communication through automations designed specifically for home-service businesses.
 
-- **Missed Call Recovery** When you can’t answer the phone, an automatic text starts the conversation so the customer isn’t left waiting.
+- **Missed Call Recovery** When you can’t answer the phone, [an automatic text starts the conversation](https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls) so the customer isn’t left waiting.
 - **Estimate Follow-Up** Friendly reminders keep outstanding estimates from being forgotten, and stop when the customer responds.
 - **Reputation Management** Automatic review requests make it easy for customers to share their experience.
 - **Customer Retention** Seasonal reminders and reactivation campaigns help you reconnect with people who’ve already done business with you.
@@ -100,9 +100,11 @@ Explore the systems working behind your business. Each feature works as part of 
 - Companies with an in-house dispatch team or call centre that already answers every call.
 - Anyone who wants to bulk-text bought or scraped contact lists. We don’t do that.
 
+Still deciding? [The FAQ](https://northernpeaksystems.ca/faq) has the short answers on pricing, contracts and setup.
+
 ## See it on your own business in a 15-minute demo.
 
-Discover how The Peak System can help you capture more opportunities, reduce manual follow-ups, and stay connected with your customers. Subscribe online in minutes. We handle the setup.
+Discover how The Peak System can help you capture more opportunities, reduce manual follow-ups, and stay connected with your customers. [Subscribe online in minutes.](https://northernpeaksystems.ca/pricing) We handle the setup.
 
 - Built for home-service businesses
 - Designed to grow with you

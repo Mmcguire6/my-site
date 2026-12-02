@@ -21,7 +21,7 @@ You spend hours preparing quotes. But once they’re sent, it’s easy to lose t
 
 ## The follow-up happens. Even when you forget.
 
-The Peak System sends personalized follow-up messages according to your schedule, keeps track of customer responses, and stops automatically when they reply.
+[The Peak System](https://northernpeaksystems.ca/platform) sends personalized follow-up messages according to your schedule, keeps track of customer responses, and stops automatically when they reply.
 
 ## Know exactly where every estimate stands.
 
@@ -35,7 +35,7 @@ See which estimates have been sent, who needs a follow-up, and which jobs are re
 
 ## Got questions? We’ve got answers.
 
-Everything you need to know about estimate follow-up and how it works with The Peak System.
+Everything you need to know about estimate follow-up and how it works with The Peak System. For everything else, see [the FAQ](https://northernpeaksystems.ca/faq).
 
 **How does the estimate follow-up work?**
 
@@ -47,7 +47,7 @@ Yes. We write the messages and the timing with you during setup so they sound li
 
 **What if the customer replies?**
 
-Their reply lands in your inbox, you get an alert on your phone, and the follow-ups stop for that estimate — so nobody gets a reminder after they’ve already answered.
+Their reply lands in [the same inbox as your missed-call texts](https://northernpeaksystems.ca/features/missed-call-text-back), you get an alert on your phone, and the follow-ups stop for that estimate — so nobody gets a reminder after they’ve already answered.
 
 **Does it work with my current estimating software?**
 
@@ -59,4 +59,4 @@ No. Follow-ups only go out on the schedule you set — usually a couple of frien
 
 ## You’ve already done the hard part. Let us handle the follow‑up.
 
-Book a short demo and we’ll show you how The Peak System can help you close more of the estimates you send.
+Book a short demo and we’ll show you how The Peak System can help you close more of the estimates you send. Estimate follow-up is [included in The Peak System at $297/month](https://northernpeaksystems.ca/pricing).

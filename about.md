@@ -11,11 +11,11 @@ Northern Peak Systems is a missed-call text-back and lead follow-up system for C
 
 Most businesses run a website, a CRM, an email tool, a booking tool, and a review platform — and none of them talk to each other.
 
-We connect everything that matters into one system, so your business runs smoother, captures more, and grows stronger.
+We connect everything that matters into [one system](https://northernpeaksystems.ca/platform), so your business runs smoother, captures more, and grows stronger.
 
-**Missed Call Recovery** A missed call never becomes a lost customer.
+**Missed Call Recovery** [A missed call never becomes a lost customer.](https://northernpeaksystems.ca/features/missed-call-text-back)
 
-**Estimate Follow-Up** Every lead and estimate gets followed up until they book — automatically.
+**Estimate Follow-Up** [Every lead and estimate gets followed up](https://northernpeaksystems.ca/features/lead-follow-up) until they book — automatically.
 
 **Websites & SEO** Nearby customers find you on Google, and visitors become leads that land on your phone.
 
@@ -27,7 +27,7 @@ We connect everything that matters into one system, so your business runs smooth
 
 ## Our process, *step by step.*
 
-1 **Subscribe** Online in minutes, or after a free 15-minute demo where we show you the system, answer your questions and recommend the right plan.
+1 **Subscribe** [Online in minutes](https://northernpeaksystems.ca/pricing), or after a free 15-minute demo where we show you the system, answer your questions and recommend the right plan.
 
 2 **Set up** Tell us about your business and share your logo and photos in your Client Hub.
 

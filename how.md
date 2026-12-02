@@ -13,7 +13,7 @@ No long sales process and no complicated onboarding. Subscribe online in minutes
 
 **See the system**
 
-A free 15-minute conversation. We show you the system working — how it texts back missed calls, follows up on estimates, and books jobs. Not a slideshow, not a sales pitch.
+A free 15-minute conversation. We show you the system working — how it [texts back missed calls](https://northernpeaksystems.ca/features/missed-call-text-back), [follows up on estimates](https://northernpeaksystems.ca/features/lead-follow-up), and books jobs. Not a slideshow, not a sales pitch.
 
 02
 
@@ -25,7 +25,7 @@ Ask us anything. We answer your questions and recommend the right plan for your 
 
 **No lock-in**
 
-Ready to go? Subscribe and your first month is charged at checkout. Simple flat monthly pricing after that — no setup fees, no contracts, cancel with 30 days’ notice.
+Ready to go? Subscribe and your first month is charged at checkout. [Simple flat monthly pricing](https://northernpeaksystems.ca/pricing) after that — no setup fees, no contracts, cancel with 30 days’ notice.
 
 ## Five steps from sign-up *to booked jobs.*
 
@@ -63,7 +63,7 @@ Your site and system go live, so no lead slips through the cracks. Most business
 
 ## What do I get with *The Peak System?*
 
-The Peak System includes all of it for one flat $297/month, and every piece is connected. Just need the website? The Base System is $97/month.
+[The Peak System](https://northernpeaksystems.ca/platform) includes all of it for one flat $297/month, and every piece is connected. Just need the website? The Base System is $97/month.
 
 **Websites & SEO** A fast, modern site built to get you found on Google and turn visitors into customers.
 
@@ -90,4 +90,4 @@ The Peak System includes all of it for one flat $297/month, and every piece is c
 
 ## Questions first? *Let’s talk.*
 
-Book a free 15-minute demo and we’ll show you the system, answer your questions and recommend the right plan. Or see pricing and subscribe online in minutes.
+Book a free 15-minute demo and we’ll show you the system, answer your questions and recommend the right plan. Or see pricing and subscribe online in minutes. [The FAQ](https://northernpeaksystems.ca/faq) covers the most common ones.

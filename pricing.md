@@ -52,7 +52,7 @@ Prefer to talk first? [Book a free demo](https://northernpeaksystems.ca/book) �
 
 ## Pricing questions
 
-More in the full FAQ.
+More in [the full FAQ](https://northernpeaksystems.ca/faq).
 
 **Is there really no setup fee?**
 
@@ -76,7 +76,7 @@ Everything that keeps your site alive and working: hosting, security, backups, u
 
 **What's the difference between the two plans?**
 
-The $97 Base System is the website, hosted and cared for, with local SEO built in. The Peak System ($297) adds everything that captures and converts leads — missed call text-back, estimate follow-up, lead management and booking, reputation management, and customer retention.
+The $97 Base System is the website, hosted and cared for, with local SEO built in. [The Peak System](https://northernpeaksystems.ca/platform) ($297) adds everything that captures and converts leads — [missed call text-back](https://northernpeaksystems.ca/features/missed-call-text-back), [estimate follow-up](https://northernpeaksystems.ca/features/lead-follow-up), lead management and booking, reputation management, and customer retention.
 
 **Can I start with the website and upgrade later?**
 

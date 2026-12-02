@@ -71,6 +71,8 @@ Northern Peak Systems is a missed-call text-back and lead follow-up system for C
 
 A good website brings the lead to your door (that's [half the job](https://northernpeaksystems.ca/blog/contractor-website-not-getting-leads)). Answering the call is the other half. Do both, and the leads you work hard to earn turn into work.
 
+Setup time, contracts and the demo are covered in [the FAQ](https://northernpeaksystems.ca/faq).
+
 ## Frequently asked questions
 
 ### How many calls do home-service businesses miss?

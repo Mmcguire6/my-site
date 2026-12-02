@@ -93,6 +93,12 @@ Matt confirmed: no contract, no setup fee, cancel with 30 days' notice, free 15-
 |---|---|---|---|---|
 | 2026-12-01 | /portfolio, /closecombat, /datafuse | The old matthewmcguire.ca pages (portfolio.html, closecombat.html, datafuse.html) were removed with their images (mm-logo.svg, matthew_mcguire_hero.svg, img/closecombat/, img/datafuse/). All three URLs, with and without .html, 301 to /work. The /work cards for CloseCombat and DataFuse still link to the live apps. | Old personal site, not part of Northern Peak Systems. | — |
 
+## 2026-12-01: Task 7, internal links
+
+| Date | URL | What changed | Why | Target query |
+|---|---|---|---|---|
+| 2026-12-01 | /, /platform, /how, /pricing, /about, /features/missed-call-text-back, /features/lead-follow-up, all 5 blog posts | 41 contextual body links added (3–5 per page, one per target per page): 8 to /faq, 9 to /platform, 7 to /pricing, 7 to /features/missed-call-text-back, 5 to /features/lead-follow-up, 5 to /blog/stop-losing-jobs-to-missed-calls. Anchors are the target's own wording or the sentence already on the page; 9 links sit in a short new sentence. The "View All FAQs" button on / and the "full FAQ" button on /pricing became text links in the sentence above them. Blog links were made in blog_posts/*.md and regenerated; Markdown copies regenerated. | /faq was "Discovered, not indexed" with only nav/footer links; the other targets sit at positions 4–30 and convert. | the queries already landing on the missed-calls post |
+
 ### Held (historical): the list below was confirmed on 2026-12-01, see above
 
 - Google Maps post: "Reputation Management… sends those requests for you" and the CTA's "automatic review requests to every happy customer" (held in the post's front matter, `held_review_claims`)

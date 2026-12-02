@@ -91,7 +91,7 @@ Ranking on Google Maps isn't luck. It's a checklist most local businesses never 
 
 ## How Northern Peak Systems helps trades across Canada get found
 
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades. The Peak System includes Google Business Profile optimization and a website with real service and town pages to back up your listing, and [Reputation Management](../features/review-automation.html) sends those review requests for you after every job. Getting found only pays off if you answer, so when Maps sends you a call you can't take, the caller gets a text back in seconds. Here's how to [stop losing jobs from missed calls](stop-losing-jobs-to-missed-calls.html), and what's in each plan on our [pricing page](../pricing.html).
+Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades. [The Peak System](../platform.html) includes Google Business Profile optimization and a website with real service and town pages to back up your listing, and [Reputation Management](../features/review-automation.html) sends those review requests for you after every job. Getting found only pays off if you answer, so when Maps sends you a call you can't take, the caller gets [a text back in seconds](../features/missed-call-text-back.html). Here's how to [stop losing jobs from missed calls](stop-losing-jobs-to-missed-calls.html), and what's in each plan on our [pricing page](../pricing.html). Pricing and setup questions are answered in [the FAQ](../faq.html).
 
 ## Frequently asked questions
 
