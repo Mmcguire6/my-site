@@ -9,7 +9,7 @@ category: Lead Generation
 date: 2026-08-01
 read_time: 8
 cta_title: Ready to stop losing jobs you <em>already won?</em>
-cta_body: The websites we build for Alberta trades and local shops come with automatic lead follow-up built in, so every quote gets a scheduled check-in even when you're three jobs behind. Book a free 15-minute call. We'll send you a short walkthrough video first, so the call is all about your questions.
+cta_body: The websites we build for Alberta trades and local shops come with automatic lead follow-up built in, so every quote gets a scheduled check-in even when you're three jobs behind. Book a free demo and we'll answer your questions and recommend the right plan.
 ---
 
 You send the quote, the homeowner says "sounds good, let me think about it," and then — nothing. No callback, no "we went with someone else," just silence. So you shrug, assume they weren't serious, and move on to the next one.

@@ -181,6 +181,68 @@
   to = "/"
   status = 301
 
+# City pages retired 2026-12-01: Red Deer, Fort Saskatchewan and Beaumont are sections on the /locations hub;
+# Calgary and Airdrie left the Business Profile service area.
+[[redirects]]
+  from = "/locations/red-deer"
+  to = "/locations#red-deer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/red-deer.html"
+  to = "/locations#red-deer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/fort-saskatchewan"
+  to = "/locations#fort-saskatchewan"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/fort-saskatchewan.html"
+  to = "/locations#fort-saskatchewan"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/beaumont"
+  to = "/locations#beaumont"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/beaumont.html"
+  to = "/locations#beaumont"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/calgary"
+  to = "/locations"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/calgary.html"
+  to = "/locations"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/airdrie"
+  to = "/locations"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/airdrie.html"
+  to = "/locations"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/locations/abbotsford"
   to = "/locations"
@@ -822,12 +884,6 @@
   force = true
 
 [[redirects]]
-  from = "/locations/calgary.html"
-  to = "/locations/calgary"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/locations/st-albert.html"
   to = "/locations/st-albert"
   status = 301
@@ -840,38 +896,14 @@
   force = true
 
 [[redirects]]
-  from = "/locations/fort-saskatchewan.html"
-  to = "/locations/fort-saskatchewan"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/locations/leduc.html"
   to = "/locations/leduc"
   status = 301
   force = true
 
 [[redirects]]
-  from = "/locations/beaumont.html"
-  to = "/locations/beaumont"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/locations/spruce-grove.html"
   to = "/locations/spruce-grove"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/locations/airdrie.html"
-  to = "/locations/airdrie"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/locations/red-deer.html"
-  to = "/locations/red-deer"
   status = 301
   force = true
 

@@ -2,7 +2,7 @@
 
 > The Peak System connects your website, calls, texts, estimates, follow-ups and reviews in one place for home service businesses. $297/month flat, no setup fees.
 
-Northern Peak Systems · https://northernpeaksystems.ca/platform · Markdown copy of the page · Updated 2026-12-01
+Northern Peak Systems · https://northernpeaksystems.ca/platform · Markdown copy of the page · Updated 2026-12-02
 
 ---
 Your website, leads, customer conversations, estimates, follow-ups, and reviews — all working together in one place.
@@ -102,7 +102,7 @@ Explore the systems working behind your business. Each feature works as part of 
 
 Still deciding? [The FAQ](https://northernpeaksystems.ca/faq) has the short answers on pricing, contracts and setup.
 
-## Book a free 15-minute call. We’ll send the walkthrough video first.
+## See it on your own business in a free demo.
 
 Discover how The Peak System can help you capture more opportunities, reduce manual follow-ups, and stay connected with your customers. [Subscribe online in minutes.](https://northernpeaksystems.ca/pricing) We handle the setup.
 

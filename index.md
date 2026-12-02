@@ -2,7 +2,7 @@
 
 > Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies.
 
-Northern Peak Systems · https://northernpeaksystems.ca · Markdown copy of the page · Updated 2026-12-01
+Northern Peak Systems · https://northernpeaksystems.ca · Markdown copy of the page · Updated 2026-12-02
 
 ---
 Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies.
@@ -99,17 +99,17 @@ From independent contractors to growing service companies, The Peak System conne
 
 ## Five steps from sign-up to your first texted-back call.
 
-Book a free 15-minute call or subscribe online. We do the setup and launch it with you.
+Book a free demo or subscribe online. We do the setup and launch it with you.
 
-1. **Subscribe** Subscribe online in minutes, or book a free 15-minute call first. We’ll send you a short walkthrough video before it, so the call is all about your questions and the right plan.
+1. **Subscribe** Subscribe online in minutes, or book a free demo first. We’ll answer your questions and help you pick the right plan.
 2. **Set Up** Tell us about your business and share your logo and photos in your Client Hub. It saves as you go.
 3. **Build & Review** We build your website and configure your automations, then walk you through everything and make your changes.
 4. **Go Live** Once you’re happy, we launch your system. Most businesses are live within 7–10 days of completing setup, and we handle the tech and integrations.
 5. **Grow & Scale** We monitor performance, keep optimizing, and help you turn more leads into booked jobs — so you can focus on doing the work you love.
 
-Watch the walkthrough, then ask us anything on a 15-minute call.
+Ask us anything on a free demo before you commit.
 
-- **Free 15-Minute Call** Walkthrough video first, then your questions.
+- **Free Demo** Your questions, straight answers.
 - **No Long-Term Contracts** Stay because it works.
 - **Fast Setup** Most businesses live 7–10 days after setup.
 - **Ongoing Support** We handle the tech, you grow the business.

@@ -12,8 +12,7 @@ shows ONE example timeline labelled as an example (never a real customer), says 
 in a real emergency, and links the missed-calls post, both feature pages, /pricing and /faq once.
 Facts: confirmed product facts only (new local number that rings straight through, text written
 during setup and changeable any time, replies from the app, $297/month, no setup fee, no contract,
-30 days' notice, live within 7-10 days of completing setup; the sales call is a free 15-minute call and a short
-walkthrough video is emailed after booking, so the call is all about the prospect's questions).
+30 days' notice, live within 7-10 days of completing setup; the sales call is a free demo over Google Meet).
 The only statistic is Invoca's 27% unanswered-calls figure, linked to its source.
 
 After running this: python sync_nav.py (header + Markdown alternate link), python gen_md.py
@@ -54,11 +53,10 @@ REPLIES = ("The first text is automatic. After that you, your dispatcher or anyo
 COST = ("Missed-call text-back is part of <a href=\"../pricing.html\">The Peak System</a> at $297 a month, billed monthly in "
         "Canadian dollars, with no setup fee and no contract (cancel with 30 days&rsquo; notice). That includes the website, "
         "estimate follow-up, lead management and booking, review requests after every job, and reminders to past customers.")
-ANYTHING_ELSE = ("Setup time, what happens on the call, and what you keep if you leave are all in "
+ANYTHING_ELSE = ("Setup time, what happens on the demo, and what you keep if you leave are all in "
                  "<a href=\"../faq.html\">the FAQ</a>.")
-CTA_H2 = 'Book a free 15-minute call. <span class="gold">We&rsquo;ll send the walkthrough video first.</span>'
-CTA_P = ("Book a free 15-minute call. We&rsquo;ll send you a short walkthrough video first, so the call is all about your "
-         "questions and which plan fits your {biz}. ")
+CTA_H2 = 'See it on your own business <span class="gold">in a free demo.</span>'
+CTA_P = "Book a free demo and we&rsquo;ll answer your questions and tell you straight which plan fits your {biz}. "
 PLAN = ("The Peak System is $297 a month: website, missed-call text-back, estimate follow-up, lead management and booking, "
         "review requests, customer retention and Google Business Profile optimization. Billed monthly in Canadian dollars, "
         "no setup fee, no per-call fees, no contract. Most businesses are live within 7&ndash;10 days of completing setup.")
@@ -338,7 +336,7 @@ def page_html(t: dict) -> str:
             <span class="fp-kick">{t['kick']}</span>
             <h1 class="fp-h1" id="fp-title">{t['h1']}</h1>
             <p class="fp-sub">{t['lede']}</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="trade-hero">Book a free 15-minute call <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="trade-hero">See pricing</a></div>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="trade-hero">Book a Free Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="trade-hero">See pricing</a></div>
             <ul class="fp-pills">
 {pills}
             </ul>
@@ -404,7 +402,7 @@ def page_html(t: dict) -> str:
             <span class="fp-kick">{t['cta_kick']}</span>
             <h2 class="fp-h2">{CTA_H2}</h2>
             <p class="fp-p">{t['cta_p']}</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="trade-cta">Book a free 15-minute call <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="trade-cta">Get Started</a></div>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="trade-cta">Book a Free Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="trade-cta">Get Started</a></div>
         </div>
     </div>
 </section>

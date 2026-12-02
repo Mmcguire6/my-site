@@ -2,7 +2,7 @@
 
 > Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies.
 
-Northern Peak Systems · https://northernpeaksystems.ca/about · Markdown copy of the page · Updated 2026-12-01
+Northern Peak Systems · https://northernpeaksystems.ca/about · Markdown copy of the page · Updated 2026-12-02
 
 ---
 Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. It comes with the website it runs on, plus booking, review requests and local SEO, all connected. Based in Edmonton, Alberta, working with trades across Canada.
@@ -27,7 +27,7 @@ We connect everything that matters into [one system](https://northernpeaksystems
 
 ## Our process, *step by step.*
 
-1 **Subscribe** [Online in minutes](https://northernpeaksystems.ca/pricing), or after a free 15-minute call. We send you a short walkthrough video first, so the call is all about your questions and which plan fits.
+1 **Subscribe** [Online in minutes](https://northernpeaksystems.ca/pricing), or after a free demo where we answer your questions and recommend the right plan.
 
 2 **Set up** Tell us about your business and share your logo and photos in your Client Hub.
 
@@ -59,7 +59,7 @@ Our promise
 
 ## Let’s turn more of your calls *into booked jobs.*
 
-Book a free 15-minute call. We’ll send you a short walkthrough video first, so the call is all about your questions, and we’ll tell you straight if it fits your business.
+Book a free demo and we’ll tell you straight if it fits your business.
 
 - No obligation
 - No setup fees

@@ -2,7 +2,7 @@
 
 > The Peak System follows up on outstanding estimates automatically, with friendly check-ins on your schedule that stop when the customer replies. Win more of the jobs you quote.
 
-Northern Peak Systems · https://northernpeaksystems.ca/features/lead-follow-up · Markdown copy of the page · Updated 2026-12-01
+Northern Peak Systems · https://northernpeaksystems.ca/features/lead-follow-up · Markdown copy of the page · Updated 2026-12-02
 
 ---
 The Peak System automatically follows up with outstanding estimates, so you don’t have to chase leads or leave money on the table.
@@ -51,7 +51,7 @@ Their reply lands in [the same inbox as your missed-call texts](https://northern
 
 **Does it work with my current estimating software?**
 
-Estimates you send from The Peak System start follow-ups on their own. If you quote in another program, you can mark the estimate as sent in your pipeline and the follow-ups start from there. Tell us what software you use on the call and we’ll tell you straight how it fits.
+Estimates you send from The Peak System start follow-ups on their own. If you quote in another program, you can mark the estimate as sent in your pipeline and the follow-ups start from there. Tell us what software you use on the demo and we’ll tell you straight how it fits.
 
 **Will it send too many messages?**
 
@@ -59,4 +59,4 @@ No. Follow-ups only go out on the schedule you set — usually a couple of frien
 
 ## You’ve already done the hard part. Let us handle the follow‑up.
 
-Book a free 15-minute call. We’ll send you a short walkthrough video first, so the call is all about closing more of the estimates you send. Estimate follow-up is [included in The Peak System at $297/month](https://northernpeaksystems.ca/pricing).
+Book a free demo and we’ll answer your questions about closing more of the estimates you send. Estimate follow-up is [included in The Peak System at $297/month](https://northernpeaksystems.ca/pricing).

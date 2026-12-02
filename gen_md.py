@@ -59,7 +59,7 @@ PAGE_NOTES = {
     "/": ("Home", "what the system does for a trades business: missed-call text-back, estimate follow-up, "
                   "booking, review requests and past-customer reminders, with a payback calculator"),
     "/platform": ("The Peak System", "each customer's calls, texts, estimates and bookings in one record; who it is and isn't for"),
-    "/how": ("How it works", "subscribe online or book a free 15-minute call (a short walkthrough video is sent first), then the team builds the website and system; "
+    "/how": ("How it works", "subscribe online or book a free demo, then the team builds the website and system; "
                              "most businesses are live within 7–10 days of completing setup"),
     "/pricing": ("Pricing", "the two plans, what each covers, and the pricing FAQ"),
     "/features/missed-call-text-back": ("Missed-call text-back", "the caller gets a text back in seconds and the inquiry is kept organized"),
@@ -68,9 +68,9 @@ PAGE_NOTES = {
     "/trades/plumbing": ("Missed-call text-back for plumbing companies", "the same for plumbers: example early-morning call, quotes that go quiet, emergencies that need a live answer"),
     "/trades/electrical": ("Missed-call text-back for electrical contractors", "the same for electricians: example evening call, panel and EV-charger quotes, sparking and burning-smell calls go to the utility or 911"),
     "/faq": ("FAQ", "straight answers on pricing, contracts, setup time, phone numbers, websites and results"),
-    "/locations": ("Service areas", "the Alberta cities with their own pages, and how we work with trades across Canada"),
+    "/locations": ("Service areas", "Edmonton-based, working with trades across Canada; pages for Edmonton, Sherwood Park, St. Albert, Spruce Grove and Leduc, with Red Deer, Fort Saskatchewan and Beaumont on the hub"),
     "/about": ("About", "who runs Northern Peak Systems, and where"),
-    "/contact": ("Contact and book a call", "tell us about your business and book a free 15-minute call; a short walkthrough video is sent first"),
+    "/contact": ("Contact and book a demo", "tell us about your business and book a free demo"),
     "/blog/stop-losing-jobs-to-missed-calls": ("How to stop losing jobs to missed calls",
         "booking jobs after a missed call, catching after-hours leads, recovering missed calls without hiring"),
     "/blog/why-isnt-my-business-on-google-maps": ("Why isn't my business showing up on Google Maps?",
@@ -424,7 +424,7 @@ LLMS_PLANS = [
     "not a rebuild. Billed monthly in Canadian dollars.",
 ]
 LLMS_START = [
-    f"Subscribe online in minutes, or book a free 15-minute call first ({SITE}/book): we send you a short walkthrough video before the call, so the call is all about your questions. Five steps from sign-up to your first "
+    f"Subscribe online in minutes, or book a free demo first ({SITE}/book). Five steps from sign-up to your first "
     "texted-back call: subscribe; set up (share your business details, logo and photos in the Client Hub); build and review; "
     "go live; then ongoing support. Most businesses are live within 7–10 days of completing setup.",
 ]

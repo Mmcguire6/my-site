@@ -1,26 +1,59 @@
-# Serving home service businesses *across Alberta.*
+# Edmonton-based. *Working with trades across Canada.*
 
-> Web design, local SEO, and lead follow-up for home service businesses in Edmonton, Calgary, Red Deer and across Alberta. Website built free, from $97/month.
+> Northern Peak Systems is based in Edmonton and works with trades across Canada: missed-call text-back, estimate follow-up and websites, with pages for Edmonton, Sherwood Park, St. Albert, Spruce Grove and Leduc.
 
-Northern Peak Systems · https://northernpeaksystems.ca/locations · Markdown copy of the page · Updated 2026-12-01
+Northern Peak Systems · https://northernpeaksystems.ca/locations · Markdown copy of the page · Updated 2026-12-02
 
 ---
-Based in Edmonton, we work with trades across Alberta — and the rest of Canada. Websites, missed-call text-back, and estimate follow-up for plumbers, electricians, HVAC companies, roofers, landscapers, and contractors in Edmonton, Calgary, St. Albert, Sherwood Park, Leduc, Spruce Grove, Airdrie, and Red Deer.
+Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. We’re based in Edmonton, Alberta. Our Google Business Profile service area is Edmonton and roughly two hours around it — Sherwood Park, St. Albert, Spruce Grove, Leduc, Beaumont, Fort Saskatchewan and Red Deer — and the system itself runs the same for a trade anywhere in Canada.
 
 Base System $97/month · The Peak System $297/month flat · No setup fees · No contracts · Live 7–10 days after setup.
 
-## Alberta *cities*
+## Cities with *their own page*
 
-10 cities
+5 Alberta cities
 
-[Edmonton](https://northernpeaksystems.ca/locations/edmonton) [Calgary](https://northernpeaksystems.ca/locations/calgary) [St. Albert](https://northernpeaksystems.ca/locations/st-albert) [Sherwood Park](https://northernpeaksystems.ca/locations/sherwood-park) [Fort Saskatchewan](https://northernpeaksystems.ca/locations/fort-saskatchewan) [Leduc](https://northernpeaksystems.ca/locations/leduc) [Beaumont](https://northernpeaksystems.ca/locations/beaumont) [Spruce Grove](https://northernpeaksystems.ca/locations/spruce-grove) [Airdrie](https://northernpeaksystems.ca/locations/airdrie) [Red Deer](https://northernpeaksystems.ca/locations/red-deer)
+[Edmonton](https://northernpeaksystems.ca/locations/edmonton) [St. Albert](https://northernpeaksystems.ca/locations/st-albert) [Sherwood Park](https://northernpeaksystems.ca/locations/sherwood-park) [Spruce Grove](https://northernpeaksystems.ca/locations/spruce-grove) [Leduc](https://northernpeaksystems.ca/locations/leduc)
 
-## A web partner that actually *knows Alberta.*
+## Red Deer
 
-Alberta trades don't need a big-agency retainer or a slow, template-heavy website. They need a fast site that shows up when people in their own town search, and a system that answers the leads it brings in. That's what we build: hand-coded websites tuned for local search, paired with missed call recovery, estimate follow-up, lead management and booking, reputation management, and customer retention — all from our team right here in Edmonton.
+Also serving · Edmonton + about 2 hours
 
-You get the same connected system whether you're a roofer in Red Deer, an HVAC company in Calgary, or a landscaper in St. Albert — built to load fast, show up for “your service + your city” searches, and turn visitors into booked jobs. Flat pricing from $97/month, no setup fees, no contracts, and you can subscribe online in minutes or after a free 15-minute call.
+Red Deer businesses serve a regional customer base stretching from Olds to Lacombe, and that reach deserves a system that works as hard as you do. Every missed call gets a text back in seconds and every estimate gets followed up, and the website behind it is built free. Everything happens remotely: a free 15-minute demo over Google Meet, setup in your Client Hub, and your site goes live without anyone having to drive Highway 2.
+
+- **100,844** people in Red Deer at the 2021 Census; the province estimates 115,409 for 2025Sources: [Statistics Canada, 2021 Census Profile: Red Deer](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00054808011&GENDERlist=1&STATISTIClist=1&HEADERlist=0) · [Government of Alberta, Regional Dashboard: Red Deer](https://regionaldashboard.alberta.ca/region/red-deer/population/)
+- **34%** of Red Deer's homes were built in 1980 or earlierSource: [Statistics Canada, 2021 Census Profile: Red Deer](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00054808011&GENDERlist=1&STATISTIClist=1&HEADERlist=0)
+
+## Fort Saskatchewan
+
+Also serving · Edmonton + about 2 hours
+
+Fort Saskatchewan sits on the south bank of the North Saskatchewan River, about 25 km northeast of Edmonton, in the heart of Alberta's Industrial Heartland. For the city's plumbers, electricians, HVAC companies, roofers, landscapers and contractors, every missed call gets a text back in seconds, every estimate gets followed up, and the website is built free.
+
+- **30,575** people in Fort Saskatchewan in 2025 by the Province's estimate, up 11.0% in five yearsSource: [Government of Alberta, Regional Dashboard: Fort Saskatchewan](https://regionaldashboard.alberta.ca/region/fort-saskatchewan/population/)
+- **$306M** in building permits issued in 2025, up 44% from 2024Source: [Government of Alberta, Regional Dashboard: Value of Building Permits](https://regionaldashboard.alberta.ca/region/fort-saskatchewan/value-of-building-permits/)
+
+## Beaumont
+
+Also serving · Edmonton + about 2 hours
+
+Beaumont sits just minutes south of Edmonton, close to the QE2 Highway and Edmonton International Airport, and the City calls it the third-fastest-growing city in Alberta. For the plumbers, electricians, HVAC companies, roofers, landscapers and contractors working here, every missed call gets a text back in seconds, every estimate gets followed up, and the website is built free.
+
+- **26,305** people in Beaumont in 2025 by the Province's estimate, up 6.32% in one yearSource: [Government of Alberta, Regional Dashboard: Beaumont](https://regionaldashboard.alberta.ca/region/beaumont/population/)
+- **587** housing starts in 2025, up from 168 in 2020Source: [City of Beaumont, Community Economic Profile](https://www.beaumont.ab.ca/business-economy/economic-development/community-profile/)
+
+## By *trade*
+
+Missed-call text-back, trade by trade
+
+[HVAC companies](https://northernpeaksystems.ca/trades/hvac) [Plumbing companies](https://northernpeaksystems.ca/trades/plumbing) [Electrical contractors](https://northernpeaksystems.ca/trades/electrical)
+
+## Based in Edmonton. *Built for trades anywhere in Canada.*
+
+Trades don’t need a big-agency retainer or a slow, template-heavy website. They need every missed call answered with a text in seconds, every estimate followed up until the customer replies, and a fast site that shows up when people in their own town search. That’s what we build, and none of it needs an in-person meeting: a free 15-minute demo over Google Meet, setup in your Client Hub, and the system goes live wherever you are.
+
+You get the same connected system whether you’re a roofer in Red Deer, an HVAC company in Sherwood Park, or a landscaper in St. Albert — built to load fast, show up for “your service + your town” searches, and turn visitors into booked jobs. Flat pricing from $97/month, no setup fees, no contracts, and you can subscribe online in minutes or after a free demo.
 
 ## Don't see your city? *We work across Canada.*
 
-Based in Edmonton, we work with home service businesses across Alberta and the rest of Canada. Book a free 15-minute call. We’ll send you a short walkthrough video first, so the call is all about your questions.
+Based in Edmonton, we work with home service businesses across Alberta and the rest of Canada. Book a free demo and we’ll answer your questions and recommend the right plan.
