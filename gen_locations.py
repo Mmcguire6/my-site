@@ -1255,7 +1255,8 @@ def build_locations_index() -> Path:
 # SITEMAP
 # ---------------------------------------------------------------------------
 # Every indexable main-site page, at the URL its own canonical tag uses (clean
-# URLs, except blog posts, whose canonicals keep .html). Pages are discovered
+# URLs). Blog lastmod comes from the posts' frontmatter (_post_dates); every other
+# page's lastmod comes from a content fingerprint (_lastmod). Pages are discovered
 # from disk, so a new blog post or page is picked up on the next run. A page is
 # left out when it has no canonical (404), is robots-noindex (privacy, terms),
 # is permanently redirected in netlify.toml, or is listed in SITEMAP_EXCLUDE.
@@ -1326,13 +1327,51 @@ def _lastmod(path: Path, loc: str, today: str, store: dict) -> str:
     return day
 
 
+def _clean_url(path: str) -> str:
+    """Clean form of a page URL: /pricing.html -> /pricing, /index.html -> /, /blog/index.html -> /blog/."""
+    path = path.removesuffix(".html")
+    if path.endswith("/index"):
+        path = path[:-len("index")]
+    return path
+
+
 def _redirected_paths() -> set[str]:
+    """Pages retired by a permanent redirect in netlify.toml. A rule that only drops the .html
+    extension (/pricing.html -> /pricing) is a URL cleanup, not a retirement: without this guard
+    the .html -> clean rules would remove every page from the sitemap."""
     try:
         conf = tomllib.loads((ROOT / "netlify.toml").read_text(encoding="utf-8"))
     except (OSError, tomllib.TOMLDecodeError):
         return set()
-    return {r["from"].removesuffix(".html") for r in conf.get("redirects", [])
-            if "from" in r and r.get("status") in (301, 302, 307, 308)}
+    retired = set()
+    for r in conf.get("redirects", []):
+        if "from" not in r or r.get("status") not in (301, 302, 307, 308):
+            continue
+        src, dst = _clean_url(r["from"]), str(r.get("to", "")).split("?")[0]
+        if dst.rstrip("/") == src.rstrip("/"):
+            continue  # same page at its clean URL
+        retired.add(src)
+    return retired
+
+
+POSTS_DIR = ROOT / "blog_posts"  # gen_blog.py's sources; the frontmatter carries each post's dates
+
+
+def _post_dates() -> dict[str, tuple[str, str]]:
+    """{'/blog/<slug>': (published, lastmod)} for every published post. lastmod is the same `modified`
+    (else `date`) frontmatter that gen_blog.py puts in the byline, the JSON-LD dateModified and its own
+    sitemap entries, so a locations rebuild never restamps the blog."""
+    dates = {}
+    for md in sorted(POSTS_DIR.glob("*.md")):
+        m = re.match(r"^---\n(.*?)\n---", md.read_text(encoding="utf-8").replace("\r\n", "\n"), re.S)
+        if not m:
+            continue
+        meta = {k.strip(): v.strip() for k, v in
+                (ln.split(":", 1) for ln in m.group(1).split("\n") if ":" in ln)}
+        if meta.get("draft", "").lower() == "true" or not meta.get("slug") or not meta.get("date"):
+            continue
+        dates[f"/blog/{meta['slug']}"] = (meta["date"], meta.get("modified") or meta["date"])
+    return dates
 
 
 def _canonical_path(path: Path) -> str | None:
@@ -1356,7 +1395,9 @@ def _sitemap_files() -> list[Path]:
     files += sorted(p for p in feats.glob("*.html") if p.stem not in FEATURE_ORDER)
     files += [OUT / f"{slug}.html" for _p, _a, cities in CITIES for slug, _n, _i in cities]
     files += [blog / "index.html"]
-    files += sorted(p for p in blog.glob("*.html") if p.name != "index.html")
+    posts = _post_dates()  # newest post first, the order gen_blog.py writes
+    files += sorted((p for p in blog.glob("*.html") if p.name != "index.html"),
+                    key=lambda p: posts.get(f"/blog/{p.stem}", ("",))[0], reverse=True)
     seen, out = set(), []
     for p in files:
         if p.exists() and p not in seen:
@@ -1368,6 +1409,7 @@ def _sitemap_files() -> list[Path]:
 def build_sitemap() -> Path:
     today = date.today().isoformat()
     skip = SITEMAP_EXCLUDE | _redirected_paths()
+    post_dates = _post_dates()
     try:
         store = json.loads(LASTMOD_FILE.read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -1378,10 +1420,18 @@ def build_sitemap() -> Path:
         if loc is None or loc in skip:
             continue
         prio = PRIORITY.get(loc, 0.6 if loc.startswith("/locations/") else 0.7)
+        if loc in post_dates:
+            day = post_dates[loc][1]
+        elif loc == "/blog/" and post_dates:
+            day = max(d for _pub, d in post_dates.values())  # the index changes when a post does (as in gen_blog.py)
+        else:
+            day = _lastmod(f, loc, today, store)
         urls.append(
             f"  <url>\n    <loc>{SITE}{loc}</loc>\n"
-            f"    <lastmod>{_lastmod(f, loc, today, store)}</lastmod>\n    <priority>{prio}</priority>\n  </url>"
+            f"    <lastmod>{day}</lastmod>\n    <priority>{prio}</priority>\n  </url>"
         )
+    for loc in [k for k in store if k.startswith("/blog/")]:
+        del store[loc]  # blog dates come from the posts, not the fingerprint store
     write_file(LASTMOD_FILE, json.dumps(store, indent=1, sort_keys=True) + "\n", "\n")
 
     sitemap = (

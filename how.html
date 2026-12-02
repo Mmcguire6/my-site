@@ -480,6 +480,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
 .nav .btn-tc,.mnav .btn-tc{text-transform:none;letter-spacing:0;font-size:clamp(15px,1.05vw,18px);padding:clamp(15px,1.15vw,20px) clamp(28px,3vw,52px);border-radius:8px;}
 .foot{background:#060607;border-top:1px solid var(--line);padding:clamp(56px,7vw,88px) 0 40px;}
 .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:clamp(30px,4vw,56px);}
+.foot-nav{display:contents;}
 .foot-brand .brand-logo{height:52px;}
 .foot-copy{font-size:13px;color:var(--mist-2);line-height:1.7;margin-top:18px;max-width:32ch;}
 .foot-col h4{font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--mist-2);margin-bottom:18px;font-weight:700;}
@@ -846,33 +847,35 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                 <span class="brand"><img src="img/nps-logo-white-notag.webp" alt="Northern Peak Systems" class="brand-logo" width="1432" height="312"></span>
                 <p class="foot-copy">Websites, follow-up and reviews for home service businesses. One flat monthly price, no contract.</p>
             </div>
-            <div class="foot-col">
-                <h4>Platform</h4>
-                <a href="platform.html">The Peak System</a>
-                <a href="features/missed-call-text-back.html">Missed Call Recovery</a>
-                <a href="features/lead-follow-up.html">Estimate Follow-Up</a>
-                <a href="features/website.html">Websites &amp; SEO</a>
-                <a href="features/crm-and-booking.html">Lead Management</a>
-                <a href="features/review-automation.html">Reputation Management</a>
-                <a href="features/marketing-campaigns.html">Customer Retention</a>
-            </div>
-            <div class="foot-col">
-                <h4>Company</h4>
-                <a href="about.html">About</a>
-                <a href="how.html">How it works</a>
-                <a href="pricing.html">Pricing</a>
-                <a href="blog/">Blog</a>
-                <a href="contact.html">Contact</a>
-            </div>
-            <div class="foot-col">
-                <h4>Support</h4>
-                <a href="faq.html">FAQ</a>
-                <a href="locations.html">Service areas</a>
-                <a href="tel:+15872005649">Call (587) 200-5649</a>
-                <a href="mailto:matt@northernpeaksystems.ca">Email us</a>
-                <a href="client.html">Client Login</a>
-                <a href="book.html">Book a Demo</a>
-            </div>
+            <nav class="foot-nav" aria-label="Footer">
+                <div class="foot-col">
+                    <h4>Platform</h4>
+                    <a href="platform.html">The Peak System</a>
+                    <a href="features/missed-call-text-back.html">Missed Call Recovery</a>
+                    <a href="features/lead-follow-up.html">Estimate Follow-Up</a>
+                    <a href="features/website.html">Websites &amp; SEO</a>
+                    <a href="features/crm-and-booking.html">Lead Management</a>
+                    <a href="features/review-automation.html">Reputation Management</a>
+                    <a href="features/marketing-campaigns.html">Customer Retention</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Company</h4>
+                    <a href="about.html">About</a>
+                    <a href="how.html">How it works</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="blog/">Blog</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Support</h4>
+                    <a href="faq.html">FAQ</a>
+                    <a href="locations.html">Service areas</a>
+                    <a href="tel:+15872005649">Call (587) 200-5649</a>
+                    <a href="mailto:matt@northernpeaksystems.ca">Email us</a>
+                    <a href="client.html">Client Login</a>
+                    <a href="book.html">Book a Demo</a>
+                </div>
+            </nav>
         </div>
         <div class="foot-bottom">
             <span>&copy; <span id="yr">2026</span> Northern Peak Systems &middot; Based in Edmonton, Alberta, working with trades across Canada.</span>

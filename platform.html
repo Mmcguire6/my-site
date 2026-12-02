@@ -323,7 +323,7 @@ h1,h2{font-family:var(--display);}
 .pk-panels{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:10px;}
 .pk-pnl{min-width:0;overflow:hidden;padding:11px 12px;border:1px solid #24242a;border-radius:10px;background:#141418;}
 .pk-pnl h4{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;font-size:11px;font-weight:700;letter-spacing:0;}
-.pk-pnl h4 a{font-size:9px;font-weight:600;color:var(--gold-2);}
+.pk-pnl h4 a,.pk-pnl h4 span{font-size:9px;font-weight:600;color:var(--gold-2);}
 .pk-rows{list-style:none;display:grid;gap:9px;}
 .pk-rows li{display:flex;align-items:center;gap:9px;min-width:0;}
 .pk-rows .fp-av{flex:none;width:26px;height:26px;font-size:9px;}
@@ -736,6 +736,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
 .nav .btn-tc,.mnav .btn-tc{text-transform:none;letter-spacing:0;font-size:clamp(15px,1.05vw,18px);padding:clamp(15px,1.15vw,20px) clamp(28px,3vw,52px);border-radius:8px;}
 .foot{background:#060607;border-top:1px solid var(--line);padding:clamp(56px,7vw,88px) 0 40px;}
 .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:clamp(30px,4vw,56px);}
+.foot-nav{display:contents;}
 .foot-brand .brand-logo{height:52px;}
 .foot-copy{font-size:13px;color:var(--mist-2);line-height:1.7;margin-top:18px;max-width:32ch;}
 .foot-col h4{font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--mist-2);margin-bottom:18px;font-weight:700;}
@@ -926,7 +927,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                             <ul class="pk-kpis"><li><span>New Inquiries</span><b data-n="12">12</b><em>+32% from last week</em></li><li><span>Active Opportunities</span><b data-n="28">28</b><em>+12% from last week</em></li><li><span>Estimates Outstanding</span><b data-n="9">9</b><em>3 due for follow-up</em></li><li><span>Jobs Completed</span><b data-n="14">14</b><em>+27% from last week</em></li></ul>
                             <div class="pk-panels">
                                 <div class="pk-pnl"><h4>Recent Conversations</h4><ul class="pk-rows"><li data-i="1"><i class="fp-av" style="background:#2f9e5b">SM</i><span><b>Sarah Mitchell</b><small>New inquiry &middot; Website</small></span><time>2m ago</time></li><li data-i="2"><i class="fp-av" style="background:#2f6fd6">JC</i><span><b>Jason Carter</b><small>Missed call &middot; Text replied</small></span><time>12m ago</time></li><li data-i="3"><i class="fp-av" style="background:#7a52c7">ER</i><span><b>Emily Rogers</b><small>Estimate follow-up</small></span><time>1h ago</time></li><li data-i="4"><i class="fp-av" style="background:#8d6e4f">MT</i><span><b>Mike Thompson</b><small>Past customer &middot; Service reminder</small></span><time>3h ago</time></li></ul></div>
-                                <div class="pk-pnl"><h4>Upcoming Appointments <a>View All</a></h4><ul class="pk-rows pk-appts"><li data-i="5"><time>9:00 AM</time><span><b>Kitchen Plumbing Repair</b><small>123 Maple Ave</small></span></li><li data-i="6"><time>11:00 AM</time><span><b>Furnace Service</b><small>456 Oak Rd</small></span></li><li data-i="7"><time>1:30 PM</time><span><b>Estimate &ndash; New Build</b><small>789 Pine St</small></span></li><li data-i="8"><time>3:00 PM</time><span><b>AC Maintenance</b><small>321 Cedar Ln</small></span></li></ul></div>
+                                <div class="pk-pnl"><h4>Upcoming Appointments <span>View All</span></h4><ul class="pk-rows pk-appts"><li data-i="5"><time>9:00 AM</time><span><b>Kitchen Plumbing Repair</b><small>123 Maple Ave</small></span></li><li data-i="6"><time>11:00 AM</time><span><b>Furnace Service</b><small>456 Oak Rd</small></span></li><li data-i="7"><time>1:30 PM</time><span><b>Estimate &ndash; New Build</b><small>789 Pine St</small></span></li><li data-i="8"><time>3:00 PM</time><span><b>AC Maintenance</b><small>321 Cedar Ln</small></span></li></ul></div>
                             </div>
                         </div>
                     </div>
@@ -1022,8 +1023,8 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                                 <div class="pk-col pk-col-green"><h5>Won (18)</h5><div class="pk-card"><i class="fp-av" style="background:#2f9e5b">RM</i><span><b>Ryan Miller</b><small>Furnace Install</small></span><em>$5,200</em></div><div class="pk-card"><i class="fp-av" style="background:#7a52c7">AC</i><span><b>Amanda Clark</b><small>Plumbing Repair</small></span><em>$850</em></div><div class="pk-card"><i class="fp-av" style="background:#a97c33">JP</i><span><b>James Parker</b><small>AC Maintenance</small></span><em>$1,310</em></div></div>
                             </div>
                             <div class="pk-bottom">
-                                <div class="pk-pnl"><h4>Estimates Outstanding <a>View All</a></h4><ul class="pk-rows pk-est"><li><i class="fp-av" style="background:#c2453c">DW</i><span><b>David Wilson</b><small>Bathroom Remodel</small></span><time><b>$6,000</b>Sent 3 days ago</time></li><li><i class="fp-av" style="background:#2f9e5b">LB</i><span><b>Lisa Brown</b><small>Heat Pump</small></span><time><b>$3,300</b>Sent 5 days ago</time></li><li><i class="fp-av" style="background:#2f6fd6">MS</i><span><b>Mark Stevens</b><small>Water Softener</small></span><time><b>$2,900</b>Sent 7 days ago</time></li></ul></div>
-                                <div class="pk-pnl"><h4>Automation Activity <a>View All</a></h4><ul class="pk-rows pk-autos"><li data-i="2"><i class="pk-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span><b>Missed call text sent</b></span><time>2 minutes ago</time></li><li data-i="3"><i class="pk-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span><b>Estimate follow-up sent</b></span><time>1 hour ago</time></li><li data-i="4"><i class="pk-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span><b>Review request sent</b></span><time>3 hours ago</time></li><li data-i="5"><i class="pk-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span><b>Customer reactivation sent</b></span><time>1 day ago</time></li></ul></div>
+                                <div class="pk-pnl"><h4>Estimates Outstanding <span>View All</span></h4><ul class="pk-rows pk-est"><li><i class="fp-av" style="background:#c2453c">DW</i><span><b>David Wilson</b><small>Bathroom Remodel</small></span><time><b>$6,000</b>Sent 3 days ago</time></li><li><i class="fp-av" style="background:#2f9e5b">LB</i><span><b>Lisa Brown</b><small>Heat Pump</small></span><time><b>$3,300</b>Sent 5 days ago</time></li><li><i class="fp-av" style="background:#2f6fd6">MS</i><span><b>Mark Stevens</b><small>Water Softener</small></span><time><b>$2,900</b>Sent 7 days ago</time></li></ul></div>
+                                <div class="pk-pnl"><h4>Automation Activity <span>View All</span></h4><ul class="pk-rows pk-autos"><li data-i="2"><i class="pk-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span><b>Missed call text sent</b></span><time>2 minutes ago</time></li><li data-i="3"><i class="pk-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span><b>Estimate follow-up sent</b></span><time>1 hour ago</time></li><li data-i="4"><i class="pk-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span><b>Review request sent</b></span><time>3 hours ago</time></li><li data-i="5"><i class="pk-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span><b>Customer reactivation sent</b></span><time>1 day ago</time></li></ul></div>
                             </div>
                         </div>
                     </div>
@@ -1119,33 +1120,35 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                 <span class="brand"><img src="img/nps-logo-white-notag.webp" alt="Northern Peak Systems" class="brand-logo" width="1432" height="312"></span>
                 <p class="foot-copy">Websites, follow-up and reviews for home service businesses. One flat monthly price, no contract.</p>
             </div>
-            <div class="foot-col">
-                <h4>Platform</h4>
-                <a href="platform.html">The Peak System</a>
-                <a href="features/missed-call-text-back.html">Missed Call Recovery</a>
-                <a href="features/lead-follow-up.html">Estimate Follow-Up</a>
-                <a href="features/website.html">Websites &amp; SEO</a>
-                <a href="features/crm-and-booking.html">Lead Management</a>
-                <a href="features/review-automation.html">Reputation Management</a>
-                <a href="features/marketing-campaigns.html">Customer Retention</a>
-            </div>
-            <div class="foot-col">
-                <h4>Company</h4>
-                <a href="about.html">About</a>
-                <a href="how.html">How it works</a>
-                <a href="pricing.html">Pricing</a>
-                <a href="blog/">Blog</a>
-                <a href="contact.html">Contact</a>
-            </div>
-            <div class="foot-col">
-                <h4>Support</h4>
-                <a href="faq.html">FAQ</a>
-                <a href="locations.html">Service areas</a>
-                <a href="tel:+15872005649">Call (587) 200-5649</a>
-                <a href="mailto:matt@northernpeaksystems.ca">Email us</a>
-                <a href="client.html">Client Login</a>
-                <a href="book.html">Book a Demo</a>
-            </div>
+            <nav class="foot-nav" aria-label="Footer">
+                <div class="foot-col">
+                    <h4>Platform</h4>
+                    <a href="platform.html">The Peak System</a>
+                    <a href="features/missed-call-text-back.html">Missed Call Recovery</a>
+                    <a href="features/lead-follow-up.html">Estimate Follow-Up</a>
+                    <a href="features/website.html">Websites &amp; SEO</a>
+                    <a href="features/crm-and-booking.html">Lead Management</a>
+                    <a href="features/review-automation.html">Reputation Management</a>
+                    <a href="features/marketing-campaigns.html">Customer Retention</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Company</h4>
+                    <a href="about.html">About</a>
+                    <a href="how.html">How it works</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="blog/">Blog</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="foot-col">
+                    <h4>Support</h4>
+                    <a href="faq.html">FAQ</a>
+                    <a href="locations.html">Service areas</a>
+                    <a href="tel:+15872005649">Call (587) 200-5649</a>
+                    <a href="mailto:matt@northernpeaksystems.ca">Email us</a>
+                    <a href="client.html">Client Login</a>
+                    <a href="book.html">Book a Demo</a>
+                </div>
+            </nav>
         </div>
         <div class="foot-bottom">
             <span>&copy; <span id="yr">2026</span> Northern Peak Systems &middot; Based in Edmonton, Alberta, working with trades across Canada.</span>

@@ -658,3 +658,218 @@
   from = "/vs-answering-services.html"
   to = "/features/missed-call-text-back"
   status = 301
+
+# --- .html -> clean URL (SEO Task 4, 2026-12-01) ---
+# One URL per page: the .html form 301s to the clean form Netlify serves. force: the files exist.
+# Netlify forwards query strings on 301s, so /pricing.html?checkout=cancelled lands on
+# /pricing?checkout=cancelled. Not redirected: client.html, welcome.html, 404.html.
+# gen_locations.py treats these as URL cleanups, not retirements, and keeps the pages in the sitemap.
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about.html"
+  to = "/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book.html"
+  to = "/book"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/contact"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/faq.html"
+  to = "/faq"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/how.html"
+  to = "/how"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations.html"
+  to = "/locations"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/platform.html"
+  to = "/platform"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pricing.html"
+  to = "/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/privacy.html"
+  to = "/privacy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terms.html"
+  to = "/terms"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/work.html"
+  to = "/work"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/website.html"
+  to = "/features/website"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/missed-call-text-back.html"
+  to = "/features/missed-call-text-back"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/review-automation.html"
+  to = "/features/review-automation"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/lead-follow-up.html"
+  to = "/features/lead-follow-up"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/marketing-campaigns.html"
+  to = "/features/marketing-campaigns"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/crm-and-booking.html"
+  to = "/features/crm-and-booking"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/edmonton.html"
+  to = "/locations/edmonton"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/calgary.html"
+  to = "/locations/calgary"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/st-albert.html"
+  to = "/locations/st-albert"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/sherwood-park.html"
+  to = "/locations/sherwood-park"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/fort-saskatchewan.html"
+  to = "/locations/fort-saskatchewan"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/leduc.html"
+  to = "/locations/leduc"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/beaumont.html"
+  to = "/locations/beaumont"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/spruce-grove.html"
+  to = "/locations/spruce-grove"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/airdrie.html"
+  to = "/locations/airdrie"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/red-deer.html"
+  to = "/locations/red-deer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/index.html"
+  to = "/blog/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/contractor-website-not-getting-leads.html"
+  to = "/blog/contractor-website-not-getting-leads"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/online-booking-small-business-alberta.html"
+  to = "/blog/online-booking-small-business-alberta"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/small-business-website-cost-alberta.html"
+  to = "/blog/small-business-website-cost-alberta"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/stop-losing-jobs-to-missed-calls.html"
+  to = "/blog/stop-losing-jobs-to-missed-calls"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/why-is-my-website-so-slow.html"
+  to = "/blog/why-is-my-website-so-slow"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/why-isnt-my-business-on-google-maps.html"
+  to = "/blog/why-isnt-my-business-on-google-maps"
+  status = 301
+  force = true
