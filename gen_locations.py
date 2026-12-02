@@ -1160,7 +1160,7 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
         <span class="eyebrow">Locations</span>
         <h1>Serving home service businesses <em>across Alberta.</em></h1>
         <p class="hhero-sub">Based in Edmonton, we work with trades across Alberta &mdash; and across Canada and the US. Websites, missed-call text-back, and estimate follow-up for plumbers, electricians, HVAC companies, roofers, landscapers, and contractors in Edmonton, Calgary, St. Albert, Sherwood Park, Leduc, Spruce Grove, Airdrie, and Red Deer.</p>
-        <p class="hhero-lede">Base System $97/month &middot; The Peak System $297/month flat &middot; No setup fees &middot; No contracts &middot; Live in 7&ndash;10 days.</p>
+        <p class="hhero-lede">Base System $97/month &middot; The Peak System $297/month flat &middot; No setup fees &middot; No contracts &middot; Live 7&ndash;10 days after setup.</p>
         <div class="hhero-actions">
             <a href="book.html" class="btn btn-gold">Book a Demo <span class="arr">→</span></a>
             <a href="pricing.html" class="btn btn-ghost">See pricing</a>
