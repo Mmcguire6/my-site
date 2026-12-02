@@ -10,7 +10,6 @@ modified: 2026-12-01
 read_time: 9
 cta_title: Never lose another job to <em>voicemail?</em>
 cta_lead: Every missed call gets an automatic text back in seconds, and the follow-up keeps working while you're on the job.
-held_faq_cost: TODO(fact-check, held 2026-12-01) FAQ "How much does missed-call text-back cost?" waits on the same confirmation as the pricing hold ("$97 or $297 a month, no contract"). Per pricing.html, Missed Call Text-Back is in The Peak System only. Add it to the FAQ below once confirmed.
 ---
 
 The phone rings while you're on a roof, under a sink, or driving to the next job. You can't answer. By the time you call back an hour later, they've booked the contractor who picked up.
@@ -100,3 +99,7 @@ It depends on your calls. An answering service puts a live person on the line, w
 ### Does this work for HVAC, plumbing and electrical companies?
 
 Yes. Any trade that gets new work by phone can use it, because the text goes out whenever a call is missed, whatever the job. If you take after-hours emergency calls, pair it with a plan for the calls that can't wait until morning (see the after-hours section above).
+
+### How much does missed-call text-back cost?
+
+Missed-call text-back is part of [The Peak System](../pricing.html) at $297 a month, billed monthly in Canadian dollars, with no setup fee and no contract (cancel with 30 days' notice). That price also covers the website, estimate follow-up, lead management and booking, review requests after every job, and past-customer reminders. The $97 Base System is the website only, so it does not include text-back.
