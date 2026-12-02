@@ -87,6 +87,12 @@ Matt confirmed: no contract, no setup fee, cancel with 30 days' notice, free 15-
 | /blog/stop-losing-jobs-to-missed-calls | FAQ gains "How much does missed-call text-back cost?" (The Peak System, $297/month, no setup fee, no contract; the $97 Base System is the website only). FAQPage schema regenerated. |
 | /blog/why-isnt-my-business-on-google-maps | "Reputation Management … sends those review requests for you after every job" restored; the CTA lede ends "…and every happy customer gets an automatic review request." |
 
+## 2026-12-01: portfolio.html removed
+
+| Date | URL | What changed | Why | Target query |
+|---|---|---|---|---|
+| 2026-12-01 | /portfolio | The old matthewmcguire.ca home page (portfolio.html) and its logo mm-logo.svg were removed; /portfolio and /portfolio.html 301 to /work. closecombat.html and datafuse.html, which linked to it, now link to /, /work and /about. | Old personal site, not part of Northern Peak Systems. | — |
+
 ### Held (historical): the list below was confirmed on 2026-12-01, see above
 
 - Google Maps post: "Reputation Management… sends those requests for you" and the CTA's "automatic review requests to every happy customer" (held in the post's front matter, `held_review_claims`)

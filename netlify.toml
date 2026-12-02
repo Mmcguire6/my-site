@@ -645,6 +645,17 @@
   to = "/locations"
   status = 301
 
+# the old personal-portfolio home page (removed 2026-12-01); its two project pages stay
+[[redirects]]
+  from = "/portfolio"
+  to = "/work"
+  status = 301
+
+[[redirects]]
+  from = "/portfolio.html"
+  to = "/work"
+  status = 301
+
 [[redirects]]
   from = "/skills"
   to = "/about"
