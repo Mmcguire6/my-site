@@ -91,7 +91,7 @@ Matt confirmed: no contract, no setup fee, cancel with 30 days' notice, free 15-
 
 | Date | URL | What changed | Why | Target query |
 |---|---|---|---|---|
-| 2026-12-01 | /portfolio | The old matthewmcguire.ca home page (portfolio.html) and its logo mm-logo.svg were removed; /portfolio and /portfolio.html 301 to /work. closecombat.html and datafuse.html, which linked to it, now link to /, /work and /about. | Old personal site, not part of Northern Peak Systems. | — |
+| 2026-12-01 | /portfolio, /closecombat, /datafuse | The old matthewmcguire.ca pages (portfolio.html, closecombat.html, datafuse.html) were removed with their images (mm-logo.svg, matthew_mcguire_hero.svg, img/closecombat/, img/datafuse/). All three URLs, with and without .html, 301 to /work. The /work cards for CloseCombat and DataFuse still link to the live apps. | Old personal site, not part of Northern Peak Systems. | — |
 
 ### Held (historical): the list below was confirmed on 2026-12-01, see above
 

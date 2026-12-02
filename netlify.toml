@@ -645,7 +645,7 @@
   to = "/locations"
   status = 301
 
-# the old personal-portfolio home page (removed 2026-12-01); its two project pages stay
+# the old personal-portfolio pages (removed 2026-12-01): home + two project pages
 [[redirects]]
   from = "/portfolio"
   to = "/work"
@@ -653,6 +653,26 @@
 
 [[redirects]]
   from = "/portfolio.html"
+  to = "/work"
+  status = 301
+
+[[redirects]]
+  from = "/closecombat"
+  to = "/work"
+  status = 301
+
+[[redirects]]
+  from = "/closecombat.html"
+  to = "/work"
+  status = 301
+
+[[redirects]]
+  from = "/datafuse"
+  to = "/work"
+  status = 301
+
+[[redirects]]
+  from = "/datafuse.html"
   to = "/work"
   status = 301
 
