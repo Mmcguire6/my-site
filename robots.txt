@@ -1,7 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /work/
-Disallow: /campground/
 Disallow: /api/
 Disallow: /start/
 Disallow: /welcome.html

@@ -1260,7 +1260,7 @@ def build_locations_index() -> Path:
 # from disk, so a new blog post or page is picked up on the next run. A page is
 # left out when it has no canonical (404), is robots-noindex (privacy, terms),
 # is permanently redirected in netlify.toml, or is listed in SITEMAP_EXCLUDE.
-# /work/* and /campground/* are never scanned (prospect previews, robots-disallowed).
+# /work/* is never scanned (client preview, robots-disallowed).
 
 SITE = "https://northernpeaksystems.ca"
 ROOT_ORDER = ["index.html", "platform.html", "about.html", "how.html", "pricing.html", "faq.html",
