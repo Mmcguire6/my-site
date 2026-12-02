@@ -1101,7 +1101,7 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
 <link rel="canonical" href="https://northernpeaksystems.ca/locations">
 <meta property="og:url" content="https://northernpeaksystems.ca/locations">
 <meta property="og:title" content="Alberta Web Design &amp; Local SEO | Northern Peak Systems">
-<meta property="og:description" content="Based in Edmonton, we work with trades across Alberta, and across Canada and the US. Website built free, from $97/month, no setup fees, no contracts.">
+<meta property="og:description" content="Based in Edmonton, we work with trades across Alberta and the rest of Canada. Website built free, from $97/month, no setup fees, no contracts.">
 <meta property="og:site_name" content="Northern Peak Systems">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -1159,7 +1159,7 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
     <div class="wrap">
         <span class="eyebrow">Locations</span>
         <h1>Serving home service businesses <em>across Alberta.</em></h1>
-        <p class="hhero-sub">Based in Edmonton, we work with trades across Alberta &mdash; and across Canada and the US. Websites, missed-call text-back, and estimate follow-up for plumbers, electricians, HVAC companies, roofers, landscapers, and contractors in Edmonton, Calgary, St. Albert, Sherwood Park, Leduc, Spruce Grove, Airdrie, and Red Deer.</p>
+        <p class="hhero-sub">Based in Edmonton, we work with trades across Alberta &mdash; and the rest of Canada. Websites, missed-call text-back, and estimate follow-up for plumbers, electricians, HVAC companies, roofers, landscapers, and contractors in Edmonton, Calgary, St. Albert, Sherwood Park, Leduc, Spruce Grove, Airdrie, and Red Deer.</p>
         <p class="hhero-lede">Base System $97/month &middot; The Peak System $297/month flat &middot; No setup fees &middot; No contracts &middot; Live 7&ndash;10 days after setup.</p>
         <div class="hhero-actions">
             <a href="book.html" class="btn btn-gold">Book a Demo <span class="arr">→</span></a>
@@ -1191,8 +1191,8 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
 <section class="hcta">
     <div class="wrap">
         <span class="eyebrow">Start a project</span>
-        <h2>Don't see your city? <em>We work across Canada and the US.</em></h2>
-        <p>Based in Edmonton, we work with home service businesses across Alberta, and across Canada and the US. Book a free 15-minute demo and we&rsquo;ll show you the system, answer your questions and recommend the right plan.</p>
+        <h2>Don't see your city? <em>We work across Canada.</em></h2>
+        <p>Based in Edmonton, we work with home service businesses across Alberta and the rest of Canada. Book a free 15-minute demo and we&rsquo;ll show you the system, answer your questions and recommend the right plan.</p>
         <div class="hcta-actions">
             <a href="book.html" class="btn btn-gold">Book a Demo <span class="arr">→</span></a>
             <a href="pricing.html" class="btn btn-dark">See pricing</a>

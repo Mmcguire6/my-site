@@ -61,6 +61,70 @@
   status = 404
   force = true
 
+# SEO working files (changelog, weekly loop)
+[[redirects]]
+  from = "/seo/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+# blog source Markdown (the published posts live at /blog/<slug>)
+[[redirects]]
+  from = "/blog_posts/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/credits.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+# Root Python generators and maintenance scripts. Netlify redirects can't match by file
+# extension, so each file is listed: add a rule here when you add a new root .py file.
+[[redirects]]
+  from = "/gen_blog.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/gen_features.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/gen_locations.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/rebuild_nav.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/reskin_tokens.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/sync_nav.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/update_main_nav.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
 # --- 301s for moved/retired pages (generated) ---
 # Local SEO is part of Websites & SEO now (force: the old file may still exist); everything else was deleted.
 [[redirects]]

@@ -36,16 +36,10 @@
       "provider": {
         "@id": "https://northernpeaksystems.ca/#org"
       },
-      "areaServed": [
-        {
-          "@type": "Country",
-          "name": "Canada"
-        },
-        {
-          "@type": "Country",
-          "name": "United States"
-        }
-      ],
+      "areaServed": {
+        "@type": "Country",
+        "name": "Canada"
+      },
       "offers": {
         "@type": "Offer",
         "price": "297",
@@ -529,6 +523,15 @@ h1,h2{font-family:var(--display);}
 }
 @media(max-width:460px){.pk-acards,.pk-ex{grid-template-columns:1fr;}}
 @media(prefers-reduced-motion:reduce){.pk-flow path{animation:none;}.reveal .pk-cols li,.reveal .pk-ex li,.reveal .pk-acards li{transition:none;}}
+/* Who it's for / not for */
+.pk-fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,32px);margin-top:clamp(28px,3vw,44px);}
+.pk-fit-col{padding:clamp(22px,2.4vw,32px);border:1px solid rgba(210,162,76,0.22);border-radius:16px;background:linear-gradient(180deg,#141416,#0d0d0f);}
+.pk-fit-col h3{font-size:clamp(18px,1.5vw,22px);line-height:1.2;color:var(--white);}
+.pk-fit-col ul{list-style:none;margin-top:14px;display:grid;gap:12px;}
+.pk-fit-col li{position:relative;padding-left:26px;font-size:clamp(14.5px,1.1vw,16px);line-height:1.6;color:#cfc9bd;}
+.pk-fit-col li::before{content:"";position:absolute;left:2px;top:0.55em;width:12px;height:12px;border-radius:50%;background:var(--gold);}
+.pk-fit-col.not li::before{background:transparent;border:1.5px solid #8a8478;}
+@media(max-width:760px){.pk-fit{grid-template-columns:1fr;}}
 </style>
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CR8009ZP6T"></script>
@@ -776,7 +779,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                         <aside class="mx-rail">
                             <span class="mx-eyebrow">The complete solution</span>
                             <a href="platform.html" class="mx-title">The <span>Peak System</span></a>
-                            <p>Everything works together to attract more leads, build trust, and book more jobs.</p>
+                            <p>Missed-call text-back, estimate follow-up, booking and reviews in one app.</p>
                             <span class="mx-soon"><span class="mx-badge">Coming soon</span>Revenue Insights</span>
                             <a href="platform.html" class="btn btn-gold btn-tc mx-btn">Explore The Peak System <span class="arr">&rarr;</span></a>
                             <img src="img/platform-preview.webp" alt="" class="mx-shot" width="560" height="304" loading="lazy" decoding="async">
@@ -784,7 +787,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                         <div class="mx-cards">
                         <a href="features/missed-call-text-back.html" class="mx-card"><span class="mx-top"><span class="mx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span class="mx-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span><b>Missed Call Recovery</b><span class="mx-desc">Text back every missed caller in seconds, so the job stays yours.</span><span class="mx-more">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
                         <a href="features/lead-follow-up.html" class="mx-card"><span class="mx-top"><span class="mx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></span><span class="mx-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span><b>Estimate Follow-Up</b><span class="mx-desc">Friendly check-ins on outstanding quotes until the customer replies.</span><span class="mx-more">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-                        <a href="features/website.html" class="mx-card"><span class="mx-top"><span class="mx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span><span class="mx-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span><b>Websites &amp; SEO</b><span class="mx-desc">Get discovered online and turn website visitors into new opportunities.</span><span class="mx-more">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+                        <a href="features/website.html" class="mx-card"><span class="mx-top"><span class="mx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span><span class="mx-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span><b>Websites &amp; SEO</b><span class="mx-desc">A website built for your trade, with enquiries sent to your phone.</span><span class="mx-more">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
                         <a href="features/crm-and-booking.html" class="mx-card"><span class="mx-top"><span class="mx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="mx-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span><b>Lead Management</b><span class="mx-desc">Capture inquiries, manage conversations, and keep every opportunity organized.</span><span class="mx-more">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
                         <a href="features/review-automation.html" class="mx-card"><span class="mx-top"><span class="mx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></span><span class="mx-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span><b>Reputation Management</b><span class="mx-desc">Generate Google reviews and build trust with future customers.</span><span class="mx-more">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
                         <a href="features/marketing-campaigns.html" class="mx-card"><span class="mx-top"><span class="mx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></span><span class="mx-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span><b>Customer Retention</b><span class="mx-desc">Bring customers back with reactivation campaigns and reminders. Referrals coming soon.</span><span class="mx-more">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
@@ -804,7 +807,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                             <ul class="ix-feats">
                                 <li><span class="ix-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>Messages written for your trade</li>
                                 <li><span class="ix-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-6M12 20V9M19 20V4"/></svg></span>Built for 1&ndash;5 truck operations</li>
-                                <li><span class="ix-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>Alberta-based, serving Canada &amp; the US</li>
+                                <li><span class="ix-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>Alberta-based, working with trades across Canada</li>
                             </ul>
                         </aside>
                         <div class="ix-main">
@@ -834,7 +837,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                         <aside class="mega-res-rail">
                             <span class="mx-eyebrow">Learn &amp; explore</span>
                             <div class="mega-res-title">Resources to help your business <span>grow.</span></div>
-                            <p>Practical guides, expert insights, and everything you need to get the most out of The Peak System.</p>
+                            <p>Plain-English guides on missed calls, follow-up, Google Maps and websites.</p>
                             <img src="img/resources-peaks.webp" alt="" class="mega-res-art" width="600" height="242" loading="lazy" decoding="async">
                         </aside>
                         <div class="mega-res-list">
@@ -852,8 +855,8 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                         <aside class="mega-co-rail">
                             <span class="mx-eyebrow">Northern Peak Systems</span>
                             <div class="mega-co-title">Built for the<br>businesses that <span>build everything else.</span></div>
-                            <p>We help home-service businesses capture more opportunities, turn them into revenue, and build lasting customer relationships.</p>
-                            <div class="mega-co-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Based in Alberta, Canada</b><span>Proudly supporting local and North American home-service businesses.</span></div></div>
+                            <p>Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies.</p>
+                            <div class="mega-co-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Based in Edmonton, Alberta</b><span>Working with trades across Canada.</span></div></div>
                         </aside>
                         <div class="mega-co-cards">
                             <a href="about.html" class="mega-co-card"><span class="mega-co-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="mega-co-txt"><b>About Northern Peak</b><span>Our mission, approach, and the people behind the platform.</span></span><span class="mega-co-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
@@ -903,7 +906,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
     <div class="wrap fp-hero-grid">
         <div class="fp-hero-copy">
             <span class="fp-kick">The Peak System</span>
-            <h1 class="fp-h1 pk-h1">One connected system. A better way to run your business.</h1>
+            <h1 class="fp-h1 pk-h1">Missed calls, follow-ups, bookings and reviews, handled in one app.</h1>
             <p class="fp-sub">Your website, leads, customer conversations, estimates, follow-ups, and reviews &mdash; all working together in one place.</p>
             <p class="fp-p">The Peak System connects the tools your business needs to capture opportunities, turn more inquiries into customers, and build lasting relationships.</p>
             <div class="fp-actions">
@@ -938,16 +941,17 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
     <div class="wrap pk-split">
         <div>
             <span class="fp-kick">01 / The Platform</span>
-            <h2 class="fp-h2">Everything connected. <span class="gold">Nothing falling through the cracks.</span></h2>
+            <h2 class="fp-h2">What does Northern Peak Systems <span class="gold">do?</span></h2>
+            <p class="fp-p">Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies.</p>
             <p class="fp-p">Running a home-service business means managing dozens of moving parts. Phone calls, website inquiries, customer messages, estimates, appointments, and follow-ups.</p>
             <p class="fp-p">The Peak System brings everything together. Every inquiry has a place. Every conversation has a history. Every opportunity has a next step.</p>
-            <p class="pk-em">One platform. One connected customer record. Complete visibility.</p>
+            <p class="pk-em">Each customer&rsquo;s calls, texts, estimates and bookings in one record.</p>
         </div>
         <div class="pk-diag" id="pk-diag">
             <p class="pk-diag-l">Your Customer Touchpoints</p>
             <ul class="pk-tp"><li data-i="1"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><b>Phone Calls</b><small>Incoming and missed calls</small></li><li data-i="2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></i><b>Website Forms</b><small>New lead inquiries</small></li><li data-i="3"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.7-.9L3 21l2-5.3a8.4 8.4 0 0 1-.9-3.7 8.5 8.5 0 0 1 8.4-9A8.5 8.5 0 0 1 21 11.5z"/><path d="M8 11.5h.01M12 11.5h.01M16 11.5h.01"/></svg></i><b>Customer Messages</b><small>Texts and online chats</small></li></ul>
             <svg class="pk-flow" viewBox="0 0 600 60" preserveAspectRatio="none" aria-hidden="true"><path d="M100 0C100 34 300 26 300 60"/><path d="M300 0V60"/><path d="M500 0C500 34 300 26 300 60"/></svg>
-            <div class="pk-hub" data-i="4"><img src="img/nps-mark.webp" alt="" width="360" height="269"><b>The Peak System</b><small>Your Business. Connected.</small></div>
+            <div class="pk-hub" data-i="4"><img src="img/nps-mark.webp" alt="" width="360" height="269"><b>The Peak System</b><small>Calls, texts and forms in one place</small></div>
             <svg class="pk-flow pk-flow-2" viewBox="0 0 800 60" preserveAspectRatio="none" aria-hidden="true"><path d="M400 0C400 34 100 26 100 60"/><path d="M400 0C400 34 300 26 300 60"/><path d="M400 0C400 34 500 26 500 60"/><path d="M400 0C400 34 700 26 700 60"/></svg>
             <p class="pk-diag-l pk-diag-l2">Automated Actions</p>
             <ul class="pk-acts"><li data-i="5"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg></i><b>Missed Call Replies</b><small>Instant text response</small></li><li data-i="6"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></i><b>Estimate Follow-Ups</b><small>Keep quotes moving</small></li><li data-i="7"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></i><b>Review Requests</b><small>Build your reputation</small></li><li data-i="8"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15.5 6.3L3 16"/><path d="M3 21v-5h5"/><path d="M3 12a9 9 0 0 1 15.5-6.3L21 8"/><path d="M21 3v5h-5"/></svg></i><b>Customer Retention</b><small>Bring back past customers</small></li></ul>
@@ -969,7 +973,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
 <section class="fp-dark fp-sec reveal" id="see-it-in-action">
     <div class="wrap">
         <span class="fp-kick">03 / See it in action</span>
-        <h2 class="fp-h2">Experience <span class="gold">The Peak System.</span></h2>
+        <h2 class="fp-h2">See it work, <span class="gold">step by step.</span></h2>
         <p class="fp-p">Select a scenario to see how the system responds and keeps your business moving.</p>
         <div class="pk-act-grid">
             <div class="pk-tabs" role="tablist" aria-label="Scenarios">
@@ -1000,7 +1004,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
     <div class="wrap pk-split pk-split-work">
         <div>
             <span class="fp-kick">04 / Your workspace</span>
-            <h2 class="fp-h2">Your entire customer pipeline. <span class="gold">One clear view.</span></h2>
+            <h2 class="fp-h2">Every lead and where it stands, <span class="gold">in one list.</span></h2>
             <p class="fp-p">Open The Peak System and see exactly what&rsquo;s happening across your business. Less searching. Less manual administration. More time for the work that matters.</p>
             <ul class="pk-feat"><li><i class="pk-ftile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></i><div><b>Conversations</b><span>Manage all customer messages from one inbox.</span></div></li><li><i class="pk-ftile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18l-7 8.5V19l-4 2v-8.5z"/></svg></i><div><b>Opportunities</b><span>Track customers from inquiry to completed job.</span></div></li><li><i class="pk-ftile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></i><div><b>Contacts</b><span>Keep customer details and history in one place.</span></div></li><li><i class="pk-ftile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></i><div><b>Calendar &amp; Appointments</b><span>Stay on top of your schedule.</span></div></li><li><i class="pk-ftile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></i><div><b>Automations</b><span>See follow-ups running behind the scenes.</span></div></li></ul>
         </div>
@@ -1035,7 +1039,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
     <div class="wrap">
         <div class="pk-auto-copy">
             <span class="fp-kick">05 / Automation</span>
-            <h2 class="fp-h2">The right action. <span class="gold">At the right time.</span></h2>
+            <h2 class="fp-h2">Follow-ups go out <span class="gold">on the schedule you set.</span></h2>
             <p class="fp-p">Not every task needs your attention. <b class="pk-goldtext">The Peak System</b> handles repetitive communication through automations designed specifically for home-service businesses.</p>
             <ul class="pk-acards"><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><b>Missed Call Recovery</b><p>When you can&rsquo;t answer the phone, an automatic text starts the conversation so the customer isn&rsquo;t left waiting.</p></li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></i><b>Estimate Follow-Up</b><p>Friendly reminders keep outstanding estimates from being forgotten, and stop when the customer responds.</p></li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></i><b>Reputation Management</b><p>Automatic review requests make it easy for customers to share their experience.</p></li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></i><b>Customer Retention</b><p>Seasonal reminders and reactivation campaigns help you reconnect with people who&rsquo;ve already done business with you.</p></li></ul>
         </div>
@@ -1046,7 +1050,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
     <div class="wrap pk-ctrl-grid">
         <div>
             <span class="fp-kick">06 / Built around your business</span>
-            <h2 class="fp-h2">Automation where it helps. <span class="gold">Control where it matters.</span></h2>
+            <h2 class="fp-h2">Texts go out automatically, <span class="gold">and you can reply yourself any time.</span></h2>
             <p class="fp-p">The Peak System isn&rsquo;t designed to replace how you run your business. It&rsquo;s designed to support it. You still decide which jobs to take, how to price your work, when to schedule appointments, and how to communicate with your customers. We configure the system around your existing processes, including your messaging, follow-up timing, and customer communication preferences.</p>
             <p class="pk-em">Your relationships stay personal. Your business stays under your control. The repetitive work just gets easier.</p>
         </div>
@@ -1060,15 +1064,42 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
 <section class="fp-dark fp-sec reveal" id="explore">
     <div class="wrap">
         <span class="fp-kick">07 / Explore the platform</span>
-        <h2 class="fp-h2">Powerful on their own. <span class="gold">Better together.</span></h2>
+        <h2 class="fp-h2">What each <span class="gold">part does.</span></h2>
         <p class="fp-p">Explore the systems working behind your business. Each feature works as part of one connected platform.</p>
         <ul class="pk-ex"><li><a href="features/website.html"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><circle cx="11" cy="11" r="3"/><path d="m15 15-1.8-1.8M8 21h8"/></svg></i><b>Websites &amp; SEO</b><span>Attract local customers and convert visitors into new inquiries.</span><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></a></li><li><a href="features/crm-and-booking.html"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18l-7 8.5V19l-4 2v-8.5z"/></svg></i><b>Lead Management</b><span>Keep conversations, contacts, and opportunities organized.</span><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></a></li><li><a href="features/missed-call-text-back.html"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/><path d="m16 3 5 5M21 3l-5 5"/></svg></i><b>Missed Call Recovery</b><span>Respond automatically when you can&rsquo;t answer the phone.</span><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></a></li><li><a href="features/lead-follow-up.html"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></i><b>Estimate Follow-Up</b><span>Keep outstanding quotes moving.</span><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></a></li><li><a href="features/review-automation.html"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></i><b>Reputation Management</b><span>Build trust and strengthen your reputation.</span><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></a></li><li><a href="features/marketing-campaigns.html"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></i><b>Customer Retention</b><span>Stay connected with previous customers.</span><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></a></li></ul>
+    </div>
+</section>
+
+<!-- WHO IT'S FOR (static HTML on purpose: readable without JavaScript) -->
+<section class="fp-dark fp-sec" id="who-its-for">
+    <div class="wrap">
+        <span class="fp-kick">Who it&rsquo;s for</span>
+        <h2 class="fp-h2">Who is Northern Peak Systems <span class="gold">for?</span></h2>
+        <div class="pk-fit">
+            <div class="pk-fit-col">
+                <h3>Who it&rsquo;s for</h3>
+                <ul>
+                    <li>Owner-operated trades businesses, roughly 1&ndash;5 trucks, where the owner or crew answers the phone between jobs.</li>
+                    <li>Businesses that get most new work from phone calls, texts and Google searches.</li>
+                    <li>Plumbers, HVAC, electricians, roofers, landscapers and other trades that send estimates and lose track of following up.</li>
+                </ul>
+            </div>
+            <div class="pk-fit-col not">
+                <h3>Who it&rsquo;s not for</h3>
+                <ul>
+                    <li>Businesses that need a live person to answer and dispatch every emergency call around the clock. A text-back isn&rsquo;t a live answer, so an answering service fits better.</li>
+                    <li>Companies with an in-house dispatch team or call centre that already answers every call.</li>
+                    <li>Anyone who wants to bulk-text bought or scraped contact lists. We don&rsquo;t do that.</li>
+                </ul>
+            </div>
+        </div>
     </div>
 </section>
 
 <section class="fp-cta pk-cta" style="--cta-img:url(img/final-cta-homepage.webp);--cta-pos:center bottom">
     <div class="wrap pk-cta-grid">
         <div class="fp-cta-copy">
+            <!-- TODO(fact-check, held 2026-12-01): approved rewrite "See it on your own business in a 15-minute demo." is waiting on Matt to confirm the demo length. -->
             <h2 class="fp-h2">See what happens when <span class="gold">everything works together.</span></h2>
             <p class="fp-p">Discover how The Peak System can help you capture more opportunities, reduce manual follow-ups, and stay connected with your customers. Subscribe online in minutes. We handle the setup.</p>
             <div class="fp-actions">
@@ -1117,7 +1148,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
             </div>
         </div>
         <div class="foot-bottom">
-            <span>&copy; <span id="yr">2026</span> Northern Peak Systems &middot; Edmonton, Alberta</span>
+            <span>&copy; <span id="yr">2026</span> Northern Peak Systems &middot; Based in Edmonton, Alberta, working with trades across Canada.</span>
             <div class="foot-social">
                 <a href="https://www.linkedin.com/in/matthew-mcguire-44666b389" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 8.5h-3v11h3v-11zM5 7a1.7 1.7 0 1 0 0-3.4A1.7 1.7 0 0 0 5 7zm15.5 12.5v-6c0-3-1.6-4.4-3.8-4.4-1.7 0-2.5 1-3 1.6V8.5h-3v11h3v-6.1c0-1.4.9-2.1 1.9-2.1s1.9.7 1.9 2.1v6.1h3z"/></svg></a>
                 <a href="privacy.html" aria-label="Privacy" style="width:auto;padding:0 14px;font-size:13px;">Privacy</a>
