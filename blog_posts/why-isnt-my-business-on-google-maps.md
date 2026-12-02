@@ -1,93 +1,120 @@
 ---
-title: 7 Reasons Your Business Isn't Showing Up on Google Maps (and How to Fix Each One)
+title: Why Isn't My Business Showing Up on Google Maps? Causes and Fixes
 slug: why-isnt-my-business-on-google-maps
-title_tag: 7 Reasons You're Not Showing on Google Maps
-description: Not showing up on Google Maps? Here are 7 reasons local businesses get left out of the map results, and how to fix each one.
+title_tag: Why Isn't My Business Showing Up on Google Maps? How to Fix It
+description: Business not showing on Google Maps, or did it disappear? The common causes, from verification to suspensions and your address, and how to fix each one.
 keyword: why isn't my business showing up on google maps
 category: Local SEO
 date: 2026-07-16
-modified: 2026-10-21
-read_time: 9
+modified: 2026-12-01
+read_time: 10
 cta_title: Want to get found by the customers <em>closest to you?</em>
-cta_lead: We build fast, local-first websites with real service and city pages that back up your Google listing, plus automatic review requests to every happy customer.
+cta_lead: We build fast, local-first websites with real service and city pages that back up your Google listing, every missed call gets a text back in seconds, and every happy customer gets an automatic review request.
 ---
 
-When someone in your town searches "roofer near me" or "furnace repair Edmonton," Google shows a map with three businesses pinned under it. That box, the local "map pack," sits above most of the regular results. The businesses in it are the first ones a homeowner sees, and often the ones who get the call.
+When someone in your town searches "roofer near me" or "furnace repair Edmonton," Google shows a map with a few businesses pinned on it. That map pack is often the first thing a homeowner sees, and the businesses in it are the first ones they call.
 
-So if you're not showing up on Google Maps, you're not just ranking low. You're nearly invisible to the customers standing closest to you, ready to hire today. Here are the seven reasons it happens, and how to fix each one.
+So if you're not on Google Maps, you're nearly invisible to the customers closest to you. Here's why it happens, and how to fix it.
 
-## 1. Your profile isn't verified, or it got suspended
+## Why isn't my business showing up on Google Maps?
 
-**The pain:** Google won't rank a business it can't confirm is real. If your Google Business Profile was never verified, or it got suspended for a rule you didn't know about (a virtual address, keyword-stuffed name, or a category mismatch), it simply won't appear in the map results at all.
+Usually it's one of four things: your Google Business Profile isn't verified, it's been suspended or treated as a duplicate, its details are incomplete or inaccurate, or it's live but ranking below other businesses for that search. Google says local results are "mainly based on relevance, distance, and popularity," and that if your info isn't accurate, your profile "might not show up for relevant searches in your area" ([Google, checked Dec 2026](https://support.google.com/business/answer/7091)).
 
-**The fix:** Search your exact business name. If no profile shows, [claim and verify one](https://www.google.com/business/). It's free. If it's suspended, fix the cause (real address, real name, correct category) and request reinstatement. Nothing else on this list matters until your profile is live and verified.
+Run a 10-second test before you change anything. Search your exact business name on Google Maps.
 
-## 2. Your primary category is wrong or too vague
+- **Nothing shows up?** It's a profile problem: verification, a suspension, a duplicate or a closed status. Start with the next two sections.
+- **You show up for your name, but not for "plumber near me"?** Your profile is live and it's a ranking problem. Skip to "How do I make my business show up on Google Maps?"
 
-**The pain:** Your primary category is one of the most important things Google uses to decide *which* searches you show up for. Pick "Contractor" when you're a "Roofing Contractor," and you'll lose to every competitor who chose the specific one.
+## Why did my business disappear from Google Maps?
 
-**The fix:** Set your **primary category** to the most specific match for your core service ("Roofing Contractor," "HVAC Contractor," "Plumber") and add secondary categories for the other services you offer. Specific beats broad every time.
+The usual causes are a suspension, a recent edit that's under review or needs re-verification, a closed status, or Google treating your profile as a duplicate. Google says a profile it considers a duplicate "won't show on Google Search or Maps" ([Google, checked Dec 2026](https://support.google.com/business/answer/12756178)), and that if you move your business to a new address, "you must verify your business again" ([Google, checked Dec 2026](https://support.google.com/business/answer/3039617)).
 
-## 3. Your name, address, and phone don't match across the web
+- **Suspended.** Google says it "may suspend or disable Business Profiles that don't follow our guidelines." You can appeal, but "appeals can only be submitted once," so fix the cause first and send everything in one go. Google also warns: "Do not create a new Business Profile for the same business" ([Google, checked Dec 2026](https://support.google.com/business/answer/4569145)).
+- **An edit is under review.** "Edits usually take up to 10 minutes to review, but sometimes it can take up to 30 days" ([Google, checked Dec 2026](https://support.google.com/business/answer/3038311)). If you just changed your name, hours or category, give it time before changing anything else.
+- **It needs re-verifying.** A move to a new address means verifying again, and a name change might ([Google, checked Dec 2026](https://support.google.com/business/answer/3039617)). Look for a "Get verified" prompt in your profile.
+- **It's marked closed.** "For broad queries, temporarily-closed businesses can rank after open businesses" ([Google, checked Dec 2026](https://support.google.com/business/answer/15300196)). If you're open again, mark the business as reopened.
+- **It's a duplicate.** If you made a second profile by mistake, Google says you "can remove it without affecting your verified listing." If two profiles exist for the same business, you can request a merge, but "replies to reviews may be lost" ([Google, checked Dec 2026](https://support.google.com/business/answer/12756178)).
 
-**The pain:** Google cross-checks your name, address, and phone number (your "NAP") against directories, your website, and social profiles. If your address is written three different ways or an old phone number is still floating around, Google gets confused about which version to trust, and a confused Google ranks you lower.
+## Why is my business location not showing on Google Maps?
 
-**The fix:** Pick one exact format for your business name, address, and phone, and make it identical everywhere: your website, Google profile, Facebook, and every directory. Consistency is a ranking signal plenty of competitors ignore.
+If you work at customers' homes, Google expects you to hide your address and list a service area instead, so a missing street address can be correct. Google's guidelines say service-area businesses "should hide your business address from customers" ([Google, checked Dec 2026](https://support.google.com/business/answer/3038177)), and you can list up to 20 service areas ([Google, checked Dec 2026](https://support.google.com/business/answer/9157481)).
 
-## 4. Your profile is bare
+A few address rules trip up trades:
 
-**The pain:** A profile with just a name and phone number looks abandoned next to a competitor with photos, full hours, a service list, and a written description. Google reads that completeness as "this business is active and trustworthy," and ranks it accordingly.
+- **No P.O. boxes or virtual offices.** "P.O. boxes or mailboxes located at remote locations aren't acceptable," and a rented address you don't operate from "isn't eligible for a Business Profile" ([Google, checked Dec 2026](https://support.google.com/business/answer/3038177)).
+- **Working from home is fine.** Google's own example is a plumber running the business from home: clear the address and list the areas you serve.
+- **Keep your service area realistic.** Google says your overall service area "shouldn't extend farther than about 2 hours of driving time from where your business is based" ([Google, checked Dec 2026](https://support.google.com/business/answer/3038177)).
 
-**The fix:** Fill in everything: services, hours, service areas, a real description, and, crucially, recent photos of your actual work. A complete profile with real photos looks active and trustworthy, both to Google and to the homeowner comparing you with the next listing.
+## How do I make my business show up on Google Maps?
 
-## 5. You have too few reviews, or they're all old
+Verify your profile, pick the most specific primary category, fill in every field accurately, keep your name, address and phone the same everywhere, and earn steady reviews. Google says verifying makes a business "more likely to show up in search results" and that "more reviews and positive ratings can help your business's local ranking" ([Google, checked Dec 2026](https://support.google.com/business/answer/7091)).
 
-**The pain:** Reviews feed Google's local rankings *and* they're the thing homeowners judge you on. BrightLocal's 2026 Local Consumer Review Survey found that **68% of consumers will only use a business with 4 stars or more** ([BrightLocal](https://www.brightlocal.com/research/local-consumer-review-survey/)). A profile with 6 reviews from two years ago loses to the one with a steady trickle of recent ones, twice over: in rankings and in trust.
+### 1. Verify your profile, or fix the suspension
 
-**The fix:** Build a simple habit of asking every happy customer for a review, and make it one tap: a short link you text them when the job's done. Steady and recent beats a big pile of old. [Reputation Management](../features/review-automation.html) in The Peak System sends those requests for you.
+Search your exact business name. If no profile shows, [claim and verify one](https://www.google.com/business/). It's free. If it's suspended, fix the cause (real address, real name, correct category) and appeal once, with everything in order.
 
-## 6. Your website gives Google nothing local to work with
+### 2. Pick the most specific primary category
 
-**The pain:** Google ranks your map listing partly on what your *website* says. If your site is one generic "Services" page with no mention of the specific towns you serve, Google has little reason to connect you to "furnace repair Red Deer." Your profile and your site are supposed to reinforce each other; a thin site leaves your listing doing all the work alone.
+Your category tells Google what you do. Choose "Contractor" when you're a roofer, and your profile says something vaguer than your competitors' do. Set your primary category to the closest match for your core service ("Roofing Contractor," "HVAC Contractor," "Plumber") and add secondary categories for the other work you take on.
 
-**The fix:** Build real pages for each service and the areas you cover, so your site backs up your map listing with local relevance: the same [service-and-city pages that win you leads](contractor-website-not-getting-leads.html). Make sure that site is fast, too. Google factors page experience into its rankings, so a [slow site](why-is-my-website-so-slow.html) can drag you down. This is the heart of [local SEO](../features/website.html).
+### 3. Keep your name, address and phone the same everywhere
 
-## 7. You're new, distant, or duplicated
+Google says businesses with complete and accurate info are more likely to show up in local results ([Google, checked Dec 2026](https://support.google.com/business/answer/7091)). Pick one exact format for your name, address and phone, and use it on your website, your profile, Facebook and every directory. Use your real business name, too: Google says adding unnecessary information to your name "isn't permitted" and "could result in the suspension of your Business Profile" ([Google, checked Dec 2026](https://support.google.com/business/answer/3038177)).
 
-**The pain:** Three things you can't fully control still matter. **Distance:** Google favours businesses near the searcher, so you'll rank strongest in your immediate area. **Age:** a brand-new profile takes time to earn trust. **Duplicates:** old or duplicate listings for the same business split your signals and confuse rankings.
+### 4. Fill in every field
 
-**The fix:** Find and remove or merge any duplicate listings. Then be patient but consistent: a new profile takes time to earn trust, and it moves faster when it's complete and gathering reviews. Distance you handle by building those city-specific pages so you're relevant across your whole service area, not just your home postal code.
+A profile with just a name and phone number looks abandoned next to one with photos, full hours, a service list and a real description. Fill in everything, and add recent photos of your actual work. It helps both Google and the homeowner comparing you with the next listing.
 
-## Where to start
+### 5. Get reviews steadily, not in bursts
+
+Google says more reviews and positive ratings can help your local ranking ([Google, checked Dec 2026](https://support.google.com/business/answer/7091)), and reviews are what homeowners judge you on. In BrightLocal's 2026 Local Consumer Review Survey, **68% of consumers said they'll only use a business with four or more stars**, up from 55% in 2025 ([BrightLocal, 2026](https://www.brightlocal.com/research/local-consumer-review-survey/)). Build a habit of asking every happy customer, and make it one tap: a short link you text them when the job's done. Steady and recent beats a big pile of old. See [Reputation Management](../features/review-automation.html).
+
+### 6. Back your listing with a website that has real local pages
+
+Google doesn't spell out how much your own website counts toward Maps, but it does say one of its ranking factors is based partly on "how many websites link to your business and how many reviews you have" ([Google, checked Dec 2026](https://support.google.com/business/answer/7091)). In practice, give your listing something to stand on: real pages for each service and the towns you cover, the same [service-and-city pages that win you leads](contractor-website-not-getting-leads.html), on a site that loads fast ([why a slow site costs you](why-is-my-website-so-slow.html)). This is the heart of [local SEO](../features/website.html).
+
+### 7. Clean up duplicates, and know what you can't control
+
+Remove or merge any duplicate profiles (see above). Distance is one of Google's main ranking factors, so you'll rank strongest close to where you're based; town-specific pages help you stay relevant across your whole service area. And skip anyone who promises a guaranteed spot: Google says "there's no way to request or pay for a better local ranking on Google" ([Google, checked Dec 2026](https://support.google.com/business/answer/7091)).
+
+## Where should I start?
 
 In order of impact:
 
-1. **Verify (or un-suspend) your profile.** Nothing works until this is done.
-2. **Fix your primary category and complete every field.** These are the fastest ranking wins.
-3. **Get consistent NAP everywhere.** Quiet but powerful.
-4. **Build a steady review habit.** It compounds forever.
-5. **Back it with a fast, local website:** real service and city pages that reinforce your listing.
+1. **Verify (or un-suspend) your profile.** Nothing else matters until it's live.
+2. **Fix your primary category and complete every field.** These are the quickest wins.
+3. **Make your name, address and phone identical everywhere.**
+4. **Build a steady review habit.** It compounds.
+5. **Back it with a fast website** with real service and town pages.
 
-Ranking on Google Maps isn't luck or magic. It's a checklist most local businesses never finish. Finish it, and you give yourself a real shot at being one of the three the whole town sees first.
+Ranking on Google Maps isn't luck. It's a checklist most local businesses never finish. Finish it, and you give yourself a real shot at being one of the few businesses the whole town sees first.
+
+## How Northern Peak Systems helps trades across Canada get found
+
+Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades. [The Peak System](../platform.html) includes Google Business Profile optimization and a website with real service and town pages to back up your listing, and [Reputation Management](../features/review-automation.html) sends those review requests for you after every job. Getting found only pays off if you answer, so when Maps sends you a call you can't take, the caller gets [a text back in seconds](../features/missed-call-text-back.html). Here's how to [stop losing jobs from missed calls](stop-losing-jobs-to-missed-calls.html), and what's in each plan on our [pricing page](../pricing.html). Pricing and setup questions are answered in [the FAQ](../faq.html).
 
 ## Frequently asked questions
 
-### Why is my business not showing up on Google Maps at all?
-
-The most common reason is that your Google Business Profile isn't verified, or it's been suspended. Google won't show a business it can't confirm is real. After that, the usual culprits are a missing or wrong category, an incomplete profile, or inconsistent name/address/phone details across the web. Start by searching your exact business name. If nothing appears, verification is your first job.
-
 ### How long does it take to show up on Google Maps?
 
-A newly verified profile can start showing up for your exact business name fairly quickly, but ranking for the searches that actually bring leads ("your service + your city") takes longer. The timeline depends on how competitive your area is, how complete your profile is, and how quickly you gather recent reviews and activity.
+Google says edits to your profile usually take up to 10 minutes to review, but sometimes up to 30 days ([Google, checked Dec 2026](https://support.google.com/business/answer/3038311)). Ranking for the searches that bring leads ("your service + your city") takes longer than appearing for your exact name, and depends on how competitive your area is, how complete your profile is, and how steadily you get reviews.
 
 ### How do I rank higher in the Google Maps 3-pack?
 
-Google ranks local results on relevance, distance, and prominence. In practice that means: choose a specific primary category, complete every field with photos and services, keep your name/address/phone consistent everywhere, earn steady recent reviews, and back it all with a fast website that has real pages for each service and town you serve. Do those consistently and you climb toward the top three.
+Google says local results are "mainly based on relevance, distance, and popularity," and that there's no way to pay for a better ranking ([Google, checked Dec 2026](https://support.google.com/business/answer/7091)). In practice: choose a specific primary category, complete every field, keep your name, address and phone consistent, earn steady reviews, and back it with a fast website with real pages for each service and town.
 
 ### Do reviews really affect Google Maps rankings?
 
-Yes. Google says your review count and rating factor into local rankings, and a steady trickle of new reviews shows both Google and customers that you're active. Reviews also drive the click once you rank: BrightLocal's 2026 survey found that 68% of consumers will only use a business with 4 stars or more ([BrightLocal](https://www.brightlocal.com/research/local-consumer-review-survey/)). Asking every happy customer with a one-tap link is the simplest high-impact habit you can build.
+Yes. Google says "more reviews and positive ratings can help your business's local ranking" ([Google, checked Dec 2026](https://support.google.com/business/answer/7091)). Reviews also win the click once you rank: in BrightLocal's 2026 survey, 68% of consumers said they'll only use a business with four or more stars ([BrightLocal, 2026](https://www.brightlocal.com/research/local-consumer-review-survey/)).
 
 ### Does my website affect my Google Maps ranking?
 
-It does. Google uses your website to judge how relevant and trustworthy your listing is, so a fast site with dedicated pages for each service and location strengthens your map ranking, while a slow, thin one holds it back. Your profile and your website are meant to reinforce each other, and improving both together beats working on either alone.
+Google doesn't say exactly how much your own site counts. It does say one of its ranking factors is based partly on how many websites link to your business, and that complete, accurate info helps you show up ([Google, checked Dec 2026](https://support.google.com/business/answer/7091)). A fast site with real pages for each service and town also gives the people who find you on Maps a reason to call.
+
+### Can a service-area business show up on Google Maps without an address?
+
+Yes. Google's guidelines tell service-area businesses to hide their address and list the areas they serve instead ([Google, checked Dec 2026](https://support.google.com/business/answer/3038177)). You can list up to 20 service areas, and the overall area shouldn't extend more than about 2 hours' drive from where you're based.
+
+### Why does my business show up for its name but not for my services?
+
+Showing up for your name means your profile is live. Not showing for "plumber near me" is a ranking question: Google ranks local results mainly on relevance, distance and popularity ([Google, checked Dec 2026](https://support.google.com/business/answer/7091)). Check that your category and services match what people search, and keep earning reviews.

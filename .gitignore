@@ -9,10 +9,6 @@ node_modules/
 !.env.example
 **/img/_orig/
 **/img/src/
-campground/*/optimize-images.js
-campground/*/restore-logos.js
-campground/*/package.json
-campground/*/package-lock.json
 
 # AI automation page — kept local, not deployed yet
 ai-automation.html

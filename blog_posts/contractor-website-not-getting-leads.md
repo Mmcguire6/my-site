@@ -64,11 +64,11 @@ It feels fast to you because it's cached on your office Wi-Fi. Your customer get
 
 Fix those seven and the calls start coming, which exposes the last, most expensive leak. It has nothing to do with the website.
 
-Calls go unanswered more often than most owners think. Invoca's 2024 research found that **about 1 in 4 calls (27%) to home-service businesses go unanswered** ([Invoca](https://invoca.com/blog/how-much-missed-sales-calls-cost-home-services-businesses)). And speed decides who gets the work: Velocify's study of about 3.5 million leads found that **making a call attempt within a minute of receiving a lead increases conversion rates by 391%** ([Velocify, 2012](https://www.slideshare.net/Velocify/the-ultimate-contact-strategy)). A lead that waits until you're off the ladder is a lead that's cooling off.
+[Calls go unanswered more often than most owners think.](stop-losing-jobs-to-missed-calls.html) Invoca's 2024 research found that **about 1 in 4 calls (27%) to home-service businesses go unanswered** ([Invoca](https://invoca.com/blog/how-much-missed-sales-calls-cost-home-services-businesses)). And speed decides who gets the work: Velocify's study of about 3.5 million leads found that **making a call attempt within a minute of receiving a lead increases conversion rates by 391%** ([Velocify, 2012](https://www.slideshare.net/Velocify/the-ultimate-contact-strategy)). A lead that waits until you're off the ladder is a lead that's cooling off.
 
 A website that generates leads you never answer is only half a system.
 
-**The fix:** With The Peak System, your website doesn't stop at the page. When a call comes in and you can't grab it, [Missed Call Text-Back](../features/missed-call-text-back.html) sends the caller a text within seconds so the lead doesn't cool off, and [Estimate Follow-Up](../features/lead-follow-up.html) keeps checking in on open quotes while you're up a ladder. The website brings the lead to the door; the system makes sure it doesn't wander off.
+**The fix:** With [The Peak System](../platform.html), your website doesn't stop at the page. When a call comes in and you can't grab it, [Missed Call Text-Back](../features/missed-call-text-back.html) sends the caller a text within seconds so the lead doesn't cool off, and [Estimate Follow-Up](../features/lead-follow-up.html) keeps checking in on open quotes while you're up a ladder. The website brings the lead to the door; the system makes sure it doesn't wander off.
 
 ## Where to start
 

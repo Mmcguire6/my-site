@@ -231,7 +231,7 @@ test("Base plan uses the base price; package links /start/base work", async () =
 
 test("Unknown plan and misconfigured price never reach Stripe Checkout", async () => {
   const bad = await get({ plan: "enterprise" });
-  assert.match(bad.headers.Location, /pricing\.html\?checkout=invalid/);
+  assert.match(bad.headers.Location, /pricing\?checkout=invalid/);
   // someone pastes the wrong price ID into Netlify (Stripe price amounts can't change, so a mismatch is always a different ID)
   stripeState.prices.price_wrong = { id: "price_wrong", active: true, type: "recurring", unit_amount: 2900, currency: "usd", recurring: { interval: "month" } };
   process.env.STRIPE_PRICE_PEAK = "price_wrong";
@@ -242,7 +242,7 @@ test("Unknown plan and misconfigured price never reach Stripe Checkout", async (
   delete process.env.STRIPE_SECRET_KEY; // keys not set yet: graceful, no crash
   const off = await get({ plan: "base" });
   process.env.STRIPE_SECRET_KEY = "sk_test_unit";
-  assert.match(off.headers.Location, /pricing\.html\?checkout=unavailable/);
+  assert.match(off.headers.Location, /pricing\?checkout=unavailable/);
 });
 
 /* ---------------- webhook security ---------------- */

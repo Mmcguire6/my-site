@@ -23,7 +23,7 @@ There are really four ways to get a website, and they land at very different pri
 - **Do it yourself on a builder (Wix, Squarespace, GoDaddy):** a monthly or yearly subscription, and the cheapest route on paper. You supply all the time, the design, and the copy, and these platforms are often slow and hard to rank.
 - **Hire a freelancer:** usually a one-time fee of a few thousand dollars and up for a custom small-business site. Quality swings wildly with the person.
 - **Hire an agency:** usually the priciest route, with strategy, custom design, and development rolled into a bill that can run well past what a freelancer charges. Great work at the top end; a lot of markup and bloat at the low end.
-- **Managed monthly (design-build-host on a subscription):** one predictable monthly bill that rolls hosting, updates, and support together instead of a big upfront hit. That's how we work: our Base System is **$97/month**, with the website built free.
+- **Managed monthly (design-build-host on a subscription):** one predictable monthly bill that rolls hosting, updates, and support together instead of a big upfront hit. That's how we work: [our Base System is **$97/month**](../pricing.html), with the website built free.
 
 If you're paying upfront for a professional build, the number swings hard based on what's actually in the site.
 
@@ -61,7 +61,7 @@ The goal isn't the lowest price or the highest. It's the best **return:** a fast
 
 For most local businesses (a trade, a clinic, a shop) you don't need a big agency build or a slow DIY template. You need a fast, hand-coded site with real pages for your services and towns, built to convert and easy to keep current.
 
-That's the idea behind our **Base System**: we build the website free, and **$97/month** covers hosting, security, unlimited edits, and local SEO. If you also want the site to text back missed calls, follow up on estimates, take online bookings, ask for reviews, and bring past customers back, **The Peak System** is **$297/month** flat with all of that included. Either way there's no five-figure upfront bill, no setup fees, and no contracts. You can subscribe online in a few minutes, or book a free 15-minute demo first: we show you the system, answer your questions and recommend the right plan, so you're never guessing what you're buying.
+That's the idea behind our **Base System**: we build the website free, and **$97/month** covers hosting, security, unlimited edits, and local SEO. If you also want the site to [text back missed calls](../features/missed-call-text-back.html), follow up on estimates, take online bookings, ask for reviews, and bring past customers back, [**The Peak System**](../platform.html) is **$297/month** flat with all of that included. Either way there's no five-figure upfront bill, no setup fees, and no contracts. You can subscribe online in a few minutes, or book a free 15-minute call first: we send you a short walkthrough video before it, so the call is all about your questions, and you're never guessing what you're buying.
 
 ## Frequently asked questions
 

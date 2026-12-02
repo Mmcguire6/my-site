@@ -61,6 +61,82 @@
   status = 404
   force = true
 
+# SEO working files (changelog, weekly loop)
+[[redirects]]
+  from = "/seo/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+# blog source Markdown (the published posts live at /blog/<slug>)
+[[redirects]]
+  from = "/blog_posts/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/credits.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
+# Root Python generators and maintenance scripts. Netlify redirects can't match by file
+# extension, so each file is listed: add a rule here when you add a new root .py file.
+[[redirects]]
+  from = "/gen_blog.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/gen_features.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/gen_locations.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/gen_md.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/gen_trades.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/rebuild_nav.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/reskin_tokens.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/sync_nav.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/update_main_nav.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
 # --- 301s for moved/retired pages (generated) ---
 # Local SEO is part of Websites & SEO now (force: the old file may still exist); everything else was deleted.
 [[redirects]]
@@ -575,6 +651,37 @@
   to = "/locations"
   status = 301
 
+# the old personal-portfolio pages (removed 2026-12-01): home + two project pages
+[[redirects]]
+  from = "/portfolio"
+  to = "/work"
+  status = 301
+
+[[redirects]]
+  from = "/portfolio.html"
+  to = "/work"
+  status = 301
+
+[[redirects]]
+  from = "/closecombat"
+  to = "/work"
+  status = 301
+
+[[redirects]]
+  from = "/closecombat.html"
+  to = "/work"
+  status = 301
+
+[[redirects]]
+  from = "/datafuse"
+  to = "/work"
+  status = 301
+
+[[redirects]]
+  from = "/datafuse.html"
+  to = "/work"
+  status = 301
+
 [[redirects]]
   from = "/skills"
   to = "/about"
@@ -594,3 +701,335 @@
   from = "/vs-answering-services.html"
   to = "/features/missed-call-text-back"
   status = 301
+
+# --- .html -> clean URL (SEO Task 4, 2026-12-01) ---
+# One URL per page: the .html form 301s to the clean form Netlify serves. force: the files exist.
+# Netlify forwards query strings on 301s, so /pricing.html?checkout=cancelled lands on
+# /pricing?checkout=cancelled. Not redirected: client.html, welcome.html, 404.html.
+# gen_locations.py treats these as URL cleanups, not retirements, and keeps the pages in the sitemap.
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about.html"
+  to = "/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book.html"
+  to = "/book"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/contact"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/faq.html"
+  to = "/faq"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/how.html"
+  to = "/how"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations.html"
+  to = "/locations"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/platform.html"
+  to = "/platform"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pricing.html"
+  to = "/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/privacy.html"
+  to = "/privacy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terms.html"
+  to = "/terms"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/work.html"
+  to = "/work"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/website.html"
+  to = "/features/website"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/missed-call-text-back.html"
+  to = "/features/missed-call-text-back"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/review-automation.html"
+  to = "/features/review-automation"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/lead-follow-up.html"
+  to = "/features/lead-follow-up"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/marketing-campaigns.html"
+  to = "/features/marketing-campaigns"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/crm-and-booking.html"
+  to = "/features/crm-and-booking"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/edmonton.html"
+  to = "/locations/edmonton"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/calgary.html"
+  to = "/locations/calgary"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/st-albert.html"
+  to = "/locations/st-albert"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/sherwood-park.html"
+  to = "/locations/sherwood-park"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/fort-saskatchewan.html"
+  to = "/locations/fort-saskatchewan"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/leduc.html"
+  to = "/locations/leduc"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/beaumont.html"
+  to = "/locations/beaumont"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/spruce-grove.html"
+  to = "/locations/spruce-grove"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/airdrie.html"
+  to = "/locations/airdrie"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/red-deer.html"
+  to = "/locations/red-deer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/index.html"
+  to = "/blog/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/contractor-website-not-getting-leads.html"
+  to = "/blog/contractor-website-not-getting-leads"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/online-booking-small-business-alberta.html"
+  to = "/blog/online-booking-small-business-alberta"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/small-business-website-cost-alberta.html"
+  to = "/blog/small-business-website-cost-alberta"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/stop-losing-jobs-to-missed-calls.html"
+  to = "/blog/stop-losing-jobs-to-missed-calls"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/why-is-my-website-so-slow.html"
+  to = "/blog/why-is-my-website-so-slow"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/why-isnt-my-business-on-google-maps.html"
+  to = "/blog/why-isnt-my-business-on-google-maps"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/trades/hvac.html"
+  to = "/trades/hvac"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/trades/plumbing.html"
+  to = "/trades/plumbing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/trades/electrical.html"
+  to = "/trades/electrical"
+  status = 301
+  force = true
+
+# --- AI-readable files (generated by gen_md.py; edit gen_md.py, not this block) ---
+# llms.txt is indexable plain text; the .md copies are noindex so they never compete with the HTML pages.
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+
+[[headers]]
+  for = "/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/platform.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/how.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/pricing.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/features/missed-call-text-back.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/features/lead-follow-up.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/trades/hvac.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/trades/plumbing.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/trades/electrical.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/faq.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/locations.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/about.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/contact.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/stop-losing-jobs-to-missed-calls.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/blog/why-isnt-my-business-on-google-maps.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+# --- end AI-readable files ---

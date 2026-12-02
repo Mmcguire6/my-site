@@ -54,7 +54,7 @@ exports.handler = async (event) => {
   const wantsJson = event.httpMethod === "POST";
   const input = wantsJson ? parseJson(event) || {} : event.queryStringParameters || {};
   const fail = (code, status) =>
-    wantsJson ? json(status, { error: code }, cors) : redirect(`${SITE_URL()}/pricing.html?checkout=${code === "invalid_plan" ? "invalid" : "unavailable"}#plans`);
+    wantsJson ? json(status, { error: code }, cors) : redirect(`${SITE_URL()}/pricing?checkout=${code === "invalid_plan" ? "invalid" : "unavailable"}#plans`);
 
   const plan = planFrom(event, input);
   if (!plan) return fail("invalid_plan", 400);
@@ -70,7 +70,7 @@ exports.handler = async (event) => {
       // cards only (Apple Pay / Google Pay ride on "card"; "link" is Stripe's saved-card wallet). No buy-now-pay-later.
       payment_method_types: ["card", "link"],
       success_url: `${SITE_URL()}/client.html?session_id={CHECKOUT_SESSION_ID}`,
-      cancel_url: `${SITE_URL()}/pricing.html?checkout=cancelled#plans`,
+      cancel_url: `${SITE_URL()}/pricing?checkout=cancelled#plans`,
       metadata,
       subscription_data: { metadata, description: `${plan.label}, Northern Peak Systems` },
       billing_address_collection: "auto",

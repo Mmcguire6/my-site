@@ -2,7 +2,7 @@
 """Sync the site-wide header and footer to every page, using index.html as the single source of truth.
 
 What gets copied from index.html:
-  - the desktop header   <header class="nav"> ... </header>
+  - the desktop header   <header class="nav" data-nosnippet> ... </header>
   - the mobile menu      <div class="mnav" id="mnav"> ... </div>
   - the footer           <footer class="foot"> ... </footer>
   - every CSS rule the header needs (nav, dropdowns, mobile menu, header buttons,
@@ -11,6 +11,9 @@ What gets copied from index.html:
 
 Links and images are rewritten for each page's folder depth, and links to homepage
 anchors (#trades, #features) become index.html#... on other pages.
+
+Pages that have a Markdown copy (gen_md.MD_PAGES) also get
+<link rel="alternate" type="text/markdown" href=...> after their canonical tag.
 
 Usage:  edit the header or footer in index.html, then run   python sync_nav.py
 The generators (gen_blog.py, gen_features.py, gen_locations.py) call apply_nav() on
@@ -26,7 +29,7 @@ CSS_ID = "nav-sync-css"
 
 ROOT_PAGES = ["404.html", "about.html", "book.html", "contact.html", "faq.html", "how.html",
               "locations.html", "platform.html", "pricing.html", "privacy.html", "terms.html", "work.html"]
-SUB_DIRS = ["features", "locations", "blog"]
+SUB_DIRS = ["features", "locations", "blog", "trades"]
 
 NAV_SELECTOR = re.compile(r"\.(?:nav|brand|mnav|mega|m2-|mx-|ix-|m3-|foot)|btn-tc")
 BTN_SELECTOR = re.compile(r"^\.btn(?:-gold|-line|-tc)?(?::hover)?(?:\s+\.arr)?$")
@@ -52,7 +55,7 @@ def _matching_div(html, start):
 
 
 def _header_span(html):
-    s = html.index('<header class="nav">')
+    s = html.index('<header class="nav"')
     return s, html.index("</header>", s) + len("</header>")
 
 
@@ -152,6 +155,25 @@ def _mark_active(header, page):
     return header
 
 
+ALT_RE = re.compile(r'[ \t]*<link rel="alternate" type="text/markdown"[^>]*>\r?\n?')
+CANON_RE = re.compile(r'<link rel="canonical" href="https://northernpeaksystems\.ca([^"]*)">')
+
+
+def _md_alternate(html, nl):
+    """Add (or refresh) the text/markdown alternate link on pages listed in gen_md.MD_PAGES, keyed by canonical."""
+    from gen_md import MD_PAGES, SITE  # local import: gen_md has no dependency on this module
+    end = html.find("</head>")
+    if end == -1:
+        return html
+    head = ALT_RE.sub("", html[:end])
+    m = CANON_RE.search(head)
+    path = (m.group(1) or "/") if m else None
+    if path in MD_PAGES:
+        tag = f'<link rel="alternate" type="text/markdown" href="{SITE}/{MD_PAGES[path][1]}">'
+        head = head[:m.end()] + nl + tag + head[m.end():]
+    return head + html[end:]
+
+
 def apply_nav(html, depth=0, page=None):
     """Return `html` with the header, mobile menu, footer and their CSS replaced by index.html's."""
     header, mnav, css, footer = _source()
@@ -177,6 +199,7 @@ def apply_nav(html, depth=0, page=None):
     else:
         i = html.index("</head>")
         html = html[:i] + tag + nl + html[i:]
+    html = _md_alternate(html, nl)
     assert "\r\r\n" not in html
     return html
 
@@ -191,6 +214,15 @@ def pages():
 
 def main():
     changed = 0
+    # index.html is the source of the chrome, so it is not in pages(); it still gets its Markdown alternate link
+    with open(SOURCE, encoding="utf-8", newline="") as f:
+        old = f.read()
+    new = _md_alternate(old, "\r\n" if "\r\n" in old else "\n")
+    if new != old:
+        with open(SOURCE, "w", encoding="utf-8", newline="") as f:
+            f.write(new)
+        changed += 1
+        print("synced  index.html (markdown alternate link)")
     for path, depth in pages():
         with open(path, encoding="utf-8", newline="") as f:
             old = f.read()

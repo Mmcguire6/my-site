@@ -682,7 +682,7 @@ def features_dd(current_slug):
 
 
 def nav_html(current_slug):
-    return """<header class="nav">
+    return """<header class="nav" data-nosnippet>
     <div class="wrap nav-inner">
         <a href="/" class="brand" aria-label="Northern Peak Systems, home">
             <img src="../img/nps-logo-white.webp" alt="Northern Peak Systems" class="brand-logo" width="1432" height="391">
@@ -781,7 +781,7 @@ FOOTER = """<footer class="foot">
             </div>
         </div>
         <div class="foot-bottom">
-            <span>&copy; <span id="yr">2026</span> Northern Peak Systems &middot; Founder-led in Edmonton, Alberta &middot; Serving Canada &amp; the US</span>
+            <span>&copy; <span id="yr">2026</span> Northern Peak Systems &middot; Based in Edmonton, Alberta, working with trades across Canada.</span>
             <div class="foot-social">
                 <a href="https://www.linkedin.com/in/matthew-mcguire-44666b389" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 8.5h-3v11h3v-11zM5 7a1.7 1.7 0 1 0 0-3.4A1.7 1.7 0 0 0 5 7zm15.5 12.5v-6c0-3-1.6-4.4-3.8-4.4-1.7 0-2.5 1-3 1.6V8.5h-3v11h3v-6.1c0-1.4.9-2.1 1.9-2.1s1.9.7 1.9 2.1v6.1h3z"/></svg></a>
                 <a href="../privacy.html" aria-label="Privacy" style="width:auto;padding:0 14px;font-size:13px;">Privacy</a>
@@ -864,7 +864,7 @@ def page_html(page):
       "serviceType": "%(label)s",
       "description": "%(desc)s",
       "provider": { "@id": "https://northernpeaksystems.ca/#org" },
-      "areaServed": [{ "@type": "Country", "name": "Canada" }, { "@type": "Country", "name": "United States" }],
+      "areaServed": { "@type": "Country", "name": "Canada" },
       "url": "%(url)s"
     },
     {

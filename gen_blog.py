@@ -37,8 +37,8 @@ OG_IMAGE = SITE + "/img/og-image.jpg"   # 1200x630
 BOOK_URL = "../book.html"               # live calendar page
 
 # One offer, stated the same way on every post (owner decision, Oct 2026).
-CTA_OFFER = ("Subscribe online in minutes, or book a free 15-minute demo and we'll show you the "
-             "system, answer your questions and recommend the right plan. The Peak System is "
+CTA_OFFER = ("Subscribe online in minutes, or book a free 15-minute call: we'll send you a short "
+             "walkthrough video first, so the call is all about your questions. The Peak System is "
              "$297/month flat, and most businesses are live within 7–10 days of completing setup. "
              "No contracts · no setup fees.")
 CTA_BUTTON = f'<a href="{BOOK_URL}" class="btn btn-gold">Book a Demo <span class="arr">→</span></a>'
@@ -128,7 +128,7 @@ def parse_post(path: Path) -> dict:
 
 def nav_html() -> str:
     # Placeholder only: apply_nav() swaps in the live header, mobile menu and footer from index.html.
-    return """<header class="nav">
+    return """<header class="nav" data-nosnippet>
     <div class="wrap nav-inner">
         <a href="../index.html" class="brand" aria-label="Northern Peak Systems, home"><img src="../img/nps-logo-white.webp" alt="Northern Peak Systems" class="brand-logo" width="1432" height="391"></a>
         <nav class="nav-links" aria-label="Primary">
@@ -217,7 +217,7 @@ FOOTER = """<footer class="foot">
             </div>
         </div>
         <div class="foot-bottom">
-            <span>Edmonton, Alberta &middot; Serving Canada &amp; the US</span>
+            <span>Based in Edmonton, Alberta, working with trades across Canada.</span>
             <div class="foot-social">
                 <a href="https://www.linkedin.com/in/matthew-mcguire-44666b389" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 8.5h-3v11h3v-11zM5 7a1.7 1.7 0 1 0 0-3.4A1.7 1.7 0 0 0 5 7zm15.5 12.5v-6c0-3-1.6-4.4-3.8-4.4-1.7 0-2.5 1-3 1.6V8.5h-3v11h3v-6.1c0-1.4.9-2.1 1.9-2.1s1.9.7 1.9 2.1v6.1h3z"/></svg></a>
                 <a href="../privacy.html" style="width:auto;padding:0 14px;font-size:13px;">Privacy</a>
@@ -500,6 +500,10 @@ def write_post(p: dict) -> Path:
     cta_title = p.get("cta_title", "Want a site that's <em>fast by default?</em>")
     cta_body = (p.get("cta_lead", "") + " " + CTA_OFFER).strip()
     cover_svg = COVER_ICONS.get(p.get("category", "").strip(), COVER_ICONS["_default"])
+    # Visible dates: "Published" always, "Updated" only when the post was revised after publishing.
+    modified = p.get("modified", "").strip()
+    updated_html = (f'<span>Updated <time datetime="{modified}">{pretty_date(modified)}</time></span>'
+                    if modified and modified != p["date"] else "")
     body = f"""{nav_html()}
 <main id="main">
 <article>
@@ -509,7 +513,7 @@ def write_post(p: dict) -> Path:
     <div class="wrap">
         <span class="eyebrow">{html.escape(p.get('category','Article'))}</span>
         <h1>{html.escape(p['title'])}</h1>
-        <p class="post-meta"><span>{pretty_date(p['date'])}</span><span>{p['read_time']} min read</span><span>By {AUTHOR}</span></p>
+        <p class="post-meta"><span>Published <time datetime="{p['date']}">{pretty_date(p['date'])}</time></span>{updated_html}<span>{p['read_time']} min read</span><span>By {AUTHOR}</span></p>
     </div>
 </header>
 <section class="bcover"><div class="wrap"><div class="bcover-inner">

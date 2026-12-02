@@ -610,7 +610,7 @@ CITY_PAGE = """<!DOCTYPE html>
 <a class="skip-link" href="#main">Skip to content</a>
 
 <!-- NAV / MOBILE MENU: placeholders, filled from index.html by sync_nav.apply_nav() -->
-<header class="nav"></header>
+<header class="nav" data-nosnippet></header>
 <div class="mnav" id="mnav" inert></div>
 
 <main id="main">
@@ -679,7 +679,7 @@ CITY_PAGE = """<!DOCTYPE html>
     <div class="wrap">
         <span class="eyebrow">Start a project</span>
         <h2>Ready when <em>you are.</em></h2>
-        <p>Subscribe online in minutes and we handle the setup, or book a free 15-minute demo and we&rsquo;ll show you the system, answer your questions and recommend the right plan.</p>
+        <p>Subscribe online in minutes and we handle the setup, or book a free 15-minute call. We&rsquo;ll send you a short walkthrough video first, so the call is all about your questions.</p>
         <div class="hcta-actions">
             <a href="../pricing.html#plans" class="btn btn-gold" data-cta-loc="city-cta">Get Started <span class="arr">→</span></a>
             <a href="../book.html" class="btn btn-dark" data-cta-loc="city-cta">Book a Free Demo</a>
@@ -1101,7 +1101,7 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
 <link rel="canonical" href="https://northernpeaksystems.ca/locations">
 <meta property="og:url" content="https://northernpeaksystems.ca/locations">
 <meta property="og:title" content="Alberta Web Design &amp; Local SEO | Northern Peak Systems">
-<meta property="og:description" content="Based in Edmonton, we work with trades across Alberta, and across Canada and the US. Website built free, from $97/month, no setup fees, no contracts.">
+<meta property="og:description" content="Based in Edmonton, we work with trades across Alberta and the rest of Canada. Website built free, from $97/month, no setup fees, no contracts.">
 <meta property="og:site_name" content="Northern Peak Systems">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -1147,7 +1147,7 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
 <a class="skip-link" href="#main">Skip to content</a>
 
 <!-- NAV / MOBILE MENU: placeholders, filled from index.html by sync_nav.apply_nav() -->
-<header class="nav"></header>
+<header class="nav" data-nosnippet></header>
 <div class="mnav" id="mnav" inert></div>
 
 <main id="main">
@@ -1159,8 +1159,8 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
     <div class="wrap">
         <span class="eyebrow">Locations</span>
         <h1>Serving home service businesses <em>across Alberta.</em></h1>
-        <p class="hhero-sub">Based in Edmonton, we work with trades across Alberta &mdash; and across Canada and the US. Websites, missed-call text-back, and estimate follow-up for plumbers, electricians, HVAC companies, roofers, landscapers, and contractors in Edmonton, Calgary, St. Albert, Sherwood Park, Leduc, Spruce Grove, Airdrie, and Red Deer.</p>
-        <p class="hhero-lede">Base System $97/month &middot; The Peak System $297/month flat &middot; No setup fees &middot; No contracts &middot; Live in 7&ndash;10 days.</p>
+        <p class="hhero-sub">Based in Edmonton, we work with trades across Alberta &mdash; and the rest of Canada. Websites, missed-call text-back, and estimate follow-up for plumbers, electricians, HVAC companies, roofers, landscapers, and contractors in Edmonton, Calgary, St. Albert, Sherwood Park, Leduc, Spruce Grove, Airdrie, and Red Deer.</p>
+        <p class="hhero-lede">Base System $97/month &middot; The Peak System $297/month flat &middot; No setup fees &middot; No contracts &middot; Live 7&ndash;10 days after setup.</p>
         <div class="hhero-actions">
             <a href="book.html" class="btn btn-gold">Book a Demo <span class="arr">→</span></a>
             <a href="pricing.html" class="btn btn-ghost">See pricing</a>
@@ -1182,7 +1182,7 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
             Alberta trades don't need a big-agency retainer or a slow, template-heavy website. They need a fast site that shows up when people in their own town search, and a system that answers the leads it brings in. That's what we build: hand-coded websites tuned for local search, paired with missed call recovery, estimate follow-up, lead management and booking, reputation management, and customer retention &mdash; all from our team right here in Edmonton.
         </p>
         <p class="section-body">
-            You get the same connected system whether you're a roofer in Red Deer, an HVAC company in Calgary, or a landscaper in St. Albert &mdash; built to load fast, show up for &ldquo;your service + your city&rdquo; searches, and turn visitors into booked jobs. Flat pricing from $97/month, no setup fees, no contracts, and you can subscribe online in minutes or after a free 15-minute demo.
+            You get the same connected system whether you're a roofer in Red Deer, an HVAC company in Calgary, or a landscaper in St. Albert &mdash; built to load fast, show up for &ldquo;your service + your city&rdquo; searches, and turn visitors into booked jobs. Flat pricing from $97/month, no setup fees, no contracts, and you can subscribe online in minutes or after a free 15-minute call.
         </p>
     </div>
 </section>
@@ -1191,8 +1191,8 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
 <section class="hcta">
     <div class="wrap">
         <span class="eyebrow">Start a project</span>
-        <h2>Don't see your city? <em>We work across Canada and the US.</em></h2>
-        <p>Based in Edmonton, we work with home service businesses across Alberta, and across Canada and the US. Book a free 15-minute demo and we&rsquo;ll show you the system, answer your questions and recommend the right plan.</p>
+        <h2>Don't see your city? <em>We work across Canada.</em></h2>
+        <p>Based in Edmonton, we work with home service businesses across Alberta and the rest of Canada. Book a free 15-minute call. We&rsquo;ll send you a short walkthrough video first, so the call is all about your questions.</p>
         <div class="hcta-actions">
             <a href="book.html" class="btn btn-gold">Book a Demo <span class="arr">→</span></a>
             <a href="pricing.html" class="btn btn-dark">See pricing</a>
@@ -1255,11 +1255,12 @@ def build_locations_index() -> Path:
 # SITEMAP
 # ---------------------------------------------------------------------------
 # Every indexable main-site page, at the URL its own canonical tag uses (clean
-# URLs, except blog posts, whose canonicals keep .html). Pages are discovered
+# URLs). Blog lastmod comes from the posts' frontmatter (_post_dates); every other
+# page's lastmod comes from a content fingerprint (_lastmod). Pages are discovered
 # from disk, so a new blog post or page is picked up on the next run. A page is
 # left out when it has no canonical (404), is robots-noindex (privacy, terms),
 # is permanently redirected in netlify.toml, or is listed in SITEMAP_EXCLUDE.
-# /work/* and /campground/* are never scanned (prospect previews, robots-disallowed).
+# /work/* is never scanned (client preview, robots-disallowed).
 
 SITE = "https://northernpeaksystems.ca"
 ROOT_ORDER = ["index.html", "platform.html", "about.html", "how.html", "pricing.html", "faq.html",
@@ -1272,6 +1273,7 @@ PRIORITY = {
     "/features/website": 0.75, "/features/missed-call-text-back": 0.75,
     "/features/review-automation": 0.75, "/features/lead-follow-up": 0.7,
     "/features/marketing-campaigns": 0.7, "/features/crm-and-booking": 0.7,
+    "/trades/hvac": 0.75, "/trades/plumbing": 0.75, "/trades/electrical": 0.75,
 }
 # /work is intentionally unlinked; /features/local-seo 301s to /features/website.
 SITEMAP_EXCLUDE = {"/work", "/features/local-seo"}
@@ -1326,13 +1328,51 @@ def _lastmod(path: Path, loc: str, today: str, store: dict) -> str:
     return day
 
 
+def _clean_url(path: str) -> str:
+    """Clean form of a page URL: /pricing.html -> /pricing, /index.html -> /, /blog/index.html -> /blog/."""
+    path = path.removesuffix(".html")
+    if path.endswith("/index"):
+        path = path[:-len("index")]
+    return path
+
+
 def _redirected_paths() -> set[str]:
+    """Pages retired by a permanent redirect in netlify.toml. A rule that only drops the .html
+    extension (/pricing.html -> /pricing) is a URL cleanup, not a retirement: without this guard
+    the .html -> clean rules would remove every page from the sitemap."""
     try:
         conf = tomllib.loads((ROOT / "netlify.toml").read_text(encoding="utf-8"))
     except (OSError, tomllib.TOMLDecodeError):
         return set()
-    return {r["from"].removesuffix(".html") for r in conf.get("redirects", [])
-            if "from" in r and r.get("status") in (301, 302, 307, 308)}
+    retired = set()
+    for r in conf.get("redirects", []):
+        if "from" not in r or r.get("status") not in (301, 302, 307, 308):
+            continue
+        src, dst = _clean_url(r["from"]), str(r.get("to", "")).split("?")[0]
+        if dst.rstrip("/") == src.rstrip("/"):
+            continue  # same page at its clean URL
+        retired.add(src)
+    return retired
+
+
+POSTS_DIR = ROOT / "blog_posts"  # gen_blog.py's sources; the frontmatter carries each post's dates
+
+
+def _post_dates() -> dict[str, tuple[str, str]]:
+    """{'/blog/<slug>': (published, lastmod)} for every published post. lastmod is the same `modified`
+    (else `date`) frontmatter that gen_blog.py puts in the byline, the JSON-LD dateModified and its own
+    sitemap entries, so a locations rebuild never restamps the blog."""
+    dates = {}
+    for md in sorted(POSTS_DIR.glob("*.md")):
+        m = re.match(r"^---\n(.*?)\n---", md.read_text(encoding="utf-8").replace("\r\n", "\n"), re.S)
+        if not m:
+            continue
+        meta = {k.strip(): v.strip() for k, v in
+                (ln.split(":", 1) for ln in m.group(1).split("\n") if ":" in ln)}
+        if meta.get("draft", "").lower() == "true" or not meta.get("slug") or not meta.get("date"):
+            continue
+        dates[f"/blog/{meta['slug']}"] = (meta["date"], meta.get("modified") or meta["date"])
+    return dates
 
 
 def _canonical_path(path: Path) -> str | None:
@@ -1354,9 +1394,12 @@ def _sitemap_files() -> list[Path]:
     files += sorted(p for p in ROOT.glob("*.html") if p.name not in ROOT_ORDER)
     files += [feats / f"{s}.html" for s in FEATURE_ORDER]
     files += sorted(p for p in feats.glob("*.html") if p.stem not in FEATURE_ORDER)
+    files += sorted((ROOT / "trades").glob("*.html"))  # gen_trades.py pages
     files += [OUT / f"{slug}.html" for _p, _a, cities in CITIES for slug, _n, _i in cities]
     files += [blog / "index.html"]
-    files += sorted(p for p in blog.glob("*.html") if p.name != "index.html")
+    posts = _post_dates()  # newest post first, the order gen_blog.py writes
+    files += sorted((p for p in blog.glob("*.html") if p.name != "index.html"),
+                    key=lambda p: posts.get(f"/blog/{p.stem}", ("",))[0], reverse=True)
     seen, out = set(), []
     for p in files:
         if p.exists() and p not in seen:
@@ -1368,6 +1411,7 @@ def _sitemap_files() -> list[Path]:
 def build_sitemap() -> Path:
     today = date.today().isoformat()
     skip = SITEMAP_EXCLUDE | _redirected_paths()
+    post_dates = _post_dates()
     try:
         store = json.loads(LASTMOD_FILE.read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -1378,10 +1422,18 @@ def build_sitemap() -> Path:
         if loc is None or loc in skip:
             continue
         prio = PRIORITY.get(loc, 0.6 if loc.startswith("/locations/") else 0.7)
+        if loc in post_dates:
+            day = post_dates[loc][1]
+        elif loc == "/blog/" and post_dates:
+            day = max(d for _pub, d in post_dates.values())  # the index changes when a post does (as in gen_blog.py)
+        else:
+            day = _lastmod(f, loc, today, store)
         urls.append(
             f"  <url>\n    <loc>{SITE}{loc}</loc>\n"
-            f"    <lastmod>{_lastmod(f, loc, today, store)}</lastmod>\n    <priority>{prio}</priority>\n  </url>"
+            f"    <lastmod>{day}</lastmod>\n    <priority>{prio}</priority>\n  </url>"
         )
+    for loc in [k for k in store if k.startswith("/blog/")]:
+        del store[loc]  # blog dates come from the posts, not the fingerprint store
     write_file(LASTMOD_FILE, json.dumps(store, indent=1, sort_keys=True) + "\n", "\n")
 
     sitemap = (
