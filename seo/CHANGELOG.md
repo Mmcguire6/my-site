@@ -128,6 +128,12 @@ Matt confirmed: no contract, no setup fee, cancel with 30 days' notice, free 15-
 | 2026-12-03 | /vs-answering-services, /vs-answering-services.html | Both 301s repointed from /features/missed-call-text-back to the new page. | The old URL's intent is the comparison, not the feature. | — |
 | 2026-12-03 | sitemap.xml, llms.txt, netlify.toml, sync_nav.py, gen_locations.py, gen_md.py | Sitemap 30 → 31 URLs (priority 0.75, fingerprint lastmod like every other page). llms.txt gains a Compare section with the Markdown copy; the Markdown converter now renders tables (the side-by-side table comes through as a pipe table). Forced 404 for /gen_compare.py; .html → clean 301 and the text/markdown + noindex header for the new .md. compare/ added to sync_nav SUB_DIRS and to the sitemap scan. | Same plumbing as every other page. | — |
 
+## 2026-12-03: Task 10, weekly loop
+
+| Date | URL | What changed | Why | Target query |
+|---|---|---|---|---|
+| 2026-12-03 | seo/WEEKLY.md | New weekly checklist (about 2 hours): Search Console pull with the long-question and comparison regex filters and the /faq + /locations/leduc watch list (re-check mid-January 2027); internal-linking pass (table approved before edits); Bing Webmaster Tools AI Performance check; AI answer check of 30 buyer questions across ChatGPT, Claude, Gemini, Perplexity and Google AI Mode, scored Named / Cited / Recommended / Missing and logged to seo/ai-checks/YYYY-MM-DD.csv; work queue; open TODOs carried forward (answering-service price range, emergency priority alert, first client results). No site changes. | A repeatable loop so refreshes and AI-visibility checks happen weekly instead of in one-off tasks. | — |
+
 ### Held (historical): the list below was confirmed on 2026-12-01, see above
 
 - Google Maps post: "Reputation Management… sends those requests for you" and the CTA's "automatic review requests to every happy customer" (held in the post's front matter, `held_review_claims`)
