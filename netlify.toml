@@ -114,6 +114,12 @@
   force = true
 
 [[redirects]]
+  from = "/gen_compare.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
   from = "/rebuild_nav.py"
   to = "/404.html"
   status = 404
@@ -756,12 +762,12 @@
 
 [[redirects]]
   from = "/vs-answering-services"
-  to = "/features/missed-call-text-back"
+  to = "/compare/answering-service-vs-missed-call-text-back"
   status = 301
 
 [[redirects]]
   from = "/vs-answering-services.html"
-  to = "/features/missed-call-text-back"
+  to = "/compare/answering-service-vs-missed-call-text-back"
   status = 301
 
 # --- .html -> clean URL (SEO Task 4, 2026-12-01) ---
@@ -962,6 +968,12 @@
   force = true
 
 [[redirects]]
+  from = "/compare/answering-service-vs-missed-call-text-back.html"
+  to = "/compare/answering-service-vs-missed-call-text-back"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/trades/electrical.html"
   to = "/trades/electrical"
   status = 301
@@ -1024,6 +1036,12 @@
 
 [[headers]]
   for = "/trades/electrical.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/compare/answering-service-vs-missed-call-text-back.md"
   [headers.values]
     Content-Type = "text/markdown; charset=utf-8"
     X-Robots-Tag = "noindex"

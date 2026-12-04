@@ -29,7 +29,7 @@ CSS_ID = "nav-sync-css"
 
 ROOT_PAGES = ["404.html", "about.html", "book.html", "contact.html", "faq.html", "how.html",
               "locations.html", "platform.html", "pricing.html", "privacy.html", "terms.html", "work.html"]
-SUB_DIRS = ["features", "locations", "blog", "trades"]
+SUB_DIRS = ["features", "locations", "blog", "trades", "compare"]
 
 NAV_SELECTOR = re.compile(r"\.(?:nav|brand|mnav|mega|m2-|mx-|ix-|m3-|foot)|btn-tc")
 BTN_SELECTOR = re.compile(r"^\.btn(?:-gold|-line|-tc)?(?::hover)?(?:\s+\.arr)?$")

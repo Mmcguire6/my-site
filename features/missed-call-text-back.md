@@ -2,7 +2,7 @@
 
 > Can’t answer? The Peak System texts every missed caller back within seconds, starts the conversation and keeps the inquiry organized, so no job slips away.
 
-Northern Peak Systems · https://northernpeaksystems.ca/features/missed-call-text-back · Markdown copy of the page · Updated 2026-12-02
+Northern Peak Systems · https://northernpeaksystems.ca/features/missed-call-text-back · Markdown copy of the page · Updated 2026-12-03
 
 ---
 When you can’t answer, The Peak System instantly texts the caller, starts a conversation, and keeps their inquiry organized — so you never lose a potential job.
@@ -40,7 +40,7 @@ When someone reaches out, the clock starts. [The research on lead response](http
 
 ## Got questions? We’ve got answers.
 
-Pricing, contracts and setup time are covered in [the FAQ](https://northernpeaksystems.ca/faq).
+Pricing, contracts and setup time are covered in [the FAQ](https://northernpeaksystems.ca/faq). Weighing it against an answering service? [Read the comparison](https://northernpeaksystems.ca/compare/answering-service-vs-missed-call-text-back).
 
 **What does the text message say?**
 

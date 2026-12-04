@@ -152,8 +152,8 @@ TRADES = [
         ],
         "wrong_h2": "When a text-back is <span class=\"gold\">the wrong tool.</span>",
         "wrong_p": ("Some plumbing calls can&rsquo;t wait for a text: active flooding the homeowner can&rsquo;t stop, a sewage backup, or "
-                    "a property manager whose contract promises a live answer. If you dispatch emergencies around the clock, an answering "
-                    "service or on-call staff puts a person on the line, at a higher cost. Plenty of companies run both: a live answer for "
+                    "a property manager whose contract promises a live answer. If you dispatch emergencies around the clock, <a href=\"../compare/answering-service-vs-missed-call-text-back.html\">an answering "
+                    "service</a> or on-call staff puts a person on the line, at a higher cost. Plenty of companies run both: a live answer for "
                     "true emergencies, and a text-back for everything else, including the roughly 1 in 4 calls that home-service businesses "
                     f"miss on an ordinary day (<a href=\"{INVOCA}\" target=\"_blank\" rel=\"noopener\">Invoca, 2024</a>). More on that "
                     "trade-off in our guide to <a href=\"../blog/stop-losing-jobs-to-missed-calls.html\">stopping lost jobs from missed calls</a>."),

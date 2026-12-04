@@ -1333,6 +1333,7 @@ PRIORITY = {
     "/features/review-automation": 0.75, "/features/lead-follow-up": 0.7,
     "/features/marketing-campaigns": 0.7, "/features/crm-and-booking": 0.7,
     "/trades/hvac": 0.75, "/trades/plumbing": 0.75, "/trades/electrical": 0.75,
+    "/compare/answering-service-vs-missed-call-text-back": 0.75,
 }
 # /work is intentionally unlinked; /features/local-seo 301s to /features/website.
 SITEMAP_EXCLUDE = {"/work", "/features/local-seo"}
@@ -1454,6 +1455,7 @@ def _sitemap_files() -> list[Path]:
     files += [feats / f"{s}.html" for s in FEATURE_ORDER]
     files += sorted(p for p in feats.glob("*.html") if p.stem not in FEATURE_ORDER)
     files += sorted((ROOT / "trades").glob("*.html"))  # gen_trades.py pages
+    files += sorted((ROOT / "compare").glob("*.html"))  # gen_compare.py pages
     files += [OUT / f"{slug}.html" for _p, _a, cities in CITIES for slug, _n, _i in cities]
     files += [blog / "index.html"]
     posts = _post_dates()  # newest post first, the order gen_blog.py writes

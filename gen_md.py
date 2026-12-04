@@ -3,7 +3,8 @@
 
 Run from the my-site directory:  python gen_md.py
 Outputs:
-  - llms.txt                 site guide for AI assistants (llmstxt.org format), indexable
+  - llms.txt                 site guide for AI assistants (llmstxt.org format), indexable;
+                             sections Pages, Trades, Compare (gen_compare.py page) and Guides
   - <page>.md                a clean Markdown copy of each page in MD_PAGES, at the page URL
                              plus ".md" (/pricing -> /pricing.md, / -> /index.md). HTML pages
                              are converted from their <main>; blog posts come from their
@@ -42,6 +43,7 @@ MD_PAGES: dict[str, tuple[str, str]] = {
     "/trades/hvac": ("trades/hvac.html", "trades/hvac.md"),
     "/trades/plumbing": ("trades/plumbing.html", "trades/plumbing.md"),
     "/trades/electrical": ("trades/electrical.html", "trades/electrical.md"),
+    "/compare/answering-service-vs-missed-call-text-back": ("compare/answering-service-vs-missed-call-text-back.html", "compare/answering-service-vs-missed-call-text-back.md"),
     "/faq": ("faq.html", "faq.md"),
     "/locations": ("locations.html", "locations.md"),
     "/about": ("about.html", "about.md"),
@@ -53,6 +55,7 @@ MD_PAGES: dict[str, tuple[str, str]] = {
 }
 GUIDES = {"/blog/stop-losing-jobs-to-missed-calls", "/blog/why-isnt-my-business-on-google-maps"}
 TRADES = {"/trades/hvac", "/trades/plumbing", "/trades/electrical"}
+COMPARE = {"/compare/answering-service-vs-missed-call-text-back"}
 
 # One line per page for llms.txt (facts only; descriptions mirror the pages).
 PAGE_NOTES = {
@@ -67,6 +70,10 @@ PAGE_NOTES = {
     "/trades/hvac": ("Missed-call text-back for HVAC companies", "what happens when an HVAC company misses a call, with an example after-hours timeline, when a live answer is the right tool, and an HVAC FAQ"),
     "/trades/plumbing": ("Missed-call text-back for plumbing companies", "the same for plumbers: example early-morning call, quotes that go quiet, emergencies that need a live answer"),
     "/trades/electrical": ("Missed-call text-back for electrical contractors", "the same for electricians: example evening call, panel and EV-charger quotes, sparking and burning-smell calls go to the utility or 911"),
+    "/compare/answering-service-vs-missed-call-text-back": ("Answering service vs missed-call text-back",
+        "which is better for a small trades business, how each works, a side-by-side table (caller experience, booking, after-hours, "
+        "emergencies, cost model, contract terms, who owns the conversation, setup time), when the answering service is the better choice, "
+        "using both, and a FAQ; answering-service pricing is described as a model with no dollar figures"),
     "/faq": ("FAQ", "straight answers on pricing, contracts, setup time, phone numbers, websites and results"),
     "/locations": ("Service areas", "Edmonton-based, working with trades across Canada; pages for Edmonton, Sherwood Park, St. Albert, Spruce Grove and Leduc, with Red Deer, Fort Saskatchewan and Beaumont on the hub"),
     "/about": ("About", "who runs Northern Peak Systems, and where"),
@@ -183,6 +190,8 @@ class _Md(HTMLParser):
         self.lists: list[list] = []
         self.in_li = 0
         self.inline: list[tuple[str, int, str | None]] = []  # (kind, buf index, href)
+        self.table: list[list[str]] | None = None  # rows of a <table> being collected (compare page)
+        self.row: list[str] = []
 
     # -- blocks
     def flush(self) -> None:
@@ -246,7 +255,14 @@ class _Md(HTMLParser):
             self.flush()
             self.prefix = heading
             return
-        if tag in ("ul", "ol"):
+        if tag == "table":
+            self.flush()
+            self.table = []
+        elif tag == "tr" and self.table is not None:
+            self.row = []
+        elif tag in ("td", "th") and self.table is not None:
+            self.buf = []
+        elif tag in ("ul", "ol"):
             if not self.in_li:
                 self.flush()
             self.lists.append([tag, 0])
@@ -300,7 +316,23 @@ class _Md(HTMLParser):
         if heading:
             self.flush()
             return
-        if tag in ("ul", "ol"):
+        if tag in ("td", "th") and self.table is not None:
+            self.row.append(" ".join("".join(self.buf).split()).replace("|", "\\|"))
+            self.buf = []
+        elif tag == "tr" and self.table is not None:
+            if self.row:
+                self.table.append(self.row)
+            self.row = []
+        elif tag == "table" and self.table is not None:
+            rows, self.table = self.table, None
+            self.buf = []
+            if rows:
+                width = max(len(r) for r in rows)
+                rows = [r + [""] * (width - len(r)) for r in rows]
+                lines = ["| " + " | ".join(rows[0]) + " |", "|" + "---|" * width]
+                lines += ["| " + " | ".join(r) + " |" for r in rows[1:]]
+                self.out.append("\n".join(lines))
+        elif tag in ("ul", "ol"):
             self.flush()
             if self.lists:
                 self.lists.pop()
@@ -440,13 +472,18 @@ def llms_txt() -> str:
     lines += ["", "## Pages", "", "Each link is a Markdown copy of the page; the HTML page is the same URL without .md "
               "(the homepage is /).", ""]
     for path in MD_PAGES:
-        if path in GUIDES or path in TRADES:
+        if path in GUIDES or path in TRADES or path in COMPARE:
             continue
         name, note = PAGE_NOTES[path]
         lines.append(f"- [{name}]({md_url(path)}): {note}")
     lines += ["", "## Trades", ""]
     for path in MD_PAGES:
         if path in TRADES:
+            name, note = PAGE_NOTES[path]
+            lines.append(f"- [{name}]({md_url(path)}): {note}")
+    lines += ["", "## Compare", ""]
+    for path in MD_PAGES:
+        if path in COMPARE:
             name, note = PAGE_NOTES[path]
             lines.append(f"- [{name}]({md_url(path)}): {note}")
     lines += ["", "## Guides", ""]

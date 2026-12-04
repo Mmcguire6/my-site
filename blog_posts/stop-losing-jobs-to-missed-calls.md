@@ -96,7 +96,7 @@ It's an automatic text that goes to any caller you don't answer, in seconds: "So
 
 ### Is a missed-call text-back better than an answering service?
 
-It depends on your calls. An answering service puts a live person on the line, which is better if you dispatch emergencies around the clock. Missed-call text-back costs less, replies in seconds at any hour, and suits callers who would rather text than leave a voicemail.
+It depends on your calls. An answering service puts a live person on the line, which is better if you dispatch emergencies around the clock. Missed-call text-back costs less, replies in seconds at any hour, and suits callers who would rather text than leave a voicemail. Full comparison: [answering service vs missed-call text-back](../compare/answering-service-vs-missed-call-text-back.html).
 
 ### Does this work for HVAC, plumbing and electrical companies?
 
