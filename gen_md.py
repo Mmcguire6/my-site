@@ -68,7 +68,7 @@ PAGE_NOTES = {
     "/features/missed-call-text-back": ("Missed-call text-back", "the caller gets a text back in seconds and the inquiry is kept organized"),
     "/features/lead-follow-up": ("Estimate follow-up", "automatic check-ins on outstanding estimates that stop when the customer replies"),
     "/trades/hvac": ("Missed-call text-back for HVAC companies", "what happens when an HVAC company misses a call, with an example after-hours timeline, when a live answer is the right tool, and an HVAC FAQ"),
-    "/trades/plumbing": ("Missed-call text-back for plumbing companies", "the same for plumbers: example early-morning call, quotes that go quiet, emergencies that need a live answer"),
+    "/trades/plumbing": ("The Peak System for plumbers", "outcome-led page for Canadian owner-operator plumbers: missed calls become booked jobs, forgotten quotes become paid work, Google reviews keep climbing, past customers call back; $297/month; FAQ incl. phone number, emergencies, legality, go-live, answering services"),
     "/trades/electrical": ("Missed-call text-back for electrical contractors", "the same for electricians: example evening call, panel and EV-charger quotes, sparking and burning-smell calls go to the utility or 911"),
     "/compare/answering-service-vs-missed-call-text-back": ("Answering service vs missed-call text-back",
         "which is better for a small trades business, how each works, a side-by-side table (caller experience, booking, after-hours, "

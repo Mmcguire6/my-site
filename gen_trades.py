@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Generate the per-trade pages (SEO Task 8, 2026-12-01): /trades/hvac, /trades/plumbing, /trades/electrical.
+"""Generate the per-trade pages (SEO Task 8, 2026-12-01): /trades/hvac and /trades/electrical.
+/trades/plumbing moved to gen_plumbing.py on 2026-12-05 (outcome-led landing page in the homepage design system).
 
 Run from the my-site directory:  python gen_trades.py
 Writes trades/<slug>.html in the feature-page design language. The page CSS is the main <style>
@@ -118,63 +119,6 @@ TRADES = [
         ],
         "cta_kick": "Next step",
         "cta_p": CTA_P.format(biz="HVAC company") + PLAN,
-    },
-    {
-        "slug": "plumbing",
-        "trade": "plumbing companies",
-        "title": "Missed-Call Text-Back for Plumbers",
-        "desc": "When your plumbing company misses a call, the caller gets a text back in seconds, their reply lands in your inbox, and they can book a time online. $297/month, no contract.",
-        "service": "Missed-Call Text-Back for Plumbers",
-        "kick": "For plumbing companies",
-        "h1": 'Missed-call text-back <span class="gold">for plumbing companies.</span>',
-        "lede": ("When a plumbing company misses a call, The Peak System texts the caller back in seconds, so the homeowner standing in a "
-                 "wet basement hears from you before they call the next plumber. Their reply lands in your inbox alongside the missed "
-                 "call, and they can pick a time on your online calendar while you&rsquo;re still under a sink. You or anyone on your "
-                 "crew answers the text from the app on a phone or computer. It runs 24 hours a day on a new local business number that "
-                 "rings straight through to your phone, so nothing changes in how you answer; missed calls to that number get the text. "
-                 "It&rsquo;s part of The Peak System at $297 a month, with no setup fee and no contract."),
-        "pills": ["Text back in seconds, day or night", "Replies land in one inbox", "Homeowners book the next slot themselves"],
-        "example_h2": "Here&rsquo;s how it works on a typical early-morning call.",
-        "example_p": "An example, not a real customer. The times, names and wording are illustrative.",
-        "steps": [
-            ("phone", "6:40 am &middot; Missed call", "A pipe lets go in a basement. The homeowner calls you while you&rsquo;re already on the first job of the day, so it rings out."),
-            ("msg", "6:40 am &middot; Automatic text", "Within seconds, your number texts them: &ldquo;Hi, thanks for calling [Your Company], sorry we missed you. If water is still running, shut off your main valve and we&rsquo;ll call you first. Otherwise, tell us what&rsquo;s going on.&rdquo;"),
-            ("reply", "6:43 am &middot; They reply", "&ldquo;Main is off. Burst pipe under the laundry sink.&rdquo; The reply lands in your inbox with the missed call and their number."),
-            ("cal", "6:46 am &middot; Booked", "You text back between jobs, or send the booking link, and they take the next open slot. The stop is on your route before your coffee is cold."),
-        ],
-        "example_cap": "Example only. The shut-off line is one owners often ask for; " + TEXT_WRITTEN[0].lower() + TEXT_WRITTEN[1:],
-        "after_h2": "What happens after <span class=\"gold\">the first text.</span>",
-        "after": [
-            ("The conversation stays in one place.", "Call, texts and the booking sit on one customer record, so the whole crew sees what was said and when."),
-            ("Quotes get followed up.", "Water heaters, re-pipes and renovation quotes go quiet for weeks. Friendly check-ins go out on the schedule you set and stop the moment the customer replies. That&rsquo;s <a href=\"../features/lead-follow-up.html\">estimate follow-up</a>."),
-            ("Past customers hear from you again.", "Reminders and reactivation campaigns go to past customers, for example for the annual checks you offer."),
-            ("Every finished job asks for a review.", "After the job, the customer gets a text asking for a Google review."),
-        ],
-        "wrong_h2": "When a text-back is <span class=\"gold\">the wrong tool.</span>",
-        "wrong_p": ("Some plumbing calls can&rsquo;t wait for a text: active flooding the homeowner can&rsquo;t stop, a sewage backup, or "
-                    "a property manager whose contract promises a live answer. If you dispatch emergencies around the clock, <a href=\"../compare/answering-service-vs-missed-call-text-back.html\">an answering "
-                    "service</a> or on-call staff puts a person on the line, at a higher cost. Plenty of companies run both: a live answer for "
-                    "true emergencies, and a text-back for everything else, including the roughly 1 in 4 calls that home-service businesses "
-                    f"miss on an ordinary day (<a href=\"{INVOCA}\" target=\"_blank\" rel=\"noopener\">Invoca, 2024</a>). More on that "
-                    "trade-off in our guide to <a href=\"../blog/stop-losing-jobs-to-missed-calls.html\">stopping lost jobs from missed calls</a>."),
-        "emergency": [
-            "Gas smell near a water heater or gas line: leave the building and call the gas utility or 911 before anything else.",
-            "Water that can&rsquo;t be shut off, or sewage in the home: treat it as an emergency and get a person on the line.",
-        ],
-        "faqs": [
-            ("Emergency plumbing calls come in at night. How do we stop losing them?",
-             "Put an automatic text-back on your line so every after-hours caller hears from you in seconds, then pair it with online booking so they can take the next slot without waiting. If you take true emergency calls overnight, keep a live option for those."),
-            ("What does the text say?",
-             "Whatever fits your company. Many plumbers ask us for a line about shutting off the main valve when water is still running, then a question about the job. " + TEXT_WRITTEN),
-            ("Do I have to answer the texts myself?", REPLIES),
-            ("Does it work with my current phone number?", NUMBER),
-            ("What about quotes that go quiet?",
-             "Water heater, re-pipe and renovation quotes get friendly check-ins on the schedule you set, and the check-ins stop as soon as the customer replies. See <a href=\"../features/lead-follow-up.html\">estimate follow-up</a>."),
-            ("How much does it cost?", COST),
-            ("Is there anything else I should know first?", ANYTHING_ELSE),
-        ],
-        "cta_kick": "Next step",
-        "cta_p": CTA_P.format(biz="plumbing company") + PLAN,
     },
     {
         "slug": "electrical",
