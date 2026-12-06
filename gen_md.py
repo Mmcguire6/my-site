@@ -456,7 +456,7 @@ LLMS_PLANS = [
 ]
 LLMS_START = [
     f"Subscribe online in minutes, or book a free demo first ({SITE}/book). Five steps from sign-up to your first "
-    "texted-back call: subscribe; set up (share your business details, logo and photos in the Client Hub); build and review; "
+    "texted-back call: subscribe; set up (share your business details, logo and photos in the setup form we email you); build and review; "
     "go live; then ongoing support. Most businesses are live within 7–10 days of completing setup.",
 ]
 

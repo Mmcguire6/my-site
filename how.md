@@ -2,7 +2,7 @@
 
 > Subscribe online in minutes or after a free demo. We build your website and system — missed call text-back, estimate follow-up, booking, and review requests. Most businesses are live within 7–10 days of completing setup.
 
-Northern Peak Systems · https://northernpeaksystems.ca/how · Markdown copy of the page · Updated 2026-12-05
+Northern Peak Systems · https://northernpeaksystems.ca/how · Markdown copy of the page · Updated 2026-12-06
 
 ---
 No long sales process and no complicated onboarding. Subscribe online in minutes, or book a free demo first. Then we build your website, set up your system around your business, get you live, and keep it sharp.
@@ -41,7 +41,7 @@ Subscribe online in minutes, or after a free demo. We answer your questions and 
 
 ### Set up
 
-Tell us about your business — your services, your service area, and your goals — and share your logo and photos in your Client Hub. We never ask for passwords.
+Tell us about your business — your services, your service area, and your goals — and share your logo and photos in the short setup form we email you. We never ask for passwords.
 
 3
 

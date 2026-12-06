@@ -2,7 +2,7 @@
 
 > Northern Peak Systems is based in Edmonton and works with trades across Canada: missed-call text-back, estimate follow-up and websites, with pages for Edmonton, Sherwood Park, St. Albert, Spruce Grove and Leduc.
 
-Northern Peak Systems · https://northernpeaksystems.ca/locations · Markdown copy of the page · Updated 2026-12-02
+Northern Peak Systems · https://northernpeaksystems.ca/locations · Markdown copy of the page · Updated 2026-12-06
 
 ---
 Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. We’re based in Edmonton, Alberta. Our Google Business Profile service area is Edmonton and roughly two hours around it — Sherwood Park, St. Albert, Spruce Grove, Leduc, Beaumont, Fort Saskatchewan and Red Deer — and the system itself runs the same for a trade anywhere in Canada.
@@ -19,7 +19,7 @@ Base System $97/month · The Peak System $297/month flat · No setup fees · No 
 
 Also serving · Edmonton + about 2 hours
 
-Red Deer businesses serve a regional customer base stretching from Olds to Lacombe, and that reach deserves a system that works as hard as you do. Every missed call gets a text back in seconds and every estimate gets followed up, and the website behind it is built free. Everything happens remotely: a free 15-minute demo over Google Meet, setup in your Client Hub, and your site goes live without anyone having to drive Highway 2.
+Red Deer businesses serve a regional customer base stretching from Olds to Lacombe, and that reach deserves a system that works as hard as you do. Every missed call gets a text back in seconds and every estimate gets followed up, and the website behind it is built free. Everything happens remotely: a free 15-minute demo over Google Meet, setup by email, and your site goes live without anyone having to drive Highway 2.
 
 - **100,844** people in Red Deer at the 2021 Census; the province estimates 115,409 for 2025Sources: [Statistics Canada, 2021 Census Profile: Red Deer](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00054808011&GENDERlist=1&STATISTIClist=1&HEADERlist=0) · [Government of Alberta, Regional Dashboard: Red Deer](https://regionaldashboard.alberta.ca/region/red-deer/population/)
 - **34%** of Red Deer's homes were built in 1980 or earlierSource: [Statistics Canada, 2021 Census Profile: Red Deer](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00054808011&GENDERlist=1&STATISTIClist=1&HEADERlist=0)
@@ -50,7 +50,7 @@ Missed-call text-back, trade by trade
 
 ## Based in Edmonton. *Built for trades anywhere in Canada.*
 
-Trades don’t need a big-agency retainer or a slow, template-heavy website. They need every missed call answered with a text in seconds, every estimate followed up until the customer replies, and a fast site that shows up when people in their own town search. That’s what we build, and none of it needs an in-person meeting: a free 15-minute demo over Google Meet, setup in your Client Hub, and the system goes live wherever you are.
+Trades don’t need a big-agency retainer or a slow, template-heavy website. They need every missed call answered with a text in seconds, every estimate followed up until the customer replies, and a fast site that shows up when people in their own town search. That’s what we build, and none of it needs an in-person meeting: a free 15-minute demo over Google Meet, setup by email, and the system goes live wherever you are.
 
 You get the same connected system whether you’re a roofer in Red Deer, an HVAC company in Sherwood Park, or a landscaper in St. Albert — built to load fast, show up for “your service + your town” searches, and turn visitors into booked jobs. Flat pricing from $97/month, no setup fees, no contracts, and you can subscribe online in minutes or after a free demo.
 

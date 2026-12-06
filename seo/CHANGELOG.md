@@ -150,6 +150,19 @@ Matt confirmed: no contract, no setup fee, cancel with 30 days' notice, free 15-
 | 2026-12-05 | /, /platform, /features/missed-call-text-back, /client, Company menu (every page) | Naming standardised: "The Peak System" on the homepage pricing card, the platform notification mockup (11), the missed-call page's inbox and dashboard lines and schema, and the Client Hub app link; "About Northern Peak Systems" in the Company menu; "The Northern Peak Systems Team" on Client Hub notes. The GHL tag "Peak System Subscription" is left alone (internal, asserted by the checkout tests). | CLAUDE.md naming rule. | — |
 | 2026-12-05 | /terms | Guarantee definition of a booked job replaced with Matt's wording: "A job booked from a call the system texted back or a quote it followed up on, recorded in the system." The Free trials and Our guarantee sections stay in /terms only; nothing else on the site mentions them. | Matt's decision. | — |
 
+## 2026-12-06: Client Hub retired, part 1 (site and emails)
+
+Matt's decision: the magic-link Client Hub goes; customers use email and The Peak System app (GHL). Part 2 removes the backend; part 3 changes the cancellation policy.
+
+| date | where | what changed | why | target query |
+|---|---|---|---|---|
+| 2026-12-06 | /client | Rewritten as the post-checkout page only: confirms the payment with Stripe, shows the plan and price, three next steps (setup form by email within one business day, build, review and launch). Peak buyers get a "Sign in to The Peak System" button; Base buyers don't. Old links, expired or unpaid sessions land on a "Looking for your account?" state pointing to the app and to email/phone. ?preview=peak / ?preview=base still render the paid state without a server call. | No more sign-in box, setup form, uploads, progress or billing pages. | — |
+| 2026-12-06 | Client Login (header, mobile menu, footer on every page) | Now links to https://app.northernpeaksystems.ca/ instead of /client. | Matt: take them straight to the app. | — |
+| 2026-12-06 | /, /how (step + HowTo schema), /pricing (2), /faq (3 answers + schema), /about, /contact, /locations (2 city intros via gen_locations.py), llms.txt (gen_md.py) | "in your Client Hub" → "in the short setup form we email you" (or "setup by email"). | The setup form is sent from GHL, not collected on the site. | — |
+| 2026-12-06 | /terms (guarantee, measurement window) | "the launch date we confirm with you by email and show in your Client Hub" → "...by email". | The Hub no longer exists. | — |
+| 2026-12-06 | welcome email (netlify/lib/mail.js, customers.js) | No Hub button or sign-in sentence. Says a short setup form arrives within one business day; Peak customers are told their app sign-in details come by email too. Step 1 of "how it works" updated to match. Test helper issues the Hub token directly until part 2 removes the Hub API. | — | — |
+| 2026-12-06 | /welcome | Title and copy no longer mention the Client Hub; still forwards old Stripe success URLs to /client. | — | — |
+
 ### Held (historical): the list below was confirmed on 2026-12-01, see above
 
 - Google Maps post: "Reputation Management… sends those requests for you" and the CTA's "automatic review requests to every happy customer" (held in the post's front matter, `held_review_claims`)

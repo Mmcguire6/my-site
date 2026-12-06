@@ -75,7 +75,7 @@ CITIES: list[tuple[str, str, list[tuple[str, str, str]]]] = [
 # /locations hub (anchor = slug), with the old URL 301'd to /locations#slug (netlify.toml).
 MERGED: list[tuple[str, str, str]] = [
     ("red-deer", "Red Deer",
-     "Red Deer businesses serve a regional customer base stretching from Olds to Lacombe, and that reach deserves a system that works as hard as you do. Every missed call gets a text back in seconds and every estimate gets followed up, and the website behind it is built free. Everything happens remotely: a free 15-minute demo over Google Meet, setup in your Client Hub, and your site goes live without anyone having to drive Highway 2."),
+     "Red Deer businesses serve a regional customer base stretching from Olds to Lacombe, and that reach deserves a system that works as hard as you do. Every missed call gets a text back in seconds and every estimate gets followed up, and the website behind it is built free. Everything happens remotely: a free 15-minute demo over Google Meet, setup by email, and your site goes live without anyone having to drive Highway 2."),
     ("fort-saskatchewan", "Fort Saskatchewan",
      "Fort Saskatchewan sits on the south bank of the North Saskatchewan River, about 25 km northeast of Edmonton, in the heart of Alberta's Industrial Heartland. For the city's plumbers, electricians, HVAC companies, roofers, landscapers and contractors, every missed call gets a text back in seconds, every estimate gets followed up, and the website is built free."),
     ("beaumont", "Beaumont",
@@ -1207,7 +1207,7 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
         <span class="eyebrow">Why it works anywhere</span>
         <h2 class="section-h">Based in Edmonton. <em>Built for trades anywhere in Canada.</em></h2>
         <p class="section-body">
-            Trades don&rsquo;t need a big-agency retainer or a slow, template-heavy website. They need every missed call answered with a text in seconds, every estimate followed up until the customer replies, and a fast site that shows up when people in their own town search. That&rsquo;s what we build, and none of it needs an in-person meeting: a free 15-minute demo over Google Meet, setup in your Client Hub, and the system goes live wherever you are.
+            Trades don&rsquo;t need a big-agency retainer or a slow, template-heavy website. They need every missed call answered with a text in seconds, every estimate followed up until the customer replies, and a fast site that shows up when people in their own town search. That&rsquo;s what we build, and none of it needs an in-person meeting: a free 15-minute demo over Google Meet, setup by email, and the system goes live wherever you are.
         </p>
         <p class="section-body">
             You get the same connected system whether you&rsquo;re a roofer in Red Deer, an HVAC company in Sherwood Park, or a landscaper in St. Albert &mdash; built to load fast, show up for &ldquo;your service + your town&rdquo; searches, and turn visitors into booked jobs. Flat pricing from $97/month, no setup fees, no contracts, and you can subscribe online in minutes or after a free demo.

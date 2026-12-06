@@ -179,10 +179,7 @@ function purchase(plan, { sub = `sub_${plan}`, cs = `cs_test_${plan}0000000000`,
   return { sub, cs };
 }
 const customerRow = (sub) => db.nps_customers.find((r) => r.stripe_subscription_id === sub);
-const tokenFromWelcome = () => {
-  const m = emails.find((e) => e.subject.startsWith("You're in")).html.match(/#t=([A-Za-z0-9_\-.]+)/);
-  return m[1];
-};
+const tokenFromWelcome = () => tokenLib.issue(db.nps_customers[db.nps_customers.length - 1].stripe_subscription_id); // the welcome email no longer carries a Hub link
 const BASE_ANSWERS = { business_name: "Pat's Plumbing", contact_name: "Pat Owner", email: "owner@example.com", phone: "780-555-0101", trade: "Plumbing", city: "Edmonton", region: "AB", country: "Canada", service_area: "Edmonton and St. Albert", has_website: "no", owns_domain: "no", desired_domain: "patsplumbing.ca", description: "Residential plumbing.", services: "Repairs, water heaters" };
 const PEAK_ANSWERS = { ...BASE_ANSWERS, uses_crm: "no", has_gbp: "yes", calls_number: "780-555-0101", missed_call: "yes" };
 
@@ -538,7 +535,7 @@ test("Client Hub load: plan, stage, billing (next payment, card, invoices) and f
   const { cs } = purchase("peak");
   await send("checkout.session.completed", { id: cs, mode: "subscription" });
   const t = tokenFromWelcome();
-  assert.ok(emails.find((e) => e.subject.startsWith("You're in")).html.includes("/client.html#t="), "emails link to the Client Hub");
+  assert.ok(/setup form/.test(emails.find((e) => e.subject.startsWith("You're in")).html), "welcome email points to the emailed setup form");
   const r = await hubCall({ action: "load", token: t });
   assert.equal(r.status, 200);
   const c = r.body.customer;

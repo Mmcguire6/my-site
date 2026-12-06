@@ -2,7 +2,7 @@
 
 > Answers to common questions about Northern Peak Systems — the free demo, pricing, The Peak System, websites, ownership, and how we build.
 
-Northern Peak Systems · https://northernpeaksystems.ca/faq · Markdown copy of the page · Updated 2026-12-05
+Northern Peak Systems · https://northernpeaksystems.ca/faq · Markdown copy of the page · Updated 2026-12-06
 
 ---
 Straight answers about the demo, pricing, what we build, and how it all works. Still stuck? We’re a message away.
@@ -19,7 +19,7 @@ We help home service businesses answer every lead and book more jobs. The Peak S
 
 **What happens on the demo?**
 
-It’s a free 15-minute conversation. We answer your questions and recommend the right plan. If it’s a fit, you subscribe, tell us about your business in your Client Hub, and we build your website and system — most businesses are live within 7–10 days of completing setup. [Book a Demo](https://northernpeaksystems.ca/book) whenever you’re ready.
+It’s a free 15-minute conversation. We answer your questions and recommend the right plan. If it’s a fit, you subscribe, tell us about your business in a short setup form, and we build your website and system — most businesses are live within 7–10 days of completing setup. [Book a Demo](https://northernpeaksystems.ca/book) whenever you’re ready.
 
 **Is the demo really free?**
 
@@ -27,7 +27,7 @@ Yes — the demo costs nothing and there’s no commitment. We’d rather answer
 
 **How do I get started?**
 
-Subscribe online from the [pricing page](https://northernpeaksystems.ca/pricing#plans) in a few minutes, or [Book a Demo](https://northernpeaksystems.ca/book) or [send us a message](https://northernpeaksystems.ca/contact) if you’d like to talk first. Once you subscribe, you tell us about your business and share your logo and photos in your Client Hub, and our team takes it from there.
+Subscribe online from the [pricing page](https://northernpeaksystems.ca/pricing#plans) in a few minutes, or [Book a Demo](https://northernpeaksystems.ca/book) or [send us a message](https://northernpeaksystems.ca/contact) if you’d like to talk first. Once you subscribe, you tell us about your business and share your logo and photos in the short setup form we email you, and our team takes it from there.
 
 Pricing & plans
 
@@ -41,7 +41,7 @@ No. There are no setup fees and no upfront build cost. You pay one flat monthly 
 
 **Can I sign up online?**
 
-Yes. Choose a plan on the [pricing page](https://northernpeaksystems.ca/pricing#plans) and subscribe online in a few minutes. Your first month is charged at checkout, then you tell us about your business in your Client Hub and our team handles the rest. Prefer to talk first? [Book a free demo](https://northernpeaksystems.ca/book).
+Yes. Choose a plan on the [pricing page](https://northernpeaksystems.ca/pricing#plans) and subscribe online in a few minutes. Your first month is charged at checkout, then you tell us about your business in a short setup form and our team handles the rest. Prefer to talk first? [Book a free demo](https://northernpeaksystems.ca/book).
 
 **Are there long-term contracts?**
 

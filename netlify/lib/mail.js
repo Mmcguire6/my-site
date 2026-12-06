@@ -94,13 +94,13 @@ const text = (...lines) => lines.filter((l) => l !== null && l !== undefined).jo
 
 /* ================= customer emails ================= */
 const NEXT_STEPS = [
-  ["Set up", "Answer a few questions and share your logo and photos in your Client Hub. It saves as you go."],
+  ["Set up", "We email you a short setup form: a few questions about your business, plus a place to share your logo and photos."],
   ["Build", "We build your website and configure your system."],
   ["Review", "We walk you through everything and make your changes."],
   ["Launch", "Your site and system go live. Most businesses are live within 7&ndash;10 days of completing setup."],
 ];
 
-function welcome({ name, planLabel, priceLabel, link }) {
+function welcome({ name, planLabel, priceLabel, peak }) {
   return {
     subject: "You're in. Let's set up your system.",
     html: layout({
@@ -108,16 +108,14 @@ function welcome({ name, planLabel, priceLabel, link }) {
       eyebrow: "Subscription confirmed",
       title: `Welcome to Northern Peak Systems, ${esc(firstName(name))}.`,
       body:
-        p(`Thanks for subscribing to <b style="color:${C.ink};">${esc(planLabel)}</b>. We handle the technical setup from here. Your first step is to tell us about your business in your <b style="color:${C.ink};">Client Hub</b>, the place where you&rsquo;ll also track progress, share files and manage billing.`) +
-        button(link, "Start your setup") +
+        p(`Thanks for subscribing to <b style="color:${C.ink};">${esc(planLabel)}</b>. We handle the technical setup from here. Within one business day you&rsquo;ll get a short <b style="color:${C.ink};">setup form</b> from us: a few questions about your business, plus a place to share your logo and photos.${peak ? " Your sign-in details for The Peak System app come by email too." : ""}`) +
         heading("How it works from here") +
         steps(NEXT_STEPS) +
         box([["Plan", planLabel], ["Price", `${priceLabel} per month`], ["Receipt", "Sent separately by Stripe, our payment processor"]], "Your subscription") +
-        small("This button signs you straight in. It&rsquo;s private to you and works for 30 days; after that you can get a new sign-in link from the Client Hub page.") +
         help(),
       note: why(planLabel),
     }),
-    text: text(`Welcome to Northern Peak Systems, ${firstName(name)}.`, "", `Thanks for subscribing to ${planLabel}. Your first step is to tell us about your business in your Client Hub, where you'll also track progress, share files and manage billing.`, "", `Start your setup: ${link}`, "", "How it works from here:", "1. Set up: answer a few questions and share your logo and photos.", "2. Build: we build your website and configure your system.", "3. Review: we walk you through it and make your changes.", "4. Launch: most businesses are live within 7-10 days of completing setup.", "", `Plan: ${planLabel}, ${priceLabel} per month. Your receipt comes separately from Stripe.`, "", `Questions? Reply to this email or call ${PHONE}.`),
+    text: text(`Welcome to Northern Peak Systems, ${firstName(name)}.`, "", `Thanks for subscribing to ${planLabel}. Within one business day you'll get a short setup form from us: a few questions about your business, plus a place to share your logo and photos.${peak ? " Your sign-in details for The Peak System app come by email too." : ""}`, "", "How it works from here:", "1. Set up: answer a few questions and share your logo and photos.", "2. Build: we build your website and configure your system.", "3. Review: we walk you through it and make your changes.", "4. Launch: most businesses are live within 7-10 days of completing setup.", "", `Plan: ${planLabel}, ${priceLabel} per month. Your receipt comes separately from Stripe.`, "", `Questions? Reply to this email or call ${PHONE}.`),
   };
 }
 

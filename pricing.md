@@ -2,7 +2,7 @@
 
 > Two simple plans, no surprises: the Base System at $97/month (website built free) or The Peak System at $297/month flat. No setup fees, no contracts.
 
-Northern Peak Systems · https://northernpeaksystems.ca/pricing · Markdown copy of the page · Updated 2026-12-05
+Northern Peak Systems · https://northernpeaksystems.ca/pricing · Markdown copy of the page · Updated 2026-12-06
 
 ---
 Subscribe online in minutes and we handle the setup, or book a free demo first. We build your custom website free either way. No setup fees, no contracts, cancel with 30 days’ notice.
@@ -45,7 +45,7 @@ Not sure which fits? [Book a Demo](https://northernpeaksystems.ca/book) and we�
 Our team builds and connects everything for you. Both plans are fully managed.
 
 1. **Subscribe** Pick a plan and check out securely with Stripe in minutes, or after a free demo. Your first month is charged at checkout, then monthly.
-2. **Set up** Tell us about your business and share your logo and photos in your Client Hub. No passwords and no technical questions.
+2. **Set up** Tell us about your business and share your logo and photos in the short setup form we email you. No passwords and no technical questions.
 3. **Build & launch** We build your website and configure your system, walk you through it and make your changes, then launch. Most businesses are live within 7–10 days of completing setup.
 
 Prefer to talk first? [Book a free demo](https://northernpeaksystems.ca/book) and we’ll tell you straight which plan fits.
@@ -64,7 +64,7 @@ When you subscribe. Your first month is charged at checkout, and the plan renews
 
 **What happens after I subscribe?**
 
-You tell us about your business and share your logo and photos in your Client Hub, then our team builds your website and configures your system. We walk you through it and make your changes before it goes live. Most businesses are live within 7–10 days of completing setup.
+You tell us about your business and share your logo and photos in the short setup form we email you, then our team builds your website and configures your system. We walk you through it and make your changes before it goes live. Most businesses are live within 7–10 days of completing setup.
 
 **Can I talk to someone before I subscribe?**
 

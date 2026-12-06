@@ -157,7 +157,7 @@ async function afterPurchase(row) {
   const link = onboardingLink(row.stripe_subscription_id);
   await runSteps(row, [
     ["welcome_sent_at", Boolean(row.email), () =>
-      mail.send({ to: row.email, ...mail.welcome({ name: row.name, planLabel: plan.label, priceLabel: plans.money(plan.amount), link }) })],
+      mail.send({ to: row.email, ...mail.welcome({ name: row.name, planLabel: plan.label, priceLabel: plans.money(plan.amount), peak: row.plan === "peak" }) })],
     ["team_notified_at", true, () => mail.send({ to: mail.TEAM(), ...mail.teamPurchase(view(row)) })],
     ["ghl_purchase_sent_at", Boolean(process.env.GHL_WEBHOOK_URL), () =>
       ghl.send("purchase_verified", ghlView(row), { onboarding_url: link, amount: plan.amount / 100, currency: "CAD" })],
