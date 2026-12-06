@@ -347,13 +347,13 @@ def page_html() -> str:
         <div class="fp-head">
             <span class="fp-kick">Side by side</span>
             <h2 class="fp-h2">Side by side: <span class="gold">what you actually get.</span></h2>
-            <p class="fp-p" style="margin-left:auto;margin-right:auto">The middle column is The Peak System&rsquo;s text-back; the answering-service column describes how those services generally work, not any one provider.</p>
-        </div>
+            </div>
         <div class="cp-scroll">
             <table class="cp-table">
 {_table()}
             </table>
         </div>
+        <p class="fp-cap">The middle column is The Peak System&rsquo;s text-back; the answering-service column describes how those services generally work, not any one provider.</p>
     </div>
 </section>
 
@@ -372,7 +372,7 @@ def page_html() -> str:
 <section class="fp-cream fp-sec reveal" id="text-back-wins" style="padding-top:0">
     <div class="wrap">
         <div class="fp-head">
-            <span class="fp-kick fp-kick-c">Straight talk</span>
+            <span class="fp-kick fp-kick-c">The other side</span>
             <h2 class="fp-h2">When missed-call text-back is the better choice.</h2>
         </div>
         <ul class="fp-bens cp-two">

@@ -34,14 +34,6 @@ Automated Actions
 - **Review Requests** Build your reputation
 - **Customer Retention** Bring back past customers
 
-## Here’s what happens behind the scenes.
-
-The Peak System connects three essential parts of your business.
-
-- **Your Customer Touchpoints** Customers reach your business through phone calls, website forms, and messages. The Peak System captures these inquiries and organizes customer information so you know who’s reaching out and what they need.
-- **Your Central Platform** Your conversations, contacts, estimates, and opportunities live in one organized workspace. See new inquiries, manage active opportunities, track outstanding estimates, and review previous interactions without searching through multiple tools.
-- **Your Automations** The system responds to specific events in your business. A missed call can trigger an immediate text. An outstanding estimate can trigger a follow-up reminder. A completed job can trigger a review request. Everything is connected, with the timing and messaging configured around your business.
-
 ## Every lead and where it stands, in one list.
 
 Open The Peak System and see exactly what’s happening across your business. Less searching. Less manual administration. More time for the work that matters.
@@ -51,15 +43,6 @@ Open The Peak System and see exactly what’s happening across your business. Le
 - **Contacts** Keep customer details and history in one place.
 - **Calendar & Appointments** Stay on top of your schedule.
 - **Automations** See follow-ups running behind the scenes.
-
-## Follow-ups go out on the schedule you set.
-
-Not every task needs your attention. **The Peak System** handles repetitive communication through automations designed specifically for home-service businesses.
-
-- **Missed Call Recovery** When you can’t answer the phone, [an automatic text starts the conversation](https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls) so the customer isn’t left waiting.
-- **Estimate Follow-Up** Friendly reminders keep outstanding estimates from being forgotten, and stop when the customer responds.
-- **Reputation Management** Automatic review requests make it easy for customers to share their experience.
-- **Customer Retention** Seasonal reminders and reactivation campaigns help you reconnect with people who’ve already done business with you.
 
 ## Texts go out automatically, and you can reply yourself any time.
 

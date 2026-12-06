@@ -229,6 +229,19 @@ Deferred from commit 1 (need source digging or Matt's assets): FAQ hero graphic 
 
 Not done: the Contact page's three-step block has no heading to relabel (left as is).
 
+## 2026-12-06: UX sweep, commit 4 of 5 (content fills and de-duplication)
+
+| date | where | what changed | why | target query |
+|---|---|---|---|---|
+| 2026-12-06 | /platform | Band 02 ("Here's what happens behind the scenes", three text columns) removed: band 01's diagram already says it. Band 05 ("Automation", four cards) removed: band 07 lists the same parts. Remaining bands renumbered 01–05. | B12 | — |
+| 2026-12-06 | / | Section 01 eyebrow "Convert" → "Capture" so the six sections read Capture / Convert / Attract / Convert / Retain / Retain; the hero's fourth pillar "Book" → "Attract: a fast website so nearby customers find you" to match. The four-item reassurance strip under "Five steps" removed; the strip under the closing CTA stays. | B13 | — |
+| 2026-12-06 | /features/review-automation | The first four-step row is now labelled "Why it matters / More reviews mean more calls." (it's a benefits chain, not the process). The four-item strip that sat after the final CTA is removed. | B9 | — |
+| 2026-12-06 | /features/marketing-campaigns | "Why it matters" right column has three bullets instead of one. The three "How it works" steps get distinct icons (plane, pointer, message). "The rest of The Peak System" drops the Pricing card and lays out 3 + 2 centred. | B7, B8 | — |
+| 2026-12-06 | /compare (gen_compare.py) | Second "Straight talk" eyebrow → "The other side". The note explaining the middle column moved from above the table to below it. | B17 | — |
+| 2026-12-06 | /blog (gen_blog.py) | Post list is a two-column grid; the CTA band uses the same width as the list; CTA heading line-height tightened (also applies to the post pages' closing CTA). | B18 | — |
+
+Not done in this commit: the platform demo's first paint (it animates in view; the capture couldn't trigger it, so no change needed), the Lead Management integration-diagram caption and mini-mockup fills (markup not located), the compare "Using both" band contrast, blog featured images, the homepage's second feature-chip strip (not found in the source).
+
 ### Held (historical): the list below was confirmed on 2026-12-01, see above
 
 - Google Maps post: "Reputation Management… sends those requests for you" and the CTA's "automatic review requests to every happy customer" (held in the post's front matter, `held_review_claims`)

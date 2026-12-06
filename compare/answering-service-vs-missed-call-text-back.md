@@ -24,8 +24,6 @@ The honest trade-off is a person versus speed and ownership. A live agent can ca
 
 ## Side by side: what you actually get.
 
-The middle column is The Peak System’s text-back; the answering-service column describes how those services generally work, not any one provider.
-
 |  | Answering service | Missed-call text-back | Both together |
 |---|---|---|---|
 | What the caller experiences | A person answers, takes their details and either answers the question, relays a message or pages someone. | The call rings to you. If it’s missed, a text arrives in seconds and the caller replies by text; the conversation then continues with you. | A person on live calls; a text if the call rings out or the caller hangs up. |

@@ -10,7 +10,7 @@ Northern Peak Systems is a missed-call text-back and lead follow-up system for C
 - **Capture** Every missed call texted back in seconds
 - **Convert** Every estimate followed up until the customer replies
 - **Retain** Every finished job followed by a review request
-- **Book** Customers pick a time on your online calendar
+- **Attract** A fast website so nearby customers find you
 
 Built for trades like yours
 
@@ -107,11 +107,6 @@ Book a free demo or subscribe online. We do the setup and launch it with you.
 5. **Grow & Scale** We monitor performance, keep optimizing, and help you turn more leads into booked jobs — so you can focus on doing the work you love.
 
 Ask us anything on a free demo before you commit.
-
-- **Free Demo** Your questions, straight answers.
-- **No Long-Term Contracts** Stay because it works.
-- **Fast Setup** Most businesses live 7–10 days after setup.
-- **Ongoing Support** We handle the tech, you grow the business.
 
 ## We’ve got answers.
 
