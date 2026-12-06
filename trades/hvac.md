@@ -2,7 +2,7 @@
 
 > When your HVAC company misses a call, the caller gets a text back in seconds, their reply lands in your inbox, and they can book a time online. $297/month, no contract.
 
-Northern Peak Systems · https://northernpeaksystems.ca/trades/hvac · Markdown copy of the page · Updated 2026-12-05
+Northern Peak Systems · https://northernpeaksystems.ca/trades/hvac · Markdown copy of the page · Updated 2026-12-06
 
 ---
 When an HVAC company misses a call, The Peak System texts the caller back in seconds, so the homeowner with a dead furnace hears from you before they dial the next company. Their reply lands in your inbox alongside the missed call, and they can pick a time on your online calendar without waiting for you to get off the roof. You or anyone on your crew answers the text from the app on a phone or computer. It runs 24 hours a day on a new local business number that rings straight through to your phone, so nothing changes in how you answer; missed calls to that number get the text. It’s part of The Peak System at $297 a month, with no setup fee and no contract.
@@ -60,7 +60,7 @@ Yes. Seasonal reminders and reactivation campaigns to past customers are part of
 
 **How much does it cost?**
 
-Missed-call text-back is part of [The Peak System](https://northernpeaksystems.ca/pricing) at $297 a month, billed monthly in Canadian dollars, with no setup fee and no contract (cancel with 30 days’ notice). That includes estimate follow-up, review requests after every job and past-customer reactivation, plus the website.
+Missed-call text-back is part of [The Peak System](https://northernpeaksystems.ca/pricing) at $297 a month, billed monthly in Canadian dollars, with no setup fee and no contract (cancel any time). That includes estimate follow-up, review requests after every job and past-customer reactivation, plus the website.
 
 **Is there anything else I should know first?**
 

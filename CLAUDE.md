@@ -3,7 +3,7 @@
 - Brand: gold #D2A24C, gold light #E6BE6E, gold deep #A97C33, near-black #0A0A0C / #0F0F12, ink #16140F, ink muted #6F695D, cream #F7F5F0, cream line #E8E2D4.
 - Voice: "we" / "The Northern Peak Systems Team", never "I". Canadian spelling, CAD prices.
 - Product name: "The Peak System" (always exactly this). Company: Northern Peak Systems.
-- Pricing: Base System $97/mo (website only). The Peak System $297/mo (text-back, review requests, estimate follow-up, past-customer reactivation). No setup fee, no contract, 30 days' notice to cancel.
+- Pricing: Base System $97/mo (website only). The Peak System $297/mo (text-back, review requests, estimate follow-up, past-customer reactivation). No setup fee, no contract, cancel any time: the subscription ends at the end of the billing period already paid for, with no notice period (policy changed 2026-12-06).
 - Never invent testimonials, ratings, review counts, client names or results. Demo content must be clearly labelled as demo.
 - The 30-day free trial and the booked-job guarantee appear nowhere on the site except terms.html (cold-call only). Never add them to any other page, CTA, FAQ, schema or llms.txt.
 - Primary audience right now: owner-operator plumbers in Canada.

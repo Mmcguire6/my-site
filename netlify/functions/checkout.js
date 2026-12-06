@@ -76,7 +76,7 @@ exports.handler = async (event) => {
       billing_address_collection: "auto",
       custom_text: {
         submit: {
-          message: "Your first month is charged today and renews monthly. Cancel any time with 30 days' written notice. After you subscribe, we handle the setup. Terms: northernpeaksystems.ca/terms",
+          message: "Your first month is charged today and renews monthly. Cancel any time; your subscription ends at the end of the billing period you've paid for. After you subscribe, we handle the setup. Terms: northernpeaksystems.ca/terms",
         },
       },
     };

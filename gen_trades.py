@@ -13,7 +13,7 @@ shows ONE example timeline labelled as an example (never a real customer), says 
 in a real emergency, and links the missed-calls post, both feature pages, /pricing and /faq once.
 Facts: confirmed product facts only (new local number that rings straight through, text written
 during setup and changeable any time, replies from the app, $297/month, no setup fee, no contract,
-30 days' notice, live within 7-10 days of completing setup; the sales call is a free demo over Google Meet).
+cancel any time, live within 7-10 days of completing setup; the sales call is a free demo over Google Meet).
 The only statistic is Invoca's 27% unanswered-calls figure, linked to its source.
 
 After running this: python sync_nav.py (header + Markdown alternate link), python gen_md.py
@@ -52,7 +52,7 @@ TEXT_WRITTEN = "We write the text with you during setup, and you can change it a
 REPLIES = ("The first text is automatic. After that you, your dispatcher or anyone on the crew can reply from the app "
            "on a phone or a computer.")
 COST = ("Missed-call text-back is part of <a href=\"../pricing.html\">The Peak System</a> at $297 a month, billed monthly in "
-        "Canadian dollars, with no setup fee and no contract (cancel with 30 days&rsquo; notice). That includes estimate "
+        "Canadian dollars, with no setup fee and no contract (cancel any time). That includes estimate "
         "follow-up, review requests after every job and past-customer reactivation, plus the website.")
 ANYTHING_ELSE = ("Setup time, what happens on the demo, and what you keep if you leave are all in "
                  "<a href=\"../faq.html\">the FAQ</a>.")

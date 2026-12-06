@@ -25,7 +25,7 @@ Ask us anything. We answer your questions and recommend the right plan for your 
 
 **No lock-in**
 
-Ready to go? Subscribe and your first month is charged at checkout. [Simple flat monthly pricing](https://northernpeaksystems.ca/pricing) after that — no setup fees, no contracts, cancel with 30 days’ notice.
+Ready to go? Subscribe and your first month is charged at checkout. [Simple flat monthly pricing](https://northernpeaksystems.ca/pricing) after that — no setup fees, no contracts, cancel any time.
 
 ## Five steps from sign-up *to booked jobs.*
 
@@ -70,7 +70,7 @@ Your site and system go live, so no lead slips through the cracks. Most business
 ## Two flat plans. *No surprises.*
 
 - **No setup fees.** The Peak System is one flat $297/month for everything. Just the website? The Base System is $97/month.
-- **No contracts.** Cancel with 30 days’ notice — stay because it works, not because you’re locked in.
+- **No contracts.** Cancel any time — stay because it works, not because you’re locked in.
 - **Live 7–10 days after setup.** We handle the setup, integrations, and onboarding for you.
 - **Direct support.** You work directly with the team building it — no call centres, no runaround.
 

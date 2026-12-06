@@ -97,4 +97,4 @@ Yes. Any trade that gets new work by phone can use it, because the text goes out
 
 ### How much does missed-call text-back cost?
 
-Missed-call text-back is part of [The Peak System](https://northernpeaksystems.ca/pricing) at $297 a month, billed monthly in Canadian dollars, with no setup fee and no contract (cancel with 30 days' notice). That price also covers estimate follow-up, review requests after every job and past-customer reactivation, plus the website. The $97 Base System is the website only, so it does not include text-back.
+Missed-call text-back is part of [The Peak System](https://northernpeaksystems.ca/pricing) at $297 a month, billed monthly in Canadian dollars, with no setup fee and no contract (cancel any time). That price also covers estimate follow-up, review requests after every job and past-customer reactivation, plus the website. The $97 Base System is the website only, so it does not include text-back.

@@ -5,7 +5,7 @@
 Northern Peak Systems · https://northernpeaksystems.ca/pricing · Markdown copy of the page · Updated 2026-12-06
 
 ---
-Subscribe online in minutes and we handle the setup, or book a free demo first. We build your custom website free either way. No setup fees, no contracts, cancel with 30 days’ notice.
+Subscribe online in minutes and we handle the setup, or book a free demo first. We build your custom website free either way. No setup fees, no contracts, cancel any time.
 
 ### Base System
 
@@ -18,7 +18,7 @@ Your custom website, designed and built free. The monthly covers the care.
 - Unlimited edits & updates
 - Local SEO foundations built in
 - Direct support from our team
-- Cancel with 30 days’ notice — keep your domain & content
+- Cancel any time — keep your domain & content
 
 Billed monthly in CAD · No setup fee · No contract
 
@@ -84,7 +84,7 @@ Yes. The Base System is built on the same foundations, so upgrading to The Peak 
 
 **What happens if I cancel?**
 
-Email us with 30 days’ notice and you stop paying, with no cancellation fee. You keep your domain and any content you provided; the website itself is ours, so it comes down at the end of the notice period. Month to month means exactly that — stay because it works, not because you're locked in.
+Email us and you stop paying: your subscription ends at the end of the billing period you’ve already paid for, with no cancellation fee. You keep your domain and any content you provided; the website itself is ours, so it comes down when the subscription ends. Month to month means exactly that — stay because it works, not because you're locked in.
 
 **Are there per-call or usage fees?**
 

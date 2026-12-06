@@ -119,11 +119,11 @@ Check out [our FAQ](https://northernpeaksystems.ca/faq) for answers to the most 
 
 **What do I actually get for $297?**
 
-Missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website — hosted, set up and supported. No setup fee, no contract, cancel with 30 days’ notice.
+Missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website — hosted, set up and supported. No setup fee, no contract, cancel any time.
 
 **Do I have to sign a contract?**
 
-No. Month to month, cancel with 30 days’ notice, and you keep your domain and your customer list.
+No. Month to month, cancel any time, and you keep your domain and your customer list.
 
 **Does it work with my current phone and website?**
 
@@ -144,7 +144,7 @@ No per-call fees, no surprise invoices, no long-term contract — just one flat 
 - No per-call fees
 - No setup fees
 - Local business number included
-- Cancel with 30 days’ notice
+- Cancel any time
 
 Just need the website? We build it free — **$97/month** covers hosting, security, and updates. [See pricing →](https://northernpeaksystems.ca/pricing)
 

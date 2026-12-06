@@ -446,11 +446,11 @@ LLMS_NOT_FOR = [
 LLMS_PLANS = [
     "Base System, $97/month: a custom website designed and built free, with hosting, security, unlimited edits and updates, "
     "local SEO foundations and direct support from the team. Website only; it does not include missed-call text-back. "
-    "No setup fee, no contract; cancel with 30 days' notice and keep your domain and content.",
+    "No setup fee, no contract; cancel any time and keep your domain and content.",
     "The Peak System, $297/month: missed-call text-back (every missed call gets a text back in seconds), estimate follow-up "
     "that keeps checking in until the customer replies, review requests after every job, and past-customer reactivation "
     "(reminders and campaigns that bring past customers back), plus the website. No setup fee, no per-call fees, no "
-    "contract; cancel with 30 days' notice.",
+    "contract; cancel any time.",
     "Both plans are fully managed: the team builds and connects everything. Upgrading from Base to Peak is a switch-on, "
     "not a rebuild. Billed monthly in Canadian dollars.",
 ]

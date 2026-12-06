@@ -10,7 +10,9 @@
  *   - Product "Base System"      + price $97.00 CAD / month   (lookup_key nps_base_monthly_cad)
  *   - Product "The Peak System"  + price $297.00 CAD / month  (lookup_key nps_peak_monthly_cad)
  *   - Customer Portal configuration: update payment method, billing details, invoice history.
- *     Cancellation in the portal is OFF (cancellations need 30 days' written notice per the terms).
+ *     Cancellation in the portal is ON, at the end of the paid billing period (no notice period per the terms, 2026-12-06).
+ *     An existing configuration is updated to match. Customers reach the portal through its hosted login link
+ *     (Stripe dashboard → Settings → Billing → Customer portal), which goes on the site once created.
  *   - With --webhook <url>: the webhook endpoint; its signing secret is written to .env.local, not printed.
  * Prints the env vars to put in Netlify.
  */
@@ -85,6 +87,8 @@ for (const plan of PLANS) {
 
 const portals = await stripe("GET", "/billing_portal/configurations", { limit: 100 });
 let portal = portals.data.find((c) => c.metadata?.nps === "self_serve_v1" && c.active);
+const CANCEL = { enabled: true, mode: "at_period_end" };
+const RETURN_URL = "https://northernpeaksystems.ca/";
 if (!portal) {
   portal = await stripe("POST", "/billing_portal/configurations", {
     business_profile: { headline: "Northern Peak Systems: manage your billing", terms_of_service_url: "https://northernpeaksystems.ca/terms", privacy_policy_url: "https://northernpeaksystems.ca/privacy" },
@@ -92,13 +96,19 @@ if (!portal) {
       payment_method_update: { enabled: true },
       invoice_history: { enabled: true },
       customer_update: { enabled: true, allowed_updates: ["email", "address", "phone", "name"] },
-      subscription_cancel: { enabled: false },
+      subscription_cancel: CANCEL,
     },
-    default_return_url: "https://northernpeaksystems.ca/client.html",
+    default_return_url: RETURN_URL,
     metadata: { nps: "self_serve_v1" },
   });
   console.log(`Customer portal: created ${portal.id}`);
-} else console.log(`Customer portal: found ${portal.id}`);
+} else {
+  const sc = (portal.features && portal.features.subscription_cancel) || {};
+  if (!sc.enabled || sc.mode !== "at_period_end" || portal.default_return_url !== RETURN_URL) {
+    portal = await stripe("POST", `/billing_portal/configurations/${portal.id}`, { features: { subscription_cancel: CANCEL }, default_return_url: RETURN_URL });
+    console.log(`Customer portal: updated ${portal.id} (cancel at period end is on)`);
+  } else console.log(`Customer portal: found ${portal.id}`);
+}
 env.STRIPE_PORTAL_CONFIGURATION = portal.id;
 
 const wi = args.indexOf("--webhook");

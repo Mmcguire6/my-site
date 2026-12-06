@@ -33,7 +33,7 @@ Pricing & plans
 
 **How much does it cost?**
 
-Two simple monthly plans. The Base System is $97/month — we build your website free, and the monthly covers hosting, security, unlimited edits, and local SEO. The Peak System is $297/month flat: missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website. No setup fee, no contract, cancel with 30 days’ notice. [See pricing](https://northernpeaksystems.ca/pricing).
+Two simple monthly plans. The Base System is $97/month — we build your website free, and the monthly covers hosting, security, unlimited edits, and local SEO. The Peak System is $297/month flat: missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website. No setup fee, no contract, cancel any time. [See pricing](https://northernpeaksystems.ca/pricing).
 
 **Is there a big upfront cost?**
 
@@ -45,7 +45,7 @@ Yes. Choose a plan on the [pricing page](https://northernpeaksystems.ca/pricing#
 
 **Are there long-term contracts?**
 
-No contracts — it’s month to month, and you can cancel with 30 days’ notice. You stay because the system works for your business, not because you’re locked in.
+No contracts — it’s month to month, and you can cancel any time. You stay because the system works for your business, not because you’re locked in.
 
 **What’s included in the monthly fee?**
 
@@ -93,7 +93,7 @@ We’re based in Edmonton, Alberta, and work with home service businesses across
 
 **What if I want to cancel?**
 
-No contracts means no hassle. If it’s not working for you, just email us with 30 days’ notice. No cancellation fee, and you keep your domain and any content you provided. We’d rather earn your business every month than trap you in it.
+No contracts means no hassle. If it’s not working for you, just email us. Your subscription ends at the end of the billing period you’ve already paid for, there’s no cancellation fee, and you keep your domain and any content you provided. We’d rather earn your business every month than trap you in it.
 
 ## Let’s get you an *answer.*
 

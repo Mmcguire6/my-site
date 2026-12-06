@@ -9,7 +9,7 @@ sync_nav.apply_nav().
 
 The page answers the buyer question in its first two sentences, gives an honest trade-off, and says
 plainly when an answering service is the better choice. Facts: confirmed product facts only
-($297/month flat, no setup fee, no contract, 30 days' notice, live within 7-10 days of completing
+($297/month flat, no setup fee, no contract, cancel any time, live within 7-10 days of completing
 setup, text written during setup and changeable any time, replies alert the owner's phone, caller can
 book on the online calendar, the demo is free and over Google Meet). The only statistic is Invoca's
 27% unanswered-calls figure (May 2024), linked to its source. Answering-service pricing is described
@@ -108,7 +108,7 @@ TABLE = [
      "The two added together."),
     ("Contract terms",
      "Varies by provider: check minimums, setup fees and the notice period.",
-     "No contract, no setup fee, cancel with 30 days&rsquo; notice.",
+     "No contract, no setup fee, cancel any time.",
      "Each on its own terms."),
     ("Who owns the customer conversation",
      "The agent, relayed to you as a message. The transcript lives in the service&rsquo;s system.",
@@ -161,7 +161,7 @@ BOTH = [
 ]
 
 NP_P = (f"{POSITIONING} Missed-call text-back is part of <a href=\"../pricing.html\">The Peak System</a> at $297 a month "
-        "flat, with no contract and no setup fee; cancel with 30 days&rsquo; notice. We&rsquo;re based in Edmonton, Alberta, "
+        "flat, with no contract and no setup fee; cancel any time. We&rsquo;re based in Edmonton, Alberta, "
         "and work with trades across Canada. The demo is free and happens over Google Meet.")
 
 COST_FAQ = ("Most services bill by the minute or by the call, usually on top of a monthly minimum, with extras for after-hours "

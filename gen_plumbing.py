@@ -13,7 +13,7 @@ Copy rules (Matt, 2026-12-05): sell the outcome, not the mechanics. Every sectio
 get?". No CASL, STOP, consent, data storage, keywords, pipelines, stages or workflows in the body;
 compliance lives in ONE FAQ answer of two sentences that links /privacy. No trial, no guarantee, no
 invented numbers or results. Plumbing examples only: burst pipes, water heaters, drains, sump pumps.
-Facts: $297/month, no setup fee, no contract, 30 days' notice, CAD; new local number that rings
+Facts: $297/month, no setup fee, no contract, cancel any time, CAD; new local number that rings
 straight through (the existing number keeps working); live within 7-10 days of completing setup;
 replies alert the owner's phone; the text can ask whether the call is an emergency.
 

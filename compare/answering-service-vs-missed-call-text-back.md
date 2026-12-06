@@ -2,7 +2,7 @@
 
 > A fair comparison for small trades businesses: what the caller experiences, cost model, after-hours and emergency calls, who owns the conversation, and when an answering service is the better choice.
 
-Northern Peak Systems · https://northernpeaksystems.ca/compare/answering-service-vs-missed-call-text-back · Markdown copy of the page · Updated 2026-12-03
+Northern Peak Systems · https://northernpeaksystems.ca/compare/answering-service-vs-missed-call-text-back · Markdown copy of the page · Updated 2026-12-06
 
 ---
 A fair comparison for small trades businesses: what the caller experiences, who can book the job, after-hours and emergency calls, the cost model, and who owns the conversation. Including when the answering service is the better choice.
@@ -33,7 +33,7 @@ The middle column is The Peak System’s text-back; the answering-service column
 | After-hours coverage | Usually offered, often as a separate plan or a surcharge. | Automatic, 24 hours a day, at the same price at 2 a.m. as at 2 p.m. | A live voice when you pay for it; the text-back whenever the live line is missed. |
 | Emergency calls | A live voice can triage and dispatch on the spot. | Not a live answer. The caller is waiting on your reply, so the text can ask whether it’s an emergency and the reply alerts your phone. Gas smells go to the gas utility or 911 either way. | Live for true emergencies, text-back for everything else. |
 | Monthly cost model | Per-minute or per-call plans, usually with a monthly minimum; the bill rises with call volume. | $297 a month flat in The Peak System, no per-call fees. | The two added together. |
-| Contract terms | Varies by provider: check minimums, setup fees and the notice period. | No contract, no setup fee, cancel with 30 days’ notice. | Each on its own terms. |
+| Contract terms | Varies by provider: check minimums, setup fees and the notice period. | No contract, no setup fee, cancel any time. | Each on its own terms. |
 | Who owns the customer conversation | The agent, relayed to you as a message. The transcript lives in the service’s system. | You. The call, the texts and the booking sit on your customer record. | You own the text side; messages from the service have to be entered into your records. |
 | Setup time | Varies by provider; the service needs your script, FAQs and calendar access before it can go live. | Live within 7–10 days of completing setup. | Both, in parallel. |
 
@@ -59,7 +59,7 @@ How the two share your number depends on how your calls are routed today, and it
 
 ## What Northern Peak does.
 
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. Missed-call text-back is part of [The Peak System](https://northernpeaksystems.ca/pricing) at $297 a month flat, with no contract and no setup fee; cancel with 30 days’ notice. We’re based in Edmonton, Alberta, and work with trades across Canada. The demo is free and happens over Google Meet.
+Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. Missed-call text-back is part of [The Peak System](https://northernpeaksystems.ca/pricing) at $297 a month flat, with no contract and no setup fee; cancel any time. We’re based in Edmonton, Alberta, and work with trades across Canada. The demo is free and happens over Google Meet.
 
 ## Questions about the two options.
 

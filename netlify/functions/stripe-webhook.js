@@ -87,7 +87,7 @@ async function handle(evt, steps) {
         await steps.run("team", () => teamNotice(`Subscription is ${now.replace(/_/g, " ")}`, row, `Status changed from ${prev} to ${now}.`));
       }
       if (row.cancel_at && !before.cancel_at) {
-        // a cancellation was scheduled (after the customer's 30 days' notice): tell GHL, the team and the customer
+        // a cancellation was scheduled (it ends at the end of the paid billing period): tell GHL, the team and the customer
         const ends = mail.fmtDate(row.cancel_at);
         await steps.run("ghl_cancel", () => ghl.send("subscription_cancel_scheduled", customers.ghlView(row), { ends_at: row.cancel_at }));
         await steps.run("team_cancel", () => teamNotice("Cancellation scheduled", row, `The subscription is set to end on ${ends}. Nothing has been switched off.`));

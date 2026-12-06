@@ -10,8 +10,9 @@ https://app.northernpeaksystems.ca/. Setup information is collected in GoHighLev
 
 Book a Demo is unchanged (`/book` → Google Calendar). Both paths stay on every key page.
 
-Billing policy (decided 2026-10-22): **first month charged at checkout**, renews monthly, cancel with 30 days'
-written notice. Terms, FAQ and pricing copy say this.
+Billing policy (decided 2026-10-22, cancellation changed 2026-12-06): **first month charged at checkout**, renews
+monthly, cancel any time with the subscription ending at the end of the paid billing period (no notice period).
+Terms, FAQ and pricing copy say this.
 
 ## What lives where
 
@@ -148,8 +149,9 @@ Database: run `docs/supabase-checkout-emails.sql` once (adds the columns above) 
 
 ## Operations
 
-- **Cancellations:** customers give 30 days' written notice (email). In Stripe, set the subscription to cancel
-  at the right date. The portal's cancel button is deliberately off.
+- **Cancellations:** customers email us (or use the Stripe Customer Portal once its hosted login link is on the
+  site); the subscription ends at the end of the paid billing period. In Stripe, cancel **at period end**, never
+  immediately. The portal's cancel button is on, at period end (`scripts/stripe-setup.mjs`).
 - **Failed automations:** the team gets one "Action needed" email per failing Stripe event; Stripe retries for
   up to 3 days and each retry only redoes the step that failed. `nps_stripe_events` shows status and error.
 - **Nothing is deleted** on cancellation or failed payment. Offboarding (site removal) is a manual decision.
