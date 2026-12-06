@@ -216,6 +216,19 @@ Deferred from commit 1 (need source digging or Matt's assets): FAQ hero graphic 
 | 2026-12-06 | all six feature pages (closing band), / (final band), /platform (final band), city pages (hero + closing band via gen_locations.py) | Button order flipped: "Book a Demo →" is the gold button, "Get Started" the outline. The pricing page cards and final band, the homepage pricing band and the plumbing pricing card keep "Get Started" gold (checkout-led). | Headlines said "book a demo" while the gold button went to checkout. | — |
 | 2026-12-06 | /faq, /how, /compare (gen_compare.py), /trades/plumbing (gen_plumbing.py) | FAQ closing button black → gold. How hero "See pricing" ghost → outline. Compare page outline buttons on the cream band get dark text and border. Plumbing hero buttons drop the title-case modifier so they match the rest of the page (uppercase). | Contrast and case drift. | — |
 
+## 2026-12-06: UX sweep, commit 3 of 5 (structure and navigation)
+
+| date | where | what changed | why | target query |
+|---|---|---|---|---|
+| 2026-12-06 | NEW /trades/ (gen_trades.py index_html) | Trades index: hero, three trade cards (plumbing, HVAC, electrical), the other-trades chip list with the "if your customers call, text or search, it works for you too" copy, demo CTA. CollectionPage JSON-LD. In the sitemap; /trades/index.html 301s to /trades/. | A1/A2: "Explore All Industries" finally has a page. | trades missed-call text-back |
+| 2026-12-06 | Solutions menu (both "Explore All Industries" buttons) and mobile "Solutions", every page | Now link to /trades/ instead of the homepage #trades anchor. | A1 | — |
+| 2026-12-06 | Resources menu, every page | Two new items after Help & FAQs: "Answering Service vs Text-Back" (compare page) and "Service Areas" (/locations). Company menu untouched (fixed-size mockup). | A12 discoverability | — |
+| 2026-12-06 | / "Featured industries" | The three cards with pages (Plumbers, Electricians, HVAC) are whole-card links; the other five lose the hover lift and pointer so they read as labels. | A3 | — |
+| 2026-12-06 | /features/website, /features/crm-and-booking, /features/review-automation, /features/marketing-campaigns | "Home / Products / …" breadcrumb removed (it pointed at a homepage anchor). Lead Management's "▶ See it in action" link removed (no video). Websites page's "See Our Work" button removed; /work is now unlinked from the site (page kept, noindex). | A4, A5, A6 | — |
+| 2026-12-06 | /about | Hero headline "We build the websites — and help you turn more calls into booked jobs." → "Every missed call texted back. Every estimate followed up." Process band shows the same five steps as /how (Subscribe, Set up, Build, Review, Launch) in its existing five-column grid, which previously held three. | B14 | — |
+
+Not done: the Contact page's three-step block has no heading to relabel (left as is).
+
 ### Held (historical): the list below was confirmed on 2026-12-01, see above
 
 - Google Maps post: "Reputation Management… sends those requests for you" and the CTA's "automatic review requests to every happy customer" (held in the post's front matter, `held_review_claims`)

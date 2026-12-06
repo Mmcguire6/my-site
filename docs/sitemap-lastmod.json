@@ -5,7 +5,7 @@
  },
  "/about": {
   "date": "2026-12-06",
-  "key": "bc181a658987fc55d9253b8ab406b2261ff46c58"
+  "key": "99c07353de01bf046dc2fd59c9bd361bc73f5669"
  },
  "/book": {
   "date": "2026-12-06",
@@ -25,7 +25,7 @@
  },
  "/features/crm-and-booking": {
   "date": "2026-12-06",
-  "key": "d9163ce64b8e324bbacdf321afaac20f7bc7aca2"
+  "key": "469d21900d9e391399367120c5afef1a8caa307b"
  },
  "/features/lead-follow-up": {
   "date": "2026-12-06",
@@ -33,7 +33,7 @@
  },
  "/features/marketing-campaigns": {
   "date": "2026-12-06",
-  "key": "5ce3b327c5d257d9fde3f994ec0a8bc718257091"
+  "key": "7a33b46fa6cf9239c4aaaa75f9d3ccffbdf81158"
  },
  "/features/missed-call-text-back": {
   "date": "2026-12-06",
@@ -41,11 +41,11 @@
  },
  "/features/review-automation": {
   "date": "2026-12-06",
-  "key": "9df4fb060681ec79fcf3712f486bf5bc2fd7092e"
+  "key": "03c9508810b23775d94a605500fa7b109b0e658c"
  },
  "/features/website": {
   "date": "2026-12-06",
-  "key": "1591ccc1ffc71e63eb9d673e97085fbf69830a60"
+  "key": "f568fa772c3eeb524dd51aee4518b1cb7680d20a"
  },
  "/how": {
   "date": "2026-12-06",
@@ -102,6 +102,10 @@
  "/pricing": {
   "date": "2026-12-06",
   "key": "706a63bc5526ace385bdb98ca9bc4cea49ac804a"
+ },
+ "/trades/": {
+  "date": "2026-12-06",
+  "key": "90a6228d532e09db9dd995a52ff01248925cfa36"
  },
  "/trades/electrical": {
   "date": "2026-12-06",

@@ -1,4 +1,4 @@
-# We build the websites — *and help you turn more calls into booked jobs.*
+# Every missed call texted back. *Every estimate followed up.*
 
 > Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies.
 
@@ -31,7 +31,11 @@ We connect everything that matters into [one system](https://northernpeaksystems
 
 2 **Set up** Tell us about your business and share your logo and photos in the short setup form we email you.
 
-3 **Build & launch** We build your website and configure your system, walk you through it and make your changes, then launch — most businesses are live within 7–10 days of completing setup — and we keep supporting and improving it every month.
+3 **Build** We build your website and configure your system: text-back, follow-ups, reviews and booking, connected to your phone and calendar.
+
+4 **Review** We walk you through it and make your changes before anything goes live.
+
+5 **Launch** Your site and system go live. Most businesses are live within 7–10 days of completing setup, and we keep supporting and improving it every month.
 
 **Websites should generate revenue.** A good-looking website isn’t enough. It should bring in leads and new business.
 

@@ -371,6 +371,166 @@ document.querySelectorAll('.reveal').forEach(function(el){{io.observe(el);}});
 """
 
 
+# ---------------------------------------------------------------- /trades index (UX sweep commit 3, 2026-12-06)
+INDEX_TITLE = "Trades We Work With | Northern Peak Systems"
+INDEX_DESC = ("Missed-call text-back, estimate follow-up and websites for plumbers, HVAC companies, electricians and other "
+              "Canadian trades that run the business from a phone. Pick your trade or book a free demo.")
+INDEX_CARDS = [
+    ("plumbing", "Plumbers", "plumbing", "Burst pipes, water heaters, drains and sump pumps. Miss the call, keep the customer."),
+    ("hvac", "HVAC companies", "HVAC", "Furnace-out calls in January, AC quotes in July. Every missed call texted back, every quote followed up."),
+    ("electrical", "Electricians", "electrical", "Panel upgrades, EV chargers and service calls. The caller hears from you in seconds."),
+]
+INDEX_CHIPS = ["Roofers", "Carpenters &amp; builders", "Landscaping", "Concrete", "Handyman services", "Painting",
+               "Pest control", "Fencing", "Pressure washing", "Tree services", "Windows &amp; doors"]
+INDEX_CSS = """
+.ti-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:8px;}
+.ti-card{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid #e8e2d4;border-radius:16px;padding:26px 24px;color:inherit;text-decoration:none;transition:transform .2s,border-color .2s,box-shadow .2s;}
+.ti-card:hover{transform:translateY(-3px);border-color:#d2a24c;box-shadow:0 18px 40px -24px rgba(0,0,0,0.35);}
+.ti-card b{font-family:var(--display);font-size:21px;font-weight:800;color:#16140f;}
+.ti-card p{font-size:15px;line-height:1.6;color:#3d382f;margin:0;}
+.ti-card span{margin-top:auto;font-weight:700;color:#a97c33;}
+.ti-chips{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:0;}
+.ti-chips li{padding:9px 14px;border:1px solid rgba(255,255,255,0.14);border-radius:999px;font-size:14px;color:#cfc9bd;}
+@media (max-width:860px){.ti-grid{grid-template-columns:1fr;}}
+"""
+
+
+def index_html() -> str:
+    url = f"{SITE}/trades/"
+    cards = "\n".join(
+        f'            <a class="ti-card" href="{slug}.html"><b>{label}</b><p>{text}</p><span>See the {short} page &rarr;</span></a>'
+        for slug, label, short, text in INDEX_CARDS)
+    chips = "\n".join(f"                <li>{c}</li>" for c in INDEX_CHIPS)
+    items = ",\n".join(
+        f'      {{"@type": "ListItem", "position": {i + 1}, "name": "{label}", "url": "{SITE}/trades/{slug}"}}'
+        for i, (slug, label, _s, _t) in enumerate(INDEX_CARDS))
+    ld = f"""<script type="application/ld+json">
+{{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Trades we work with",
+  "url": "{url}",
+  "description": "{INDEX_DESC}",
+  "isPartOf": {{"@type": "WebSite", "url": "{SITE}/"}},
+  "publisher": {{"@id": "{SITE}/#org"}},
+  "mainEntity": {{"@type": "ItemList", "itemListElement": [
+{items}
+  ]}}
+}}
+</script>"""
+    pills = "\n".join(f'                <li>{CHECK}{p}</li>' for p in
+                      ["Missed calls texted back in seconds", "Quotes followed up until they answer", "Live 7&ndash;10 days after setup"])
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="../favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png?v=3">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png?v=3">
+
+<title>{INDEX_TITLE}</title>
+<meta name="description" content="{INDEX_DESC}">
+
+<meta property="og:type" content="website">
+<link rel="canonical" href="{url}">
+<meta property="og:url" content="{url}">
+<meta property="og:title" content="{INDEX_TITLE}">
+<meta property="og:description" content="{INDEX_DESC}">
+<meta property="og:site_name" content="Northern Peak Systems">
+<meta property="og:image" content="{SITE}/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{SITE}/img/og-image.jpg">
+
+{ld}
+
+<style>
+{_style()}
+{EXTRA_CSS.strip()}
+{INDEX_CSS.strip()}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CR8009ZP6T"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-CR8009ZP6T');</script>
+<script>(function(c,l,a,r,i,t,y){{c[a]=c[a]||function(){{(c[a].q=c[a].q||[]).push(arguments)}};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);}})(window,document,"clarity","script","wh3e6pv2u4");</script>
+</head>
+<body>
+
+<header class="nav" data-nosnippet></header>
+<div class="mnav" id="mnav"></div>
+
+<main>
+<section class="fp-hero tp-hero" style="--hero-img:url(../img/missed-call-hero-bg.webp)" aria-labelledby="fp-title">
+    <div class="wrap fp-hero-grid">
+        <div class="fp-hero-copy">
+            <span class="fp-kick">Who it&rsquo;s for</span>
+            <h1 class="fp-h1" id="fp-title">Built for the trades that run <span class="gold">from a phone.</span></h1>
+            <p class="fp-sub">Plumbers, HVAC companies, electricians and every other trade where the owner answers the phone between jobs. Pick your trade below, or book a free demo and we&rsquo;ll show you how it fits your work.</p>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="trades-hero">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="trades-hero">See pricing</a></div>
+            <ul class="fp-pills">
+{pills}
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="fp-cream fp-sec reveal" id="trades">
+    <div class="wrap">
+        <div class="fp-head">
+            <span class="fp-kick fp-kick-c">Pages for your trade</span>
+            <h2 class="fp-h2">Three trades, written for the work you actually do.</h2>
+            <p>Each page walks through a typical missed call for that trade, what the text says, and what happens after.</p>
+        </div>
+        <div class="ti-grid">
+{cards}
+        </div>
+    </div>
+</section>
+
+<section class="fp-dark fp-sec reveal" id="other-trades">
+    <div class="wrap">
+        <div class="fp-head">
+            <span class="fp-kick">Don&rsquo;t see your trade?</span>
+            <h2 class="fp-h2">If your customers call, text or search, <span class="gold">it works for you too.</span></h2>
+            <p class="fp-p" style="margin-left:auto;margin-right:auto">The Peak System doesn&rsquo;t care what&rsquo;s on the truck. If you run the business from your own phone and lose work when you can&rsquo;t answer, the missed-call text-back, estimate follow-up, review requests and website work the same way.</p>
+            <ul class="ti-chips" style="justify-content:center">
+{chips}
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="fp-cta reveal" style="--cta-img:url(../img/custom-website-finalsection-bg.webp)">
+    <div class="wrap">
+        <div class="fp-cta-copy">
+            <span class="fp-kick">Next step</span>
+            <h2 class="fp-h2">{CTA_H2}</h2>
+            <p class="fp-p">Book a free demo and we&rsquo;ll answer your questions and tell you straight which plan fits your business.</p>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="trades-cta">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="trades-cta">Get Started</a></div>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer class="foot"></footer>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+var burger=document.getElementById('burger'),mnav=document.getElementById('mnav'),mclose=document.getElementById('mclose');
+function openM(){{mnav.classList.add('open');mnav.removeAttribute('inert');burger.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}}
+function closeM(){{mnav.classList.remove('open');mnav.setAttribute('inert','');burger.setAttribute('aria-expanded','false');document.body.style.overflow='';}}
+burger.addEventListener('click',openM);
+mclose.addEventListener('click',closeM);
+mnav.querySelectorAll('a').forEach(function(a){{a.addEventListener('click',closeM);}});
+var io=new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting){{e.target.classList.add('in');io.unobserve(e.target);}}}});}},{{threshold:0.12}});
+document.querySelectorAll('.reveal').forEach(function(el){{io.observe(el);}});
+</script>
+</body>
+</html>
+"""
+
+
 def main() -> None:
     OUT.mkdir(exist_ok=True)
     for t in TRADES:
@@ -378,6 +538,9 @@ def main() -> None:
         path = OUT / f"{t['slug']}.html"
         path.write_bytes(html.encode("utf-8"))
         print("wrote", path.relative_to(ROOT).as_posix())
+    path = OUT / "index.html"
+    path.write_bytes(apply_nav(index_html(), depth=1).encode("utf-8"))
+    print("wrote", path.relative_to(ROOT).as_posix())
 
 
 if __name__ == "__main__":

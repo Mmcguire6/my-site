@@ -947,6 +947,12 @@
   force = true
 
 [[redirects]]
+  from = "/trades/index.html"
+  to = "/trades/"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/trades/hvac.html"
   to = "/trades/hvac"
   status = 301
