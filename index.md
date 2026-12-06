@@ -38,7 +38,7 @@ Turn more outstanding estimates into paying jobs with timely, [automated follow-
 - **More Estimates Turned Into Jobs** Recover opportunities that would otherwise go cold.
 - **Track Every Estimate** See exactly where each quote stands in your pipeline.
 
-## Your website’s enquiries land in the same inbox as your calls and texts.
+## Your website’s inquiries land in the same inbox as your calls and texts.
 
 A fast website built for your trade, with every form and call in one inbox.
 
@@ -46,7 +46,7 @@ A fast website built for your trade, with every form and call in one inbox.
 - **Optimized for Local Search** Built to help you get found by customers in your area.
 - **Connected to Your Pipeline** Every form, call and chat goes straight into [The Peak System](https://northernpeaksystems.ca/platform).
 
-## Every enquiry, quote and booking in one list.
+## Every inquiry, quote and booking in one list.
 
 Every inquiry, conversation, estimate and appointment organized in one place — so you always know where your next opportunity stands.
 

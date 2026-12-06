@@ -194,6 +194,7 @@ FAQS = [
 PILLS = ["Written for 1&ndash;5 truck trades businesses", "Says when the answering service wins", "No vendor names, no made-up prices"]
 
 EXTRA_CSS = """
+.fp-p a,.fp-lede a,.fp-sub a{color:var(--gold);text-decoration:underline;text-underline-offset:3px;}
 /* comparison page: copy-only hero, answer block, 2-up cards, side-by-side table */
 .cp-hero .fp-hero-grid{grid-template-columns:minmax(0,1fr);max-width:960px;}
 .cp-hero .fp-sub{max-width:44em;}

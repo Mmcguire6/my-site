@@ -65,7 +65,21 @@ Your site and system go live, so no lead slips through the cracks. Most business
 
 [The Peak System](https://northernpeaksystems.ca/platform) includes all of it for one flat $297/month, and every piece is connected. Just need the website? The Base System is $97/month.
 
-**Ongoing support** Hosting, security, backups, and unlimited edits — handled.
+**Missed-call text-back** Every call you miss gets a text back in seconds, so the caller waits for you instead of calling the next name.
+
+**Estimate follow-up** Every quote you send gets friendly check-ins until the customer says yes or no.
+
+**Review requests** After every finished job, the customer gets a text with your Google review link.
+
+**Lead management & booking** Every call, text, form and booking in one inbox, with a calendar customers can book from.
+
+**Past-customer reactivation** Reminders and seasonal campaigns that bring past customers back for repeat work.
+
+**Your website** A fast website built for your trade, with local SEO so nearby customers find you.
+
+**Hosting & security** Hosting, SSL, backups and updates, all handled.
+
+**Ongoing support** Unlimited edits and a real person to call when you need a change.
 
 ## Two flat plans. *No surprises.*
 

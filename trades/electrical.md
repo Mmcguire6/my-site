@@ -36,7 +36,7 @@ Some electrical calls can’t wait for a text: a burning smell from a panel, spa
 
 ## Questions electrical contractors ask.
 
-How the text-back itself works, in detail: [missed-call text-back](https://northernpeaksystems.ca/features/missed-call-text-back).
+How the text-back works, in detail: [Missed-Call Text-Back →](https://northernpeaksystems.ca/features/missed-call-text-back)
 
 **Our electricians miss calls after hours. How do we stop losing those jobs?**
 

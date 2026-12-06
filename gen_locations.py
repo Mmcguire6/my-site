@@ -622,7 +622,7 @@ CITY_PAGE = """<!DOCTYPE html>
     <div class="hhero-bg"><img src="../img/work-hero-bg.webp" alt="" fetchpriority="high" decoding="async" width="1536" height="1024"></div>
     <div class="hhero-scrim"></div>
     <div class="wrap">
-        <span class="eyebrow">{name}, {province} &middot; Now accepting new projects</span>
+        <span class="eyebrow">{name}, {province} &middot; Now taking new customers</span>
         <h1>Missed-call text-back and websites <em>for {name} trades.</em></h1>
         <p class="hhero-sub">{intro}</p>
         <div class="hhero-actions">
@@ -702,7 +702,7 @@ CITY_PAGE = """<!DOCTYPE html>
 <!-- CTA -->
 <section class="hcta">
     <div class="wrap">
-        <span class="eyebrow">Start a project</span>
+        <span class="eyebrow">Next step</span>
         <h2>Ready when <em>you are.</em></h2>
         <p>Subscribe online in minutes and we handle the setup, or book a free demo and we&rsquo;ll answer your questions and recommend the right plan.</p>
         <div class="hcta-actions">
@@ -926,6 +926,7 @@ section{position:relative;}
 LOCAL_STYLES = """
 /* LOCAL (sourced, city-specific facts) */
 .glance{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,24px);margin-bottom:clamp(30px,3.6vw,48px);}
+.prov-block .glance{grid-template-columns:repeat(2,1fr);}
 .glance li{background:var(--bg-3);border:1px solid var(--line);border-top:2px solid var(--gold);border-radius:16px;padding:clamp(22px,2.4vw,30px);display:flex;flex-direction:column;gap:10px;}
 .glance b{font-family:var(--display);font-size:clamp(34px,3.4vw,46px);font-weight:800;color:var(--white);line-height:1;letter-spacing:-0.02em;}
 .glance span{font-size:15px;line-height:1.55;color:var(--mist);}
@@ -933,7 +934,8 @@ LOCAL_STYLES = """
 .glance small{margin-top:auto;padding-top:4px;}
 .glance a,.local-src a,.faq-src a{color:inherit;text-decoration:underline;text-decoration-color:rgba(255,255,255,0.22);text-underline-offset:2px;transition:color .18s;}
 .glance a:hover,.local-src a:hover,.faq-src a:hover{color:var(--gold);}
-.local-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(18px,2vw,28px);}
+.local-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2vw,28px);}
+.local-card p a{color:var(--gold);text-decoration:underline;text-underline-offset:3px;}
 .local-card{background:var(--bg-2);border:1px solid var(--line);border-radius:16px;padding:clamp(24px,2.6vw,34px);display:flex;flex-direction:column;gap:12px;}
 .local-card h3{font-family:var(--display);font-size:clamp(20px,1.7vw,24px);font-weight:700;color:var(--white);line-height:1.25;}
 .local-card p{font-size:15px;line-height:1.7;color:var(--mist);}
@@ -1218,7 +1220,7 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
 <!-- CTA -->
 <section class="hcta">
     <div class="wrap">
-        <span class="eyebrow">Start a project</span>
+        <span class="eyebrow">Next step</span>
         <h2>Don't see your city? <em>We work across Canada.</em></h2>
         <p>Based in Edmonton, we work with home service businesses across Alberta and the rest of Canada. Book a free demo and we&rsquo;ll answer your questions and recommend the right plan.</p>
         <div class="hcta-actions">
@@ -1271,6 +1273,9 @@ def build_locations_index() -> Path:
 {rows}
             </div>
         </div>""")
+    NEAR = {"red-deer": "In the service area &middot; about 1.5 hours south of Edmonton",
+            "fort-saskatchewan": "In the service area &middot; about 25 km northeast of Edmonton",
+            "beaumont": "In the service area &middot; just south of Edmonton"}
     for slug, name, intro in MERGED:
         tiles = "\n".join(
             f'                <li><b>{fig}</b><span>{label}</span><small>{_sources_line(slug, keys)}</small></li>'
@@ -1279,7 +1284,7 @@ def build_locations_index() -> Path:
         <div class="prov-block" id="{slug}">
             <div>
                 <h2 class="prov-h">{name}</h2>
-                <p class="prov-h-sub">Also serving &middot; Edmonton + about 2 hours</p>
+                <p class="prov-h-sub">{NEAR[slug]}</p>
             </div>
             <div>
                 <p class="merged-intro">{intro}</p>

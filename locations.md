@@ -17,7 +17,7 @@ Base System $97/month · The Peak System $297/month flat · No setup fees · No 
 
 ## Red Deer
 
-Also serving · Edmonton + about 2 hours
+In the service area · about 1.5 hours south of Edmonton
 
 Red Deer businesses serve a regional customer base stretching from Olds to Lacombe, and that reach deserves a system that works as hard as you do. Every missed call gets a text back in seconds and every estimate gets followed up, and the website behind it is included. Everything happens remotely: a free 15-minute demo over Google Meet, setup by email, and your site goes live without anyone having to drive Highway 2.
 
@@ -26,7 +26,7 @@ Red Deer businesses serve a regional customer base stretching from Olds to Lacom
 
 ## Fort Saskatchewan
 
-Also serving · Edmonton + about 2 hours
+In the service area · about 25 km northeast of Edmonton
 
 Fort Saskatchewan sits on the south bank of the North Saskatchewan River, about 25 km northeast of Edmonton, in the heart of Alberta's Industrial Heartland. For the city's plumbers, electricians, HVAC companies, roofers, landscapers and contractors, every missed call gets a text back in seconds, every estimate gets followed up, and the website is included.
 
@@ -35,7 +35,7 @@ Fort Saskatchewan sits on the south bank of the North Saskatchewan River, about 
 
 ## Beaumont
 
-Also serving · Edmonton + about 2 hours
+In the service area · just south of Edmonton
 
 Beaumont sits just minutes south of Edmonton, close to the QE2 Highway and Edmonton International Airport, and the City calls it the third-fastest-growing city in Alberta. For the plumbers, electricians, HVAC companies, roofers, landscapers and contractors working here, every missed call gets a text back in seconds, every estimate gets followed up, and the website is included.
 

@@ -36,7 +36,7 @@ Some HVAC calls can’t wait for a text: a no-heat call at minus 30 with an elde
 
 ## Questions HVAC companies ask.
 
-How the text-back itself works, in detail: [missed-call text-back](https://northernpeaksystems.ca/features/missed-call-text-back).
+How the text-back works, in detail: [Missed-Call Text-Back →](https://northernpeaksystems.ca/features/missed-call-text-back)
 
 **I keep missing calls after hours at my HVAC company. What can I do?**
 

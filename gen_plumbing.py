@@ -246,7 +246,7 @@ EXTRA_CSS = """
 .pl-center{max-width:820px;margin:0 auto;text-align:center;}
 .pl-center .lede{margin-left:auto;margin-right:auto;}
 .pl-center .btn{margin-top:26px;}
-.rpx-yard,.rtx-photo{background:linear-gradient(135deg,#243b55,#4b7bb0) !important;}
+.rpx-yard,.rtx-photo{background:url(../img/hero-plumbing-m.webp) center/cover no-repeat !important;}
 .hv3-trades li svg{width:16px;height:16px;}
 /* hero: the photo's dark cabinet covers only the left ~45%, so fade the left side so the headline never sits on the sink at wide widths */
 .hero-v3 .hero-bg::after{background:linear-gradient(90deg,var(--bg) 0%,rgba(10,10,12,0.92) 34%,rgba(10,10,12,0.45) 58%,rgba(10,10,12,0.08) 78%,rgba(10,10,12,0) 100%),linear-gradient(180deg,rgba(10,10,12,0.35) 0%,rgba(10,10,12,0.6) 60%,var(--bg) 100%);}

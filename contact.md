@@ -42,7 +42,7 @@ Ready to go? Subscribe and tell us about your business in the short setup form w
 
 Prefer a different way to connect? Reach out anytime — every message gets a personal reply.
 
-[Phone · Open 24/7 **(587) 200-5649**](tel:+15872005649) [Email **matt@northernpeaksystems.ca**](mailto:matt@northernpeaksystems.ca) [LinkedIn **linkedin.com/in/matthew-mcguire**](https://www.linkedin.com/in/matthew-mcguire-44666b389)
+[Phone **(587) 200-5649**](tel:+15872005649) [Email **matt@northernpeaksystems.ca**](mailto:matt@northernpeaksystems.ca) [LinkedIn **linkedin.com/in/matthew-mcguire**](https://www.linkedin.com/in/matthew-mcguire-44666b389)
 
 ## Ready to book your free demo?
 

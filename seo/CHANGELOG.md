@@ -188,6 +188,26 @@ Matt's decision ("simpler"): cancel any time, the subscription ends at the end o
 |---|---|---|---|---|
 | 2026-12-06 | /pricing (meta, OG, JSON-LD, hero, Base card sub + first bullet, "no setup fee" FAQ), /faq (cost + ownership answers and schema), / (JSON-LD offer, pricing-section line), /features/website (meta, OG, JSON-LD, hero sub, closing lede), /features/marketing-campaigns (cross-link card), all five city pages + /locations hub (gen_locations.py: card heading "The website is included", pricing lede, metas, city intros), the website-cost blog post (source), llms.txt (gen_md.py), gen_features.py | Every "built free" / "we build it free" / "free website" claim about the Base System removed. The website is described as designed and built, with the $97/month covering the build, hosting, security, edits and local SEO. "No setup fee" stays. | Matt: take out the fact that it's a free website. | — |
 
+## 2026-12-06: UX sweep, commit 1 of 5 (copy, link and small layout fixes)
+
+Findings and plan: docs/ux-sweep-2026-12-06.md (not public). Matt approved commits 1–5 on 2026-12-06.
+
+| date | where | what changed | why | target query |
+|---|---|---|---|---|
+| 2026-12-06 | /how | "What do I get with The Peak System?" grid had one card; now eight (missed-call text-back, estimate follow-up, review requests, lead management & booking, past-customer reactivation, your website, hosting & security, ongoing support), copy drawn from the pricing bullets. | B1 | — |
+| 2026-12-06 | /terms (Free trials) | "The 30-day notice period below doesn't apply to trials: if your email reaches us before day 31, you won't be charged" → "If your email reaches us before day 31, you won't be charged." | B4: leftover from the no-notice-period change | — |
+| 2026-12-06 | /features/website, /features/review-automation | Hero gains "Book a Demo" (gold) + "Get Started" (outline). | B3 | — |
+| 2026-12-06 | /trades/hvac, /trades/electrical (gen_trades.py) | FAQ-band sentence "How the text-back itself works, in detail: missed-call text-back." → "How the text-back works, in detail: Missed-Call Text-Back →". Inline links on dark bands are now gold and underlined (also gen_compare.py). | A14, A13 | — |
+| 2026-12-06 | / | "See If You're a Good Fit →" and the industries strip's "Explore All Industries →" (both already pointing at /book) relabelled "Book a Demo →". "Enquiries/enquiry" → "inquiries/inquiry" (3). Mockup sidebar "Automation" → "Automations" (3). "See pricing →" no longer wraps its arrow. | A2, A7, B13 | — |
+| 2026-12-06 | /contact, /book | "Phone · Open 24/7" → "Phone". "15 minutes, on the phone" → "15 minutes over Google Meet". | A10, B22 | — |
+| 2026-12-06 | /404 | Two buttons (Back to home, Book a Demo); "Get in touch" moves to the text-link row. | A11 | — |
+| 2026-12-06 | /platform | "the FAQ" was already a link (reviewer missed it). "$ —" on new-inquiry rows → "No estimate yet" / "No estimate". | B12 | — |
+| 2026-12-06 | /locations + five city pages (gen_locations.py) | Eyebrow "Now accepting new projects" → "Now taking new customers"; "Start a project" → "Next step" (2); merged-city sub-labels now per city ("about 25 km northeast of Edmonton", "just south of Edmonton", "about 1.5 hours south of Edmonton") instead of "Edmonton + about 2 hours"; merged-city stat grid 2 columns; city "How it works" cards 3 columns; card links gold + underlined. | B19, B20 | — |
+| 2026-12-06 | /pricing, /features/crm-and-booking, /privacy, both rebuilt feature pages (and the trade/compare/plumbing pages that copy their stylesheet) | Non-breaking spaces in the pricing H1 and Lead Management H1; phone numbers no longer wrap; body colour #0c0c0e → #0a0a0c to match the site. | Low items | — |
+| 2026-12-06 | /trades/plumbing (gen_plumbing.py) | The two blue placeholder image slots in the reviews and repeat-work mockups now show the plumbing hero photo. | B16 | — |
+
+Deferred from commit 1 (need source digging or Matt's assets): FAQ hero graphic labels (likely baked into an image), lead-follow-up pipeline column counts, missed-call hero status-bar/notch overlap, plumbing missed-call phone state (animation frame), the tiny five-step strip under the plumbing repeat-work mockup, terms heading accents.
+
 ### Held (historical): the list below was confirmed on 2026-12-01, see above
 
 - Google Maps post: "Reputation Management… sends those requests for you" and the CTA's "automatic review requests to every happy customer" (held in the post's front matter, `held_review_claims`)

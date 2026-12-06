@@ -180,6 +180,7 @@ TRADES = [
 ]
 
 EXTRA_CSS = """
+.fp-p a,.fp-lede a,.fp-sub a{color:var(--gold);text-decoration:underline;text-underline-offset:3px;}
 /* trade pages: copy-only hero, 2x2 benefit grid, emergency list */
 .tp-hero .fp-hero-grid{grid-template-columns:minmax(0,1fr);max-width:960px;}
 .tp-hero .fp-sub{max-width:44em;}
@@ -332,7 +333,7 @@ def page_html(t: dict) -> str:
         <div>
             <span class="fp-kick">Frequently asked questions</span>
             <h2 class="fp-h2">Questions <span class="gold">{t['trade']} ask.</span></h2>
-            <p class="fp-p">How the text-back itself works, in detail: <a href="../features/missed-call-text-back.html">missed-call text-back</a>.</p>
+            <p class="fp-p">How the text-back works, in detail: <a href="../features/missed-call-text-back.html">Missed-Call Text-Back &rarr;</a></p>
         </div>
         <div class="fp-faq-list">
 {faqs}

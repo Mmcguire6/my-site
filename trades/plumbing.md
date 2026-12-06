@@ -2,7 +2,7 @@
 
 > Miss the call, keep the customer. The Peak System texts back the calls you miss and follows up on the quotes you send, so customers wait for you instead of calling the next plumber. $297 a month, no contract.
 
-Northern Peak Systems · https://northernpeaksystems.ca/trades/plumbing · Markdown copy of the page · Updated 2026-12-05
+Northern Peak Systems · https://northernpeaksystems.ca/trades/plumbing · Markdown copy of the page · Updated 2026-12-06
 
 ---
 The Peak System texts back the calls you miss and follows up on the quotes you send, so customers wait for you instead of calling the next plumber.
