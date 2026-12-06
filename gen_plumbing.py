@@ -412,8 +412,8 @@ def page_html() -> str:
             <h1 class="hv3-title">{HERO_H1}</h1>
             <p class="hv3-sub">{HERO_SUB}</p>
             <div class="hv3-actions">
-                <a href="../book.html" class="btn btn-gold btn-tc" data-cta-loc="plumbing-hero">Book a Free Demo <span class="arr">&rarr;</span></a>
-                <a href="../pricing.html#plans" class="btn btn-line btn-tc" data-cta-loc="plumbing-hero">See pricing</a>
+                <a href="../book.html" class="btn btn-gold" data-cta-loc="plumbing-hero">Book a Demo <span class="arr">&rarr;</span></a>
+                <a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="plumbing-hero">See pricing</a>
             </div>
             <ul class="hv3-pillars">
 {pillars}
@@ -438,7 +438,7 @@ def page_html() -> str:
             <span class="eyebrow">Your evenings</span>
             <h2 class="h-lg">{GO_HOME_H2}</h2>
             <p class="lede">{GO_HOME_P}</p>
-            <a href="../book.html" class="btn btn-gold" data-cta-loc="plumbing-go-home">Book a Free Demo <span class="arr">&rarr;</span></a>
+            <a href="../book.html" class="btn btn-gold" data-cta-loc="plumbing-go-home">Book a Demo <span class="arr">&rarr;</span></a>
         </div>
     </div>
 </section>
@@ -460,7 +460,7 @@ def page_html() -> str:
                 <div class="price-num"><b>$297</b><span>/month</span></div>
                 <p class="price-sub">{PRICE_SUB}</p>
                 <a href="/api/checkout?plan=peak" class="btn btn-gold" data-cta-loc="plumbing-pricing">Get Started <span class="arr">&rarr;</span></a>
-                <a href="../book.html" class="btn btn-line" data-cta-loc="plumbing-pricing">Book a Free Demo</a>
+                <a href="../book.html" class="btn btn-line" data-cta-loc="plumbing-pricing">Book a Demo</a>
                 <p class="pnote">Billed monthly in CAD &middot; No setup fee &middot; No contract</p>
             </div>
         </div>
@@ -488,7 +488,7 @@ def page_html() -> str:
         <h2>{CTA_H2}</h2>
         <p>{CTA_P}</p>
         <div class="fcta-actions">
-            <a href="../book.html" class="btn btn-gold" data-cta-loc="plumbing-final">Book a Free Demo <span class="arr">&rarr;</span></a>
+            <a href="../book.html" class="btn btn-gold" data-cta-loc="plumbing-final">Book a Demo <span class="arr">&rarr;</span></a>
             <a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="plumbing-final">See pricing</a>
         </div>
         <div class="fcta-mini">

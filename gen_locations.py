@@ -626,8 +626,8 @@ CITY_PAGE = """<!DOCTYPE html>
         <h1>Missed-call text-back and websites <em>for {name} trades.</em></h1>
         <p class="hhero-sub">{intro}</p>
         <div class="hhero-actions">
-            <a href="../pricing.html#plans" class="btn btn-gold" data-cta-loc="city-hero">Get Started <span class="arr">→</span></a>
-            <a href="../book.html" class="btn btn-ghost" data-cta-loc="city-hero">Book a Demo</a>
+            <a href="../book.html" class="btn btn-gold" data-cta-loc="city-hero">Book a Demo <span class="arr">→</span></a>
+            <a href="../pricing.html#plans" class="btn btn-ghost" data-cta-loc="city-hero">Get Started</a>
         </div>
     </div>
 </section>
@@ -706,8 +706,8 @@ CITY_PAGE = """<!DOCTYPE html>
         <h2>Ready when <em>you are.</em></h2>
         <p>Subscribe online in minutes and we handle the setup, or book a free demo and we&rsquo;ll answer your questions and recommend the right plan.</p>
         <div class="hcta-actions">
-            <a href="../pricing.html#plans" class="btn btn-gold" data-cta-loc="city-cta">Get Started <span class="arr">→</span></a>
-            <a href="../book.html" class="btn btn-dark" data-cta-loc="city-cta">Book a Free Demo</a>
+            <a href="../book.html" class="btn btn-gold" data-cta-loc="city-cta">Book a Demo <span class="arr">→</span></a>
+            <a href="../pricing.html#plans" class="btn btn-dark" data-cta-loc="city-cta">Get Started</a>
         </div>
     </div>
 </section>

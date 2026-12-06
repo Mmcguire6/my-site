@@ -208,6 +208,14 @@ Findings and plan: docs/ux-sweep-2026-12-06.md (not public). Matt approved commi
 
 Deferred from commit 1 (need source digging or Matt's assets): FAQ hero graphic labels (likely baked into an image), lead-follow-up pipeline column counts, missed-call hero status-bar/notch overlap, plumbing missed-call phone state (animation frame), the tiny five-step strip under the plumbing repeat-work mockup, terms heading accents.
 
+## 2026-12-06: UX sweep, commit 2 of 5 (one CTA system)
+
+| date | where | what changed | why | target query |
+|---|---|---|---|---|
+| 2026-12-06 | every page and generator | Demo button label is "Book a Demo" everywhere; the "Book a Free Demo" variant is gone (the free demo stays in the copy). | Label drift across five variants; Matt's Dec rule: "free demo" in copy, button labels stay "Book a Demo". | — |
+| 2026-12-06 | all six feature pages (closing band), / (final band), /platform (final band), city pages (hero + closing band via gen_locations.py) | Button order flipped: "Book a Demo →" is the gold button, "Get Started" the outline. The pricing page cards and final band, the homepage pricing band and the plumbing pricing card keep "Get Started" gold (checkout-led). | Headlines said "book a demo" while the gold button went to checkout. | — |
+| 2026-12-06 | /faq, /how, /compare (gen_compare.py), /trades/plumbing (gen_plumbing.py) | FAQ closing button black → gold. How hero "See pricing" ghost → outline. Compare page outline buttons on the cream band get dark text and border. Plumbing hero buttons drop the title-case modifier so they match the rest of the page (uppercase). | Contrast and case drift. | — |
+
 ### Held (historical): the list below was confirmed on 2026-12-01, see above
 
 - Google Maps post: "Reputation Management… sends those requests for you" and the CTA's "automatic review requests to every happy customer" (held in the post's front matter, `held_review_claims`)

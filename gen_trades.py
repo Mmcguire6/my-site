@@ -281,7 +281,7 @@ def page_html(t: dict) -> str:
             <span class="fp-kick">{t['kick']}</span>
             <h1 class="fp-h1" id="fp-title">{t['h1']}</h1>
             <p class="fp-sub">{t['lede']}</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="trade-hero">Book a Free Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="trade-hero">See pricing</a></div>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="trade-hero">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="trade-hero">See pricing</a></div>
             <ul class="fp-pills">
 {pills}
             </ul>
@@ -347,7 +347,7 @@ def page_html(t: dict) -> str:
             <span class="fp-kick">{t['cta_kick']}</span>
             <h2 class="fp-h2">{CTA_H2}</h2>
             <p class="fp-p">{t['cta_p']}</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="trade-cta">Book a Free Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="trade-cta">Get Started</a></div>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="trade-cta">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="trade-cta">Get Started</a></div>
         </div>
     </div>
 </section>

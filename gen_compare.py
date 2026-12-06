@@ -194,6 +194,7 @@ FAQS = [
 PILLS = ["Written for 1&ndash;5 truck trades businesses", "Says when the answering service wins", "No vendor names, no made-up prices"]
 
 EXTRA_CSS = """
+.fp-cream .btn-line{color:#15140f;border-color:rgba(21,20,15,0.55);}
 .fp-p a,.fp-lede a,.fp-sub a{color:var(--gold);text-decoration:underline;text-underline-offset:3px;}
 /* comparison page: copy-only hero, answer block, 2-up cards, side-by-side table */
 .cp-hero .fp-hero-grid{grid-template-columns:minmax(0,1fr);max-width:960px;}
@@ -309,7 +310,7 @@ def page_html() -> str:
             <span class="fp-kick">Compare</span>
             <h1 class="fp-h1" id="fp-title">{H1}</h1>
             <p class="fp-sub">A fair comparison for small trades businesses: what the caller experiences, who can book the job, after-hours and emergency calls, the cost model, and who owns the conversation. Including when the answering service is the better choice.</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="compare-hero">Book a Free Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="compare-hero">See pricing</a></div>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="compare-hero">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="compare-hero">See pricing</a></div>
             <ul class="fp-pills">
 {pills}
             </ul>
@@ -396,7 +397,7 @@ def page_html() -> str:
             <span class="fp-kick fp-kick-c">Northern Peak Systems</span>
             <h2 class="fp-h2">What Northern Peak does.</h2>
             <p>{NP_P}</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="compare-cta">Book a Free Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="compare-cta">See pricing</a></div>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="compare-cta">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="compare-cta">See pricing</a></div>
         </div>
     </div>
 </section>

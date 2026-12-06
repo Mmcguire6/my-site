@@ -2,7 +2,7 @@
 
 > The Peak System follows up on outstanding estimates automatically, with friendly check-ins on your schedule that stop when the customer replies. Win more of the jobs you quote.
 
-Northern Peak Systems · https://northernpeaksystems.ca/features/lead-follow-up · Markdown copy of the page · Updated 2026-12-02
+Northern Peak Systems · https://northernpeaksystems.ca/features/lead-follow-up · Markdown copy of the page · Updated 2026-12-06
 
 ---
 The Peak System automatically follows up with outstanding estimates, so you don’t have to chase leads or leave money on the table.
