@@ -257,6 +257,18 @@ Not done in this commit: the platform demo's first paint (it animates in view; t
 | 2026-12-06 | /features/website (NEW gen_website.py; the example-designs carousel kept verbatim in website_carousel.py) | Rebuilt on the fp kit shared by the two rebuilt feature pages: light hero with the laptop/phone mockup and two buttons; "Does your website bring in calls?" problem band (three checks, no numbers); example designs carousel on its own dark band with the copy above it instead of over the slides; four-step how-it-works; "What comes with the $97 plan?" (six items, website included, nothing "free"); five FAQs copied word for word from /faq (SEO, existing site, launch time, ownership, support) with FAQ schema; photo CTA. Title and description unchanged. | B2, B3, B11 | plumber website Alberta / contractor website |
 | 2026-12-06 | netlify.toml | Forced 404 for /gen_website.py and /website_carousel.py. | Root script convention. | — |
 
+## 2026-12-06: UX sweep, commits 5b-2 to 5b-4 (Lead Management, Reputation, Retention on the lead-follow-up structure)
+
+All three come from the NEW gen_feature_pages.py (kit CSS read from features/lead-follow-up.html; blocks kept verbatim from the old pages in feature_blocks.py). Copy is the old pages' copy plus answers copied from /faq and the trade pages; no new claims. "Smart Booking" → "Online Booking" and "smart sequences" → "follow-up sequences" (banned word).
+
+| date | where | what changed | why | target query |
+|---|---|---|---|---|
+| 2026-12-06 | /features/crm-and-booking | Hero (existing dashboard illustration, two buttons, three pills) → "How do I keep track of every lead?" with three checks → four steps → "What can I do in the app?" with the four app cards that had content (pipeline, calendar, texts, review) in a 2x2 → five FAQs (what is The Peak System, data security, new number, launch time, support) → photo CTA. Breadcrumb and the fake play link are gone (commit 3). | B10, B11 | — |
+| 2026-12-06 | /features/review-automation | Hero (existing stars mockup) → "More reviews mean more calls." with three checks, the BrightLocal 68% line now carrying its source link → the original four-step row with its mini mockups and the "past customers" note (now a gold button) → five FAQs (do customers have to leave a review, what if they forget, past customers, legal in Canada, launch time) → photo CTA. The duplicate benefits strip after the CTA is gone (commit 4). | B9, B11 | — |
+| 2026-12-06 | /features/marketing-campaigns | Hero now has a visual: a static phone built from the kit's phone classes showing the seasonal reminder thread (demo-labelled). Three checks, three steps with distinct icons, a campaign-list card (spring reminder sent, fall prep and win-back scheduled, two example replies) as the product view, five FAQs (the page's three plus launch time and support), photo CTA. | B7, B8, B11 | — |
+| 2026-12-06 | /features/website, website_carousel.py, feature_blocks.py | The style extraction for carried-over blocks now keeps media queries, so the carousel and the app cards keep their tablet/phone layouts. Websites page regenerated. | Correctness | — |
+| 2026-12-06 | netlify.toml, CLAUDE.md | Forced 404 for the two new scripts; generator map updated. | — | — |
+
 ### Held (historical): the list below was confirmed on 2026-12-01, see above
 
 - Google Maps post: "Reputation Management… sends those requests for you" and the CTA's "automatic review requests to every happy customer" (held in the post's front matter, `held_review_claims`)

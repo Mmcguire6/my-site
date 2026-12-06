@@ -465,14 +465,8 @@ h1,h2{font-family:var(--display);}
 .car-dots{display:flex;gap:8px;}
 .car-dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,0.2);transition:background .2s;}
 .car-dots i.on{background:var(--gold);}
-/* wide screens: keep split sections compact instead of stretched */
-@media(min-width:1400px){.cws-split,.inc-split{max-width:1280px;margin-left:auto;margin-right:auto;}
-@media(max-width:1000px){
-  .cws-split,.cwt-split,.inc-split,.cwc-grid{grid-template-columns:1fr;}
-.car{height:clamp(230px,62vw,500px);}
-.car{overflow:hidden;}
-.site-card.pos-left{transform:translate(-82%,-50%) scale(0.78);opacity:0.35;}
-.site-card.pos-right{transform:translate(-18%,-50%) scale(0.78);opacity:0.35;}
+@media(max-width:1000px){.cws-split,.cwt-split,.inc-split,.cwc-grid{grid-template-columns:1fr;}.car{height:clamp(230px,62vw,500px);}}
+@media(max-width:560px){.car{overflow:hidden;}.site-card.pos-left{transform:translate(-82%,-50%) scale(0.78);opacity:0.35;}.site-card.pos-right{transform:translate(-18%,-50%) scale(0.78);opacity:0.35;}}
 /* Websites & SEO on the lead-follow-up kit */
 .ws-hero-art picture,.ws-hero-art img{display:block;width:100%;height:auto;}
 .ws-hero-art img{border-radius:16px;box-shadow:0 30px 60px -30px rgba(0,0,0,0.5);}
