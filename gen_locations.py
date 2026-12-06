@@ -1171,6 +1171,9 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
 .nav-cta .btn-line{{background:transparent;color:#d2a24c;border:1px solid rgba(210,162,76,0.35);}}
 .nav-cta .btn-line:hover{{border-color:#d2a24c;color:#e6be6e;transform:translateY(-2px);}}
 </style>
+<style id="hub-css">
+{hub_css}
+</style>
 </head>
 <body>
 
@@ -1255,47 +1258,87 @@ def styles_for_root() -> str:
     return CITY_STYLES.replace("../img/", "img/")
 
 
+HUB_CSS = """
+.city-cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:22px;}
+.city-card{display:flex;flex-direction:column;gap:8px;padding:22px 20px;border:1px solid var(--line);border-top:2px solid var(--gold);border-radius:16px;background:var(--bg-3);color:var(--white);text-decoration:none;transition:transform .2s,border-color .2s;}
+.city-card:hover{transform:translateY(-3px);border-color:var(--gold);}
+.city-card b{font-family:var(--display);font-size:21px;font-weight:700;line-height:1.15;}
+.city-card span{font-size:14px;line-height:1.55;color:var(--mist);}
+.city-card em{margin-top:auto;padding-top:6px;font-style:normal;font-size:13px;font-weight:700;color:var(--gold);}
+.merged-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+.merged-card{padding:22px 20px;border:1px solid var(--line);border-radius:16px;background:var(--bg-3);display:flex;flex-direction:column;gap:12px;}
+.merged-card h3{font-family:var(--display);font-size:22px;font-weight:700;color:var(--white);line-height:1.15;}
+.merged-card .prov-h-sub{margin-top:0;}
+.merged-card .merged-intro{font-size:14.5px;margin:0;}
+.merged-stats{list-style:none;margin:auto 0 0;padding:0;display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line);padding-top:12px;}
+.merged-stats li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-size:13.5px;color:var(--mist);}
+.merged-stats b{font-family:var(--display);font-size:22px;color:var(--white);}
+.merged-stats small{flex-basis:100%;font-size:11.5px;color:var(--mist-2);}
+.merged-stats small a{color:inherit;text-decoration:underline;text-decoration-color:rgba(255,255,255,0.22);}
+.prov-block.cities-block,.prov-block.merged-block{display:block;}
+.cities-block > div:first-child,.merged-block > div:first-child{margin-bottom:6px;}
+.section .wrap{text-align:center;}
+.section .section-body{max-width:780px;margin-left:auto;margin-right:auto;}
+@media (max-width:1000px){.city-cards{grid-template-columns:repeat(2,minmax(0,1fr));}.merged-grid{grid-template-columns:1fr;}}
+@media (max-width:560px){.city-cards{grid-template-columns:1fr;}}
+"""
+BLURB = {
+    "edmonton": "Home base. Floods, deep freezes and a building boom keep the phone ringing.",
+    "sherwood-park": "Homes in town, rural county properties and the industrial areas.",
+    "st-albert": "Owner-run crews expected to reply as fast as a big company.",
+    "spruce-grove": "Spread-out work across Spruce Grove, Stony Plain and Parkland County.",
+    "leduc": "The airport, Nisku and the corridor south of Edmonton.",
+}
+
+
 def build_locations_index() -> Path:
-    """The /locations hub: the five city pages, a section for each merged city (anchor = slug), the trade pages."""
+    """The /locations hub: the five city pages as cards, the merged cities as compact cards, the trade pages."""
     blocks = []
     for prov, abbr, cities in CITIES:
-        rows = "\n".join(
-            f'                <a href="locations/{slug}.html">{name}</a>'
+        cards = "\n".join(
+            f'                <a class="city-card" href="locations/{slug}.html"><b>{name}</b><span>{BLURB.get(slug, "")}</span><em>Trades in {name} &rarr;</em></a>'
             for slug, name, _intro in cities
         )
         blocks.append(f"""
-        <div class="prov-block" id="{abbr.lower()}">
+        <div class="prov-block cities-block" id="{abbr.lower()}">
             <div>
                 <h2 class="prov-h">Cities with <em>their own page</em></h2>
                 <p class="prov-h-sub">{len(cities)} {prov} {'city' if len(cities) == 1 else 'cities'}</p>
             </div>
-            <div class="prov-cities">
-{rows}
+            <div class="city-cards">
+{cards}
             </div>
         </div>""")
-    NEAR = {"red-deer": "In the service area &middot; about 1.5 hours south of Edmonton",
-            "fort-saskatchewan": "In the service area &middot; about 25 km northeast of Edmonton",
-            "beaumont": "In the service area &middot; just south of Edmonton"}
+    NEAR = {"red-deer": "About 1.5 hours south of Edmonton",
+            "fort-saskatchewan": "About 25 km northeast of Edmonton",
+            "beaumont": "Just south of Edmonton"}
+    merged = []
     for slug, name, intro in MERGED:
-        tiles = "\n".join(
-            f'                <li><b>{fig}</b><span>{label}</span><small>{_sources_line(slug, keys)}</small></li>'
+        stats = "\n".join(
+            f'                    <li><b>{fig}</b><span>{label}</span><small>{_sources_line(slug, keys)}</small></li>'
             for fig, label, keys in LOCAL[slug]["glance"][:2])
-        blocks.append(f"""
-        <div class="prov-block" id="{slug}">
-            <div>
-                <h2 class="prov-h">{name}</h2>
+        merged.append(f"""
+            <div class="merged-card" id="{slug}">
+                <h3>{name}</h3>
                 <p class="prov-h-sub">{NEAR[slug]}</p>
-            </div>
-            <div>
                 <p class="merged-intro">{intro}</p>
-                <ul class="glance">
-{tiles}
+                <ul class="merged-stats">
+{stats}
                 </ul>
+            </div>""")
+    blocks.append(f"""
+        <div class="prov-block merged-block" id="in-the-service-area">
+            <div>
+                <h2 class="prov-h">Also in <em>the service area</em></h2>
+                <p class="prov-h-sub">Three more cities we work in, without a page of their own</p>
+            </div>
+            <div class="merged-grid">{"".join(merged)}
             </div>
         </div>""")
     trades = "\n".join(
         f'                <a href="trades/{slug}.html">{label}</a>'
         for slug, label in (("hvac", "HVAC companies"), ("plumbing", "Plumbing companies"), ("electrical", "Electrical contractors")))
+    trades += '\n                <a href="trades/">All trades</a>'
     blocks.append(f"""
         <div class="prov-block" id="trades">
             <div>
@@ -1309,6 +1352,7 @@ def build_locations_index() -> Path:
     html = LOCATIONS_INDEX.format(
         styles_root=(CITY_STYLES + LOCAL_STYLES).replace("../img/", "img/"),
         prov_blocks="\n".join(blocks),
+        hub_css=HUB_CSS.strip(),
     )
     path = ROOT / "locations.html"
     write_file(path, apply_nav(html, depth=0, page="locations.html"), "\r\n")

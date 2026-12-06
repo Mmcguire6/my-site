@@ -261,6 +261,30 @@ section{position:relative;}
 .nav-cta .btn-line{background:transparent;color:#d2a24c;border:1px solid rgba(210,162,76,0.35);}
 .nav-cta .btn-line:hover{border-color:#d2a24c;color:#e6be6e;transform:translateY(-2px);}
 </style>
+<style id="hub-css">
+.city-cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:22px;}
+.city-card{display:flex;flex-direction:column;gap:8px;padding:22px 20px;border:1px solid var(--line);border-top:2px solid var(--gold);border-radius:16px;background:var(--bg-3);color:var(--white);text-decoration:none;transition:transform .2s,border-color .2s;}
+.city-card:hover{transform:translateY(-3px);border-color:var(--gold);}
+.city-card b{font-family:var(--display);font-size:21px;font-weight:700;line-height:1.15;}
+.city-card span{font-size:14px;line-height:1.55;color:var(--mist);}
+.city-card em{margin-top:auto;padding-top:6px;font-style:normal;font-size:13px;font-weight:700;color:var(--gold);}
+.merged-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+.merged-card{padding:22px 20px;border:1px solid var(--line);border-radius:16px;background:var(--bg-3);display:flex;flex-direction:column;gap:12px;}
+.merged-card h3{font-family:var(--display);font-size:22px;font-weight:700;color:var(--white);line-height:1.15;}
+.merged-card .prov-h-sub{margin-top:0;}
+.merged-card .merged-intro{font-size:14.5px;margin:0;}
+.merged-stats{list-style:none;margin:auto 0 0;padding:0;display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line);padding-top:12px;}
+.merged-stats li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-size:13.5px;color:var(--mist);}
+.merged-stats b{font-family:var(--display);font-size:22px;color:var(--white);}
+.merged-stats small{flex-basis:100%;font-size:11.5px;color:var(--mist-2);}
+.merged-stats small a{color:inherit;text-decoration:underline;text-decoration-color:rgba(255,255,255,0.22);}
+.prov-block.cities-block,.prov-block.merged-block{display:block;}
+.cities-block > div:first-child,.merged-block > div:first-child{margin-bottom:6px;}
+.section .wrap{text-align:center;}
+.section .section-body{max-width:780px;margin-left:auto;margin-right:auto;}
+@media (max-width:1000px){.city-cards{grid-template-columns:repeat(2,minmax(0,1fr));}.merged-grid{grid-template-columns:1fr;}}
+@media (max-width:560px){.city-cards{grid-template-columns:1fr;}}
+</style>
 <style id="nav-sync-css">
 .nav,.mnav{--bg:#0a0a0c; --bg-2:#0f0f12; --card:#131317; --card-2:#17171c; --line:rgba(255,255,255,0.08); --line-2:rgba(255,255,255,0.14); --gold:#d2a24c; --gold-2:#e6be6e; --gold-deep:#a97c33; --gold-line:rgba(210,162,76,0.28); --gold-soft:rgba(210,162,76,0.12); --white:#f5f2ec; --mist:#a9a49a; --mist-2:#7b766c; --cream:#f7f5f0; --ink:#16140f; --ink-2:#6f695d; --cream-line:#e8e2d4; --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif; --display:'Plus Jakarta Sans','Inter',system-ui,sans-serif;}
 @font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/plus-jakarta-sans-700-normal.woff2) format('woff2');}
@@ -647,59 +671,53 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
 <section class="loc-grid">
     <div class="wrap">
 
-        <div class="prov-block" id="ab">
+        <div class="prov-block cities-block" id="ab">
             <div>
                 <h2 class="prov-h">Cities with <em>their own page</em></h2>
                 <p class="prov-h-sub">5 Alberta cities</p>
             </div>
-            <div class="prov-cities">
-                <a href="locations/edmonton.html">Edmonton</a>
-                <a href="locations/st-albert.html">St. Albert</a>
-                <a href="locations/sherwood-park.html">Sherwood Park</a>
-                <a href="locations/spruce-grove.html">Spruce Grove</a>
-                <a href="locations/leduc.html">Leduc</a>
+            <div class="city-cards">
+                <a class="city-card" href="locations/edmonton.html"><b>Edmonton</b><span>Home base. Floods, deep freezes and a building boom keep the phone ringing.</span><em>Trades in Edmonton &rarr;</em></a>
+                <a class="city-card" href="locations/st-albert.html"><b>St. Albert</b><span>Owner-run crews expected to reply as fast as a big company.</span><em>Trades in St. Albert &rarr;</em></a>
+                <a class="city-card" href="locations/sherwood-park.html"><b>Sherwood Park</b><span>Homes in town, rural county properties and the industrial areas.</span><em>Trades in Sherwood Park &rarr;</em></a>
+                <a class="city-card" href="locations/spruce-grove.html"><b>Spruce Grove</b><span>Spread-out work across Spruce Grove, Stony Plain and Parkland County.</span><em>Trades in Spruce Grove &rarr;</em></a>
+                <a class="city-card" href="locations/leduc.html"><b>Leduc</b><span>The airport, Nisku and the corridor south of Edmonton.</span><em>Trades in Leduc &rarr;</em></a>
             </div>
         </div>
 
-        <div class="prov-block" id="red-deer">
+        <div class="prov-block merged-block" id="in-the-service-area">
             <div>
-                <h2 class="prov-h">Red Deer</h2>
-                <p class="prov-h-sub">In the service area &middot; about 1.5 hours south of Edmonton</p>
+                <h2 class="prov-h">Also in <em>the service area</em></h2>
+                <p class="prov-h-sub">Three more cities we work in, without a page of their own</p>
             </div>
-            <div>
+            <div class="merged-grid">
+            <div class="merged-card" id="red-deer">
+                <h3>Red Deer</h3>
+                <p class="prov-h-sub">About 1.5 hours south of Edmonton</p>
                 <p class="merged-intro">Red Deer businesses serve a regional customer base stretching from Olds to Lacombe, and that reach deserves a system that works as hard as you do. Every missed call gets a text back in seconds and every estimate gets followed up, and the website behind it is included. Everything happens remotely: a free 15-minute demo over Google Meet, setup by email, and your site goes live without anyone having to drive Highway 2.</p>
-                <ul class="glance">
-                <li><b>100,844</b><span>people in Red Deer at the 2021 Census; the province estimates 115,409 for 2025</span><small>Sources: <a href="https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&amp;DGUIDlist=2021A00054808011&amp;GENDERlist=1&amp;STATISTIClist=1&amp;HEADERlist=0" target="_blank" rel="noopener">Statistics Canada, 2021 Census Profile: Red Deer</a> &middot; <a href="https://regionaldashboard.alberta.ca/region/red-deer/population/" target="_blank" rel="noopener">Government of Alberta, Regional Dashboard: Red Deer</a></small></li>
-                <li><b>34%</b><span>of Red Deer's homes were built in 1980 or earlier</span><small>Source: <a href="https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&amp;DGUIDlist=2021A00054808011&amp;GENDERlist=1&amp;STATISTIClist=1&amp;HEADERlist=0" target="_blank" rel="noopener">Statistics Canada, 2021 Census Profile: Red Deer</a></small></li>
+                <ul class="merged-stats">
+                    <li><b>100,844</b><span>people in Red Deer at the 2021 Census; the province estimates 115,409 for 2025</span><small>Sources: <a href="https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&amp;DGUIDlist=2021A00054808011&amp;GENDERlist=1&amp;STATISTIClist=1&amp;HEADERlist=0" target="_blank" rel="noopener">Statistics Canada, 2021 Census Profile: Red Deer</a> &middot; <a href="https://regionaldashboard.alberta.ca/region/red-deer/population/" target="_blank" rel="noopener">Government of Alberta, Regional Dashboard: Red Deer</a></small></li>
+                    <li><b>34%</b><span>of Red Deer's homes were built in 1980 or earlier</span><small>Source: <a href="https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&amp;DGUIDlist=2021A00054808011&amp;GENDERlist=1&amp;STATISTIClist=1&amp;HEADERlist=0" target="_blank" rel="noopener">Statistics Canada, 2021 Census Profile: Red Deer</a></small></li>
                 </ul>
             </div>
-        </div>
-
-        <div class="prov-block" id="fort-saskatchewan">
-            <div>
-                <h2 class="prov-h">Fort Saskatchewan</h2>
-                <p class="prov-h-sub">In the service area &middot; about 25 km northeast of Edmonton</p>
-            </div>
-            <div>
+            <div class="merged-card" id="fort-saskatchewan">
+                <h3>Fort Saskatchewan</h3>
+                <p class="prov-h-sub">About 25 km northeast of Edmonton</p>
                 <p class="merged-intro">Fort Saskatchewan sits on the south bank of the North Saskatchewan River, about 25 km northeast of Edmonton, in the heart of Alberta's Industrial Heartland. For the city's plumbers, electricians, HVAC companies, roofers, landscapers and contractors, every missed call gets a text back in seconds, every estimate gets followed up, and the website is included.</p>
-                <ul class="glance">
-                <li><b>30,575</b><span>people in Fort Saskatchewan in 2025 by the Province's estimate, up 11.0% in five years</span><small>Source: <a href="https://regionaldashboard.alberta.ca/region/fort-saskatchewan/population/" target="_blank" rel="noopener">Government of Alberta, Regional Dashboard: Fort Saskatchewan</a></small></li>
-                <li><b>$306M</b><span>in building permits issued in 2025, up 44% from 2024</span><small>Source: <a href="https://regionaldashboard.alberta.ca/region/fort-saskatchewan/value-of-building-permits/" target="_blank" rel="noopener">Government of Alberta, Regional Dashboard: Value of Building Permits</a></small></li>
+                <ul class="merged-stats">
+                    <li><b>30,575</b><span>people in Fort Saskatchewan in 2025 by the Province's estimate, up 11.0% in five years</span><small>Source: <a href="https://regionaldashboard.alberta.ca/region/fort-saskatchewan/population/" target="_blank" rel="noopener">Government of Alberta, Regional Dashboard: Fort Saskatchewan</a></small></li>
+                    <li><b>$306M</b><span>in building permits issued in 2025, up 44% from 2024</span><small>Source: <a href="https://regionaldashboard.alberta.ca/region/fort-saskatchewan/value-of-building-permits/" target="_blank" rel="noopener">Government of Alberta, Regional Dashboard: Value of Building Permits</a></small></li>
                 </ul>
             </div>
-        </div>
-
-        <div class="prov-block" id="beaumont">
-            <div>
-                <h2 class="prov-h">Beaumont</h2>
-                <p class="prov-h-sub">In the service area &middot; just south of Edmonton</p>
-            </div>
-            <div>
+            <div class="merged-card" id="beaumont">
+                <h3>Beaumont</h3>
+                <p class="prov-h-sub">Just south of Edmonton</p>
                 <p class="merged-intro">Beaumont sits just minutes south of Edmonton, close to the QE2 Highway and Edmonton International Airport, and the City calls it the third-fastest-growing city in Alberta. For the plumbers, electricians, HVAC companies, roofers, landscapers and contractors working here, every missed call gets a text back in seconds, every estimate gets followed up, and the website is included.</p>
-                <ul class="glance">
-                <li><b>26,305</b><span>people in Beaumont in 2025 by the Province's estimate, up 6.32% in one year</span><small>Source: <a href="https://regionaldashboard.alberta.ca/region/beaumont/population/" target="_blank" rel="noopener">Government of Alberta, Regional Dashboard: Beaumont</a></small></li>
-                <li><b>587</b><span>housing starts in 2025, up from 168 in 2020</span><small>Source: <a href="https://www.beaumont.ab.ca/business-economy/economic-development/community-profile/" target="_blank" rel="noopener">City of Beaumont, Community Economic Profile</a></small></li>
+                <ul class="merged-stats">
+                    <li><b>26,305</b><span>people in Beaumont in 2025 by the Province's estimate, up 6.32% in one year</span><small>Source: <a href="https://regionaldashboard.alberta.ca/region/beaumont/population/" target="_blank" rel="noopener">Government of Alberta, Regional Dashboard: Beaumont</a></small></li>
+                    <li><b>587</b><span>housing starts in 2025, up from 168 in 2020</span><small>Source: <a href="https://www.beaumont.ab.ca/business-economy/economic-development/community-profile/" target="_blank" rel="noopener">City of Beaumont, Community Economic Profile</a></small></li>
                 </ul>
+            </div>
             </div>
         </div>
 
@@ -712,6 +730,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                 <a href="trades/hvac.html">HVAC companies</a>
                 <a href="trades/plumbing.html">Plumbing companies</a>
                 <a href="trades/electrical.html">Electrical contractors</a>
+                <a href="trades/">All trades</a>
             </div>
         </div>
     </div>
