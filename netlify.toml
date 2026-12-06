@@ -105,6 +105,18 @@
   force = true
 
 [[redirects]]
+  from = "/gen_website.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/website_carousel.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
   from = "/gen_compare.py"
   to = "/404.html"
   status = 404
