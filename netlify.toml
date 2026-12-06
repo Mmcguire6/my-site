@@ -105,6 +105,18 @@
   force = true
 
 [[redirects]]
+  from = "/gen_feature_pages.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/feature_blocks.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
   from = "/gen_website.py"
   to = "/404.html"
   status = 404
