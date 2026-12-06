@@ -9,7 +9,7 @@ date: 2026-07-10
 modified: 2026-10-22
 read_time: 8
 cta_title: Get a website that <em>brings in more work.</em>
-cta_lead: Just need the website? We build it free, and the Base System is $97/month for hosting, security, unlimited edits, and local SEO.
+cta_lead: Just need the website? The Base System is $97/month for the build, hosting, security, unlimited edits, and local SEO.
 ---
 
 Ask what a small-business website costs and you'll get a range so wide it's useless: anywhere from free to tens of thousands of dollars. Technically true, and completely unhelpful when you're just trying to figure out what's fair to pay for your shop, trade, or clinic here in Alberta.
@@ -23,7 +23,7 @@ There are really four ways to get a website, and they land at very different pri
 - **Do it yourself on a builder (Wix, Squarespace, GoDaddy):** a monthly or yearly subscription, and the cheapest route on paper. You supply all the time, the design, and the copy, and these platforms are often slow and hard to rank.
 - **Hire a freelancer:** usually a one-time fee of a few thousand dollars and up for a custom small-business site. Quality swings wildly with the person.
 - **Hire an agency:** usually the priciest route, with strategy, custom design, and development rolled into a bill that can run well past what a freelancer charges. Great work at the top end; a lot of markup and bloat at the low end.
-- **Managed monthly (design-build-host on a subscription):** one predictable monthly bill that rolls hosting, updates, and support together instead of a big upfront hit. That's how we work: [our Base System is **$97/month**](../pricing.html), with the website built free.
+- **Managed monthly (design-build-host on a subscription):** one predictable monthly bill that rolls hosting, updates, and support together instead of a big upfront hit. That's how we work: [our Base System is **$97/month**](../pricing.html), website included.
 
 If you're paying upfront for a professional build, the number swings hard based on what's actually in the site.
 
@@ -61,13 +61,13 @@ The goal isn't the lowest price or the highest. It's the best **return:** a fast
 
 For most local businesses (a trade, a clinic, a shop) you don't need a big agency build or a slow DIY template. You need a fast, hand-coded site with real pages for your services and towns, built to convert and easy to keep current.
 
-That's the idea behind our **Base System**: we build the website free, and **$97/month** covers hosting, security, unlimited edits, and local SEO. If you also want the site to [text back missed calls](../features/missed-call-text-back.html), follow up on estimates, take online bookings, ask for reviews, and bring past customers back, [**The Peak System**](../platform.html) is **$297/month** flat with all of that included. Either way there's no five-figure upfront bill, no setup fees, and no contracts. You can subscribe online in a few minutes, or book a free demo first: we answer your questions and recommend the right plan, so you're never guessing what you're buying.
+That's the idea behind our **Base System**: **$97/month** covers the website build, hosting, security, unlimited edits, and local SEO. If you also want the site to [text back missed calls](../features/missed-call-text-back.html), follow up on estimates, take online bookings, ask for reviews, and bring past customers back, [**The Peak System**](../platform.html) is **$297/month** flat with all of that included. Either way there's no five-figure upfront bill, no setup fees, and no contracts. You can subscribe online in a few minutes, or book a free demo first: we answer your questions and recommend the right plan, so you're never guessing what you're buying.
 
 ## Frequently asked questions
 
 ### How much does a small-business website cost in 2026?
 
-It ranges from a cheap DIY subscription to a big agency invoice, and most of the difference comes down to custom design, number of pages, functionality, and whether speed and SEO are done properly. Freelancers typically charge a few thousand dollars and up for a custom site, and agencies usually charge more. Managed monthly plans spread the cost instead: ours start at **$97/month** with the website built free.
+It ranges from a cheap DIY subscription to a big agency invoice, and most of the difference comes down to custom design, number of pages, functionality, and whether speed and SEO are done properly. Freelancers typically charge a few thousand dollars and up for a custom site, and agencies usually charge more. Managed monthly plans spread the cost instead: ours start at **$97/month**, website included.
 
 ### Why are website quotes so different for the same thing?
 

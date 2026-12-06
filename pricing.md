@@ -1,19 +1,19 @@
 # Pricing: $97 or $297 a month
 
-> Two simple plans, no surprises: the Base System at $97/month (website built free) or The Peak System at $297/month flat. No setup fees, no contracts.
+> Two simple plans, no surprises: the Base System at $97/month (website included) or The Peak System at $297/month flat. No setup fees, no contracts.
 
 Northern Peak Systems · https://northernpeaksystems.ca/pricing · Markdown copy of the page · Updated 2026-12-06
 
 ---
-Subscribe online in minutes and we handle the setup, or book a free demo first. We build your custom website free either way. No setup fees, no contracts, cancel any time.
+Subscribe online in minutes and we handle the setup, or book a free demo first. We build your custom website either way. No setup fees, no contracts, cancel any time.
 
 ### Base System
 
 **$97** /month
 
-Your custom website, designed and built free. The monthly covers the care.
+Your custom website, designed and built. The monthly covers the build and the care.
 
-- Custom website designed & built — **free**
+- Custom website designed & built
 - Hosting & security included
 - Unlimited edits & updates
 - Local SEO foundations built in
@@ -56,7 +56,7 @@ More in [the full FAQ](https://northernpeaksystems.ca/faq).
 
 **Is there really no setup fee?**
 
-Really. We design and build your website free: no build invoice, no onboarding fee, no surprise line items. You just pay the monthly plan, starting when you subscribe.
+Really. No build invoice, no onboarding fee, no surprise line items. You just pay the monthly plan, starting when you subscribe.
 
 **When am I charged?**
 

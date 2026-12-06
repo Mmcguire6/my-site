@@ -19,7 +19,7 @@ Base System $97/month · The Peak System $297/month flat · No setup fees · No 
 
 Also serving · Edmonton + about 2 hours
 
-Red Deer businesses serve a regional customer base stretching from Olds to Lacombe, and that reach deserves a system that works as hard as you do. Every missed call gets a text back in seconds and every estimate gets followed up, and the website behind it is built free. Everything happens remotely: a free 15-minute demo over Google Meet, setup by email, and your site goes live without anyone having to drive Highway 2.
+Red Deer businesses serve a regional customer base stretching from Olds to Lacombe, and that reach deserves a system that works as hard as you do. Every missed call gets a text back in seconds and every estimate gets followed up, and the website behind it is included. Everything happens remotely: a free 15-minute demo over Google Meet, setup by email, and your site goes live without anyone having to drive Highway 2.
 
 - **100,844** people in Red Deer at the 2021 Census; the province estimates 115,409 for 2025Sources: [Statistics Canada, 2021 Census Profile: Red Deer](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00054808011&GENDERlist=1&STATISTIClist=1&HEADERlist=0) · [Government of Alberta, Regional Dashboard: Red Deer](https://regionaldashboard.alberta.ca/region/red-deer/population/)
 - **34%** of Red Deer's homes were built in 1980 or earlierSource: [Statistics Canada, 2021 Census Profile: Red Deer](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00054808011&GENDERlist=1&STATISTIClist=1&HEADERlist=0)
@@ -28,7 +28,7 @@ Red Deer businesses serve a regional customer base stretching from Olds to Lacom
 
 Also serving · Edmonton + about 2 hours
 
-Fort Saskatchewan sits on the south bank of the North Saskatchewan River, about 25 km northeast of Edmonton, in the heart of Alberta's Industrial Heartland. For the city's plumbers, electricians, HVAC companies, roofers, landscapers and contractors, every missed call gets a text back in seconds, every estimate gets followed up, and the website is built free.
+Fort Saskatchewan sits on the south bank of the North Saskatchewan River, about 25 km northeast of Edmonton, in the heart of Alberta's Industrial Heartland. For the city's plumbers, electricians, HVAC companies, roofers, landscapers and contractors, every missed call gets a text back in seconds, every estimate gets followed up, and the website is included.
 
 - **30,575** people in Fort Saskatchewan in 2025 by the Province's estimate, up 11.0% in five yearsSource: [Government of Alberta, Regional Dashboard: Fort Saskatchewan](https://regionaldashboard.alberta.ca/region/fort-saskatchewan/population/)
 - **$306M** in building permits issued in 2025, up 44% from 2024Source: [Government of Alberta, Regional Dashboard: Value of Building Permits](https://regionaldashboard.alberta.ca/region/fort-saskatchewan/value-of-building-permits/)
@@ -37,7 +37,7 @@ Fort Saskatchewan sits on the south bank of the North Saskatchewan River, about 
 
 Also serving · Edmonton + about 2 hours
 
-Beaumont sits just minutes south of Edmonton, close to the QE2 Highway and Edmonton International Airport, and the City calls it the third-fastest-growing city in Alberta. For the plumbers, electricians, HVAC companies, roofers, landscapers and contractors working here, every missed call gets a text back in seconds, every estimate gets followed up, and the website is built free.
+Beaumont sits just minutes south of Edmonton, close to the QE2 Highway and Edmonton International Airport, and the City calls it the third-fastest-growing city in Alberta. For the plumbers, electricians, HVAC companies, roofers, landscapers and contractors working here, every missed call gets a text back in seconds, every estimate gets followed up, and the website is included.
 
 - **26,305** people in Beaumont in 2025 by the Province's estimate, up 6.32% in one yearSource: [Government of Alberta, Regional Dashboard: Beaumont](https://regionaldashboard.alberta.ca/region/beaumont/population/)
 - **587** housing starts in 2025, up from 168 in 2020Source: [City of Beaumont, Community Economic Profile](https://www.beaumont.ab.ca/business-economy/economic-development/community-profile/)

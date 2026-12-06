@@ -33,7 +33,7 @@ Pricing & plans
 
 **How much does it cost?**
 
-Two simple monthly plans. The Base System is $97/month — we build your website free, and the monthly covers hosting, security, unlimited edits, and local SEO. The Peak System is $297/month flat: missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website. No setup fee, no contract, cancel any time. [See pricing](https://northernpeaksystems.ca/pricing).
+Two simple monthly plans. The Base System is $97/month — the monthly covers the website build, hosting, security, unlimited edits, and local SEO. The Peak System is $297/month flat: missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website. No setup fee, no contract, cancel any time. [See pricing](https://northernpeaksystems.ca/pricing).
 
 **Is there a big upfront cost?**
 
@@ -81,7 +81,7 @@ Ownership & support
 
 **Do I own my website?**
 
-Your domain and everything you give us (logo, photos, copy) are yours. The website itself is built and owned by us, and your monthly plan keeps it hosted, secure, and up to date. That’s how we can build it free with no setup fee. If you ever cancel, you keep your domain and content; if you’d rather own the site outright, ask us about a one-time buyout.
+Your domain and everything you give us (logo, photos, copy) are yours. The website itself is built and owned by us, and your monthly plan keeps it hosted, secure, and up to date. That’s how we can build it with no setup fee. If you ever cancel, you keep your domain and content; if you’d rather own the site outright, ask us about a one-time buyout.
 
 **What kind of support do I get?**
 

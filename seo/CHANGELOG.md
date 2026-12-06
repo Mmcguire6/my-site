@@ -182,6 +182,12 @@ Matt's decision ("simpler"): cancel any time, the subscription ends at the end o
 | 2026-12-06 | /, /how, /pricing (hero, plan card, FAQ, schema), /faq (three answers + schema), the three trade pages and the compare page (gen_trades.py, gen_compare.py), the missed-calls post (blog source), llms.txt and every Markdown copy (gen_md.py), checkout custom text (checkout.js) | "cancel with 30 days' notice" → "cancel any time"; the two cancel FAQs explain the end-of-period rule. | Copy follows the terms. | — |
 | 2026-12-06 | scripts/stripe-setup.mjs, CLAUDE.md, docs/checkout-setup.md | Portal cancellation switched on at period end, and the script now updates the existing portal configuration (return URL is the homepage, not /client). CLAUDE.md pricing rule updated. Self-serve cancelling still needs the portal's hosted login link from the Stripe dashboard placed on the site (TODO). | — | — |
 
+## 2026-12-06: Base System is no longer "built free"
+
+| date | where | what changed | why | target query |
+|---|---|---|---|---|
+| 2026-12-06 | /pricing (meta, OG, JSON-LD, hero, Base card sub + first bullet, "no setup fee" FAQ), /faq (cost + ownership answers and schema), / (JSON-LD offer, pricing-section line), /features/website (meta, OG, JSON-LD, hero sub, closing lede), /features/marketing-campaigns (cross-link card), all five city pages + /locations hub (gen_locations.py: card heading "The website is included", pricing lede, metas, city intros), the website-cost blog post (source), llms.txt (gen_md.py), gen_features.py | Every "built free" / "we build it free" / "free website" claim about the Base System removed. The website is described as designed and built, with the $97/month covering the build, hosting, security, edits and local SEO. "No setup fee" stays. | Matt: take out the fact that it's a free website. | — |
+
 ### Held (historical): the list below was confirmed on 2026-12-01, see above
 
 - Google Maps post: "Reputation Management… sends those requests for you" and the CTA's "automatic review requests to every happy customer" (held in the post's front matter, `held_review_claims`)

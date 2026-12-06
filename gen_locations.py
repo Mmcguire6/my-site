@@ -59,15 +59,15 @@ def write_file(path: Path, text: str, eol: str) -> None:
 CITIES: list[tuple[str, str, list[tuple[str, str, str]]]] = [
     ("Alberta", "AB", [
         ("edmonton", "Edmonton",
-         "Edmonton is home base &mdash; Northern Peak Systems is based here. When an Edmonton plumber, electrician, HVAC company, roofer or landscaper misses a call, the caller gets a text back in seconds, their reply lands in one inbox with the call, and they can book a time online instead of dialing the next name. The website comes with it: built free, hosted and cared for from $97/month, with local SEO so you show up when Edmonton homeowners search for your trade."),
+         "Edmonton is home base &mdash; Northern Peak Systems is based here. When an Edmonton plumber, electrician, HVAC company, roofer or landscaper misses a call, the caller gets a text back in seconds, their reply lands in one inbox with the call, and they can book a time online instead of dialing the next name. The website comes with it: built, hosted and cared for from $97/month, with local SEO so you show up when Edmonton homeowners search for your trade."),
         ("st-albert", "St. Albert",
-         "St. Albert homeowners expect a small, owner-run crew to reply as fast as a big company. When you miss a call, The Peak System texts the caller back in seconds and keeps the conversation in one inbox, so the job doesn't go to the next name on Google. Behind it sits a website built free for St. Albert contractors, plumbers, electricians and landscapers, hosted and cared for from $97/month."),
+         "St. Albert homeowners expect a small, owner-run crew to reply as fast as a big company. When you miss a call, The Peak System texts the caller back in seconds and keeps the conversation in one inbox, so the job doesn't go to the next name on Google. Behind it sits a website built for St. Albert contractors, plumbers, electricians and landscapers, hosted and cared for from $97/month."),
         ("sherwood-park", "Sherwood Park",
-         "Trades working in Sherwood Park serve everything from homes in town to rural Strathcona County properties and the County's industrial areas, and the phone rings while you're on a job. Every call you miss gets a text back in seconds, every estimate gets followed up until the customer replies, and the website that brings the calls in is built free, with hosting and local SEO from $97/month."),
+         "Trades working in Sherwood Park serve everything from homes in town to rural Strathcona County properties and the County's industrial areas, and the phone rings while you're on a job. Every call you miss gets a text back in seconds, every estimate gets followed up until the customer replies, and the website that brings the calls in is included, with hosting and local SEO from $97/month."),
         ("spruce-grove", "Spruce Grove",
-         "For trades serving Spruce Grove, Stony Plain and rural Parkland County, the work is spread out and the phone rings while you're on a job. The Peak System texts back every missed call in seconds and follows up on every estimate until the customer replies, so a growing crew doesn't lose work between jobs. The website behind it is built free and grows with you, from $97/month."),
+         "For trades serving Spruce Grove, Stony Plain and rural Parkland County, the work is spread out and the phone rings while you're on a job. The Peak System texts back every missed call in seconds and follows up on every estimate until the customer replies, so a growing crew doesn't lose work between jobs. The website behind it is included and grows with you, from $97/month."),
         ("leduc", "Leduc",
-         "Leduc trades serve a busy corridor south of Edmonton: the airport, the Nisku industrial area and nearby Beaumont. Customers call from a parking lot or an office, and when you can't answer, the caller gets a text back in seconds and can book a time online. The fast, mobile-first website behind it is built free, with hosting and local SEO from $97/month."),
+         "Leduc trades serve a busy corridor south of Edmonton: the airport, the Nisku industrial area and nearby Beaumont. Customers call from a parking lot or an office, and when you can't answer, the caller gets a text back in seconds and can book a time online. The fast, mobile-first website behind it is included, with hosting and local SEO from $97/month."),
     ]),
 ]
 
@@ -75,11 +75,11 @@ CITIES: list[tuple[str, str, list[tuple[str, str, str]]]] = [
 # /locations hub (anchor = slug), with the old URL 301'd to /locations#slug (netlify.toml).
 MERGED: list[tuple[str, str, str]] = [
     ("red-deer", "Red Deer",
-     "Red Deer businesses serve a regional customer base stretching from Olds to Lacombe, and that reach deserves a system that works as hard as you do. Every missed call gets a text back in seconds and every estimate gets followed up, and the website behind it is built free. Everything happens remotely: a free 15-minute demo over Google Meet, setup by email, and your site goes live without anyone having to drive Highway 2."),
+     "Red Deer businesses serve a regional customer base stretching from Olds to Lacombe, and that reach deserves a system that works as hard as you do. Every missed call gets a text back in seconds and every estimate gets followed up, and the website behind it is included. Everything happens remotely: a free 15-minute demo over Google Meet, setup by email, and your site goes live without anyone having to drive Highway 2."),
     ("fort-saskatchewan", "Fort Saskatchewan",
-     "Fort Saskatchewan sits on the south bank of the North Saskatchewan River, about 25 km northeast of Edmonton, in the heart of Alberta's Industrial Heartland. For the city's plumbers, electricians, HVAC companies, roofers, landscapers and contractors, every missed call gets a text back in seconds, every estimate gets followed up, and the website is built free."),
+     "Fort Saskatchewan sits on the south bank of the North Saskatchewan River, about 25 km northeast of Edmonton, in the heart of Alberta's Industrial Heartland. For the city's plumbers, electricians, HVAC companies, roofers, landscapers and contractors, every missed call gets a text back in seconds, every estimate gets followed up, and the website is included."),
     ("beaumont", "Beaumont",
-     "Beaumont sits just minutes south of Edmonton, close to the QE2 Highway and Edmonton International Airport, and the City calls it the third-fastest-growing city in Alberta. For the plumbers, electricians, HVAC companies, roofers, landscapers and contractors working here, every missed call gets a text back in seconds, every estimate gets followed up, and the website is built free."),
+     "Beaumont sits just minutes south of Edmonton, close to the QE2 Highway and Edmonton International Airport, and the City calls it the third-fastest-growing city in Alberta. For the plumbers, electricians, HVAC companies, roofers, landscapers and contractors working here, every missed call gets a text back in seconds, every estimate gets followed up, and the website is included."),
 ]
 
 # Per-city extras: areas served, nearby city slugs.
@@ -648,7 +648,7 @@ CITY_PAGE = """<!DOCTYPE html>
                 <p>Every quote you send gets friendly check-ins on the schedule you set, and they stop the moment the customer replies. <a href="../features/lead-follow-up.html">How estimate follow-up works</a>.</p>
             </article>
             <article class="local-card">
-                <h3>The website is built free</h3>
+                <h3>The website is included</h3>
                 <p>A fast site for your trade, hosted and cared for with unlimited edits and local SEO for $97/month, so {name} homeowners find you and the enquiries land in the same inbox as your calls. <a href="../pricing.html">See both plans</a>.</p>
             </article>
         </div>
@@ -691,7 +691,7 @@ CITY_PAGE = """<!DOCTYPE html>
     <div class="wrap">
         <span class="eyebrow">The system</span>
         <h2 class="section-h">Same system, <em>same price, anywhere.</em></h2>
-        <p class="section-lede">Missed-call text-back is part of The Peak System, $297/month flat, with estimate follow-up, booking, review requests and the website included. Just need the website? The Base System builds it free and keeps it hosted, edited and found locally for $97/month. No setup fees, no contracts.</p>
+        <p class="section-lede">Missed-call text-back is part of The Peak System, $297/month flat, with estimate follow-up, booking, review requests and the website included. Just need the website? The Base System builds it and keeps it hosted, edited and found locally for $97/month. No setup fees, no contracts.</p>
         <ul class="nearby-list">
             <li><a href="../platform.html">The Peak System</a></li>
             <li><a href="../how.html">How it works</a></li>
@@ -951,7 +951,7 @@ LOCAL_STYLES = """
 PLANS = [
     # (name, monthly price, description) - mirrors the Base System / The Peak System cards
     ("Base System", "97",
-     "Custom website designed and built free. $97/month covers hosting, security, unlimited edits, "
+     "Custom website designed and built. $97/month covers the build, hosting, security, unlimited edits, "
      "local SEO, and direct support. No setup fees, no contracts."),
     ("The Peak System", "297",
      "Everything in the Base System plus Missed Call Recovery, Estimate Follow-Up, Lead Management & booking, "
@@ -986,7 +986,7 @@ def build_ld_json(slug: str, name: str, province: str) -> str:
     url = f"https://northernpeaksystems.ca/locations/{slug}"
     desc = (f"Missed-call text-back, estimate follow-up and websites for trades in {name}, {province}: every missed "
             f"call gets a text back in seconds, every estimate is followed up until the customer replies. "
-            f"Website built free; Base System $97/month, The Peak System $297/month flat. "
+            f"Website included; Base System $97/month, The Peak System $297/month flat. "
             f"No setup fees, no contracts.")
     offers = [
         {
@@ -1082,7 +1082,7 @@ def write_city_page(slug: str, name: str, province: str, intro: str) -> Path:
     extras = EXTRAS.get(slug, {"areas": "the surrounding region", "nearby": []})
     title = f"{name} Websites &amp; Missed-Call Text-Back for Trades | Northern Peak Systems"
     meta_desc = (f"Missed-call text-back, estimate follow-up and websites for {name} trades. Every missed call "
-                 f"gets a text back in seconds; the website is built free, from $97/month.")
+                 f"gets a text back in seconds; the website is included, from $97/month.")
 
     html = CITY_PAGE.format(
         slug=slug,
@@ -1126,7 +1126,7 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
 <link rel="canonical" href="https://northernpeaksystems.ca/locations">
 <meta property="og:url" content="https://northernpeaksystems.ca/locations">
 <meta property="og:title" content="Service Areas: Edmonton-Based, Trades Across Canada | Northern Peak Systems">
-<meta property="og:description" content="Based in Edmonton, Alberta, working with trades across Canada. Every missed call texted back in seconds, every estimate followed up, website built free from $97/month.">
+<meta property="og:description" content="Based in Edmonton, Alberta, working with trades across Canada. Every missed call texted back in seconds, every estimate followed up, website included from $97/month.">
 <meta property="og:site_name" content="Northern Peak Systems">
 <meta name="twitter:card" content="summary_large_image">
 

@@ -146,7 +146,7 @@ No per-call fees, no surprise invoices, no long-term contract — just one flat 
 - Local business number included
 - Cancel any time
 
-Just need the website? We build it free — **$97/month** covers hosting, security, and updates. [See pricing →](https://northernpeaksystems.ca/pricing)
+Just need the website? **$97/month** covers the build, hosting, security, and updates. [See pricing →](https://northernpeaksystems.ca/pricing)
 
 The Peak System
 

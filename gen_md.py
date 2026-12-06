@@ -444,7 +444,7 @@ LLMS_NOT_FOR = [
     "Anyone who wants to bulk-text bought or scraped contact lists. We don't do that.",
 ]
 LLMS_PLANS = [
-    "Base System, $97/month: a custom website designed and built free, with hosting, security, unlimited edits and updates, "
+    "Base System, $97/month: a custom website designed and built, with hosting, security, unlimited edits and updates, "
     "local SEO foundations and direct support from the team. Website only; it does not include missed-call text-back. "
     "No setup fee, no contract; cancel any time and keep your domain and content.",
     "The Peak System, $297/month: missed-call text-back (every missed call gets a text back in seconds), estimate follow-up "
