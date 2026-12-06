@@ -2,7 +2,7 @@
 
 > Can’t answer? The Peak System texts every missed caller back within seconds, starts the conversation and keeps the inquiry organized, so no job slips away.
 
-Northern Peak Systems · https://northernpeaksystems.ca/features/missed-call-text-back · Markdown copy of the page · Updated 2026-12-03
+Northern Peak Systems · https://northernpeaksystems.ca/features/missed-call-text-back · Markdown copy of the page · Updated 2026-12-05
 
 ---
 When you can’t answer, The Peak System instantly texts the caller, starts a conversation, and keeps their inquiry organized — so you never lose a potential job.
@@ -22,7 +22,7 @@ When you can’t pick up, the caller gets a text back automatically and the conv
 
 ## Every missed call shows up in your inbox.
 
-Text responses, call details, and customer information are automatically added to your Peak System dashboard — so nothing slips through the cracks.
+Text responses, call details, and customer information are automatically added to your dashboard in The Peak System — so nothing slips through the cracks.
 
 - See every missed call and text conversation
 - Keep customer details organized
@@ -52,7 +52,7 @@ Yes. We write it with you during the build so it sounds like your business, and 
 
 **What if the customer replies?**
 
-Their reply lands in your Peak System inbox and you get an alert on your phone, so you can pick up the conversation right away. The call, the texts and their details stay together on the customer’s record.
+Their reply lands in your inbox in The Peak System and you get an alert on your phone, so you can pick up the conversation right away. The call, the texts and their details stay together on the customer’s record.
 
 **Do I need to answer the texts myself?**
 

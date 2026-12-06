@@ -2,7 +2,7 @@
 
 > Subscribe online in minutes or after a free demo. We build your website and system — missed call text-back, estimate follow-up, booking, and review requests. Most businesses are live within 7–10 days of completing setup.
 
-Northern Peak Systems · https://northernpeaksystems.ca/how · Markdown copy of the page · Updated 2026-12-02
+Northern Peak Systems · https://northernpeaksystems.ca/how · Markdown copy of the page · Updated 2026-12-05
 
 ---
 No long sales process and no complicated onboarding. Subscribe online in minutes, or book a free demo first. Then we build your website, set up your system around your business, get you live, and keep it sharp.
@@ -64,20 +64,6 @@ Your site and system go live, so no lead slips through the cracks. Most business
 ## What do I get with *The Peak System?*
 
 [The Peak System](https://northernpeaksystems.ca/platform) includes all of it for one flat $297/month, and every piece is connected. Just need the website? The Base System is $97/month.
-
-**Websites & SEO** A fast, modern site built to get you found on Google and turn visitors into customers.
-
-**Missed Call Text-Back** Texts missed calls back in seconds, so you never lose a lead.
-
-**Estimate Follow-Up** Follow-ups and reminders on every lead and estimate, automatically.
-
-**Lead Management** Every lead in one place, with easy booking that fills your calendar.
-
-**Reputation Management** Review requests after every job, so happy customers leave more Google reviews.
-
-**Customer Retention** Past customers hear from you again when it’s time for the next job.
-
-**Revenue Insights** Coming soon — clear reporting on what’s working and where to grow.
 
 **Ongoing support** Hosting, security, backups, and unlimited edits — handled.
 

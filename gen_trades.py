@@ -52,14 +52,14 @@ TEXT_WRITTEN = "We write the text with you during setup, and you can change it a
 REPLIES = ("The first text is automatic. After that you, your dispatcher or anyone on the crew can reply from the app "
            "on a phone or a computer.")
 COST = ("Missed-call text-back is part of <a href=\"../pricing.html\">The Peak System</a> at $297 a month, billed monthly in "
-        "Canadian dollars, with no setup fee and no contract (cancel with 30 days&rsquo; notice). That includes the website, "
-        "estimate follow-up, lead management and booking, review requests after every job, and reminders to past customers.")
+        "Canadian dollars, with no setup fee and no contract (cancel with 30 days&rsquo; notice). That includes estimate "
+        "follow-up, review requests after every job and past-customer reactivation, plus the website.")
 ANYTHING_ELSE = ("Setup time, what happens on the demo, and what you keep if you leave are all in "
                  "<a href=\"../faq.html\">the FAQ</a>.")
 CTA_H2 = 'See it on your own business <span class="gold">in a free demo.</span>'
 CTA_P = "Book a free demo and we&rsquo;ll answer your questions and tell you straight which plan fits your {biz}. "
-PLAN = ("The Peak System is $297 a month: website, missed-call text-back, estimate follow-up, lead management and booking, "
-        "review requests, customer retention and Google Business Profile optimization. Billed monthly in Canadian dollars, "
+PLAN = ("The Peak System is $297 a month: missed-call text-back, estimate follow-up, review requests and past-customer "
+        "reactivation, plus the website. Billed monthly in Canadian dollars, "
         "no setup fee, no per-call fees, no contract. Most businesses are live within 7&ndash;10 days of completing setup.")
 
 TRADES = [

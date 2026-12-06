@@ -49,7 +49,7 @@ No per-call fees. No setup fee. No contract. One flat price for the whole system
 - Quotes followed up until they answer
 - A review request after every job
 - Past customers hear from you again
-- Website, online booking and one inbox included
+- Your website, hosted and cared for
 
 Just need the website? **$97/month**, website only. [See pricing →](https://northernpeaksystems.ca/pricing)
 
@@ -57,7 +57,7 @@ The Peak System
 
 **$297** /month
 
-Website, missed-call text-back, estimate follow-up, booking, review requests and past-customer reminders.
+Missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website.
 
 Billed monthly in CAD · No setup fee · No contract
 

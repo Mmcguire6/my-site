@@ -2,7 +2,7 @@
 
 > Two simple plans, no surprises: the Base System at $97/month (website built free) or The Peak System at $297/month flat. No setup fees, no contracts.
 
-Northern Peak Systems · https://northernpeaksystems.ca/pricing · Markdown copy of the page · Updated 2026-12-02
+Northern Peak Systems · https://northernpeaksystems.ca/pricing · Markdown copy of the page · Updated 2026-12-05
 
 ---
 Subscribe online in minutes and we handle the setup, or book a free demo first. We build your custom website free either way. No setup fees, no contracts, cancel with 30 days’ notice.
@@ -26,7 +26,7 @@ Billed monthly in CAD · No setup fee · No contract
 
 **$297** /month
 
-The website plus every system behind it — capturing, booking, and following up for you.
+Missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website.
 
 - **Everything in the Base System**
 - Missed Call Text-Back
@@ -76,7 +76,7 @@ Everything that keeps your site alive and working: hosting, security, backups, u
 
 **What's the difference between the two plans?**
 
-The $97 Base System is the website, hosted and cared for, with local SEO built in. [The Peak System](https://northernpeaksystems.ca/platform) ($297) adds everything that captures and converts leads — [missed call text-back](https://northernpeaksystems.ca/features/missed-call-text-back), [estimate follow-up](https://northernpeaksystems.ca/features/lead-follow-up), lead management and booking, reputation management, and customer retention.
+The $97 Base System is the website, hosted and cared for, with local SEO built in. [The Peak System](https://northernpeaksystems.ca/platform) ($297) adds [missed-call text-back](https://northernpeaksystems.ca/features/missed-call-text-back), [estimate follow-up](https://northernpeaksystems.ca/features/lead-follow-up), review requests and past-customer reactivation.
 
 **Can I start with the website and upgrade later?**
 

@@ -346,12 +346,12 @@ PAGES = [
         "custom": True,  # hand-built page (Customer Retention, Oct 2026); excluded from regeneration
         "label": "Customer Retention",
         "icon": "send",
-        "short": "Bring customers back with win-back campaigns and reminders. Referrals coming soon.",
+        "short": "Bring customers back with win-back campaigns and reminders.",
         "title": "Customer Retention | Northern Peak Systems",
         "desc": "Win-back, reminder, and seasonal campaigns you send in one click — to the customer list you already have. Part of The Peak System, $297/month.",
         "eyebrow": "Included · Customer Retention",
         "h1": 'Your past customers are your <span class="gold">cheapest leads.</span>',
-        "sub": "One-click campaigns and reminders bring past customers back for repeat work — texted and emailed to the list you already own. Referral campaigns coming soon.",
+        "sub": "One-click campaigns and reminders bring past customers back for repeat work — texted and emailed to the list you already own.",
         "split_head": "The list you already have is worth money.",
         "split_copy": "Every past customer is a warm lead for repeat work — but only if you stay in touch. We pre-build the campaigns with you, and when it’s time, sending one takes a single click.",
         "checks": [
@@ -360,7 +360,6 @@ PAGES = [
             "Seasonal and promo sends by text and email",
             "Written with you — sounds like your business",
             "Replies land in your inbox with phone alerts",
-            "Referral campaigns — coming soon",
         ],
         "mock": """
 <div class="mock">
@@ -645,7 +644,7 @@ ARROW_SVG = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
 
 
 # Legacy mega-menu data (the live nav is synced from index.html by sync_nav.apply_nav).
-M2_CARDS = [('missed-call-text-back', 'textback', 'Missed Call Recovery', 'Text back every missed caller in seconds, so the job stays yours.'), ('lead-follow-up', 'followup', 'Estimate Follow-Up', 'Friendly check-ins on outstanding quotes until the customer replies.'), ('website', 'website', 'Websites &amp; SEO', 'Get discovered online and turn website visitors into new opportunities.'), ('crm-and-booking', 'crm', 'Lead Management', 'Capture inquiries, manage conversations, and keep every opportunity organized.'), ('review-automation', 'reviews', 'Reputation Management', 'Generate Google reviews and build trust with future customers.'), ('marketing-campaigns', 'marketing', 'Customer Retention', 'Bring customers back with reactivation campaigns and reminders. Referrals coming soon.')]
+M2_CARDS = [('missed-call-text-back', 'textback', 'Missed Call Recovery', 'Text back every missed caller in seconds, so the job stays yours.'), ('lead-follow-up', 'followup', 'Estimate Follow-Up', 'Friendly check-ins on outstanding quotes until the customer replies.'), ('website', 'website', 'Websites &amp; SEO', 'Get discovered online and turn website visitors into new opportunities.'), ('crm-and-booking', 'crm', 'Lead Management', 'Capture inquiries, manage conversations, and keep every opportunity organized.'), ('review-automation', 'reviews', 'Reputation Management', 'Generate Google reviews and build trust with future customers.'), ('marketing-campaigns', 'marketing', 'Customer Retention', 'Bring customers back with reactivation campaigns and reminders.')]
 M2_STRIP = [('website', 'Website'), ('search', 'SEO'), ('reviews', 'Reviews'), ('textback', 'Text Back'), ('crm', 'Leads'), ('followup', 'Follow-Up'), ('marketing', 'Retention')]
 M2_ICONS = {'website': '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>', 'reviews': '<path d="M12 3l2.6 5.3 5.9.9-4.2 4.1 1 5.8L12 16.9 6.7 19.2l1-5.8L3.5 9.2l5.9-.9z"/>', 'seo': '<path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>', 'textback': '<path d="M4 5a2 2 0 0 1 2-2h2l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5V18a2 2 0 0 1-2 2A15 15 0 0 1 4 5z"/>', 'crm': '<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 11h16"/>', 'followup': '<path d="M21 11.5a7.5 7.5 0 0 1-10.9 6.7L4 20l1.8-5.1A7.5 7.5 0 1 1 21 11.5z"/>', 'marketing': '<path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/>', 'check': '<path d="M20 6 9 17l-5-5"/>', 'search': '<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>'}
 

@@ -2,7 +2,7 @@
 
 > Answers to common questions about Northern Peak Systems — the free demo, pricing, The Peak System, websites, ownership, and how we build.
 
-Northern Peak Systems · https://northernpeaksystems.ca/faq · Markdown copy of the page · Updated 2026-12-02
+Northern Peak Systems · https://northernpeaksystems.ca/faq · Markdown copy of the page · Updated 2026-12-05
 
 ---
 Straight answers about the demo, pricing, what we build, and how it all works. Still stuck? We’re a message away.
@@ -15,7 +15,7 @@ Getting started
 
 **What does Northern Peak Systems actually do?**
 
-We help home service businesses answer every lead and book more jobs. The Peak System is a fast website plus missed call text-back, estimate follow-up, lead management and booking, review requests, and customer retention — all connected. Instead of a pile of disconnected apps that don’t talk to each other, you get one system where everything works together.
+We help home service businesses answer every lead and book more jobs. The Peak System is missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus a fast website — all connected. Instead of a pile of disconnected apps that don’t talk to each other, you get one system where everything works together.
 
 **What happens on the demo?**
 
@@ -33,7 +33,7 @@ Pricing & plans
 
 **How much does it cost?**
 
-Two simple monthly plans. The Base System is $97/month — we build your website free, and the monthly covers hosting, security, unlimited edits, and local SEO. The Peak System is $297/month flat and includes everything: your website plus missed call text-back, estimate follow-up, lead management and booking, reputation management, and customer retention. No setup fees, no contracts. [See pricing](https://northernpeaksystems.ca/pricing).
+Two simple monthly plans. The Base System is $97/month — we build your website free, and the monthly covers hosting, security, unlimited edits, and local SEO. The Peak System is $297/month flat: missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website. No setup fee, no contract, cancel with 30 days’ notice. [See pricing](https://northernpeaksystems.ca/pricing).
 
 **Is there a big upfront cost?**
 
@@ -49,13 +49,13 @@ No contracts — it’s month to month, and you can cancel with 30 days’ notic
 
 **What’s included in the monthly fee?**
 
-Both plans include your website, hosting, security, unlimited edits, local SEO, and ongoing support. The Peak System adds missed call text-back, estimate follow-up, lead management and booking, reputation management, and customer retention — all for one flat $297/month. No add-ons to piece together.
+Both plans include your website, hosting, security, unlimited edits, local SEO, and ongoing support. The Peak System adds missed-call text-back, estimate follow-up, review requests and past-customer reactivation — all for one flat $297/month. No add-ons to piece together.
 
 What we build
 
 **What is The Peak System?**
 
-It’s your website plus everything around it — missed call text-back, estimate follow-up, lead management and booking, reputation management, and customer retention — all connected so they work as one. Most businesses run these as separate apps that don’t talk to each other; we wire them together.
+It’s missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus your website — all connected so they work as one. Most businesses run these as separate apps that don’t talk to each other; we wire them together.
 
 **What is missed call text-back?**
 

@@ -62,7 +62,7 @@ async function stripe(method, p, params) {
 
 const PLANS = [
   { key: "base", env: "STRIPE_PRICE_BASE", name: "Base System", amount: 9700, lookup: "nps_base_monthly_cad", desc: "Custom website, hosting, security, unlimited edits, local SEO foundations and direct support." },
-  { key: "peak", env: "STRIPE_PRICE_PEAK", name: "The Peak System", amount: 29700, lookup: "nps_peak_monthly_cad", desc: "Everything in the Base System plus missed call text-back, estimate follow-up, lead management and booking, reputation management and customer retention." },
+  { key: "peak", env: "STRIPE_PRICE_PEAK", name: "The Peak System", amount: 29700, lookup: "nps_peak_monthly_cad", desc: "Missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website." },
 ];
 
 const acct = await stripe("GET", "/account");

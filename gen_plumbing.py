@@ -85,8 +85,8 @@ PRICE_H2 = '$297 a month. <span class="gold">One water heater job pays for month
 PRICE_LEDE = "No per-call fees. No setup fee. No contract. One flat price for the whole system, in Canadian dollars."
 PRICE_CHECKS = ["Missed calls texted back in seconds", "Quotes followed up until they answer",
                 "A review request after every job", "Past customers hear from you again",
-                "Website, online booking and one inbox included"]
-PRICE_SUB = "Website, missed-call text-back, estimate follow-up, booking, review requests and past-customer reminders."
+                "Your website, hosted and cared for"]
+PRICE_SUB = "Missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website."
 
 FAQS = [
     ("Do I need a new phone number?",

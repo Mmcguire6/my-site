@@ -68,7 +68,7 @@ PAGE_NOTES = {
     "/features/missed-call-text-back": ("Missed-call text-back", "the caller gets a text back in seconds and the inquiry is kept organized"),
     "/features/lead-follow-up": ("Estimate follow-up", "automatic check-ins on outstanding estimates that stop when the customer replies"),
     "/trades/hvac": ("Missed-call text-back for HVAC companies", "what happens when an HVAC company misses a call, with an example after-hours timeline, when a live answer is the right tool, and an HVAC FAQ"),
-    "/trades/plumbing": ("The Peak System for plumbers", "outcome-led page for Canadian owner-operator plumbers: missed calls become booked jobs, forgotten quotes become paid work, Google reviews keep climbing, past customers call back; $297/month; FAQ incl. phone number, emergencies, legality, go-live, answering services"),
+    "/trades/plumbing": ("The Peak System for plumbers", "outcome-led page for Canadian owner-operator plumbers: missed calls get a text back so the customer waits for you, forgotten quotes get followed up, Google reviews keep climbing, past customers call back; $297/month; FAQ incl. phone number, emergencies, legality, go-live, answering services"),
     "/trades/electrical": ("Missed-call text-back for electrical contractors", "the same for electricians: example evening call, panel and EV-charger quotes, sparking and burning-smell calls go to the utility or 911"),
     "/compare/answering-service-vs-missed-call-text-back": ("Answering service vs missed-call text-back",
         "which is better for a small trades business, how each works, a side-by-side table (caller experience, booking, after-hours, "
@@ -447,11 +447,10 @@ LLMS_PLANS = [
     "Base System, $97/month: a custom website designed and built free, with hosting, security, unlimited edits and updates, "
     "local SEO foundations and direct support from the team. Website only; it does not include missed-call text-back. "
     "No setup fee, no contract; cancel with 30 days' notice and keep your domain and content.",
-    "The Peak System, $297/month: everything in the Base System plus Missed Call Text-Back (every missed call gets a text back "
-    "in seconds), Estimate Follow-Up that keeps checking in until the customer replies, Lead Management & booking, "
-    "Reputation Management & review requests (after every job, the customer gets a text asking for a Google review), "
-    "Customer Retention (reminders and reactivation campaigns that bring past customers back), and Google Business Profile "
-    "optimization. No setup fee, no per-call fees, no contract.",
+    "The Peak System, $297/month: missed-call text-back (every missed call gets a text back in seconds), estimate follow-up "
+    "that keeps checking in until the customer replies, review requests after every job, and past-customer reactivation "
+    "(reminders and campaigns that bring past customers back), plus the website. No setup fee, no per-call fees, no "
+    "contract; cancel with 30 days' notice.",
     "Both plans are fully managed: the team builds and connects everything. Upgrading from Base to Peak is a switch-on, "
     "not a rebuild. Billed monthly in Canadian dollars.",
 ]

@@ -2,7 +2,7 @@
 
 > When your electrical company misses a call, the caller gets a text back in seconds, their reply lands in your inbox, and they can book a time online. $297/month, no contract.
 
-Northern Peak Systems · https://northernpeaksystems.ca/trades/electrical · Markdown copy of the page · Updated 2026-12-02
+Northern Peak Systems · https://northernpeaksystems.ca/trades/electrical · Markdown copy of the page · Updated 2026-12-05
 
 ---
 When an electrical contractor misses a call, The Peak System texts the caller back in seconds, so the homeowner with a tripping breaker or a panel-upgrade quote hears from you before they call the next company. Their reply lands in your inbox alongside the missed call, and they can pick a time on your online calendar while you’re still in an attic with no signal. You or anyone on your crew answers the text from the app on a phone or computer. It runs 24 hours a day on a new local business number that rings straight through to your phone, so nothing changes in how you answer; missed calls to that number get the text. It’s part of The Peak System at $297 a month, with no setup fee and no contract.
@@ -60,7 +60,7 @@ Panel upgrade, EV charger and renovation quotes get friendly check-ins on the sc
 
 **How much does it cost?**
 
-Missed-call text-back is part of [The Peak System](https://northernpeaksystems.ca/pricing) at $297 a month, billed monthly in Canadian dollars, with no setup fee and no contract (cancel with 30 days’ notice). That includes the website, estimate follow-up, lead management and booking, review requests after every job, and reminders to past customers.
+Missed-call text-back is part of [The Peak System](https://northernpeaksystems.ca/pricing) at $297 a month, billed monthly in Canadian dollars, with no setup fee and no contract (cancel with 30 days’ notice). That includes estimate follow-up, review requests after every job and past-customer reactivation, plus the website.
 
 **Is there anything else I should know first?**
 
@@ -68,4 +68,4 @@ Setup time, what happens on the demo, and what you keep if you leave are all in 
 
 ## See it on your own business in a free demo.
 
-Book a free demo and we’ll answer your questions and tell you straight which plan fits your electrical company. The Peak System is $297 a month: website, missed-call text-back, estimate follow-up, lead management and booking, review requests, customer retention and Google Business Profile optimization. Billed monthly in Canadian dollars, no setup fee, no per-call fees, no contract. Most businesses are live within 7–10 days of completing setup.
+Book a free demo and we’ll answer your questions and tell you straight which plan fits your electrical company. The Peak System is $297 a month: missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website. Billed monthly in Canadian dollars, no setup fee, no per-call fees, no contract. Most businesses are live within 7–10 days of completing setup.

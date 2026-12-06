@@ -2,7 +2,7 @@
 
 > Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies.
 
-Northern Peak Systems · https://northernpeaksystems.ca · Markdown copy of the page · Updated 2026-12-02
+Northern Peak Systems · https://northernpeaksystems.ca · Markdown copy of the page · Updated 2026-12-05
 
 ---
 Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies.
@@ -69,7 +69,6 @@ Stay connected with past customers, send seasonal reminders, and turn previous p
 
 - **Seasonal Reminders** Automatically reach out before the season starts.
 - **Reactivation Campaigns** Bring back past customers for new work.
-- **Referral Requests *Coming soon*** Turn happy customers into new customers.
 - **Recurring Service Reminders** Keep your business top of mind year after year.
 
 ## Built for plumbers, HVAC, electricians, roofers and other trades.
@@ -120,7 +119,7 @@ Check out [our FAQ](https://northernpeaksystems.ca/faq) for answers to the most 
 
 **What do I actually get for $297?**
 
-A custom-built website plus the system behind it — missed-call text-back, lead and estimate follow-up, booking, review requests, and reactivation campaigns — hosted, set up, and supported. No setup fee.
+Missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website — hosted, set up and supported. No setup fee, no contract, cancel with 30 days’ notice.
 
 **Do I have to sign a contract?**
 
@@ -149,11 +148,11 @@ No per-call fees, no surprise invoices, no long-term contract — just one flat 
 
 Just need the website? We build it free — **$97/month** covers hosting, security, and updates. [See pricing →](https://northernpeaksystems.ca/pricing)
 
-Peak System
+The Peak System
 
 **$297** /month
 
-Website, missed-call text-back, lead and estimate follow-up, booking, and review requests.
+Missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website.
 
 Billed monthly in CAD · No setup fee · No contract
 
