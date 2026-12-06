@@ -11,8 +11,7 @@ const db = require("./db");
 const plans = require("./plans");
 const mail = require("./mail");
 const ghl = require("./ghl");
-const token = require("./token");
-const { SITE_URL, log } = require("./util");
+const { log } = require("./util");
 
 const T = "nps_customers";
 const ACTIVE = ["active", "trialing"];
@@ -22,10 +21,6 @@ const bySub = (id) => `stripe_subscription_id=eq.${db.enc(id)}`;
 async function getRow(subscriptionId) {
   const r = await db.select(T, `${bySub(subscriptionId)}&limit=1`);
   return r[0] || null;
-}
-
-async function findByEmail(email) {
-  return db.select(T, `email=eq.${db.enc(String(email).trim().toLowerCase())}&order=created_at.desc&limit=5`);
 }
 
 /** Status fields from a Stripe subscription object (works with older and newer API shapes). */
@@ -82,14 +77,10 @@ async function syncSubscription(subscriptionId) {
   const fields = subFields(sub);
   const before = await getRow(subscriptionId);
   // not ours (another product on this Stripe account), or a checkout whose first payment hasn't succeeded:
-  // no record yet, so the onboarding queue only lists people who actually paid
+  // no record yet, so the customer table only lists people who actually paid
   if (!before && (!fields.plan || ["incomplete", "incomplete_expired"].includes(sub.status))) return { row: null, before: null, sub };
   const saved = await db.upsert(T, fields, "stripe_subscription_id");
   return { row: saved[0], before, sub };
-}
-
-function onboardingLink(subscriptionId) {
-  return `${SITE_URL()}/client.html#t=${token.issue(subscriptionId)}`;
 }
 
 /** Shape used by the internal emails. */
@@ -102,7 +93,6 @@ function view(row) {
     businessName: ob.business_name,
     planLabel: plan.label,
     status: row.subscription_status,
-    onboarding: row.onboarding_status,
     source: Object.entries(row.attribution || {}).map(([k, v]) => `${k}=${v}`).join(", "),
     customerId: row.stripe_customer_id,
     subscriptionId: row.stripe_subscription_id,
@@ -154,34 +144,22 @@ async function runSteps(row, steps) {
 /** After Stripe confirms payment: welcome email, team notice, GHL purchase event. */
 async function afterPurchase(row) {
   const plan = plans.getPlan(row.plan);
-  const link = onboardingLink(row.stripe_subscription_id);
   await runSteps(row, [
     ["welcome_sent_at", Boolean(row.email), () =>
       mail.send({ to: row.email, ...mail.welcome({ name: row.name, planLabel: plan.label, priceLabel: plans.money(plan.amount), peak: row.plan === "peak" }) })],
     ["team_notified_at", true, () => mail.send({ to: mail.TEAM(), ...mail.teamPurchase(view(row)) })],
     ["ghl_purchase_sent_at", Boolean(process.env.GHL_WEBHOOK_URL), () =>
-      ghl.send("purchase_verified", ghlView(row), { onboarding_url: link, amount: plan.amount / 100, currency: "CAD" })],
+      ghl.send("purchase_verified", ghlView(row), { amount: plan.amount / 100, currency: "CAD" })],
   ]);
 }
 
-/** After setup is submitted: customer confirmation, team notice with the answers and file links, GHL event. */
-async function afterOnboarding(row, files = []) {
-  const plan = plans.getPlan(row.plan) || { label: row.plan };
-  const to = row.email || (row.onboarding_data && row.onboarding_data.email);
-  await runSteps(row, [
-    ["customer_confirm_sent_at", Boolean(to), () =>
-      mail.send({ to, ...mail.setupReceived({ name: row.name || (row.onboarding_data || {}).contact_name, planLabel: plan.label, answers: row.onboarding_data || {}, link: onboardingLink(row.stripe_subscription_id), fileCount: files.length }) })],
-    ["onboarding_notified_at", true, () => mail.send({ to: mail.TEAM(), replyTo: row.email || undefined, ...mail.teamOnboarding(view(row), row.onboarding_data || {}, files, row.plan) })],
-    ["ghl_onboarding_sent_at", Boolean(process.env.GHL_WEBHOOK_URL), () => ghl.send("onboarding_completed", ghlView(row))],
-  ]);
-}
 
 async function updateRow(subscriptionId, patch) {
   const r = await db.update(T, bySub(subscriptionId), patch);
   return r[0] || null;
 }
 
-/** Exported for the reminder job and cancellation emails: run fn once per customer, guarded by a timestamp column. */
+/** Exported for the cancellation emails: run fn once per customer, guarded by a timestamp column. */
 const sendOnce = once;
 
-module.exports = { sendOnce, release, T, ACTIVE, getRow, findByEmail, recordCheckout, syncSubscription, onboardingLink, afterPurchase, afterOnboarding, updateRow, view, ghlView, subFields };
+module.exports = { sendOnce, release, T, ACTIVE, getRow, recordCheckout, syncSubscription, afterPurchase, updateRow, view, ghlView, subFields };

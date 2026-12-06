@@ -1,5 +1,5 @@
 /**
- * Small helpers shared by the checkout / onboarding / webhook functions.
+ * Small helpers shared by the checkout / webhook functions.
  * (Lives outside netlify/functions so Netlify doesn't deploy it as an endpoint;
  * functions require it and the bundler includes it.)
  */

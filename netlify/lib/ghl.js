@@ -11,15 +11,11 @@ const { log } = require("./util");
 
 const TAGS = {
   customer: "NPS Customer",
-  onboardingRequired: "Onboarding Required",
-  onboardingComplete: "Onboarding Complete",
 };
 
 /** Suggested pipeline stage for each event (the GHL workflow decides what to do with it). */
 const STAGE = {
   purchase_verified: "New Purchase",
-  onboarding_started: "Awaiting Information",
-  onboarding_completed: "Setup in Progress",
 };
 
 function contactFields(c) {
@@ -34,7 +30,7 @@ function contactFields(c) {
 }
 
 /**
- * @param {string} event  purchase_verified | onboarding_started | onboarding_completed | payment_failed |
+ * @param {string} event  purchase_verified | payment_failed |
  *                        renewal_paid | subscription_status_changed | subscription_canceled | refund_issued
  * @param {object} c      customer row (nps_customers) plus optional extras
  */
@@ -46,8 +42,6 @@ async function send(event, c, extra = {}) {
   }
   const tags = [TAGS.customer];
   if (c.plan_tag) tags.push(c.plan_tag);
-  if (c.onboarding_status === "complete") tags.push(TAGS.onboardingComplete);
-  else tags.push(TAGS.onboardingRequired);
   const body = {
     event,
     sent_at: new Date().toISOString(),
@@ -57,7 +51,6 @@ async function send(event, c, extra = {}) {
     stripe_customer_id: c.stripe_customer_id || "",
     stripe_subscription_id: c.stripe_subscription_id || "",
     subscription_status: c.subscription_status || "",
-    onboarding_status: c.onboarding_status || "",
     pipeline_stage: STAGE[event] || "",
     tags,
     source: (c.attribution && (c.attribution.utm_source || c.attribution.ref)) || "",

@@ -6,10 +6,6 @@
 [functions]
   directory = "netlify/functions"
 
-# onboarding reminders (day 2 and day 5 after purchase), daily at 16:00 UTC = 10am Mountain (summer)
-[functions."onboarding-reminders"]
-  schedule = "0 16 * * *"
-
 [[redirects]]
   from = "/api/contact"
   to = "/.netlify/functions/contact"
@@ -35,11 +31,6 @@
 [[redirects]]
   from = "/api/client"
   to = "/.netlify/functions/client"
-  status = 200
-
-[[redirects]]
-  from = "/api/onboarding"
-  to = "/.netlify/functions/onboarding"
   status = 200
 
 # source, setup notes and tests are not public pages

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Offline tests for self-serve checkout, the Stripe webhook and onboarding.
+ * Offline tests for self-serve checkout, the Stripe webhook and the post-checkout page.
  *   node --test scripts/test-checkout.mjs
  * Stripe, Supabase (PostgREST), Resend and GoHighLevel are replaced by in-memory fakes,
  * so this runs without any credentials and never touches a real account.
@@ -24,7 +24,6 @@ Object.assign(process.env, {
   SUPABASE_URL: "https://db.test",
   SUPABASE_SERVICE_KEY: "sb_secret_unit",
   RESEND_API_KEY: "re_unit",
-  ONBOARDING_TOKEN_SECRET: "x".repeat(48),
   GHL_WEBHOOK_URL: "https://ghl.test/hook",
   SITE_URL: "https://site.test",
   TO_EMAIL: "team@test",
@@ -33,11 +32,11 @@ delete process.env.STRIPE_PORTAL_CONFIGURATION;
 
 /* ---------------- fakes ---------------- */
 const now = () => Math.floor(Date.now() / 1000);
-let db, stripeState, emails, ghlCalls, ghlFailures, emailFailures, files;
+let db, stripeState, emails, ghlCalls, ghlFailures, emailFailures;
 
 const UNIQUE = { nps_customers: ["stripe_subscription_id", "stripe_checkout_session_id"], nps_stripe_events: ["id"] };
 const DEFAULTS = {
-  nps_customers: () => ({ onboarding_status: "awaiting_information", onboarding_data: {}, attribution: {}, cancel_at_period_end: false, created_at: new Date().toISOString() }),
+  nps_customers: () => ({ attribution: {}, cancel_at_period_end: false, created_at: new Date().toISOString() }),
   nps_stripe_events: () => ({ status: "processing", attempts: 1, steps_done: [], alerted: false, received_at: new Date().toISOString() }),
 };
 function matches(row, params) {
@@ -112,27 +111,11 @@ function stripeApi(method, url, body) {
     const s = stripeState.subscriptions[decodeURIComponent(m[1])];
     return s ? [200, s] : [404, { error: { message: "No such subscription" } }];
   }
-  if (method === "POST" && p === "/billing_portal/sessions") return [200, { url: "https://billing.stripe.com/p/session/test", params: form(body) }];
-  if (method === "GET" && p === "/invoices") return [200, { data: [{ number: "NPS-0001", created: now(), total: 29700, currency: "cad", status: "paid", hosted_invoice_url: "https://invoice.stripe.com/i/1", invoice_pdf: "https://pay.stripe.com/invoice/1/pdf" }] }];
-  if (method === "GET" && (m = p.match(/^\/customers\/(.+)$/))) return [200, { id: m[1], invoice_settings: { default_payment_method: { card: { brand: "visa", last4: "4242", exp_month: 12, exp_year: 2034 } } } }];
   return [404, { error: { message: `unmocked ${method} ${p}` } }];
-}
-function storageApi(method, url, body) {
-  const p = new URL(url).pathname.replace("/storage/v1", "");
-  let m;
-  if (method === "POST" && (m = p.match(/^\/object\/upload\/sign\/client-files\/(.+)$/))) return [200, { url: `/object/upload/sign/client-files/${m[1]}?token=up_${files.length}` }];
-  if (method === "POST" && p === "/object/list/client-files") {
-    const prefix = body.prefix;
-    return [200, files.filter((f) => f.startsWith(prefix)).map((f) => ({ id: f, name: f.slice(prefix.length), created_at: new Date().toISOString(), metadata: { size: 1234, mimetype: "image/png" } }))];
-  }
-  if (method === "POST" && p === "/object/sign/client-files") return [200, body.paths.map((x) => ({ path: x, signedURL: `/object/sign/client-files/${x}?token=view` }))];
-  if (method === "DELETE" && p === "/object/client-files") { files = files.filter((f) => !body.prefixes.includes(f)); return [200, []]; }
-  return [404, { message: "unmocked storage" }];
 }
 globalThis.fetch = async (url, opts = {}) => {
   const method = opts.method || "GET";
   const respond = ([status, obj]) => ({ ok: status < 400, status, json: async () => obj, text: async () => JSON.stringify(obj) });
-  if (url.startsWith("https://db.test/storage/v1/")) return respond(storageApi(method, url, opts.body ? JSON.parse(opts.body) : undefined));
   if (url.startsWith("https://db.test/rest/v1/")) return respond(postgrest(method, url, opts.body ? JSON.parse(opts.body) : undefined, (opts.headers || {}).Prefer));
   if (url.startsWith("https://api.stripe.com/v1/")) return respond(stripeApi(method, url, opts.body));
   if (url === "https://api.resend.com/emails") {
@@ -158,10 +141,8 @@ globalThis.fetch = async (url, opts = {}) => {
 const fn = (name) => require(path.join(root, "netlify/functions", `${name}.js`)).handler;
 const checkout = fn("checkout");
 const webhook = fn("stripe-webhook");
-const onboarding = fn("onboarding");
-const reminders = require(path.join(root, "netlify/functions/onboarding-reminders.js")).run;
+const client = fn("client");
 const stripeLib = require(path.join(root, "netlify/lib/stripe.js"));
-const tokenLib = require(path.join(root, "netlify/lib/token.js"));
 
 const get = (q, extra = {}) => checkout({ httpMethod: "GET", path: "/api/checkout", headers: {}, queryStringParameters: q, ...extra });
 let evtSeq = 0;
@@ -170,7 +151,7 @@ function send(type, object, { id, secret = WHSEC, t } = {}) {
   return webhook({ httpMethod: "POST", headers: { "stripe-signature": stripeLib.signForTest(raw, secret, t) }, body: raw, isBase64Encoded: false });
 }
 const ob = async (body) => {
-  const r = await onboarding({ httpMethod: "POST", headers: {}, body: JSON.stringify(body) });
+  const r = await client({ httpMethod: "POST", headers: {}, body: JSON.stringify(body) });
   return { status: r.statusCode, body: JSON.parse(r.body) };
 };
 function purchase(plan, { sub = `sub_${plan}`, cs = `cs_test_${plan}0000000000`, paid = true, status = "active", email = "owner@example.com", created = now() } = {}) {
@@ -179,9 +160,6 @@ function purchase(plan, { sub = `sub_${plan}`, cs = `cs_test_${plan}0000000000`,
   return { sub, cs };
 }
 const customerRow = (sub) => db.nps_customers.find((r) => r.stripe_subscription_id === sub);
-const tokenFromWelcome = () => tokenLib.issue(db.nps_customers[db.nps_customers.length - 1].stripe_subscription_id); // the welcome email no longer carries a Hub link
-const BASE_ANSWERS = { business_name: "Pat's Plumbing", contact_name: "Pat Owner", email: "owner@example.com", phone: "780-555-0101", trade: "Plumbing", city: "Edmonton", region: "AB", country: "Canada", service_area: "Edmonton and St. Albert", has_website: "no", owns_domain: "no", desired_domain: "patsplumbing.ca", description: "Residential plumbing.", services: "Repairs, water heaters" };
-const PEAK_ANSWERS = { ...BASE_ANSWERS, uses_crm: "no", has_gbp: "yes", calls_number: "780-555-0101", missed_call: "yes" };
 
 beforeEach(() => {
   db = { nps_customers: [], nps_stripe_events: [] };
@@ -189,7 +167,6 @@ beforeEach(() => {
   ghlCalls = [];
   ghlFailures = 0;
   emailFailures = 0;
-  files = [];
   stripeState = {
     created: [],
     sessions: {},
@@ -251,7 +228,7 @@ test("Webhook rejects bad and replayed signatures", async () => {
 });
 
 /* ---------------- scenario A / B ---------------- */
-test("Scenario A: Base purchase -> customer record, one welcome, team notice, GHL, onboarding", async () => {
+test("Scenario A: Base purchase -> customer record, one welcome, team notice, GHL event", async () => {
   const { sub, cs } = purchase("base");
   const r = await send("checkout.session.completed", { id: cs, mode: "subscription", payment_status: "paid", subscription: sub });
   assert.equal(r.statusCode, 200);
@@ -264,46 +241,33 @@ test("Scenario A: Base purchase -> customer record, one welcome, team notice, GH
   assert.equal(emails.filter((e) => e.to === "team@test").length, 1);
   assert.equal(ghlCalls.length, 1);
   assert.equal(ghlCalls[0].event, "purchase_verified");
-  assert.deepEqual(ghlCalls[0].tags, ["NPS Customer", "Base System Subscription", "Onboarding Required"]);
+  assert.deepEqual(ghlCalls[0].tags, ["NPS Customer", "Base System Subscription"]);
+  assert.ok(!("onboarding_url" in ghlCalls[0]), "no Hub link goes to GHL");
   assert.equal(ghlCalls[0].stripe_subscription_id, sub);
-
-  const t = tokenFromWelcome();
-  const loaded = await ob({ action: "load", token: t });
-  assert.equal(loaded.status, 200);
-  assert.equal(loaded.body.customer.plan, "base");
-  const missing = await ob({ action: "submit", token: t, data: { ...BASE_ANSWERS, business_name: "" } });
-  assert.equal(missing.status, 422);
-  assert.equal(missing.body.fields.business_name, "required");
-  const done = await ob({ action: "submit", token: t, data: { ...BASE_ANSWERS, password: "hunter2" } });
-  assert.equal(done.status, 200);
-  assert.equal(customerRow(sub).onboarding_status, "complete");
-  assert.ok(!("password" in customerRow(sub).onboarding_data), "unknown fields are dropped");
-  assert.ok(emails.some((e) => e.subject.startsWith("Setup complete:")));
-  assert.equal(ghlCalls.at(-1).event, "onboarding_completed");
-  assert.ok(ghlCalls.at(-1).tags.includes("Onboarding Complete"));
+  const welcome = emails.find((e) => e.to === "owner@example.com");
+  assert.ok(welcome.subject.startsWith("You're in"));
+  assert.match(welcome.html, /setup form/);
+  assert.ok(!welcome.html.includes("#t="), "no Hub sign-in link");
+  assert.ok(!welcome.html.includes("The Peak System app"), "Base customers aren't told about an app sign-in");
 });
 
-test("Scenario B: Peak purchase requires the Peak system questions", async () => {
+test("Scenario B: Peak purchase is tagged for GHL and told about the app sign-in", async () => {
   const { sub, cs } = purchase("peak");
   await send("checkout.session.completed", { id: cs, mode: "subscription" });
-  const t = tokenFromWelcome();
-  const r1 = await ob({ action: "submit", token: t, data: BASE_ANSWERS });
-  assert.equal(r1.status, 422);
-  assert.equal(r1.body.fields.calls_number, "required");
-  const r2 = await ob({ action: "submit", token: t, data: { ...PEAK_ANSWERS, uses_crm: "yes" } });
-  assert.equal(r2.body.fields.crm_name, "required");
-  const r3 = await ob({ action: "submit", token: t, data: PEAK_ANSWERS });
-  assert.equal(r3.status, 200);
   assert.equal(customerRow(sub).plan, "peak");
   assert.ok(ghlCalls[0].tags.includes("Peak System Subscription"));
+  const welcome = emails.find((e) => e.to === "owner@example.com");
+  assert.ok(welcome.html.includes("The Peak System app"));
 });
 
 test("Success page verifies with Stripe; racing the webhook still sends one welcome", async () => {
   const { sub, cs } = purchase("peak");
   const v = await ob({ action: "verify", session_id: cs }); // success page first
   assert.equal(v.status, 200);
-  assert.ok(tokenLib.verify(v.body.token));
   assert.equal(v.body.customer.plan_label, "The Peak System");
+  assert.equal(v.body.amount, 297);
+  assert.ok(!("token" in v.body) && !("email" in v.body.customer), "the page gets nothing a stranger with the session id could misuse");
+  assert.equal((await ob({ action: "load", session_id: cs })).status, 400, "the Hub actions are gone");
   await send("checkout.session.completed", { id: cs, mode: "subscription" });
   await ob({ action: "verify", session_id: cs });
   assert.equal(emails.filter((e) => e.subject.startsWith("You're in")).length, 1);
@@ -311,35 +275,13 @@ test("Success page verifies with Stripe; racing the webhook still sends one welc
   assert.equal((await ob({ action: "verify", session_id: "../../etc" })).status, 400);
 });
 
-test("Old checkout links can't be replayed into the onboarding form", async () => {
+test("Old checkout links can't be replayed into the post-checkout page", async () => {
   const { cs } = purchase("base", { created: now() - 3 * 86400 });
   assert.equal((await ob({ action: "verify", session_id: cs })).status, 410);
 });
 
-/* ---------------- scenario D ---------------- */
-test("Scenario D: abandoned onboarding resumes securely", async () => {
-  const { sub, cs } = purchase("peak");
-  await send("checkout.session.completed", { id: cs, mode: "subscription" });
-  const t = tokenFromWelcome();
-  assert.equal((await ob({ action: "save", token: t, data: { business_name: "Pat's Plumbing", city: "Edmonton" } })).status, 200);
-  assert.equal(customerRow(sub).onboarding_status, "in_progress");
-  const back = await ob({ action: "load", token: t });
-  assert.equal(back.body.customer.data.business_name, "Pat's Plumbing");
-  // lost the email: ask for a new link (same reply for unknown addresses)
-  assert.equal((await ob({ action: "resend", email: "OWNER@example.com" })).status, 200);
-  assert.equal((await ob({ action: "resend", email: "owner@example.com" })).status, 200); // cooldown: no second email
-  assert.equal((await ob({ action: "resend", email: "stranger@example.com" })).status, 200);
-  assert.equal(emails.filter((e) => e.subject === "Your Client Hub sign-in link").length, 1);
-  // tampered / expired tokens get nothing
-  const forged = t.slice(0, -2) + (t.endsWith("A") ? "BB" : "AA");
-  assert.equal((await ob({ action: "load", token: forged })).status, 401);
-  const expired = tokenLib.issue(sub, 30, Date.now() - 31 * 86400 * 1000);
-  assert.equal((await ob({ action: "load", token: expired })).status, 401);
-  assert.equal((await ob({ action: "load", token: tokenLib.issue("sub_someone_else") })).status, 404);
-});
-
 /* ---------------- scenario E ---------------- */
-test("Scenario E: unpaid / failed payments never start onboarding", async () => {
+test("Scenario E: unpaid / failed payments never send a welcome", async () => {
   const { sub, cs } = purchase("base", { paid: false, status: "incomplete" });
   assert.equal((await send("checkout.session.completed", { id: cs, mode: "subscription" })).statusCode, 200);
   assert.equal(emails.length, 0);
@@ -349,7 +291,8 @@ test("Scenario E: unpaid / failed payments never start onboarding", async () => 
   assert.equal((await ob({ action: "verify", session_id: cs })).status, 402);
   await send("invoice.payment_failed", { subscription: sub, billing_reason: "subscription_create" });
   assert.equal(emails.length, 0);
-  assert.notEqual(customerRow(sub).onboarding_status, "complete");
+  assert.ok(customerRow(sub), "the attempt is recorded");
+  assert.equal(customerRow(sub).welcome_sent_at, undefined);
 });
 
 /* ---------------- scenario F ---------------- */
@@ -382,7 +325,6 @@ test("A failing CRM call is retried without re-sending the welcome, and alerts o
 test("Lifecycle: past_due, cancellation, renewal and refund are recorded, data kept", async () => {
   const { sub, cs } = purchase("peak");
   await send("checkout.session.completed", { id: cs, mode: "subscription" });
-  await ob({ action: "submit", token: tokenFromWelcome(), data: PEAK_ANSWERS });
   ghlCalls = [];
   const team = () => emails.filter((e) => e.subject.startsWith("Billing update")).length;
 
@@ -408,7 +350,7 @@ test("Lifecycle: past_due, cancellation, renewal and refund are recorded, data k
   await send("customer.subscription.deleted", { id: sub });
   const row = customerRow(sub);
   assert.equal(row.subscription_status, "canceled");
-  assert.equal(row.onboarding_data.business_name, "Pat's Plumbing", "nothing is deleted on cancel");
+  assert.equal(row.email, "owner@example.com", "nothing is deleted on cancel");
   assert.ok(ghlCalls.some((c) => c.event === "subscription_canceled"));
 });
 
@@ -418,7 +360,7 @@ test("Subscriptions for other products on the same Stripe account are ignored", 
   assert.equal(db.nps_customers.length, 0);
 });
 
-test("A declined first payment leaves no customer record in the onboarding queue", async () => {
+test("A declined first payment leaves no customer record", async () => {
   const { sub } = purchase("peak", { paid: false, status: "incomplete" });
   await send("customer.subscription.created", { id: sub });
   stripeState.subscriptions[sub].status = "incomplete_expired";
@@ -427,32 +369,8 @@ test("A declined first payment leaves no customer record in the onboarding queue
   assert.equal(emails.length, 0);
 });
 
-test("Billing portal only opens when enabled, for the token's own customer", async () => {
-  const { cs } = purchase("base");
-  await send("checkout.session.completed", { id: cs, mode: "subscription" });
-  const t = tokenFromWelcome();
-  assert.equal((await ob({ action: "portal", token: t })).status, 404);
-  process.env.STRIPE_PORTAL_CONFIGURATION = "bpc_test";
-  const r = await ob({ action: "portal", token: t });
-  assert.equal(r.status, 200);
-  assert.match(r.body.url, /^https:\/\/billing\.stripe\.com\//);
-  delete process.env.STRIPE_PORTAL_CONFIGURATION;
-});
-
 /* ---------------- customer emails ---------------- */
 const subjects = (to) => emails.filter((e) => !to || e.to === to).map((e) => e.subject);
-
-test("Submitting setup info emails the customer a confirmation, once", async () => {
-  const { cs } = purchase("peak");
-  await send("checkout.session.completed", { id: cs, mode: "subscription" });
-  const t = tokenFromWelcome();
-  await ob({ action: "submit", token: t, data: PEAK_ANSWERS });
-  await ob({ action: "submit", token: t, data: PEAK_ANSWERS });
-  const conf = emails.filter((e) => e.subject === "We've got your setup information");
-  assert.equal(conf.length, 1);
-  assert.equal(conf[0].to, "owner@example.com");
-  assert.ok(conf[0].html.includes("Pat&#39;s Plumbing") || conf[0].html.includes("Pat's Plumbing"));
-});
 
 test("A failed renewal emails the customer a pay-with-another-card link, once", async () => {
   const { sub, cs } = purchase("base");
@@ -499,105 +417,3 @@ test("Cancellation: withdrawn then rescheduled confirms again; an immediate canc
   assert.equal(subjects("owner@example.com").filter((s) => s === "Your Northern Peak Systems subscription has ended").length, 1);
 });
 
-test("Onboarding reminders go out on day 2 and day 5, once each, and stop when done", async () => {
-  const { sub, cs } = purchase("peak");
-  await send("checkout.session.completed", { id: cs, mode: "subscription" });
-  const done = purchase("base", { sub: "sub_done", cs: "cs_test_done00000000" });
-  await send("checkout.session.completed", { id: done.cs, mode: "subscription" });
-  const DAY = 86400000;
-  const t0 = Date.now();
-  for (const r of db.nps_customers) r.created_at = new Date(t0).toISOString();
-  customerRow("sub_done").onboarding_status = "complete";
-  const rem = () => subjects("owner@example.com").filter((s) => /start your build|Still need your setup details/.test(s));
-
-  await reminders(t0 + 1 * DAY);
-  assert.equal(rem().length, 0, "nothing on day 1");
-  await reminders(t0 + 2.1 * DAY);
-  await reminders(t0 + 2.2 * DAY);
-  assert.deepEqual(rem(), ["A few details and we can start your build"]);
-  customerRow(sub).reminder_1_sent_at = new Date(t0 + 2.1 * DAY).toISOString();
-  await reminders(t0 + 5.2 * DAY);
-  await reminders(t0 + 6 * DAY);
-  assert.equal(rem().length, 2);
-  assert.ok(rem()[1].startsWith("Still need your setup details"));
-  assert.ok(emails.filter((e) => /start your build/.test(e.subject))[0].html.includes("/client.html#t="));
-  await reminders(t0 + 30 * DAY);
-  assert.equal(rem().length, 2, "never more than two");
-});
-
-/* ---------------- Client Hub ---------------- */
-const hubCall = async (body) => {
-  const r = await require(path.join(root, "netlify/functions/client.js")).handler({ httpMethod: "POST", headers: {}, body: JSON.stringify(body) });
-  return { status: r.statusCode, body: JSON.parse(r.body) };
-};
-
-test("Client Hub load: plan, stage, billing (next payment, card, invoices) and files", async () => {
-  const { cs } = purchase("peak");
-  await send("checkout.session.completed", { id: cs, mode: "subscription" });
-  const t = tokenFromWelcome();
-  assert.ok(/setup form/.test(emails.find((e) => e.subject.startsWith("You're in")).html), "welcome email points to the emailed setup form");
-  const r = await hubCall({ action: "load", token: t });
-  assert.equal(r.status, 200);
-  const c = r.body.customer;
-  assert.equal(c.project_stage, "setup");
-  assert.equal(c.app_url, "https://app.northernpeaksystems.ca/");
-  assert.equal(c.billing.card.last4, "4242");
-  assert.equal(c.billing.invoices[0].number, "NPS-0001");
-  assert.ok(c.billing.next_payment_at);
-  assert.deepEqual(c.files, []);
-});
-
-test("Uploads: signed URL only in the customer's own folder, validated, listable, deletable", async () => {
-  const { sub, cs } = purchase("base");
-  await send("checkout.session.completed", { id: cs, mode: "subscription" });
-  const t = tokenFromWelcome();
-  const up = await hubCall({ action: "upload-url", token: t, filename: "Our Logo.PNG", size: 5000, type: "image/png", kind: "logo" });
-  assert.equal(up.status, 200);
-  assert.ok(up.body.upload_url.includes(`/client-files/${sub}/logo__`));
-  assert.ok(up.body.key.endsWith("__our-logo.png"));
-  files.push(`${sub}/${up.body.key}`); // what the browser upload would create
-  for (const bad of [{ type: "application/x-msdownload", kind: "logo", size: 10 }, { type: "image/png", kind: "logo", size: 30 * 1024 * 1024 }, { type: "image/png", kind: "secret", size: 10 }]) {
-    assert.equal((await hubCall({ action: "upload-url", token: t, filename: "x", ...bad })).status, 400);
-  }
-  const list = await hubCall({ action: "files", token: t });
-  assert.equal(list.body.files.length, 1);
-  assert.equal(list.body.files[0].kind, "logo");
-  assert.ok(list.body.files[0].url.includes("token=view"));
-  assert.equal((await hubCall({ action: "delete-file", token: t, key: "../other_sub/x.png" })).status, 400);
-  const del = await hubCall({ action: "delete-file", token: t, key: up.body.key });
-  assert.equal(del.body.files.length, 0);
-  assert.equal((await hubCall({ action: "upload-url", token: "forged", filename: "x.png", size: 10, type: "image/png", kind: "logo" })).status, 401);
-});
-
-test("Submitting setup moves the project to Build and sends the team the files", async () => {
-  const { sub, cs } = purchase("peak");
-  await send("checkout.session.completed", { id: cs, mode: "subscription" });
-  files.push(`${sub}/photo__1__truck.jpg`);
-  const r = await hubCall({ action: "submit", token: tokenFromWelcome(), data: { ...PEAK_ANSWERS, team_size: "2-5", main_goal: "More Google reviews" } });
-  assert.equal(r.status, 200);
-  assert.equal(customerRow(sub).project_stage, "build");
-  assert.equal(r.body.customer.project_stage, "build");
-  const team = emails.find((e) => e.subject.startsWith("Setup complete:"));
-  assert.ok(team.html.includes("truck.jpg"));
-  assert.ok(team.html.includes("More Google reviews"));
-  assert.ok(emails.find((e) => e.subject === "We've got your setup information").html.includes("/client.html#t="));
-});
-
-test("Expanded setup: optional fields validated only when filled, unknown fields dropped", async () => {
-  const { cs } = purchase("base");
-  await send("checkout.session.completed", { id: cs, mode: "subscription" });
-  const t = tokenFromWelcome();
-  const bad = await hubCall({ action: "submit", token: t, data: { ...BASE_ANSWERS, team_size: "a hundred", brand_style: "Rainbow" } });
-  assert.equal(bad.status, 422);
-  assert.equal(bad.body.fields.team_size, "invalid_option");
-  const ok = await hubCall({ action: "submit", token: t, data: { ...BASE_ANSWERS, hours: "Mon-Fri 8-5", gbp_email: "not-for-base" } });
-  assert.equal(ok.status, 200);
-});
-
-test("A customer who finished setup before stages existed shows as Build", async () => {
-  const { sub, cs } = purchase("base");
-  await send("checkout.session.completed", { id: cs, mode: "subscription" });
-  Object.assign(customerRow(sub), { onboarding_status: "complete", project_stage: "setup" });
-  const r = await hubCall({ action: "load", token: tokenFromWelcome() });
-  assert.equal(r.body.customer.project_stage, "build");
-});

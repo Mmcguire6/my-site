@@ -15,7 +15,7 @@
  * - On failure it answers 500 so Stripe retries, and alerts the team once.
  *
  * Env vars: STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET, SUPABASE_URL, SUPABASE_SERVICE_KEY,
- *           RESEND_API_KEY, ONBOARDING_TOKEN_SECRET, GHL_WEBHOOK_URL (optional), TO_EMAIL (optional)
+ *           RESEND_API_KEY, GHL_WEBHOOK_URL (optional), TO_EMAIL (optional)
  */
 const stripe = require("../lib/stripe");
 const events = require("../lib/events");

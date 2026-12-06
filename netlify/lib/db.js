@@ -1,5 +1,5 @@
 /**
- * Supabase (PostgREST) access for the checkout + onboarding records. Server only:
+ * Supabase (PostgREST) access for the checkout records. Server only:
  * uses the service key, and the tables have row-level security on with no public
  * policies, so nothing is readable from the browser. Schema: docs/supabase-checkout.sql
  *

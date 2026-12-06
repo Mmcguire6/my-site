@@ -163,6 +163,15 @@ Matt's decision: the magic-link Client Hub goes; customers use email and The Pea
 | 2026-12-06 | welcome email (netlify/lib/mail.js, customers.js) | No Hub button or sign-in sentence. Says a short setup form arrives within one business day; Peak customers are told their app sign-in details come by email too. Step 1 of "how it works" updated to match. Test helper issues the Hub token directly until part 2 removes the Hub API. | — | — |
 | 2026-12-06 | /welcome | Title and copy no longer mention the Client Hub; still forwards old Stripe success URLs to /client. | — | — |
 
+## 2026-12-06: Client Hub retired, part 2 (backend)
+
+| date | where | what changed | why | target query |
+|---|---|---|---|---|
+| 2026-12-06 | netlify/functions/client.js | Only the post-checkout `verify` action remains, and it no longer issues a sign-in token or returns the customer's email. load, save, submit, signin, upload-url, files, delete-file and portal are gone. | The Hub is retired. | — |
+| 2026-12-06 | deleted: netlify/functions/onboarding.js, onboarding-reminders.js, netlify/lib/token.js, fields.js, storage.js | Alias endpoint, day-2/day-5 reminder job, signed links, setup-field validation and the upload library removed. netlify.toml loses the /api/onboarding redirect and the daily schedule. | No code path used them any more. | — |
+| 2026-12-06 | netlify/lib/mail.js, customers.js, ghl.js | Sign-in-link, setup-received, reminder and team "setup complete" emails removed. GHL no longer receives onboarding_url, onboarding_status or the Onboarding Required/Complete tags; onboarding is the GHL workflow's job now. | — | — |
+| 2026-12-06 | scripts/test-checkout.mjs, scripts/dev-server.mjs, docs/checkout-setup.md | Tests down from 26 to 17 (Hub, upload, reminder and setup scenarios dropped; verify now asserts nothing sensitive is returned). Docs rewritten for the new flow and the GHL workflow's new duties. Supabase Hub columns and the client-files bucket are left in place, unused. | — | — |
+
 ### Held (historical): the list below was confirmed on 2026-12-01, see above
 
 - Google Maps post: "Reputation Management… sends those requests for you" and the CTA's "automatic review requests to every happy customer" (held in the post's front matter, `held_review_claims`)
