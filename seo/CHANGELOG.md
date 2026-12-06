@@ -269,6 +269,16 @@ All three come from the NEW gen_feature_pages.py (kit CSS read from features/lea
 | 2026-12-06 | /features/website, website_carousel.py, feature_blocks.py | The style extraction for carried-over blocks now keeps media queries, so the carousel and the app cards keep their tablet/phone layouts. Websites page regenerated. | Correctness | — |
 | 2026-12-06 | netlify.toml, CLAUDE.md | Forced 404 for the two new scripts; generator map updated. | — | — |
 
+## 2026-12-06: UX sweep, commit 5c (locations hub) and the deferred small fixes
+
+| date | where | what changed | why | target query |
+|---|---|---|---|---|
+| 2026-12-06 | /locations (gen_locations.py build_locations_index + HUB_CSS) | The five cities with pages are a card row at the top (name, one line, "Trades in … →"). The three merged cities are compact cards in one row under "Also in the service area", each with its distance label, intro and two sourced stats; their anchors (#red-deer, #fort-saskatchewan, #beaumont) still work for the old 301s. "By trade" gains "All trades" → /trades/. The "Based in Edmonton" band is centred with a 780px measure. | B19 | — |
+| 2026-12-06 | /features/lead-follow-up | Pipeline board column headers now match the number of cards shown in each column. | Low item | — |
+| 2026-12-06 | /terms | One-word section headings (Cancellation, Refunds, Liability, Indemnity, Contact) get the same gold accent as the two-word ones. | Low item | — |
+
+Still deferred (need assets or a design decision): the FAQ hero graphic with "AI AUTOMATION" baked in, blog featured images, the missed-call hero status-bar/notch overlap (couldn't reproduce in the stylesheet), the tiny step strip under the plumbing repeat-work mockup.
+
 ### Held (historical): the list below was confirmed on 2026-12-01, see above
 
 - Google Maps post: "Reputation Management… sends those requests for you" and the CTA's "automatic review requests to every happy customer" (held in the post's front matter, `held_review_claims`)
