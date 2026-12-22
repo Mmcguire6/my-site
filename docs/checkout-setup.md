@@ -1,6 +1,25 @@
 # Self-serve checkout: setup and operations
 
-**Flow:** Get Started → Stripe Checkout (server-created session, server-side price) → Stripe confirms payment →
+> **RETIRED 2026-12-22.** The $97 Base System / $297 Peak System self-serve checkout no longer takes orders.
+> In `netlify.toml`, `/api/checkout` and `/start/*` are 302 redirects to `/book` (free demo) with `force = true`,
+> so no visit, crawler or link preview opens a live Stripe Checkout session any more, and sales links already
+> sent land on the demo page. `netlify/functions/checkout.js` stays in the repo as dead code behind that redirect;
+> do not point anything at it again.
+>
+> **Still running:** `/api/stripe-webhook` (`netlify/functions/stripe-webhook.js`). The existing Base / Peak
+> subscribers (including the one past-due $297 subscription) and the GoHighLevel hand-off still use it, and it
+> ignores other products' prices on the same Stripe account (the app's NPS Essentials prices included). Existing
+> Base and Peak subscribers keep their current terms until they move to NPS Essentials. `/api/client` and
+> `/client.html` also stay for old post-checkout links.
+>
+> **What replaces it:** NPS Essentials (CA$147 a month or CA$1,470 a year), signed up in the NPS app at
+> `https://my.northernpeaksystems.ca`, which has its own Stripe webhook endpoint and portal configuration. When
+> the public sign-up opens, `/start/*` will point at `https://my.northernpeaksystems.ca/start?plan=essentials`.
+> Until then, "Book a free demo" is the way in. Everything below describes the retired flow and is kept for
+> reference and for operating the remaining legacy subscriptions only. Section 5's sales links no longer reach
+> Checkout, and section 7's go-live checklist must not be run.
+
+**Flow (retired):** Get Started → Stripe Checkout (server-created session, server-side price) → Stripe confirms payment →
 webhook records the customer in Supabase → welcome email + team notice + GoHighLevel event → the GHL workflow sends
 the setup form (and, for Peak, the app sign-in) → we build and go live.
 
@@ -103,7 +122,9 @@ set by the site; the rest are moved in GHL (by the form submission workflow or b
 
 Purchases do **not** opt anyone into SMS or marketing. Keep promotional campaigns behind your normal consent steps.
 
-## 5. Sales links (after a demo or a call)
+## 5. Sales links (after a demo or a call) (retired 2026-12-22)
+
+These links now 302 to `/book`; they no longer open Checkout. Kept for reference only.
 
 - `https://northernpeaksystems.ca/start/peak?ref=demo` (or `/start/base`): straight to Checkout for that plan.
 - Add `&email=owner@business.ca` to pre-fill their email, and `utm_source` / `utm_campaign` for cold email.
@@ -119,7 +140,7 @@ Purchases do **not** opt anyone into SMS or marketing. Keep promotional campaign
   `whsec_...` in `.env.local` as `STRIPE_WEBHOOK_SECRET`), open http://localhost:8790/pricing.html, click
   Get Started and pay with `4242 4242 4242 4242`, any future date, any CVC. Decline test: `4000 0000 0000 0002`.
 
-## 7. Go-live checklist
+## 7. Go-live checklist (retired 2026-12-22: do not run)
 
 1. Test mode passes scenarios A to H on a deployed test site (Stripe test keys in Netlify).
 2. Run `node scripts/stripe-setup.mjs --live` with the live key (creates live prices/portal), then `--webhook`
