@@ -41,6 +41,10 @@ Your Live Server check at mobile width is still the real QA; these are a head st
 | estimate-follow-up-1280.jpg | Estimate Follow-Up on a laptop. |
 | plumbing-390.jpg | Plumbing page on a phone, with the new $147 price card and trial line. |
 | plumbing-1280.jpg | Plumbing page on a laptop. |
+| platform-390.jpg | NPS Essentials (Platform) on a phone: the demo screens now show the app's real menu and its Home page (Up Next instead of appointments). Added in the adversarial review. |
+| platform-1280.jpg | NPS Essentials (Platform) on a laptop. |
+| lead-management-390.jpg | Lead Management on a phone, with the redrawn dashboard picture (no calendar, schedule or payments). Added in the adversarial review. |
+| lead-management-1280.jpg | Lead Management on a laptop. |
 
 ## Checklist: what changed
 
@@ -72,17 +76,31 @@ Fact-check fixes in this pass (SITE-6): the copy now says what the app actually 
 - [ ] City pages: "up to three friendly check-ins"; Edmonton's backwater-valve answer no longer says "unlimited edits".
 - [ ] netlify.toml: /CLAUDE.md now answers 404 (it answers 200 on the live site today).
 
+Adversarial review fixes (after SITE-6): the site matches the app, the decisions and the copy rules
+- [ ] Every demo screen (homepage, Platform, trade pages, Missed Call Recovery, Estimate Follow-Up) shows the app's real menu: Home, Inbox, Customers, Estimates, Reviews, Get More Work, Reports, Settings. No Calendar, Automations, Opportunities, Contacts, Marketing or pipeline.
+- [ ] Homepage Lead Management screen: Quotes Sent and Booked (not Appointments and Revenue), Lead Stages (New Leads, Replied, Quote Sent, Booked, Job Done), Up Next (not Upcoming Appointments), and the last steps are Follow-Up on day 3 then Job Won.
+- [ ] Estimate demos: the quote goes on your list (not "emailed"), the first check-in is 2 days later, and accepted means "Marked won, follow-ups stop" (not "ready for scheduling").
+- [ ] Past-customer demos: the next reminders say "When you have room" (nothing scheduled ahead); "retention flow" and "recurring reminder sequence" are gone.
+- [ ] The Lead Management picture and the Platform menu's small preview picture were redrawn from the corrected demo screens. Please look at both: they replace AI-made renders that showed calendars, appointments and card payments.
+- [ ] The link-preview picture (og-image.jpg) is the wordmark without "AI GROWTH SYSTEMS".
+- [ ] The menu says "Trades" (was "Solutions") and "Everything in one plan" (was "The complete solution").
+- [ ] Privacy section 9: file links expire within 10 minutes in the app, within a day for a picture sent by text (was "5 minutes").
+- [ ] Reputation Management: you send past customers the request from your Reviews page (no "we'll send them").
+- [ ] Trade pages and How it works: "up to three friendly check-ins" (no "until they say yes or no").
+- [ ] Locations: "a short setup list online, and your line goes live" (no "setup by email"). Book a free demo: "Pick a time that suits you" (no "we'll call you").
+
 Checks run on this branch
-- `python -I scripts/check_site_facts.py --require-app`: 55 pages, 55 clean; the app catalogue matches ($147, $1,470, 14 days, plan lines).
+- `python -I scripts/check_site_facts.py --require-app`: 55 pages, 55 clean; the app catalogue matches ($147, $1,470, 14 days, plan lines). Re-run after the adversarial review: still 55 of 55 clean.
+- Adversarial review: 2,355 internal links on 38 pages and 115 links in llms.txt and the .md copies all resolve; no page scrolls sideways at 390 px; no demo text sticks out of its card at 1,280 px.
 - Every generator, `sync_nav.py`, `build_sitemap` and `gen_md.py` ran without errors; a second run changes nothing.
 - Internal links: 2,805 links on 38 pages, plus llms.txt and the .md copies, all resolve (pages, netlify.toml redirects and #anchors). Nothing links to /api/checkout or /start/.
 - Launch plan search (`$97|$297|"price": "(97|297)"|charged at checkout|first month is charged|setup form`): no public page matches; only terms.html's older-plans clause, the internal docs, the legacy webhook code and CLAUDE.md.
 
 ## Not changed: for you to decide
 
-- Demo pictures still show screens the app doesn't have (Calendar, Automations, Opportunities, scheduled seasonal campaigns, "3 days later" follow-ups). They're labelled demo content (OPEN_DECISIONS SITE5-1).
-- "Follows up until the customer replies" (your positioning sentence) and "until they say yes or no" (trade pages): the app stops after three check-ins over 10 days.
-- Reputation Management: "Already have a list of past customers? We'll send them the same friendly request": the app sends these one customer at a time, by hand.
-- "Past customers reminded to book again" is a plan line (it comes from the app's catalogue). The launch notes say reactivation stays off until Twilio answers; if it's still off when customers go live, that line and the Customer Retention page promise something that isn't switched on yet.
-- The Book a free demo page says "15 minutes over Google Meet" (your rule in CLAUDE.md), but the Google booking page embedded on it says "Phone call", and the page's own lede says "Pick a time and we'll call you". The booking page's description also says "how the system would work for you". The Google side is your account's setting; we changed nothing there. Decide which it is, then make the two match.
+- "Follows up until the customer replies" is your positioning sentence (and the homepage and About lines that echo it); the app stops after three check-ins over 10 days. The other overclaims are fixed.
+- "Past customers reminded to book again" is a plan line (it comes from the app's catalogue). Reactivation stays off until Twilio answers; if it is still off when customers go live, that line and the Customer Retention page promise something that isn't switched on yet.
+- The Google booking page embedded on Book a free demo says "Phone call", while the page says "15 minutes over Google Meet" (your rule in CLAUDE.md). Our own wording no longer adds "we'll call you"; the Google side is your account's setting.
+- The app's setup list offers "Move my number over to Northern Peak" (a port-in), but Terms section 9 says your own number stays with your phone company, and your decision is that NPS keeps the business number and it can't be ported out. Decide before the first sign-up reaches that step (logged in OPEN_DECISIONS as REVIEW-1).
+- Feature-page addresses still contain old words (/features/crm-and-booking, /features/review-automation, /features/marketing-campaigns). Changing them needs redirects; they're not shown as text.
 - client.html (the retired checkout's return page) still describes the old emailed setup list; nothing links to it.

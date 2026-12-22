@@ -37,6 +37,8 @@ const PAGES = [
   ["customer-retention", "/features/marketing-campaigns.html"],
   ["estimate-follow-up", "/features/lead-follow-up.html"],
   ["plumbing", "/trades/plumbing.html"],
+  ["platform", "/platform.html"],
+  ["lead-management", "/features/crm-and-booking.html"],
 ];
 
 async function scrollThrough(page) {
