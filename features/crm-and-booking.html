@@ -8,13 +8,13 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=3">
 
 <title>Lead Management | Northern Peak Systems</title>
-<meta name="description" content="Every call, text, and form in one pipeline, plus appointment booking that syncs to your calendar and reminds customers. Part of The Peak System, $297/month.">
+<meta name="description" content="Every call, text and form in one inbox, with every lead and quote followed up until the customer replies. Part of NPS Essentials, $147 a month.">
 
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://northernpeaksystems.ca/features/crm-and-booking">
 <meta property="og:url" content="https://northernpeaksystems.ca/features/crm-and-booking">
 <meta property="og:title" content="Lead Management | Northern Peak Systems">
-<meta property="og:description" content="Every call, text, and form in one pipeline, plus appointment booking that syncs to your calendar and reminds customers. Part of The Peak System, $297/month.">
+<meta property="og:description" content="Every call, text and form in one inbox, with every lead and quote followed up until the customer replies. Part of NPS Essentials, $147 a month.">
 <meta property="og:site_name" content="Northern Peak Systems">
 <meta property="og:image" content="https://northernpeaksystems.ca/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -30,8 +30,8 @@
       "@type": "Service",
       "@id": "https://northernpeaksystems.ca/features/crm-and-booking#service",
       "name": "Lead Management",
-      "serviceType": "Lead management, inbox and online booking for home service businesses",
-      "description": "Every call, text, and form in one pipeline, plus appointment booking that syncs to your calendar and reminds customers. Part of The Peak System, $297/month.",
+      "serviceType": "Lead management and one inbox for home service businesses",
+      "description": "Every call, text and form in one inbox, with every lead and quote followed up until the customer replies. Part of NPS Essentials, $147 a month.",
       "provider": {
         "@id": "https://northernpeaksystems.ca/#org"
       },
@@ -40,17 +40,42 @@
         "name": "Canada"
       },
       "url": "https://northernpeaksystems.ca/features/crm-and-booking",
-      "offers": {
-        "@type": "Offer",
-        "price": "297",
-        "priceCurrency": "CAD",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "price": "297",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "NPS Essentials, monthly",
+          "price": "147",
           "priceCurrency": "CAD",
-          "unitText": "month"
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "147",
+            "priceCurrency": "CAD",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": "1",
+              "unitCode": "MON"
+            }
+          },
+          "description": "$147 a month, month to month. No setup fee, no contract, no GST. Nothing is charged until 14 days after your office line goes live."
+        },
+        {
+          "@type": "Offer",
+          "name": "NPS Essentials, yearly",
+          "price": "1470",
+          "priceCurrency": "CAD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "1470",
+            "priceCurrency": "CAD",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": "1",
+              "unitCode": "ANN"
+            }
+          },
+          "description": "$1,470 a year: ten months' price for twelve, two months free. No setup fee, no GST. Nothing is charged until 14 days after your office line goes live."
         }
-      }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -64,7 +89,7 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "The Peak System",
+          "name": "NPS Essentials",
           "item": "https://northernpeaksystems.ca/platform"
         },
         {
@@ -85,10 +110,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is The Peak System?",
+      "name": "What is NPS Essentials?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It’s missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus your website — all connected so they work as one. Most businesses run these as separate apps that don’t talk to each other; we wire them together."
+        "text": "It’s missed-call text-back, quote follow-up, review requests and reminders to past customers, plus a website built and looked after for you, in one plan for $147 a month. Most businesses run these as separate apps that don’t talk to each other; with us they’re all in one place."
       }
     },
     {
@@ -109,10 +134,10 @@
     },
     {
       "@type": "Question",
-      "name": "How long does it take to launch?",
+      "name": "How long does setup take?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most businesses are live within 7–10 days of completing setup. Setups with several integrations can take a little longer — we’ll give you a clear timeline up front."
+        "text": "After you sign up, you fill in a short setup list, then we set up your line and build your website with you and walk you through it. Your 14 days start when your office line goes live. You never pay for setup time."
       }
     },
     {
@@ -120,7 +145,7 @@
       "name": "What kind of support do I get?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Direct support from the team that builds your system — no call centres, no ticket queues. Edits and questions are handled quickly."
+        "text": "Direct support from the people who set up your line and build your website — no call centres, no ticket queues. Reply to any of our emails or call us, and we answer as soon as we can."
       }
     }
   ]
@@ -849,9 +874,9 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
     <div class="wrap fp-hero-grid">
         <div class="fp-hero-copy">
             <span class="fp-kick">Lead Management</span>
-            <h1 class="fp-h1" id="fp-title">Every lead, call,&nbsp;text <span class="gold">and booking in one app.</span></h1>
-            <p class="fp-sub">Leads, calls, texts, bookings, reviews, and follow-ups run from one app &mdash; so nothing slips through the cracks.</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="feature-hero">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-ink" data-cta-loc="feature-hero">Get Started</a></div>
+            <h1 class="fp-h1" id="fp-title">Every lead, call&nbsp;and text <span class="gold">in one app.</span></h1>
+            <p class="fp-sub">Leads, calls, texts, quotes, reviews and follow-ups run from one app &mdash; so nothing slips through the cracks.</p>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="feature-hero">Book a free demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-ink" data-cta-loc="feature-hero">See pricing</a></div>
             <ul class="fp-pills">
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>All-in-one platform</li>
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No more tool-hopping</li>
@@ -875,7 +900,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
         <ul class="fp-bens">
             <li><span class="fp-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.5 5.1 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.5-6.9A2 2 0 0 0 16.8 4H7.2a2 2 0 0 0-1.7 1.1z"/></svg></span><div><b>Calls, texts and forms in one inbox</b><p>Every way a customer reaches you lands in the same place.</p></div></li>
             <li><span class="fp-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3 6h.01M3 12h.01M3 18h.01"/></svg></span><div><b>Every lead has a next step</b><p>See every lead, stage and opportunity in one clean list.</p></div></li>
-            <li><span class="fp-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><div><b>Bookings sync to your calendar</b><p>Customers pick a time, and reminders go out without you.</p></div></li>
+            <li><span class="fp-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><div><b>Bring your customers with you</b><p>Your past customers and open quotes come with you, so the list starts full.</p></div></li>
         </ul>
     </div>
 </section>
@@ -890,7 +915,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
         <ol class="fp-steps">
             <li><span class="fp-step-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.9 2z"/></svg></span><b>Someone reaches out</b><p>Call, text, form, or message comes in.</p></li>
             <li><span class="fp-step-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></span><b>Captured instantly</b><p>Added to your list without lifting a finger.</p></li>
-            <li><span class="fp-step-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><b>Booked &amp; followed up</b><p>Reminders and follow-ups handle the chase.</p></li>
+            <li><span class="fp-step-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg></span><b>Followed up</b><p>Follow-up texts handle the chase until they reply.</p></li>
             <li><span class="fp-step-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></span><b>Job done. Review earned.</b><p>Keep your list full with happy customers.</p></li>
         </ol>
     </div>
@@ -915,15 +940,13 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                 <div><b class="t">Lead Management</b><p>See every lead, stage and opportunity in one clean pipeline.</p></div>
             </div>
 <div class="cbt-card">
-                <div class="cbt-mock" aria-hidden="true">
-                    <div class="cbt-cal">
-                        <span class="d">Mon 15</span><span class="d">Tue 16</span><span class="d">Wed 17</span>
-                        <span class="ev" style="background:#c2903c;grid-column:1;">Roof Estimate 9:00 AM</span>
-                        <span class="ev" style="background:#1a73e8;grid-column:2;">Kitchen Reno 11:00 AM</span>
-                        <span class="ev" style="background:#1e8e3e;grid-column:3;">Furnace Install 2:00 PM</span>
-                    </div>
+                <div class="cbt-mock cbt-pipe" aria-hidden="true">
+                    <span class="h">This month</span>
+                    <div><i style="background:#d2a24c;"></i>Calls<u>42</u></div>
+                    <div><i style="background:#1a73e8;"></i>Quotes sent<u>11</u></div>
+                    <div><i style="background:#1e8e3e;"></i>New reviews<u>6</u></div>
                 </div>
-                <div><b class="t">Online Booking</b><p>Sync your calendar, book jobs, send reminders &mdash; automatically.</p></div>
+                <div><b class="t">Monthly Report</b><p>Your calls, quotes and reviews in one report, every month.</p></div>
             </div>
 <div class="cbt-card">
                 <div class="cbt-mock cbt-msg" aria-hidden="true">
@@ -932,7 +955,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                         Hey! Thanks for reaching out. When works best for you this week?
                     </div>
                 </div>
-                <div><b class="t">Automated Texts</b><p>Never miss a follow-up. Instant replies and follow-up sequences.</p></div>
+                <div><b class="t">Follow-Up Texts</b><p>Never miss a follow-up. Instant replies and follow-up sequences.</p></div>
             </div>
 <div class="cbt-card">
                 <div class="cbt-mock cbt-rev" aria-hidden="true">
@@ -954,11 +977,11 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
             <p class="fp-p">The short version on the app and your data. For everything else, see <a href="../faq.html">the FAQ</a>.</p>
         </div>
         <div class="fp-faq-list">
-            <details><summary>What is The Peak System?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>It&rsquo;s missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus your website &mdash; all connected so they work as one. Most businesses run these as separate apps that don&rsquo;t talk to each other; we wire them together.</p></details>
+            <details><summary>What is NPS Essentials?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>It&rsquo;s missed-call text-back, quote follow-up, review requests and reminders to past customers, plus a website built and looked after for you, in one plan for $147 a month. Most businesses run these as separate apps that don&rsquo;t talk to each other; with us they&rsquo;re all in one place.</p></details>
             <details><summary>Is my data and client information secure?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Yes. Messages and lead data are handled securely, kept only as long as you want them, and managed with Canadian privacy rules in mind. We walk through the specifics for your business during setup.</p></details>
             <details><summary>Do I need a new phone number?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>No. You keep your existing number. We add a local number that rings straight to your phone, and that&rsquo;s the one that texts people back when you miss a call. Put it on your website, your trucks and your Google listing.</p></details>
-            <details><summary>How long does it take to launch?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Most businesses are live within 7&ndash;10 days of completing setup. Setups with several integrations can take a little longer &mdash; we&rsquo;ll give you a clear timeline up front.</p></details>
-            <details><summary>What kind of support do I get?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Direct support from the team that builds your system &mdash; no call centres, no ticket queues. Edits and questions are handled quickly.</p></details>
+            <details><summary>How long does setup take?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>After you sign up, you fill in a short setup list, then we set up your line and build your website with you and walk you through it. Your 14 days start when your office line goes live. You never pay for setup time.</p></details>
+            <details><summary>What kind of support do I get?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Direct support from the people who set up your line and build your website &mdash; no call centres, no ticket queues. Reply to any of our emails or call us, and we answer as soon as we can.</p></details>
         </div>
     </div>
 </section>
@@ -968,8 +991,8 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
         <div class="fp-cta-copy">
             <span class="fp-kick">Everything in one place</span>
             <h2 class="fp-h2">See your leads <span class="gold">in one place.</span></h2>
-            <p class="fp-p">See how everything comes together in The Peak System. Book a free demo. Lead management is <a href="../pricing.html">included in The Peak System at $297/month</a>.</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="feature-cta">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="feature-cta">Get Started</a></div>
+            <p class="fp-p">See how everything comes together in NPS Essentials. Book a free demo. Lead management is <a href="../pricing.html">included in NPS Essentials at $147 a month</a>.</p>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="feature-cta">Book a free demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="feature-cta">See pricing</a></div>
         </div>
     </div>
 </section>

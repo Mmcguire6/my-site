@@ -8,8 +8,12 @@ original page in website_carousel.py. Header, mobile menu and footer come from i
 
 Structure (same as lead-follow-up): hero with the laptop/phone mockup → problem band → example designs (carousel) →
 how it works (four steps) → what's included → FAQ (answers copied from /faq) → photo CTA.
-Facts: Base System $97/month, website only (designed, built, hosted, cared for; no setup fee). The Peak System
-$297/month adds text-back, follow-up, reviews and reactivation. No invented numbers. Nothing is "free".
+Facts (NPS Essentials, Matt's decisions 2026-12-22): the website is "a website built and looked after for you",
+included in NPS Essentials (price and plan name from site_facts.py); there is no website-only plan. Matt builds and
+looks after each website by hand, so nothing automatic, instant or picked from templates, no "unlimited edits", no
+"local SEO" results and no build time. Ownership follows terms.html section 10: the domain and content are the
+customer's; design, code and hosting are part of the subscription and the site comes down when the plan ends.
+No invented numbers. Nothing is "free".
 
 After running this: python sync_nav.py (the page is hand-maintained in gen_features.py's list: "custom": True).
 """
@@ -20,6 +24,7 @@ import re
 from pathlib import Path
 from sync_nav import apply_nav
 import website_carousel as carousel
+import site_facts as F
 
 ROOT = Path(__file__).parent
 STYLE_SOURCE = ROOT / "features" / "lead-follow-up.html"
@@ -28,8 +33,9 @@ SITE = "https://northernpeaksystems.ca"
 URL = f"{SITE}/features/website"
 
 TITLE = "Websites & SEO | Northern Peak Systems"
-DESC = ("Your website, designed and built, plus hosting, security, unlimited edits and local SEO for $97/month (Base System). "
-        "Live 7–10 days after setup. Want everything? The Peak System is $297/month.")
+DESC = (f"A website built and looked after for you, included in {F.PLAN_LABEL}: we build it with you, host it, keep it "
+        f"working and make reasonable changes you ask for. {F.MONTHLY_LINE} or {F.ANNUAL_LINE}, with missed-call "
+        "text-back, quote follow-up and review requests.")
 
 CHECK = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" '
          'stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>')
@@ -60,9 +66,9 @@ def svg(name: str, w: str = "1.8") -> str:
 # ---------------------------------------------------------------- copy
 
 H1 = 'Get found. <span class="gold">Get the call.</span>'
-SUB = ("A fast website built for your trade, with local SEO so nearby customers find you and every button, form and "
-       "number wired to reach you. Designed and built, then hosted and cared for, for $97/month.")
-PILLS = ["Designed and built for your trade", "Hosting, security and unlimited edits", "Live 7&ndash;10 days after setup"]
+SUB = ("A fast website for your trade, with every button, form and number set up to reach you. We build it with you, "
+       f"then host it and look after it while you&rsquo;re subscribed, as part of {F.PLAN_LABEL}.")
+PILLS = ["Built with you, for your trade", "Hosted and looked after for you", f"Included in {F.PLAN_LABEL}"]
 
 PROBLEM_H2 = "Does your website bring in calls?"
 PROBLEM_P = ("Most trades websites were built once and left alone. They look fine on a desktop, load slowly on a phone, and "
@@ -71,7 +77,7 @@ PROBLEM_P = ("Most trades websites were built once and left alone. They look fin
 PROBLEM = [
     ("mobile", "Does it load fast on a phone?", "That&rsquo;s where your customers are when they need you. A slow page is a closed door."),
     ("phone", "Can they reach you in one tap?", "Click-to-call, a short form and your number on every page. No digging."),
-    ("search", "Does it show up for your trade and your town?", "Local SEO foundations so the people nearby who search for what you do find you."),
+    ("search", "Does it show up for your trade and your town?", "Your services and your service area on every page, the way people nearby search for what you do."),
 ]
 
 DESIGNS_H2 = 'Websites that showcase <span class="gold">your best work.</span>'
@@ -79,49 +85,50 @@ DESIGNS_P = ("Concept designs for a dozen trades, showing the style and quality 
              "These are examples, not client sites.")
 
 STEPS = [
-    ("pen", "Tell us about your business", "A short setup form we email you: services, service area, your logo and photos."),
-    ("build", "We design and build it", "Hand-built around your trade and your brand, with local SEO foundations from the start."),
+    ("pen", "Tell us about your business", "A short setup list after you sign up: services, service area, your logo and photos."),
+    ("build", "We build it with you", "Built by hand around your trade and your brand."),
     ("eye", "You review, we adjust", "We walk you through it and make your changes before anything goes live."),
-    ("rocket", "It goes live, and stays cared for", "Hosted, secured and updated by us. Most businesses are live within 7&ndash;10 days of completing setup."),
+    ("rocket", "It goes live, and we look after it", "We host it, keep it working and make reasonable changes you ask for while you&rsquo;re subscribed."),
 ]
 
-INCLUDED_H2 = "What comes with the $97 plan?"
+INCLUDED_KICK = f"Included in {F.PLAN_LABEL} &middot; {F.MONTHLY_LINE}"
+INCLUDED_H2 = "What comes with your website?"
 INCLUDED = [
-    ("pen", "Custom design", "Built around your brand and your goals, not a template on rented software."),
-    ("edit", "Unlimited edits", "Ask for changes any time, at no extra cost."),
-    ("search", "Local SEO foundations", "Built so nearby customers can find you."),
-    ("lock", "Hosting and SSL security", "Fast, secure and always online."),
-    ("form", "Contact forms and click-to-call", "Capture leads and quote requests from every page."),
+    ("pen", "Built for your business", "Built by hand around your brand and your trade, with you."),
+    ("edit", "Changes when you ask", "We make reasonable changes you ask for while you&rsquo;re subscribed."),
+    ("search", "Your trade and your town", "Your services and service area on every page, so nearby customers know you&rsquo;re the right call."),
+    ("lock", "Hosting and SSL security", "Hosted and kept secure by us."),
+    ("form", "Quote forms and click-to-call", F.h(F.APP_PLAN_LINES[3]) + "."),
     ("image", "Gallery and Google Maps", "Show off your work and help customers find you."),
 ]
-INCLUDED_NOTE = ("The Base System is <b>$97/month</b>, website only. Want the website plus missed-call text-back, estimate "
-                 "follow-up, review requests and past-customer reactivation? That&rsquo;s <a href=\"../pricing.html\">The Peak "
-                 "System at $297/month</a>.")
+INCLUDED_NOTE = (f"Your website comes with <b>{F.PLAN_LABEL}</b>: {F.MONTHLY_LINE}, or {F.ANNUAL_LINE}, together with "
+                 "missed-call text-back, quote follow-up, review requests and reminders to past customers. "
+                 "<a href=\"../pricing.html\">See pricing</a>.")
 
 # answers copied from /faq so the two never disagree
 FAQS = [
     ("Do you do SEO?",
-     "Yes. Local SEO is included in both plans &mdash; we help you rank in Google&rsquo;s map results and get found by "
-     "customers searching in your area."),
+     "Every website we build lists your services, your service area and your number on every page, so search engines and "
+     "customers can tell what you do and where. We don&rsquo;t promise rankings: nobody honest can. For the map results, "
+     "your Google Business Profile matters most; here&rsquo;s <a href=\"../blog/why-isnt-my-business-on-google-maps.html\">why "
+     "a business doesn&rsquo;t show up on Google Maps</a>."),
     ("What if I already have a website?",
-     "That&rsquo;s fine. We can rebuild it, improve it, or connect the system to what you already have. Book a Demo and "
-     "we&rsquo;ll tell you straight whether to rebuild or build on what you&rsquo;ve got."),
-    ("How long does it take to launch?",
-     "Most businesses are live within 7&ndash;10 days of completing setup. Setups with several integrations can take a "
-     "little longer &mdash; we&rsquo;ll give you a clear timeline up front."),
+     f"That&rsquo;s fine. We can build you a new one as part of {F.PLAN_LABEL}, or add a quote form to the site you&rsquo;ve "
+     "got so its inquiries come straight to your phone. Book a free demo and we&rsquo;ll tell you straight which makes more "
+     "sense."),
+    (F.SETUP_QUESTION, F.h(F.SETUP_ANSWER)),
     ("Do I own my website?",
-     "Your domain and everything you give us (logo, photos, copy) are yours. The website itself is built and owned by us, "
-     "and your monthly plan keeps it hosted, secure, and up to date. That&rsquo;s how we can build it with no setup fee. "
-     "If you ever cancel, you keep your domain and content; if you&rsquo;d rather own the site outright, ask us about a "
-     "one-time buyout."),
+     "Your domain and everything you give us (logo, photos, wording) are yours. The website&rsquo;s design, code and hosting "
+     "are part of your subscription, which is how there&rsquo;s no setup fee. If you leave, you keep your domain and your "
+     "content; the website itself comes down when your plan ends."),
     ("What kind of support do I get?",
-     "Direct support from the team that builds your system &mdash; no call centres, no ticket queues. Edits and questions "
-     "are handled quickly."),
+     "Direct support from the people who set up your line and build your website &mdash; no call centres, no ticket "
+     "queues. Reply to any of our emails or call us, and we answer as soon as we can."),
 ]
 
 CTA_H2 = 'Get a website that <span class="gold">brings in more work.</span>'
-CTA_P = ("Book a free demo and we&rsquo;ll tell you straight whether to rebuild or build on what you&rsquo;ve got. The "
-         "Base System is $97/month, website only; <a href=\"../pricing.html\">The Peak System</a> is $297/month for everything.")
+CTA_P = ("Book a free demo and we&rsquo;ll tell you straight whether to rebuild or build on what you&rsquo;ve got. Your "
+         f"website comes with <a href=\"../pricing.html\">{F.PLAN_LABEL}</a>, {F.MONTHLY_LINE}.")
 
 EXTRA_CSS = """
 /* Websites & SEO on the lead-follow-up kit */
@@ -149,15 +156,13 @@ def _plain(s: str) -> str:
 def _ld() -> str:
     graph = {"@context": "https://schema.org", "@graph": [
         {"@type": "Service", "@id": URL + "#service", "name": "Websites & SEO",
-         "serviceType": "Website design, hosting and local SEO for home service businesses",
+         "serviceType": "Website design and hosting for home service businesses",
          "description": _plain(DESC), "provider": {"@id": SITE + "/#org"},
          "areaServed": {"@type": "Country", "name": "Canada"}, "url": URL,
-         "offers": {"@type": "Offer", "price": "97", "priceCurrency": "CAD",
-                    "priceSpecification": {"@type": "UnitPriceSpecification", "price": "97", "priceCurrency": "CAD",
-                                           "unitText": "month"}}},
+         "offers": F.ld_offers()},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
-            {"@type": "ListItem", "position": 2, "name": "The Peak System", "item": SITE + "/platform"},
+            {"@type": "ListItem", "position": 2, "name": F.PLAN_LABEL, "item": SITE + "/platform"},
             {"@type": "ListItem", "position": 3, "name": "Websites & SEO", "item": URL}]}]}
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": _plain(q), "acceptedAnswer": {"@type": "Answer", "text": _plain(a)}} for q, a in FAQS]}
@@ -221,7 +226,7 @@ def page_html() -> str:
             <span class="fp-kick">Websites &amp; SEO</span>
             <h1 class="fp-h1" id="fp-title">{H1}</h1>
             <p class="fp-sub">{SUB}</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="feature-hero">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-ink" data-cta-loc="feature-hero">Get Started</a></div>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="feature-hero">{F.BOOK_LABEL} <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-ink" data-cta-loc="feature-hero">See pricing</a></div>
             <ul class="fp-pills">
 {pills}
             </ul>
@@ -264,7 +269,7 @@ def page_html() -> str:
     <div class="wrap">
         <div class="fp-head">
             <span class="fp-kick fp-kick-c">How it works</span>
-            <h2 class="fp-h2">From setup form to live site in four steps.</h2>
+            <h2 class="fp-h2">From setup list to live site in four steps.</h2>
             <p>No technical work on your side. You tell us about the business; we do the rest.</p>
         </div>
         <ol class="fp-steps">
@@ -276,7 +281,7 @@ def page_html() -> str:
 <section class="fp-cream fp-sec fp-sec-tight reveal" id="included">
     <div class="wrap">
         <div class="fp-head">
-            <span class="fp-kick fp-kick-c">Included in the Base System &middot; $97/month</span>
+            <span class="fp-kick fp-kick-c">{INCLUDED_KICK}</span>
             <h2 class="fp-h2">{INCLUDED_H2}</h2>
         </div>
         <ul class="fp-bens">
@@ -305,7 +310,7 @@ def page_html() -> str:
             <span class="fp-kick">Ready to get started?</span>
             <h2 class="fp-h2">{CTA_H2}</h2>
             <p class="fp-p">{CTA_P}</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="feature-cta">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="feature-cta">Get Started</a></div>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="feature-cta">{F.BOOK_LABEL} <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="feature-cta">See pricing</a></div>
         </div>
     </div>
 </section>
@@ -333,10 +338,10 @@ document.querySelectorAll('.reveal').forEach(function(el){{io.observe(el);}});
 def main() -> None:
     html = apply_nav(page_html(), depth=1)
     body = re.sub(r"<[^>]+>", " ", html[html.find("<main"):html.find("</main>")])
-    for w in ("built free", "free website", "Summit"):
+    for w in ("built free", "free website", "Summit", "unlimited edits", "local SEO", "integration", "$97"):
         if w.lower() in body.lower():
             raise RuntimeError(f"forbidden copy on the page: {w!r}")
-    if "Book a Free Demo" in body:  # the button label is "Book a Demo"; "book a free demo" in a sentence is fine
+    if "Book a Free Demo" in body:  # the button label is site_facts.BOOK_LABEL ("Book a free demo")
         raise RuntimeError("forbidden button label on the page: 'Book a Free Demo'")
     OUT.write_bytes(html.encode("utf-8"))
     print("wrote", OUT.relative_to(ROOT).as_posix())

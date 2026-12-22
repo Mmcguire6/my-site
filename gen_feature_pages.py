@@ -11,7 +11,10 @@ Header, mobile menu and footer come from index.html via sync_nav.apply_nav().
 Structure (same as lead-follow-up and /features/website): hero → problem band → how it works → product view → FAQ →
 photo CTA. All copy comes from the previous versions of these pages and from /faq; no new claims, no numbers that
 aren't already on the site (the BrightLocal 68% line keeps its source). "Smart" is a banned word, so the old
-"Smart Booking" card is "Online Booking". After running this: python sync_nav.py.
+"Smart Booking" card was "Online Booking"; since NPS Essentials (the one plan sold, Matt's decisions 2026-12-22)
+has no online booking or calendar, that card is swapped at build time for the monthly report (CRM_CARDS below) and
+no page claims booking. Prices, the plan name and the setup answer come from site_facts.py; page buttons say
+"Book a free demo". After running this: python sync_nav.py.
 """
 from __future__ import annotations
 import html as H
@@ -20,6 +23,7 @@ import re
 from pathlib import Path
 from sync_nav import apply_nav
 import feature_blocks as blocks
+import site_facts as F
 
 ROOT = Path(__file__).parent
 STYLE_SOURCE = ROOT / "features" / "lead-follow-up.html"
@@ -55,12 +59,10 @@ def svg(name: str, w: str = "1.8") -> str:
 
 # ---------------------------------------------------------------- shared FAQ answers (copied from /faq and the trade pages)
 
-FAQ_LAUNCH = ("How long does it take to launch?",
-              "Most businesses are live within 7&ndash;10 days of completing setup. Setups with several integrations can take a "
-              "little longer &mdash; we&rsquo;ll give you a clear timeline up front.")
+FAQ_LAUNCH = (F.SETUP_QUESTION, F.h(F.SETUP_ANSWER))
 FAQ_SUPPORT = ("What kind of support do I get?",
-               "Direct support from the team that builds your system &mdash; no call centres, no ticket queues. Edits and "
-               "questions are handled quickly.")
+               "Direct support from the people who set up your line and build your website &mdash; no call centres, no "
+               "ticket queues. Reply to any of our emails or call us, and we answer as soon as we can.")
 FAQ_SECURE = ("Is my data and client information secure?",
               "Yes. Messages and lead data are handled securely, kept only as long as you want them, and managed with Canadian "
               "privacy rules in mind. We walk through the specifics for your business during setup.")
@@ -70,10 +72,40 @@ FAQ_NUMBER = ("Do I need a new phone number?",
 FAQ_LEGAL = ("Is this legal in Canada?",
              "Yes. Every text names your business and stops the moment the customer asks, and texts only go to people who have "
              "called or hired you; the details are in our <a href=\"../privacy.html\">privacy policy</a>.")
-FAQ_WHAT = ("What is The Peak System?",
-            "It&rsquo;s missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus your "
-            "website &mdash; all connected so they work as one. Most businesses run these as separate apps that don&rsquo;t "
-            "talk to each other; we wire them together.")
+FAQ_WHAT = (f"What is {F.PLAN_LABEL}?",
+            "It&rsquo;s missed-call text-back, quote follow-up, review requests and reminders to past customers, plus a "
+            f"website built and looked after for you, in one plan for {F.MONTHLY_LINE}. Most businesses run these as separate "
+            "apps that don&rsquo;t talk to each other; with us they&rsquo;re all in one place.")
+
+# The Lead Management cards, kept verbatim from the original page except the "Online Booking" card (NPS Essentials has
+# no online booking or calendar), which becomes the monthly report, and the "Automated Texts" title.
+_BOOKING_CARD = '''<div class="cbt-mock" aria-hidden="true">
+                    <div class="cbt-cal">
+                        <span class="d">Mon 15</span><span class="d">Tue 16</span><span class="d">Wed 17</span>
+                        <span class="ev" style="background:#c2903c;grid-column:1;">Roof Estimate 9:00 AM</span>
+                        <span class="ev" style="background:#1a73e8;grid-column:2;">Kitchen Reno 11:00 AM</span>
+                        <span class="ev" style="background:#1e8e3e;grid-column:3;">Furnace Install 2:00 PM</span>
+                    </div>
+                </div>
+                <div><b class="t">Online Booking</b><p>Sync your calendar, book jobs, send reminders &mdash; automatically.</p></div>'''
+_REPORT_CARD = '''<div class="cbt-mock cbt-pipe" aria-hidden="true">
+                    <span class="h">This month</span>
+                    <div><i style="background:#d2a24c;"></i>Calls<u>42</u></div>
+                    <div><i style="background:#1a73e8;"></i>Quotes sent<u>11</u></div>
+                    <div><i style="background:#1e8e3e;"></i>New reviews<u>6</u></div>
+                </div>
+                <div><b class="t">Monthly Report</b><p>Your calls, quotes and reviews in one report, every month.</p></div>'''
+
+
+def _swap(html: str, old: str, new: str) -> str:
+    if html.count(old) != 1:
+        raise RuntimeError(f"expected one {old[:60]!r} in feature_blocks")
+    return html.replace(old, new)
+
+
+CRM_CARDS = _swap(_swap(blocks.CRM_CARDS_HTML, _BOOKING_CARD, _REPORT_CARD),
+                  '<b class="t">Automated Texts</b>', '<b class="t">Follow-Up Texts</b>')
+REV_NOTE = _swap(blocks.REV_NOTE_HTML, ">Book a Demo ", f">{F.BOOK_LABEL} ")
 
 # ---------------------------------------------------------------- the pages
 
@@ -106,11 +138,11 @@ PAGES = [
     {
         "slug": "crm-and-booking", "cta_loc": "feature",
         "title": "Lead Management | Northern Peak Systems",
-        "desc": ("Every call, text, and form in one pipeline, plus appointment booking that syncs to your calendar and reminds "
-                 "customers. Part of The Peak System, $297/month."),
-        "kick": "Lead Management", "ld_name": "Lead Management", "ld_type": "Lead management, inbox and online booking for home service businesses",
-        "h1": 'Every lead, call,&nbsp;text <span class="gold">and booking in one app.</span>',
-        "sub": "Leads, calls, texts, bookings, reviews, and follow-ups run from one app &mdash; so nothing slips through the cracks.",
+        "desc": ("Every call, text and form in one inbox, with every lead and quote followed up until the customer replies. "
+                 f"Part of {F.PLAN_LABEL}, {F.MONTHLY_LINE}."),
+        "kick": "Lead Management", "ld_name": "Lead Management", "ld_type": "Lead management and one inbox for home service businesses",
+        "h1": 'Every lead, call&nbsp;and text <span class="gold">in one app.</span>',
+        "sub": "Leads, calls, texts, quotes, reviews and follow-ups run from one app &mdash; so nothing slips through the cracks.",
         "pills": ["All-in-one platform", "No more tool-hopping", "Built for home service businesses"],
         "hero_art": blocks.CRM_HERO_IMG, "hero_note": "Example dashboard &bull; Demo data",
         "problem_kick": "Why it matters", "problem_h2": "How do I keep track of every lead?",
@@ -119,27 +151,27 @@ PAGES = [
                       "We bring it under one roof so you stay focused on the work."),
         "problem": [("inbox", "Calls, texts and forms in one inbox", "Every way a customer reaches you lands in the same place."),
                     ("list", "Every lead has a next step", "See every lead, stage and opportunity in one clean list."),
-                    ("cal", "Bookings sync to your calendar", "Customers pick a time, and reminders go out without you.")],
+                    ("users", "Bring your customers with you", "Your past customers and open quotes come with you, so the list starts full.")],
         "how_h2": "How leads get into your list.", "how_p": "From the first call to the review after the job, every step is in the app.",
         "steps": [("phone", "Someone reaches out", "Call, text, form, or message comes in."),
                   ("bolt", "Captured instantly", "Added to your list without lifting a finger."),
-                  ("cal", "Booked &amp; followed up", "Reminders and follow-ups handle the chase."),
+                  ("refresh", "Followed up", "Follow-up texts handle the chase until they reply."),
                   ("star", "Job done. Review earned.", "Keep your list full with happy customers.")],
         "product_kick": "One app. All the tools.", "product_h2": "What can I do in the app?",
-        "product_p": "Example screens with demo data.", "product_html": blocks.CRM_CARDS_HTML, "product_dark": False, "product_cls": "cbt",
+        "product_p": "Example screens with demo data.", "product_html": CRM_CARDS, "product_dark": False, "product_cls": "cbt",
         "faqs": [FAQ_WHAT, FAQ_SECURE, FAQ_NUMBER, FAQ_LAUNCH, FAQ_SUPPORT],
         "faq_p": "The short version on the app and your data. For everything else, see <a href=\"../faq.html\">the FAQ</a>.",
         "cta_img": "../img/crm-booking-hero-bg.webp", "cta_kick": "Everything in one place",
         "cta_h2": 'See your leads <span class="gold">in one place.</span>',
-        "cta_p": "See how everything comes together in The Peak System. Book a free demo. Lead management is <a href=\"../pricing.html\">included in The Peak System at $297/month</a>.",
+        "cta_p": f"See how everything comes together in {F.PLAN_LABEL}. Book a free demo. Lead management is <a href=\"../pricing.html\">included in {F.PLAN_LABEL} at {F.MONTHLY_LINE}</a>.",
         "extra_css": blocks.CRM_CSS + "\n.cbt-grid{margin-top:clamp(28px,3vw,44px);}@media (min-width:1001px){.cbt .cbt-grid{grid-template-columns:repeat(2,1fr);}}",
     },
     {
         "slug": "review-automation", "cta_loc": "feature",
         "title": "Reputation Management | Northern Peak Systems",
         "desc": ("After every job, each customer gets the same friendly text with your Google review link, plus a reminder. More "
-                 "reviews, more trust. Part of The Peak System."),
-        "kick": "Reputation Management", "ld_name": "Reputation Management", "ld_type": "Automated Google review requests for home service businesses",
+                 f"reviews, more trust. Part of {F.PLAN_LABEL}, {F.MONTHLY_LINE}."),
+        "kick": "Reputation Management", "ld_name": "Reputation Management", "ld_type": "Google review requests for home service businesses",
         "h1": 'More reviews. <span class="gold">More trust.</span>',
         "sub": "Every completed job is another opportunity to build trust. Each customer gets a friendly text with your Google review link, automatically.",
         "pills": ["One request after every job", "Same request for everyone", "A friendly reminder if they forget"],
@@ -152,7 +184,7 @@ PAGES = [
                     ("trend", "More clicks, more calls", "Better visibility and strong reviews can mean more website visits, calls, quote requests, and messages.")],
         "how_h2": "One request after every job.", "how_p": "No chasing, no awkward asks. You start it with one click &mdash; the system does the following up.",
         "steps": None,  # the original four-step row with its mini mockups is kept verbatim (feature_blocks.REV_STEPS_HTML)
-        "how_html": blocks.REV_STEPS_HTML + "\n" + blocks.REV_NOTE_HTML, "how_cls": " rvf",
+        "how_html": blocks.REV_STEPS_HTML + "\n" + REV_NOTE, "how_cls": " rvf",
         "product_kick": None,
         "faqs": [("Do customers have to leave a review?",
                   "No. Every customer gets the same request and the same Google link &mdash; no filtering, no screening. Anyone who&rsquo;d rather share feedback privately can simply reply to the text, and it comes straight to you."),
@@ -164,14 +196,14 @@ PAGES = [
         "faq_p": "The short version on review requests. For everything else, see <a href=\"../faq.html\">the FAQ</a>.",
         "cta_img": "../img/5star-bottomcta-bg.webp", "cta_kick": "Reviews on every job",
         "cta_h2": 'Build trust after <span class="gold">every job.</span>',
-        "cta_p": "Every customer gets asked, every time, automatically &mdash; so your Google profile keeps showing future customers why they can trust you. Review requests are <a href=\"../pricing.html\">included in The Peak System at $297/month</a>.",
+        "cta_p": f"Every customer gets asked, every time, automatically &mdash; so your Google profile keeps showing future customers why they can trust you. Review requests are <a href=\"../pricing.html\">included in {F.PLAN_LABEL} at {F.MONTHLY_LINE}</a>.",
         "extra_css": blocks.REV_CSS + "\n.rvf-row{margin-top:clamp(28px,3vw,44px);}\n.rvf-note{margin-top:clamp(24px,3vw,40px);}",
     },
     {
         "slug": "marketing-campaigns", "cta_loc": "feature",
         "title": "Customer Retention | Northern Peak Systems",
         "desc": ("Win-back, reminder, and seasonal campaigns you send in one click &mdash; to the customer list you already have. "
-                 "Part of The Peak System, $297/month."),
+                 f"Part of {F.PLAN_LABEL}, {F.MONTHLY_LINE}."),
         "kick": "Customer Retention", "ld_name": "Customer Retention", "ld_type": "Past-customer reactivation campaigns for home service businesses",
         "h1": 'Your past customers are your <span class="gold">cheapest leads.</span>',
         "sub": "One-click campaigns and reminders bring past customers back for repeat work &mdash; texted and emailed to the list you already own.",
@@ -181,11 +213,11 @@ PAGES = [
         "problem_p": ("Stay in touch with them: we pre-build reminder, win-back and seasonal campaigns with you, and when it&rsquo;s "
                       "time, sending one takes a single click. Every past customer is a warm lead for repeat work, but only if you "
                       "stay in touch."),
-        "problem": [("pen", "Pre-built with you", "Reminder, win-back and seasonal campaigns, written in your voice during the system build."),
+        "problem": [("pen", "Pre-built with you", "Reminder, win-back and seasonal campaigns, written in your voice during setup."),
                     ("pointer", "One click to send", "Pick the campaign, pick the list, one click. That&rsquo;s genuinely the whole job."),
                     ("bell", "Replies come to you", "Every response lands in your inbox and pings your phone, ready to book.")],
-        "how_h2": "Running for you 7&ndash;10 days after setup.", "how_p": "Set up as part of your system build &mdash; we wire it around your business, then walk you through it on the launch call.",
-        "steps": [("send", "We build the campaigns with you", "Win-back, reminder, and seasonal messages written in your voice during the system build."),
+        "how_h2": "Set up with you, then ready when you are.", "how_p": "We write the campaigns with you during setup, then walk you through them.",
+        "steps": [("send", "We build the campaigns with you", "Win-back, reminder, and seasonal messages written in your voice during setup."),
                   ("pointer", "You click send", "Pick the campaign, pick the list, one click. That&rsquo;s genuinely the whole job."),
                   ("msg", "The replies come to you", "Every response lands in your inbox and pings your phone &mdash; ready to book.")],
         "product_kick": "Your campaigns", "product_h2": "Three campaigns, ready when the season is.",
@@ -200,7 +232,7 @@ PAGES = [
         "faq_p": "The short version on campaigns and your list. For everything else, see <a href=\"../faq.html\">the FAQ</a>.",
         "cta_img": "../img/custom-website-finalsection-bg.webp", "cta_kick": "Repeat work, without a sales call",
         "cta_h2": 'Turn your customer list <span class="gold">into repeat work.</span>',
-        "cta_p": "Book a free demo and we&rsquo;ll sketch your first campaign together. Past-customer reactivation is <a href=\"../pricing.html\">included in The Peak System at $297/month</a>.",
+        "cta_p": f"Book a free demo and we&rsquo;ll sketch your first campaign together. Reminders to past customers are <a href=\"../pricing.html\">included in {F.PLAN_LABEL} at {F.MONTHLY_LINE}</a>.",
         "extra_css": """
 .rt-stage{position:relative;width:250px;height:520px;margin:0 auto;}
 .rt-phone{left:0;top:0;}
@@ -247,12 +279,10 @@ def _ld(p: dict, url: str) -> str:
         {"@type": "Service", "@id": url + "#service", "name": p["ld_name"], "serviceType": p["ld_type"],
          "description": _plain(p["desc"]), "provider": {"@id": SITE + "/#org"},
          "areaServed": {"@type": "Country", "name": "Canada"}, "url": url,
-         "offers": {"@type": "Offer", "price": "297", "priceCurrency": "CAD",
-                    "priceSpecification": {"@type": "UnitPriceSpecification", "price": "297", "priceCurrency": "CAD",
-                                           "unitText": "month"}}},
+         "offers": F.ld_offers()},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
-            {"@type": "ListItem", "position": 2, "name": "The Peak System", "item": SITE + "/platform"},
+            {"@type": "ListItem", "position": 2, "name": F.PLAN_LABEL, "item": SITE + "/platform"},
             {"@type": "ListItem", "position": 3, "name": p["ld_name"], "item": url}]}]}
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": _plain(q), "acceptedAnswer": {"@type": "Answer", "text": _plain(a)}} for q, a in p["faqs"]]}
@@ -337,7 +367,7 @@ def page_html(p: dict) -> str:
             <span class="fp-kick">{p['kick']}</span>
             <h1 class="fp-h1" id="fp-title">{p['h1']}</h1>
             <p class="fp-sub">{p['sub']}</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="feature-hero">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-ink" data-cta-loc="feature-hero">Get Started</a></div>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="feature-hero">{F.BOOK_LABEL} <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-ink" data-cta-loc="feature-hero">See pricing</a></div>
             <ul class="fp-pills">
 {pills}
             </ul>
@@ -393,7 +423,7 @@ def page_html(p: dict) -> str:
             <span class="fp-kick">{p['cta_kick']}</span>
             <h2 class="fp-h2">{p['cta_h2']}</h2>
             <p class="fp-p">{p['cta_p']}</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="feature-cta">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="feature-cta">Get Started</a></div>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="feature-cta">{F.BOOK_LABEL} <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="feature-cta">See pricing</a></div>
         </div>
     </div>
 </section>
