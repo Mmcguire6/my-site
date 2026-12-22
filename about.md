@@ -2,10 +2,10 @@
 
 > Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies.
 
-Northern Peak Systems · https://northernpeaksystems.ca/about · Markdown copy of the page · Updated 2026-12-06
+Northern Peak Systems · https://northernpeaksystems.ca/about · Markdown copy of the page · Updated 2026-12-22
 
 ---
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. It comes with the website it runs on, plus booking, review requests and local SEO, all connected. Based in Edmonton, Alberta, working with trades across Canada.
+Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. It comes with a website built and looked after for you, plus review requests and reminders to past customers, all in one place. Based in Edmonton, Alberta, working with trades across Canada.
 
 ## Businesses don’t have a website problem. *They have a missed-call problem.*
 
@@ -17,9 +17,9 @@ We connect everything that matters into [one system](https://northernpeaksystems
 
 **Estimate Follow-Up** [Every lead and estimate gets followed up](https://northernpeaksystems.ca/features/lead-follow-up) until they book — automatically.
 
-**Websites & SEO** Nearby customers find you on Google, and visitors become leads that land on your phone.
+**Websites & SEO** A website built and looked after for you, and visitors become leads that land on your phone.
 
-**Lead Management** A fuller calendar, and every job tracked at a glance.
+**Lead Management** Every call, text and inquiry in one inbox, and every quote tracked at a glance.
 
 **Reputation Management** More reviews from happy customers, automatically.
 
@@ -27,15 +27,15 @@ We connect everything that matters into [one system](https://northernpeaksystems
 
 ## Our process, *step by step.*
 
-1 **Subscribe** [Online in minutes](https://northernpeaksystems.ca/pricing), or after a free demo where we answer your questions and recommend the right plan.
+1 **Book a free demo** A short call over Google Meet where we answer your questions and tell you straight if it fits. If it does, you sign up and save a card; [nothing is charged today](https://northernpeaksystems.ca/pricing).
 
-2 **Set up** Tell us about your business and share your logo and photos in the short setup form we email you.
+2 **Set up** Tell us about your business and share your logo and photos in a short setup list.
 
-3 **Build** We build your website and configure your system: text-back, follow-ups, reviews and booking, connected to your phone and calendar.
+3 **Build** We set up your new local number, the text-back, follow-ups and review requests, and build your website with you.
 
 4 **Review** We walk you through it and make your changes before anything goes live.
 
-5 **Launch** Your site and system go live. Most businesses are live within 7–10 days of completing setup, and we keep supporting and improving it every month.
+5 **Launch** Your 14 days start when your office line goes live. We keep supporting and improving it every month.
 
 **Websites should generate revenue.** A good-looking website isn’t enough. It should bring in leads and new business.
 

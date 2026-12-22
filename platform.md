@@ -1,13 +1,13 @@
-# Missed calls, follow-ups, bookings and reviews, handled in one app.
+# Missed calls, follow-ups and reviews, handled in one app.
 
-> The Peak System connects your website, calls, texts, estimates, follow-ups and reviews in one place for home service businesses. $297/month flat, no setup fees.
+> NPS Essentials brings your website, calls, texts, quotes, follow-ups and reviews into one place for home service businesses. $147 a month, no setup fee, no contract.
 
-Northern Peak Systems · https://northernpeaksystems.ca/platform · Markdown copy of the page · Updated 2026-12-06
+Northern Peak Systems · https://northernpeaksystems.ca/platform · Markdown copy of the page · Updated 2026-12-22
 
 ---
 Your website, leads, customer conversations, estimates, follow-ups, and reviews — all working together in one place.
 
-The Peak System connects the tools your business needs to capture opportunities, turn more inquiries into customers, and build lasting relationships.
+NPS Essentials connects the tools your business needs to capture opportunities, turn more inquiries into customers, and build lasting relationships.
 
 ## What does Northern Peak Systems do?
 
@@ -15,9 +15,9 @@ Northern Peak Systems is a missed-call text-back and lead follow-up system for C
 
 Running a home-service business means managing dozens of moving parts. Phone calls, website inquiries, customer messages, estimates, appointments, and follow-ups.
 
-The Peak System brings everything together. Every inquiry has a place. Every conversation has a history. Every opportunity has a next step.
+NPS Essentials brings everything together. Every inquiry has a place. Every conversation has a history. Every opportunity has a next step.
 
-Each customer’s calls, texts, estimates and bookings in one record.
+Each customer’s calls, texts and quotes in one record.
 
 Your Customer Touchpoints
 
@@ -25,7 +25,7 @@ Your Customer Touchpoints
 - **Website Forms** New lead inquiries
 - **Customer Messages** Texts and online chats
 
-**The Peak System** Calls, texts and forms in one place
+**NPS Essentials** Calls, texts and forms in one place
 
 Automated Actions
 
@@ -36,17 +36,17 @@ Automated Actions
 
 ## Every lead and where it stands, in one list.
 
-Open The Peak System and see exactly what’s happening across your business. Less searching. Less manual administration. More time for the work that matters.
+Open NPS Essentials and see exactly what’s happening across your business. Less searching. Less manual administration. More time for the work that matters.
 
 - **Conversations** Manage all customer messages from one inbox.
 - **Opportunities** Track customers from inquiry to completed job.
 - **Contacts** Keep customer details and history in one place.
-- **Calendar & Appointments** Stay on top of your schedule.
+- **Reports** This month’s calls, quotes and reviews whenever you want them.
 - **Automations** See follow-ups running behind the scenes.
 
 ## Texts go out automatically, and you can reply yourself any time.
 
-The Peak System isn’t designed to replace how you run your business. It’s designed to support it. You still decide which jobs to take, how to price your work, when to schedule appointments, and how to communicate with your customers. We configure the system around your existing processes, including your messaging, follow-up timing, and customer communication preferences.
+NPS Essentials isn’t designed to replace how you run your business. It’s designed to support it. You still decide which jobs to take, how to price your work, when to schedule appointments, and how to communicate with your customers. We configure the system around your existing processes, including your messaging, follow-up timing, and customer communication preferences.
 
 Your relationships stay personal. Your business stays under your control. The repetitive work just gets easier.
 
@@ -87,7 +87,7 @@ Still deciding? [The FAQ](https://northernpeaksystems.ca/faq) has the short answ
 
 ## See it on your own business in a free demo.
 
-Discover how The Peak System can help you capture more opportunities, reduce manual follow-ups, and stay connected with your customers. [Subscribe online in minutes.](https://northernpeaksystems.ca/pricing) We handle the setup.
+Discover how NPS Essentials can help you capture more opportunities, reduce manual follow-ups, and stay connected with your customers. Book a free demo and we’ll show you how it works for your business. No charge today. Your 14 days start when your office line goes live.
 
 - Built for home-service businesses
 - Designed to grow with you

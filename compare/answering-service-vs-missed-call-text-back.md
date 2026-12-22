@@ -2,7 +2,7 @@
 
 > A fair comparison for small trades businesses: what the caller experiences, cost model, after-hours and emergency calls, who owns the conversation, and when an answering service is the better choice.
 
-Northern Peak Systems · https://northernpeaksystems.ca/compare/answering-service-vs-missed-call-text-back · Markdown copy of the page · Updated 2026-12-06
+Northern Peak Systems · https://northernpeaksystems.ca/compare/answering-service-vs-missed-call-text-back · Markdown copy of the page · Updated 2026-12-22
 
 ---
 A fair comparison for small trades businesses: what the caller experiences, who can book the job, after-hours and emergency calls, the cost model, and who owns the conversation. Including when the answering service is the better choice.
@@ -15,25 +15,25 @@ A fair comparison for small trades businesses: what the caller experiences, who 
 
 For most owner-operators and one-to-three-truck shops, missed-call text-back is the better first buy: it replies to every missed call in seconds for a flat monthly fee, and about 1 in 4 (27%) of calls to home-service businesses go unanswered ([Invoca, 2024](https://invoca.com/blog/how-much-missed-sales-calls-cost-home-services-businesses)), so there is a lot to catch. An answering service is the better choice when the caller needs a live voice right away: emergency dispatch around the clock, or commercial accounts whose contract requires a live answer.
 
-The honest trade-off is a person versus speed and ownership. A live agent can calm a caller, ask scripted questions and page whoever is on call, which no text can do. In return you pay by the minute or by the call, the agent usually can’t quote the job, and the conversation sits in the service’s system until a message reaches you. Text-back costs the same whether you miss five calls or fifty, the caller can book on your calendar without talking to anyone, and every text lands on your own customer record. But it is not a live answer: some callers won’t text, and someone on your side still has to reply. Many shops run both.
+The honest trade-off is a person versus speed and ownership. A live agent can calm a caller, ask scripted questions and page whoever is on call, which no text can do. In return you pay by the minute or by the call, the agent usually can’t quote the job, and the conversation sits in the service’s system until a message reaches you. Text-back costs the same whether you miss five calls or fifty, the caller can tell you what they need by text, and every text lands in your own inbox. But it is not a live answer: some callers won’t text, and someone on your side still has to reply. Many shops run both.
 
 ## How each one works.
 
 - **Answering service** A live person at the service answers your line, usually from a script you provide. They take a message, answer basic questions, and on some plans page your on-call tech or book into a calendar you share. You get the message by text, email or a portal and call the customer back.
-- **Missed-call text-back** Your line rings through to you as it always has. If nobody answers, the caller gets an automatic text in seconds and the conversation continues by text on your phone or computer. The call, the texts and any booking sit on one customer record in your CRM. That’s [missed-call text-back](https://northernpeaksystems.ca/features/missed-call-text-back).
+- **Missed-call text-back** Your line rings through to you as it always has. If nobody answers, the caller gets an automatic text in seconds and the conversation continues by text on your phone or computer. The call and the texts sit together in your own inbox. That’s [missed-call text-back](https://northernpeaksystems.ca/features/missed-call-text-back).
 
 ## Side by side: what you actually get.
 
 |  | Answering service | Missed-call text-back | Both together |
 |---|---|---|---|
 | What the caller experiences | A person answers, takes their details and either answers the question, relays a message or pages someone. | The call rings to you. If it’s missed, a text arrives in seconds and the caller replies by text; the conversation then continues with you. | A person on live calls; a text if the call rings out or the caller hangs up. |
-| Who can book or quote the job | The agent takes details and may book into a calendar you share. Quoting stays with you, after a callback. | The caller can pick a time on your online calendar themselves; you quote by text or on the booked call. | Either path lands on your calendar; quoting is still yours. |
+| Who can book or quote the job | The agent takes details and may book into a calendar you share. Quoting stays with you, after a callback. | You do, by text or when you call back. The caller tells you what they need in their reply. | Either way, booking and quoting stay with you. |
 | After-hours coverage | Usually offered, often as a separate plan or a surcharge. | Automatic, 24 hours a day, at the same price at 2 a.m. as at 2 p.m. | A live voice when you pay for it; the text-back whenever the live line is missed. |
 | Emergency calls | A live voice can triage and dispatch on the spot. | Not a live answer. The caller is waiting on your reply, so the text can ask whether it’s an emergency and the reply alerts your phone. Gas smells go to the gas utility or 911 either way. | Live for true emergencies, text-back for everything else. |
-| Monthly cost model | Per-minute or per-call plans, usually with a monthly minimum; the bill rises with call volume. | $297 a month flat in The Peak System, no per-call fees. | The two added together. |
+| Monthly cost model | Per-minute or per-call plans, usually with a monthly minimum; the bill rises with call volume. | $147 a month flat in NPS Essentials, no per-call fees. | The two added together. |
 | Contract terms | Varies by provider: check minimums, setup fees and the notice period. | No contract, no setup fee, cancel any time. | Each on its own terms. |
-| Who owns the customer conversation | The agent, relayed to you as a message. The transcript lives in the service’s system. | You. The call, the texts and the booking sit on your customer record. | You own the text side; messages from the service have to be entered into your records. |
-| Setup time | Varies by provider; the service needs your script, FAQs and calendar access before it can go live. | Live within 7–10 days of completing setup. | Both, in parallel. |
+| Who owns the customer conversation | The agent, relayed to you as a message. The transcript lives in the service’s system. | You. The call and the texts sit together in your own inbox. | You own the text side; messages from the service have to be entered into your records. |
+| Setup time | Varies by provider; the service needs your script, FAQs and calendar access before it can go live. | We set up your line and build your website with you; how long it takes depends on the phone companies’ checks on your new number. | Both, in parallel. |
 
 ## When an answering service is the better choice.
 
@@ -46,8 +46,8 @@ The honest trade-off is a person versus speed and ownership. A live agent can ca
 
 - **Owner-operators and one-to-three-truck shops.** You answer the phone yourself between jobs and miss calls because you’re working, not because you’re closed. A text-back catches those calls without a monthly bill that grows with volume. See how it runs for [plumbing companies](https://northernpeaksystems.ca/trades/plumbing).
 - **Callers who hang up before voicemail.** Many people won’t leave a message, and they rarely call back once they’ve reached the next company. A text in seconds gives them a reason to stay.
-- **Keeping the conversation and the record in your hands.** Every text, the original call and any booking sit together on your customer record, so you’re never waiting on a relayed message or reading someone else’s notes.
-- **Cost.** A flat $297 a month covers text-back and the rest of The Peak System, with no per-call or per-minute fees. An answering service bills by usage, so a busy month costs more.
+- **Keeping the conversation and the record in your hands.** Every text and the original call sit together in your own inbox, so you’re never waiting on a relayed message or reading someone else’s notes.
+- **Cost.** A flat $147 a month covers text-back and the rest of NPS Essentials, with no per-call or per-minute fees. An answering service bills by usage, so a busy month costs more.
 
 ## Using both.
 
@@ -57,11 +57,11 @@ How the two share your number depends on how your calls are routed today, and it
 
 ## What Northern Peak does.
 
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. Missed-call text-back is part of [The Peak System](https://northernpeaksystems.ca/pricing) at $297 a month flat, with no contract and no setup fee; cancel any time. We’re based in Edmonton, Alberta, and work with trades across Canada. The demo is free and happens over Google Meet.
+Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. Missed-call text-back is part of [NPS Essentials](https://northernpeaksystems.ca/pricing) at $147 a month flat (or $1,470 a year), with no contract and no setup fee; cancel any time. We’re based in Edmonton, Alberta, and work with trades across Canada. The demo is free and happens over Google Meet.
 
 ## Questions about the two options.
 
-Pricing, contracts and setup time for The Peak System are in [the FAQ](https://northernpeaksystems.ca/faq).
+Pricing, contracts and setup time for NPS Essentials are in [the FAQ](https://northernpeaksystems.ca/faq).
 
 **Is missed-call text-back better than an answering service?**
 

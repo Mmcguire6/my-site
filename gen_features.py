@@ -4,14 +4,18 @@
 Run:  python gen_features.py
 Writes one standalone HTML file per feature into features/.
 NOTE (Oct 2026): every page in PAGES is now hand-maintained ("custom": True),
-so running this writes nothing. Edit the HTML in features/ directly. The PAGES
-data below is kept in sync with the live naming (The Peak System, Lead
-Management, Reputation Management, etc.) for reference only.
+so running this writes nothing. Edit the HTML in features/ directly (or the
+generators named in CLAUDE.md). The PAGES data below predates NPS Essentials
+(2026-12-22): it still names the retired plans and prices, so it is reference
+only and must not be copied onto a page. main() refuses to write a page whose
+copy names a retired plan or price (site_facts.RETIRED_NAMES / RETIRED_PRICES).
 All copy must stay 100% factual — product-truth claims only, no invented
 stats or testimonials.
 """
 import os
 from sync_nav import apply_nav  # header comes from index.html
+import re
+import site_facts as F
 
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "features")
 
@@ -1042,9 +1046,14 @@ def main():
     for page in PAGES:
         if page.get("custom"):
             continue
+        html = apply_nav(page_html(page), depth=1)
+        stale = [n for n in F.RETIRED_NAMES if n in html]
+        stale += [f"${p}" for p in F.RETIRED_PRICES if re.search(r"\$%d(?![\d,])" % p, html)]
+        if stale:
+            raise RuntimeError(f"{page['slug']}: retired plan copy in PAGES, update it first: {stale}")
         path = os.path.join(OUT_DIR, page["slug"] + ".html")
         with open(path, "w", encoding="utf-8") as f:
-            f.write(apply_nav(page_html(page), depth=1))
+            f.write(html)
         print("wrote", path)
 
 

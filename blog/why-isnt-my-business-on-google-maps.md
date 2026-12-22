@@ -2,7 +2,7 @@
 
 > Business not showing on Google Maps, or did it disappear? The common causes, from verification to suspensions and your address, and how to fix each one.
 
-Northern Peak Systems · https://northernpeaksystems.ca/blog/why-isnt-my-business-on-google-maps · Markdown copy of the post · Published July 16, 2026 · Updated December 1, 2026 · 10 min read
+Northern Peak Systems · https://northernpeaksystems.ca/blog/why-isnt-my-business-on-google-maps · Markdown copy of the post · Published July 16, 2026 · Updated December 22, 2026 · 10 min read
 
 ---
 When someone in your town searches "roofer near me" or "furnace repair Edmonton," Google shows a map with a few businesses pinned on it. That map pack is often the first thing a homeowner sees, and the businesses in it are the first ones they call.
@@ -84,7 +84,7 @@ Ranking on Google Maps isn't luck. It's a checklist most local businesses never 
 
 ## How Northern Peak Systems helps trades across Canada get found
 
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades. [The Peak System](https://northernpeaksystems.ca/platform) includes Google Business Profile optimization and a website with real service and town pages to back up your listing, and [Reputation Management](https://northernpeaksystems.ca/features/review-automation) sends those review requests for you after every job. Getting found only pays off if you answer, so when Maps sends you a call you can't take, the caller gets [a text back in seconds](https://northernpeaksystems.ca/features/missed-call-text-back). Here's how to [stop losing jobs from missed calls](https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls), and what's in each plan on our [pricing page](https://northernpeaksystems.ca/pricing). Pricing and setup questions are answered in [the FAQ](https://northernpeaksystems.ca/faq).
+Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades. [NPS Essentials](https://northernpeaksystems.ca/platform) includes a website built and looked after for you, with your services and the towns you serve on its pages to back up your listing, and [Reputation Management](https://northernpeaksystems.ca/features/review-automation) sends those review requests for you after every job. Getting found only pays off if you answer, so when Maps sends you a call you can't take, the caller gets [a text back in seconds](https://northernpeaksystems.ca/features/missed-call-text-back). Here's how to [stop losing jobs from missed calls](https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls), and what's in the plan on our [pricing page](https://northernpeaksystems.ca/pricing). Pricing and setup questions are answered in [the FAQ](https://northernpeaksystems.ca/faq).
 
 ## Frequently asked questions
 

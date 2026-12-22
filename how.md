@@ -1,69 +1,69 @@
 # How we set you up, *step by step.*
 
-> Subscribe online in minutes or after a free demo. We build your website and system — missed call text-back, estimate follow-up, booking, and review requests. Most businesses are live within 7–10 days of completing setup.
+> Book a free demo, sign up with nothing to pay today, and we set up your line and build your website with you: missed-call text-back, quote follow-up and review requests. Your 14 days start when your office line goes live.
 
-Northern Peak Systems · https://northernpeaksystems.ca/how · Markdown copy of the page · Updated 2026-12-06
+Northern Peak Systems · https://northernpeaksystems.ca/how · Markdown copy of the page · Updated 2026-12-22
 
 ---
-No long sales process and no complicated onboarding. Subscribe online in minutes, or book a free demo first. Then we build your website, set up your system around your business, get you live, and keep it sharp.
+No long sales process and no complicated onboarding. Book a free demo, sign up with nothing to pay today, and we set up your line, build your website with you, get you live, and keep it sharp.
 
 ## What happens on *the call?*
 
 01
 
-**See the system**
+**See how it works**
 
-A free 15-minute demo over Google Meet: how the system [texts back missed calls](https://northernpeaksystems.ca/features/missed-call-text-back), [follows up on estimates](https://northernpeaksystems.ca/features/lead-follow-up), and books jobs, with your questions answered as we go.
+A free 15-minute demo over Google Meet: how it [texts back missed calls](https://northernpeaksystems.ca/features/missed-call-text-back), [follows up on estimates](https://northernpeaksystems.ca/features/lead-follow-up) and asks for reviews, with your questions answered as we go.
 
 02
 
 **Get straight answers**
 
-Ask us anything. We answer your questions and recommend the right plan for your business — no pressure, no awkward sales pitch.
+Ask us anything. We answer your questions and tell you straight if it fits your business — no pressure, no awkward sales pitch.
 
 03
 
 **No lock-in**
 
-Ready to go? Subscribe and your first month is charged at checkout. [Simple flat monthly pricing](https://northernpeaksystems.ca/pricing) after that — no setup fees, no contracts, cancel any time.
+Ready to go? We send you a sign-up link and you save a card: nothing is charged until 14 days after your office line goes live. Then [one flat price](https://northernpeaksystems.ca/pricing), monthly or yearly — no setup fee, no contract, cancel any time.
 
-## Five steps from sign-up *to booked jobs.*
+## Five steps from a free demo *to booked jobs.*
 
-Every build follows the same simple path — from subscribing to your site and system going live.
+Every setup follows the same simple path — from the demo to your office line going live.
 
 1
 
-### Subscribe
+### Book a free demo
 
-Subscribe online in minutes, or after a free demo. We answer your questions and recommend the right plan for your business. No runaround and no jargon.
+A free 15-minute demo over Google Meet. We show you how it works for your business, answer your questions and tell you straight if it fits. No runaround and no jargon.
 
 2
 
-### Set up
+### Sign up, $0 today
 
-Tell us about your business — your services, your service area, and your goals — and share your logo and photos in the short setup form we email you. We never ask for passwords.
+If it’s a fit, we send you a sign-up link. You confirm your email, create your password and save a card. Nothing is charged.
 
 3
 
-### Build
+### Set up
 
-We build your website and configure your system — how it texts back missed calls, follows up on estimates, books jobs, and asks for reviews — including the connections to your phone and calendar.
+You fill in a short setup list: your services, your service area, your logo and photos. We never ask for passwords.
 
 4
 
-### Review
+### We set you up
 
-We walk you through your website and system — the follow-up, booking, and review requests in action — and make your changes. We handle the tech, so you never have to.
+We set up your new local number and the texts that go out when you miss a call or send a quote, and we build your website with you. Then we walk you through it and make your changes. We handle the tech, so you never have to.
 
 5
 
-### Launch
+### Go live, then 14 days
 
-Your site and system go live, so no lead slips through the cracks. Most businesses are live within 7–10 days of completing setup. And launch is the starting line, not the finish — with ongoing support, we keep tuning what’s working and fixing what isn’t as your business grows.
+Your office line goes live, so no lead slips through the cracks. Your 14 days start when your office line goes live. We email you that day, and again before your first charge, and if you cancel before the 14 days end you pay nothing. And launch is the starting line, not the finish — with ongoing support, we keep tuning what’s working and fixing what isn’t as your business grows.
 
-## What do I get with *The Peak System?*
+## What do I get with *NPS Essentials?*
 
-[The Peak System](https://northernpeaksystems.ca/platform) includes all of it for one flat $297/month, and every piece is connected. Just need the website? The Base System is $97/month.
+[NPS Essentials](https://northernpeaksystems.ca/platform) includes all of it for one flat $147 a month (or $1,470 a year), and every piece works together.
 
 **Missed-call text-back** Every call you miss gets a text back in seconds, so the caller waits for you instead of calling the next name.
 
@@ -71,23 +71,23 @@ Your site and system go live, so no lead slips through the cracks. Most business
 
 **Review requests** After every finished job, the customer gets a text with your Google review link.
 
-**Lead management & booking** Every call, text, form and booking in one inbox, with a calendar customers can book from.
+**One inbox** Every call, text and website inquiry in one inbox, on your phone or computer.
 
 **Past-customer reactivation** Reminders and seasonal campaigns that bring past customers back for repeat work.
 
-**Your website** A fast website built for your trade, with local SEO so nearby customers find you.
+**Your website** A website built and looked after for you, with its inquiries straight to your phone.
 
 **Hosting & security** Hosting, SSL, backups and updates, all handled.
 
-**Ongoing support** Unlimited edits and a real person to call when you need a change.
+**Ongoing support** Changes to your website when you ask, and a real person to call when you need one.
 
-## Two flat plans. *No surprises.*
+## One flat plan. *No surprises.*
 
-- **No setup fees.** The Peak System is one flat $297/month for everything. Just the website? The Base System is $97/month.
+- **No setup fee.** NPS Essentials is one flat $147 a month for everything, or $1,470 a year. No GST added.
 - **No contracts.** Cancel any time — stay because it works, not because you’re locked in.
-- **Live 7–10 days after setup.** We handle the setup, integrations, and onboarding for you.
+- **No charge today.** Your 14 days start when your office line goes live. We handle the setup with you.
 - **Direct support.** You work directly with the team building it — no call centres, no runaround.
 
 ## Questions first? *Let’s talk.*
 
-Book a free demo and we’ll answer your questions and recommend the right plan. Or see pricing and subscribe online in minutes. [The FAQ](https://northernpeaksystems.ca/faq) covers the most common ones.
+Book a free demo and we’ll answer your questions and tell you straight if it fits your business. [The FAQ](https://northernpeaksystems.ca/faq) covers the most common ones.

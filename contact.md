@@ -2,7 +2,7 @@
 
 > Tell us about your business and goals. We
 
-Northern Peak Systems · https://northernpeaksystems.ca/contact · Markdown copy of the page · Updated 2026-12-06
+Northern Peak Systems · https://northernpeaksystems.ca/contact · Markdown copy of the page · Updated 2026-12-22
 
 ---
 Tell us about your business and what you’re looking to achieve. We’ll review your website, systems, and goals and come back with recommendations and a clear plan.
@@ -30,13 +30,13 @@ Within one business day, you’ll get a personal email back — no auto-replies.
 
 **A real *conversation.***
 
-A free demo over Google Meet. We answer your questions and tell you straight which plan fits your business.
+A free demo over Google Meet. We answer your questions and tell you straight if it fits your business.
 
 3
 
-**Subscribe, set up, *go live.***
+**Sign up, set up, *go live.***
 
-Ready to go? Subscribe and tell us about your business in the short setup form we email you. We build your website plus booking, text-back, and follow-up, walk you through it and make your changes. Most businesses are live within 7–10 days of completing setup. Flat monthly, no setup fee.
+Ready to go? We send you a sign-up link: you save a card, and nothing is charged today. You fill in a short setup list, and we set up your line and build your website with you. Your 14 days start when your office line goes live. One flat price, no setup fee.
 
 ## Find us *elsewhere.*
 
@@ -46,4 +46,4 @@ Prefer a different way to connect? Reach out anytime — every message gets a pe
 
 ## Ready to book your free demo?
 
-Book a free demo and we’ll answer your questions and recommend the right plan.
+Book a free demo and we’ll answer your questions and tell you straight if it fits your business.

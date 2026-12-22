@@ -1,16 +1,16 @@
 # Miss the call. *Keep the customer.*
 
-> Miss the call, keep the customer. The Peak System texts back the calls you miss and follows up on the quotes you send, so customers wait for you instead of calling the next plumber. $297 a month, no contract.
+> Miss the call, keep the customer. NPS Essentials texts back the calls you miss and follows up on the quotes you send, so customers wait for you instead of calling the next plumber. $147 a month, no contract.
 
-Northern Peak Systems · https://northernpeaksystems.ca/trades/plumbing · Markdown copy of the page · Updated 2026-12-06
+Northern Peak Systems · https://northernpeaksystems.ca/trades/plumbing · Markdown copy of the page · Updated 2026-12-22
 
 ---
-The Peak System texts back the calls you miss and follows up on the quotes you send, so customers wait for you instead of calling the next plumber.
+NPS Essentials texts back the calls you miss and follows up on the quotes you send, so customers wait for you instead of calling the next plumber.
 
 - **Capture** Every missed call texted back in seconds
 - **Convert** Every quote followed up until they answer
 - **Retain** Every finished job asks for a Google review
-- **Book** Homeowners pick a time on your calendar
+- **Repeat** Past customers reminded to book again
 
 Built for plumbing work like yours
 
@@ -23,7 +23,7 @@ One flat monthly price. No setup fee.
 
 ## Every missed call gets an answer.
 
-A homeowner with a burst pipe doesn’t leave a voicemail. They call the next plumber. With The Peak System they hear from you in seconds, so they wait for your call instead.
+A homeowner with a burst pipe doesn’t leave a voicemail. They call the next plumber. With NPS Essentials they hear from you in seconds, so they wait for your call instead.
 
 ## Forgotten quotes turn into paid work.
 
@@ -39,27 +39,29 @@ The family whose sump pump you replaced last spring hears from you before the me
 
 ## Finish the job, go home.
 
-No callbacks from the truck. No quotes to chase at the kitchen table. Every call, text and booking is in one place when you want it, and handled when you don’t.
+No callbacks from the truck. No quotes to chase at the kitchen table. Every call, text and quote is in one place when you want it, and handled when you don’t.
 
-## $297 a month. One water heater job pays for months of it.
+## $147 a month. One water heater job pays for months of it.
 
-No per-call fees. No setup fee. No contract. One flat price for the whole system, in Canadian dollars.
+No per-call fees. No setup fee. No contract. One flat price for everything in NPS Essentials, in Canadian dollars, with no GST added.
 
-- Missed calls texted back in seconds
-- Quotes followed up until they answer
-- A review request after every job
-- Past customers hear from you again
-- Your website, hosted and cared for
+- Missed calls get a text back
+- Quotes get followed up
+- Happy customers get asked for a Google review
+- Past customers reminded to book again
+- A website built and looked after for you
 
-Just need the website? **$97/month**, website only. [See pricing →](https://northernpeaksystems.ca/pricing)
+Prefer yearly? **$1,470 a year**, two months free. [See pricing →](https://northernpeaksystems.ca/pricing#plans)
 
-The Peak System
+NPS Essentials
 
-**$297** /month
+**$147** /month
 
-Missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website.
+Missed calls texted back, quotes followed up, review requests, past customers reminded, and a website built and looked after for you.
 
-Billed monthly in CAD · No setup fee · No contract
+**No charge today.** Your 14 days start when your office line goes live.
+
+In CAD, no GST added · No setup fee · No contract
 
 ## Straight answers.
 
@@ -77,9 +79,9 @@ A text-back isn’t a live answer, so the caller is waiting on you. The text can
 
 Yes. Every text names your business and stops the moment the customer asks, and texts only go to people who have called or hired you; the details are in our [privacy policy](https://northernpeaksystems.ca/privacy).
 
-**How long until I’m live?**
+**How long does setup take?**
 
-Most plumbers are live within 7–10 days of completing setup. You fill in one form, we build the website and set everything up, then walk you through it on a short call.
+After you sign up, you fill in a short setup list, then we set up your line and build your website with you and walk you through it. Your 14 days start when your office line goes live. You never pay for setup time.
 
 **Does it work with my answering service?**
 
@@ -89,4 +91,4 @@ Yes, plenty of plumbers run both: the service takes the live calls and the text-
 
 A free demo over Google Meet. We’ll answer your questions and tell you straight if it fits your shop.
 
-Subscribe online in minutes We handle the setup Live 7–10 days after setup
+No charge today We handle the setup 14 days from go-live

@@ -17,7 +17,8 @@ MD_PAGES, so after changing MD_PAGES run  python sync_nav.py  as well.
 The .md files never reach the sitemap (gen_locations.py scans *.html only), and the
 forced-404 rule for /gen_md.py in netlify.toml keeps this script off the public site.
 
-Facts in llms.txt are the confirmed ones (Matt, 2026-12-01): see the LLMS_* constants.
+Facts in llms.txt are the confirmed ones: see the LLMS_* constants. The plan, prices, trial line and plan lines come
+from site_facts.py (NPS Essentials, Matt's decisions 2026-12-22).
 """
 from __future__ import annotations
 import html as htmllib
@@ -25,6 +26,8 @@ import posixpath
 import re
 from html.parser import HTMLParser
 from pathlib import Path
+
+import site_facts as F
 
 ROOT = Path(__file__).parent
 SITE = "https://northernpeaksystems.ca"
@@ -59,17 +62,17 @@ COMPARE = {"/compare/answering-service-vs-missed-call-text-back"}
 
 # One line per page for llms.txt (facts only; descriptions mirror the pages).
 PAGE_NOTES = {
-    "/": ("Home", "what the system does for a trades business: missed-call text-back, estimate follow-up, "
-                  "booking, review requests and past-customer reminders, with a payback calculator"),
-    "/platform": ("The Peak System", "each customer's calls, texts, estimates and bookings in one record; who it is and isn't for"),
-    "/how": ("How it works", "subscribe online or book a free demo, then the team builds the website and system; "
-                             "most businesses are live within 7–10 days of completing setup"),
-    "/pricing": ("Pricing", "the two plans, what each covers, and the pricing FAQ"),
+    "/": ("Home", f"what {F.PLAN_LABEL} does for a trades business: missed-call text-back, quote follow-up, "
+                  "review requests and past-customer reminders, with a payback calculator"),
+    "/platform": (F.PLAN_LABEL, "each customer's calls, texts and quotes in one record; who it is and isn't for"),
+    "/how": ("How it works", "book a free demo, sign up with nothing to pay today, then we set up your line and build "
+                             f"your website with you; {F.TRIAL_LINE.split('. ', 1)[1][0].lower()}{F.TRIAL_LINE.split('. ', 1)[1][1:-1]}"),
+    "/pricing": ("Pricing", f"{F.PLAN_LABEL}, {F.MONTHLY_LINE} or {F.ANNUAL_LINE}, what it covers, the 14 days, and the pricing FAQ"),
     "/features/missed-call-text-back": ("Missed-call text-back", "the caller gets a text back in seconds and the inquiry is kept organized"),
     "/features/lead-follow-up": ("Estimate follow-up", "automatic check-ins on outstanding estimates that stop when the customer replies"),
-    "/trades/hvac": ("The Peak System for HVAC companies", "outcome-led page for Canadian HVAC companies: missed calls get a text back so the homeowner waits, AC and furnace quotes are followed up until answered, every paid job asks for a review, past furnace customers get a fall tune-up reminder; $297/month"),
-    "/trades/plumbing": ("The Peak System for plumbers", "outcome-led page for Canadian owner-operator plumbers: missed calls get a text back so the customer waits for you, forgotten quotes get followed up, Google reviews keep climbing, past customers call back; $297/month; FAQ incl. phone number, emergencies, legality, go-live, answering services"),
-    "/trades/electrical": ("The Peak System for electricians", "outcome-led page for Canadian electricians: missed calls get a text back so the homeowner waits, panel and EV-charger quotes are followed up until answered, every paid job asks for a review, past EV-charger customers get an annual check reminder; $297/month"),
+    "/trades/hvac": (f"{F.PLAN_LABEL} for HVAC companies", "outcome-led page for Canadian HVAC companies: missed calls get a text back so the homeowner waits, AC and furnace quotes are followed up until answered, every paid job asks for a review, past furnace customers get a fall tune-up reminder; " + F.MONTHLY_LINE),
+    "/trades/plumbing": (f"{F.PLAN_LABEL} for plumbers", "outcome-led page for Canadian owner-operator plumbers: missed calls get a text back so the customer waits for you, forgotten quotes get followed up, Google reviews keep climbing, past customers call back; " + F.MONTHLY_LINE + "; FAQ incl. phone number, emergencies, legality, setup, answering services"),
+    "/trades/electrical": (f"{F.PLAN_LABEL} for electricians", "outcome-led page for Canadian electricians: missed calls get a text back so the homeowner waits, panel and EV-charger quotes are followed up until answered, every paid job asks for a review, past EV-charger customers get an annual check reminder; " + F.MONTHLY_LINE),
     "/compare/answering-service-vs-missed-call-text-back": ("Answering service vs missed-call text-back",
         "which is better for a small trades business, how each works, a side-by-side table (caller experience, booking, after-hours, "
         "emergencies, cost model, contract terms, who owns the conversation, setup time), when the answering service is the better choice, "
@@ -444,27 +447,28 @@ LLMS_NOT_FOR = [
     "Anyone who wants to bulk-text bought or scraped contact lists. We don't do that.",
 ]
 LLMS_PLANS = [
-    "Base System, $97/month: a custom website designed and built, with hosting, security, unlimited edits and updates, "
-    "local SEO foundations and direct support from the team. Website only; it does not include missed-call text-back. "
-    "No setup fee, no contract; cancel any time and keep your domain and content.",
-    "The Peak System, $297/month: missed-call text-back (every missed call gets a text back in seconds), estimate follow-up "
-    "that keeps checking in until the customer replies, review requests after every job, and past-customer reactivation "
-    "(reminders and campaigns that bring past customers back), plus the website. No setup fee, no per-call fees, no "
-    "contract; cancel any time.",
-    "Both plans are fully managed: the team builds and connects everything. Upgrading from Base to Peak is a switch-on, "
-    "not a rebuild. Billed monthly in Canadian dollars.",
+    (f"{F.PLAN_LABEL}, {F.MONTHLY_LINE} or {F.ANNUAL_LINE} ({F.ANNUAL_NOTE}), in Canadian dollars with no GST. It "
+     "includes: " + "; ".join(line[0].lower() + line[1:] for line in F.PLAN_LINES) + ". No setup fee, no per-call "
+     "fees, no contract; cancel any time, effective at the end of the period already paid for."),
+    (f"{F.TRIAL_LINE} The card is saved at sign-up; nothing is charged until {F.TRIAL_DAYS} days after the office line "
+     "goes live, and we email the day the line goes live and again before the first charge."),
+    (f"It is the only plan sold, and it is fully managed: the team sets up the line and builds and looks after the "
+     f"website by hand, with you. Customers on older plans keep their current price and terms until they move to "
+     f"{F.PLAN_LABEL}."),
 ]
 LLMS_START = [
-    f"Subscribe online in minutes, or book a free demo first ({SITE}/book). Five steps from sign-up to your first "
-    "texted-back call: subscribe; set up (share your business details, logo and photos in the setup form we email you); build and review; "
-    "go live; then ongoing support. Most businesses are live within 7–10 days of completing setup.",
+    f"Start with a free demo over Google Meet ({SITE}/book). Five steps to your first texted-back call: book a free demo; "
+    "sign up with the link we send (confirm your email, create a password, save a card; nothing is charged today); fill "
+    "in a short setup list (services, service area, logo and photos); we set up your new local number and build your "
+    f"website with you; go live, and your {F.TRIAL_DAYS} days start. No go-live date is promised: a new business number "
+    "has to clear the phone companies' checks first.",
 ]
 
 
 def llms_txt() -> str:
     lines = [f"# {BRAND}", "", f"> {POSITIONING}", "",
              f"Based in Edmonton, Alberta, working with trades across Canada. Phone (587) 200-5649. "
-             f"Prices are in Canadian dollars, billed monthly. Website: {SITE}", "",
+             f"Prices are in Canadian dollars, monthly or yearly, with no GST. Website: {SITE}", "",
              "## Who it's for", ""] + [f"- {s}" for s in LLMS_WHO_FOR] + ["", "## Who it's not for", ""]
     lines += [f"- {s}" for s in LLMS_NOT_FOR] + ["", "## Plans", ""] + [f"- {s}" for s in LLMS_PLANS]
     lines += ["", "## How it starts", ""] + [f"- {s}" for s in LLMS_START]

@@ -2,7 +2,7 @@
 
 > Missing calls while you're on a job or after hours? How trades can book jobs after a missed call, catch after-hours leads and recover calls without hiring.
 
-Northern Peak Systems · https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls · Markdown copy of the post · Published July 2, 2026 · Updated December 1, 2026 · 9 min read
+Northern Peak Systems · https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls · Markdown copy of the post · Published July 2, 2026 · Updated December 22, 2026 · 9 min read
 
 ---
 The phone rings while you're on a roof, under a sink, or driving to the next job. You can't answer. By the time you call back an hour later, they've booked the contractor who picked up.
@@ -18,7 +18,7 @@ You're not missing calls because you're careless. You're missing them because yo
 - **Your hands are full.** Loud site, gloves on, halfway through a repair. The time a customer calls is often the time you can't talk.
 - **Everyone calls at once.** A storm rolls through, ten roofs need looking at, and the calls stack up faster than one person can answer.
 
-That's the reality of running a trade. What matters is what happens to the call you miss. With a text-back in place, the caller hears from you right away: *"Sorry we missed you, this is [Your Company]. What can we help with?"* Some callers who won't leave a voicemail will answer a text, and the conversation stays alive instead of going to the next name on Google. That's what [Missed Call Text-Back](https://northernpeaksystems.ca/features/missed-call-text-back) does in The Peak System.
+That's the reality of running a trade. What matters is what happens to the call you miss. With a text-back in place, the caller hears from you right away: *"Sorry we missed you, this is [Your Company]. What can we help with?"* Some callers who won't leave a voicemail will answer a text, and the conversation stays alive instead of going to the next name on Google. That's what [Missed Call Text-Back](https://northernpeaksystems.ca/features/missed-call-text-back) does in NPS Essentials.
 
 ## How can service businesses book jobs after a missed phone call?
 
@@ -53,7 +53,7 @@ The five that work without new hires are an automatic text-back, a 5-minute call
 4. **Follow-up on callers who go quiet.** If someone doesn't reply, a couple of friendly check-ins keep you in the running. The same idea works for quotes; see [Estimate Follow-Up](https://northernpeaksystems.ca/features/lead-follow-up).
 5. **Track your missed calls.** If you don't know how many calls you miss, you can't see what they cost. A simple count by day and time shows you the size of the leak.
 
-Text-back, online booking and follow-up are all part of The Peak System (see [pricing](https://northernpeaksystems.ca/pricing)).
+Text-back and follow-up are both part of NPS Essentials (see [pricing](https://northernpeaksystems.ca/pricing)).
 
 ## Why doesn't voicemail catch these jobs?
 
@@ -67,7 +67,7 @@ Do the math on your own business: take what an average job is worth to you and m
 
 ## How Northern Peak Systems handles missed calls
 
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. When a call goes unanswered, the caller gets a text in seconds, their reply lands in one inbox with the rest of your calls, texts and forms, and you can book them on your online calendar. See [how the system works](https://northernpeaksystems.ca/platform) or the [Missed Call Text-Back feature](https://northernpeaksystems.ca/features/missed-call-text-back).
+Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. When a call goes unanswered, the caller gets a text in seconds, their reply lands in one inbox with the rest of your calls, texts and forms, and you call or text them back to book the job. See [how NPS Essentials works](https://northernpeaksystems.ca/platform) or the [Missed Call Text-Back feature](https://northernpeaksystems.ca/features/missed-call-text-back).
 
 A good website brings the lead to your door (that's [half the job](https://northernpeaksystems.ca/blog/contractor-website-not-getting-leads)). Answering the call is the other half. Do both, and the leads you work hard to earn turn into work.
 
@@ -97,4 +97,4 @@ Yes. Any trade that gets new work by phone can use it, because the text goes out
 
 ### How much does missed-call text-back cost?
 
-Missed-call text-back is part of [The Peak System](https://northernpeaksystems.ca/pricing) at $297 a month, billed monthly in Canadian dollars, with no setup fee and no contract (cancel any time). That price also covers estimate follow-up, review requests after every job and past-customer reactivation, plus the website. The $97 Base System is the website only, so it does not include text-back.
+Missed-call text-back is part of [NPS Essentials](https://northernpeaksystems.ca/pricing) at $147 a month (or $1,470 a year), in Canadian dollars with no GST added, no setup fee and no contract (cancel any time). That price also covers quote follow-up, review requests, reminders to past customers and a website built and looked after for you.
