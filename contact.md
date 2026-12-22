@@ -5,10 +5,10 @@
 Northern Peak Systems · https://northernpeaksystems.ca/contact · Markdown copy of the page · Updated 2026-12-22
 
 ---
-Tell us about your business and what you’re looking to achieve. We’ll review your website, systems, and goals and come back with recommendations and a clear plan.
+Tell us about your business and what you’re looking to achieve. We’ll look at your website, how calls reach you and your goals, and come back with recommendations and a clear plan.
 
 - No obligation
-- A free demo of the system
+- A free demo
 - Clear recommendations and next steps
 - Usually responds within one business day
 
@@ -16,7 +16,7 @@ Tell us about your business and what you’re looking to achieve. We’ll review
 
 Anything you can share helps — what you do, what you’re working on, and what you’re hoping to achieve.
 
-## From note to *live system.*
+## From note to *your line going live.*
 
 Here’s what happens after you reach out — no mystery, no waiting in the dark.
 

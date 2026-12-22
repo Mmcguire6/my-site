@@ -41,11 +41,11 @@ Most businesses juggle a website, a phone full of texts, a pile of quotes and a 
 
 **Your time belongs on the job.** Follow-ups, reminders, and review requests should happen on their own, so you can focus on the work that pays.
 
-**Getting found should be simple.** Show up when local customers search for what you do — built in from launch, not bolted on.
+**Getting found should be simple.** Your services and your service area on every page of your website — built in from launch, not bolted on.
 
 **Everything should work together.** When your website, phone, and follow-up work together, fewer customers slip through the cracks.
 
-**Simple scales better.** We start simple, build smart, and scale as your business grows.
+**Simple scales better.** We start simple, build carefully, and scale as your business grows.
 
 ## Why we built *Northern Peak Systems.*
 

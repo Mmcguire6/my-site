@@ -624,7 +624,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
 .mcr-pill-green{background:rgba(47,164,90,0.2);color:#a6e3b8;}
 .mcr-pill-green i{background:#2fa45a;}
 /* CRM conversation */
-.mcr-crm{position:absolute;left:600px;top:66px;width:400px;height:392px;display:grid;grid-template-columns:116px 1fr;border:1px solid rgba(255,255,255,0.08);border-radius:18px;background:#0e0e11;box-shadow:0 0 0 1px rgba(210,162,76,0.18),0 40px 80px -36px rgba(20,16,10,0.75);overflow:hidden;}
+.mcr-crm{position:absolute;left:600px;top:66px;width:400px;height:392px;display:grid;grid-template-columns:122px 1fr;border:1px solid rgba(255,255,255,0.08);border-radius:18px;background:#0e0e11;box-shadow:0 0 0 1px rgba(210,162,76,0.18),0 40px 80px -36px rgba(20,16,10,0.75);overflow:hidden;}
 .cv-side{padding:16px 8px;border-right:1px solid rgba(255,255,255,0.07);background:#121215;}
 .cv-side img{display:block;width:96px;height:auto;margin:2px 0 16px 4px;}
 .cv-side ul{list-style:none;display:grid;gap:2px;}
@@ -632,6 +632,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
 .cv-side li svg{flex:none;width:14px;height:14px;color:#a9a49a;}
 .cv-side li.on{background:rgba(210,162,76,0.14);color:var(--gold-2);}
 .cv-side li.on svg{color:var(--gold-2);}
+.mcr-crm .cv-side li{white-space:nowrap;gap:7px;padding-left:7px;padding-right:5px;font-size:11px;}
 .mcr-conv{display:flex;flex-direction:column;min-width:0;}
 .mcr-conv-h{flex:none;display:flex;align-items:center;gap:8px;padding:12px 10px;border-bottom:1px solid rgba(255,255,255,0.07);}
 .mcr-conv-av{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:linear-gradient(180deg,var(--gold-2),var(--gold));font-size:11px;font-weight:700;color:#16140f;}
@@ -1703,7 +1704,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                 <div class="nav-dd-menu mega mega-xl">
                     <div class="mx-grid">
                         <aside class="mx-rail">
-                            <span class="mx-eyebrow">The complete solution</span>
+                            <span class="mx-eyebrow">Everything in one plan</span>
                             <a href="../platform.html" class="mx-title">NPS <span>Essentials</span></a>
                             <p>Missed-call text-back, quote follow-up, review requests and your website, in one plan.</p>
                             <a href="../platform.html" class="btn btn-gold btn-tc mx-btn">Explore NPS Essentials <span class="arr">&rarr;</span></a>
@@ -1721,7 +1722,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                 </div>
             </div>
             <div class="nav-dd nav-dd-static">
-                <button type="button" class="nav-dd-toggle" aria-haspopup="true">Solutions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+                <button type="button" class="nav-dd-toggle" aria-haspopup="true">Trades <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
                 <div class="nav-dd-menu mega mega-ind">
                     <div class="ix-grid">
                         <aside class="ix-rail">
@@ -1810,7 +1811,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
     </div>
     <nav class="mnav-links" aria-label="Mobile">
         <a href="../platform.html">Platform</a>
-        <a href="../trades/">Solutions</a>
+        <a href="../trades/">Trades</a>
         <a href="../pricing.html">Pricing</a>
         <a href="../how.html">How it works</a>
         <a href="../blog/">Blog</a>
@@ -1906,14 +1907,13 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                             <aside class="cv-side">
                                 <img src="../img/nps-logo-white-notag.webp" alt="" width="1432" height="312" loading="lazy" decoding="async">
                                 <ul>
-                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Dashboard</li>
-                                    <li class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Conversations</li>
-                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18l-7 8.5V19l-4 2v-8.5z"/></svg>Opportunities</li>
-                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>Calendar</li>
-                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Contacts</li>
-                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg>Automations</li>
-                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>Reputation</li>
-                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></svg>Reporting</li>
+                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Home</li>
+                                    <li class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Inbox</li>
+                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Customers</li>
+                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18l-7 8.5V19l-4 2v-8.5z"/></svg>Estimates</li>
+                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>Reviews</li>
+                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg>Get More Work</li>
+                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></svg>Reports</li>
                                     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings</li>
                                 </ul>
                             </aside>
@@ -1943,30 +1943,28 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
             <div class="cv-copy">
                 <span class="eyebrow cv-eyebrow">Quotes</span>
                 <h2 class="h-lg cv-title">Forgotten quotes turn into <span class="gold">paid work.</span></h2>
-                <p class="lede">The AC replacement quote you sent Tuesday doesn&rsquo;t go quiet. The customer hears from you until they say yes or no.</p>
+                <p class="lede">The AC replacement quote you sent Tuesday doesn&rsquo;t go quiet. The customer gets up to three friendly check-ins, and they stop as soon as they answer.</p>
                 <p class="cv-note">Demo content &bull; Not a real customer</p>
             </div>
             <div class="cv-visual">
                 <div class="cv-fit">
-                    <div class="cv-stage efu-stage" id="txd-efu" role="img" aria-label="Demo of quote follow-up: Sarah Mitchell&#x27;s $6,800 AC replacement quote is sent on Monday, October 12. Three days later a check-in text goes out, she replies that the quote looks good, and the job is booked.">
+                    <div class="cv-stage efu-stage" id="txd-efu" role="img" aria-label="Demo of quote follow-up: Sarah Mitchell&#x27;s $6,800 AC replacement quote is sent on Monday, October 12. Two days later a check-in text goes out, she replies that the quote looks good, and the job is booked.">
                         <div class="efu-dash">
                             <aside class="cv-side">
                                 <img src="../img/nps-logo-white-notag.webp" alt="" width="1432" height="312" loading="lazy" decoding="async">
                                 <ul>
-                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Dashboard</li>
-                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Conversations</li>
-                                    <li class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18l-7 8.5V19l-4 2v-8.5z"/></svg>Opportunities</li>
-                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Contacts</li>
-                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>Calendar</li>
-                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>Estimates</li>
-                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg>Automations</li>
-                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>Reputation</li>
-                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></svg>Reporting</li>
+                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Home</li>
+                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Inbox</li>
+                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Customers</li>
+                                    <li class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>Estimates</li>
+                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>Reviews</li>
+                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg>Get More Work</li>
+                                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></svg>Reports</li>
                                     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings</li>
                                 </ul>
                             </aside>
                             <div class="efu-main">
-                                <div class="efu-top"><b class="efu-h">Quotes</b><span class="efu-search">Search opportunities...<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><span class="efu-sel">Estimates<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span><span class="efu-new">+ New Opportunity</span></div>
+                                <div class="efu-top"><b class="efu-h">Quotes</b><span class="efu-search">Search quotes...<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><span class="efu-sel">Open<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span><span class="efu-new">+ Add Quote</span></div>
                                 <div class="efu-stats">
                                     <div class="efu-stat"><span>New Quote</span><b>8</b><em>$38,200</em></div>
                                     <div class="efu-stat sel" data-s="await"><span>Awaiting Response</span><b>6</b><em>$29,800</em></div>
@@ -2004,7 +2002,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                         </div>
                         <ol class="efu-steps">
                             <li class="efu-step dim" data-c="1"><span class="efu-n">1</span><span class="efu-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></span><div><b>Quote Sent</b><small>Mon, Oct 12</small><p>AC replacement quote sent to Sarah Mitchell.</p></div></li>
-                            <li class="efu-step dim" data-c="2"><span class="efu-n">2</span><span class="efu-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg></span><div><b>Follow-Up Sent</b><small>3 days later</small><p>A friendly check-in text goes out.</p></div></li>
+                            <li class="efu-step dim" data-c="2"><span class="efu-n">2</span><span class="efu-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg></span><div><b>Follow-Up Sent</b><small>2 days later</small><p>A friendly check-in text goes out.</p></div></li>
                             <li class="efu-step dim" data-c="3"><span class="efu-n">3</span><span class="efu-ic efu-ic-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg></span><div><b>Customer Responds</b><small>Today</small><p>&ldquo;The quote looks good. Let&rsquo;s book it.&rdquo;</p></div></li>
                             <li class="efu-step dim" data-c="4"><span class="efu-n">4</span><span class="efu-ic efu-ic-green efu-ic-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>Quote Accepted</b><small class="efu-ok">Booked</small><p>AC replacement booked for Thursday.</p></div></li>
                         </ol>
@@ -2074,7 +2072,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
             </div>
             <div class="cv-visual">
                 <div class="cv-fit">
-                    <div class="cv-stage rtx-stage" id="txd-rtx" role="img" aria-label="Demo of repeat work: Sarah Mitchell&#x27;s finished furnace job joins the reminder list. A fall check-in text goes to past customers on September 1, Sarah replies asking for September 24th, and the next reminders are lined up. A past-customers list shows who is active, reactivated or a repeat customer.">
+                    <div class="cv-stage rtx-stage" id="txd-rtx" role="img" aria-label="Demo of repeat work: Sarah Mitchell&#x27;s finished furnace job joins the reminder list. A fall check-in text goes to past customers on September 1, Sarah replies asking for September 24th, and the next reminders are ready for when there&#x27;s room. A past-customers list shows who is active, reactivated or a repeat customer.">
                         <svg class="rtx-lines" viewBox="0 0 1000 540" aria-hidden="true">
                             <path d="M138 84V101M230 232H254M494 200H504M504 51V271M504 51H511M504 124H511M504 197H511M504 271H511"/>
                             <path class="ah" d="M133 100l5 7 5-7zM253 227l7 5-7 5zM511 46l7 5-7 5zM511 119l7 5-7 5zM511 192l7 5-7 5zM511 266l7 5-7 5z"/>
@@ -2099,8 +2097,8 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                         </div>
                         <ul class="rtx-plan">
                             <li class="rtx-cream dim" data-c="2"><i class="rtx-tile rtx-tile-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg></i><span><b>Furnace Tune-Up</b><small>Sep 1 &bull; Sent <i class="rtx-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i></small></span></li>
-                            <li class="rtx-cream dim" data-c="4"><i class="rtx-tile rtx-tile-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19M9 3l3 3 3-3M9 21l3-3 3 3M3 9l3 3-3 3M21 9l-3 3 3 3"/></svg></i><span><b>Filter Reminder</b><small>Nov 1 &bull; Scheduled</small></span></li>
-                            <li class="rtx-cream dim" data-c="4"><i class="rtx-tile rtx-tile-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 6 10h3l-4 6h4l-3 5h12l-3-5h4l-4-6h3z"/></svg></i><span><b>AC Start-Up Reminder</b><small>Apr 15 &bull; Scheduled</small></span></li>
+                            <li class="rtx-cream dim" data-c="4"><i class="rtx-tile rtx-tile-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19M9 3l3 3 3-3M9 21l3-3 3 3M3 9l3 3-3 3M21 9l-3 3 3 3"/></svg></i><span><b>Filter Reminder</b><small>When you have room</small></span></li>
+                            <li class="rtx-cream dim" data-c="4"><i class="rtx-tile rtx-tile-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 6 10h3l-4 6h4l-3 5h12l-3-5h4l-4-6h3z"/></svg></i><span><b>AC Start-Up Reminder</b><small>When you have room</small></span></li>
                         </ul>
                         <div class="rtx-card rtx-list">
                             <div class="rtx-list-h"><b>Past Customers</b><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></i></div>
@@ -2113,10 +2111,10 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                             </ul>
                         </div>
                         <ol class="rtx-steps">
-                        <li class="rtx-step dim" data-c="1"><i class="rtx-tile rtx-tile-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span><b>Job Completed</b><small>Customer added to the reminder list</small></span></li>
+                        <li class="rtx-step dim" data-c="1"><i class="rtx-tile rtx-tile-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span><b>Job Completed</b><small>Added to your past-customer list</small></span></li>
                         <li class="rtx-step dim" data-c="2"><i class="rtx-tile rtx-tile-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 17.5h.01M12 17.5h.01"/></svg></i><span><b>Seasonal Reminder</b><small>Furnace tune-up reminder sent</small></span></li>
                         <li class="rtx-step dim" data-c="3"><i class="rtx-tile rtx-tile-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg></i><span><b>Customer Responds</b><small>Books the tune-up</small></span></li>
-                        <li class="rtx-step dim" data-c="4"><i class="rtx-tile rtx-tile-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15.5 6.3L3 16"/><path d="M3 21v-5h5"/><path d="M3 12a9 9 0 0 1 15.5-6.3L21 8"/><path d="M21 3v5h-5"/></svg></i><span><b>Repeat Customer</b><small>Hears from you every season</small></span></li>
+                        <li class="rtx-step dim" data-c="4"><i class="rtx-tile rtx-tile-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15.5 6.3L3 16"/><path d="M3 21v-5h5"/><path d="M3 12a9 9 0 0 1 15.5-6.3L21 8"/><path d="M21 3v5h-5"/></svg></i><span><b>Repeat Customer</b><small>Ready for your next reminder</small></span></li>
                         <li class="rtx-step dim" data-c="6"><i class="rtx-tile rtx-tile-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="13" width="4" height="7" rx="1"/><rect x="10" y="8" width="4" height="12" rx="1"/><rect x="16" y="3" width="4" height="17" rx="1"/></svg></i><span><b>More Business</b><small>Increased lifetime value over time</small></span></li>
                         </ol>
                         <div class="rtx-card rtx-stats dim" data-c="6"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span><b>More</b><small>Repeat Customers</small></span></span><i></i><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="13" width="4" height="7" rx="1"/><rect x="10" y="8" width="4" height="12" rx="1"/><rect x="16" y="3" width="4" height="17" rx="1"/></svg><span><b>Higher</b><small>Customer Lifetime Value</small></span></span></div>

@@ -28,15 +28,15 @@ One flat price. No setup fee.
 
 - **Instant Missed-Call Recovery** Customers receive a text when you can’t answer.
 - **Turn Inquiries Into Conversations** Start a real conversation within seconds.
-- **Every Opportunity Organized** Customer responses and opportunities are added to your pipeline automatically.
+- **Every Reply Comes to You** Their reply lands in your inbox and alerts your phone, so you can call back first.
 
 ## Every estimate gets a follow‑up until the customer replies.
 
-Turn more outstanding estimates into paying jobs with timely, [automated follow-ups](https://northernpeaksystems.ca/features/lead-follow-up) that keep your business top of mind.
+Turn more outstanding estimates into paying jobs with [friendly follow-ups](https://northernpeaksystems.ca/features/lead-follow-up) that keep your business top of mind.
 
-- **Automated Follow-Up Sequences** Send friendly reminders at the right time.
+- **Follow-Ups That Go Out for You** Up to three friendly check-ins, 2, 5 and 10 days after the quote.
 - **More Estimates Turned Into Jobs** Recover opportunities that would otherwise go cold.
-- **Track Every Estimate** See exactly where each quote stands in your pipeline.
+- **Track Every Estimate** See exactly where each quote stands, in one list.
 
 ## Your website’s inquiries land in the same inbox as your calls and texts.
 
@@ -44,22 +44,22 @@ A fast website built for your trade, with every form and call in one inbox.
 
 - **Built for Home Service Businesses** Designed to convert visitors into real inquiries.
 - **Optimized for Local Search** Built to help you get found by customers in your area.
-- **Connected to Your Pipeline** Every form, call and text goes straight into your [NPS Essentials](https://northernpeaksystems.ca/platform) inbox.
+- **Straight to Your Inbox** Every form, call and text goes straight into your [NPS Essentials](https://northernpeaksystems.ca/platform) inbox.
 
 ## Every inquiry, call and quote in one list.
 
 Every inquiry, conversation and estimate organized in one place — so you always know where your next opportunity stands.
 
-- **All Leads in One Inbox** Calls, texts, form submissions and chats.
-- **Track Opportunities** See every estimate, follow-up and deal stage.
+- **All Leads in One Inbox** Calls, texts and website inquiries.
+- **Track Every Lead** See who’s new, who has a quote and who’s booked.
 - **Bring Your Customers With You** Your past customers and open quotes come with you.
 - **Complete Customer History** See past jobs, estimates and all communication.
 
 ## After every job, the customer gets a text asking for a Google review.
 
-Turn finished projects into five-star reviews with automated review requests and convenient reminders — so more happy customers find and choose your business.
+Turn finished projects into five-star reviews with a review request after every job and two friendly reminders — so more happy customers find and choose your business.
 
-- **Automated Review Requests** Send a personalized message after the job is complete.
+- **A Request After Every Job** Mark the job done and the customer gets a friendly text with your Google link.
 - **Easy One-Tap Review** A direct link makes leaving a review simple.
 - **More Visibility & Trust** Showcase real customer reviews and help more local customers find you.
 

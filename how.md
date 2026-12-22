@@ -67,7 +67,7 @@ Your office line goes live, so no lead slips through the cracks. Your 14 days st
 
 **Missed-call text-back** Every call you miss gets a text back in seconds, so the caller waits for you instead of calling the next name.
 
-**Estimate follow-up** Every quote you send gets friendly check-ins until the customer says yes or no.
+**Estimate follow-up** Every quote you send gets up to three friendly check-ins, and they stop as soon as the customer replies.
 
 **Review requests** After every finished job, the customer gets a text with your Google review link.
 

@@ -112,8 +112,25 @@ def _swap(html: str, old: str, new: str) -> str:
 
 CRM_CARDS = _swap(_swap(blocks.CRM_CARDS_HTML, _BOOKING_CARD, _REPORT_CARD),
                   '<b class="t">Automated Texts</b>', '<b class="t">Follow-Up Texts</b>')
+# The app has no "pipeline" page: a lead's stage (New lead, Quote sent, Booked, Job done) shows in the inbox and the list.
+CRM_CARDS = _swap(_swap(CRM_CARDS, '<span class="h">Pipeline</span>', '<span class="h">Leads</span>'),
+                  'See every lead, stage and opportunity in one clean pipeline.', 'See every lead and where it stands, in one clean list.')
+# The Lead Management picture was redrawn 2026-12-22 from the homepage's lead dashboard (the old render showed a calendar,
+# appointments and card payments, which NPS Essentials doesn't have); its alt text says what the new one shows.
+CRM_HERO_IMG = _swap(blocks.CRM_HERO_IMG,
+                     'alt="Example Northern Peak Systems dashboard on laptop and phone, shown with demo data &mdash; new leads, appointments, '
+                     'revenue, reviews, pipeline, today&rsquo;s schedule, and recent activity in one app"',
+                     'alt="Example NPS Essentials dashboard and inbox, shown with demo data: new leads, quotes sent, booked work and reviews '
+                     'this week, where each lead stands, recent activity and what needs you next"')
 REV_NOTE = _swap(blocks.REV_NOTE_HTML, ">Book a Demo ", f">{F.BOOK_LABEL} ")
+# There is no bulk review send: past customers come over with you, and the owner asks any of them from the Reviews page.
+PAST_REVIEWS = ("Bring them with you, and you can send any of them the same friendly request from your Reviews page, so your "
+                "profile gets a head start.")
+REV_NOTE = _swap(REV_NOTE, "<p>We&rsquo;ll send them the same friendly request, so your profile gets a head start.</p>", f"<p>{PAST_REVIEWS}</p>")
 REV_STEPS = _swap(blocks.REV_STEPS_HTML, REV_REMINDER_OLD, REV_REMINDER)
+# Essentials sends a request when the owner taps "Job done" in the inbox, or picks a customer on the Reviews page.
+REV_STEPS = _swap(REV_STEPS, "Finish the job, then enter your customer&rsquo;s name and number and hit send. That&rsquo;s all you do &mdash; the system takes it from there.",
+                  "Finish the job and tap Job done, or pick the customer and hit send. That&rsquo;s all you do &mdash; we take it from there.")
 
 # ---------------------------------------------------------------- the pages
 
@@ -154,7 +171,7 @@ PAGES = [
         "h1": 'Every lead, call&nbsp;and text <span class="gold">in one app.</span>',
         "sub": "Leads, calls, texts, quotes, reviews and follow-ups run from one app &mdash; so nothing slips through the cracks.",
         "pills": ["All-in-one platform", "No more tool-hopping", "Built for home service businesses"],
-        "hero_art": blocks.CRM_HERO_IMG, "hero_note": "Example dashboard &bull; Demo data",
+        "hero_art": CRM_HERO_IMG, "hero_note": "Example dashboard &bull; Demo data",
         "problem_kick": "Why it matters", "problem_h2": "How do I keep track of every lead?",
         "problem_p": ("Every call, text and form lands in one list in the app, so there&rsquo;s no more chasing leads across texts, "
                       "voicemail and email. Juggling missed calls, website forms and a phone full of texts? They all come to one "
@@ -192,7 +209,7 @@ PAGES = [
         "problem": [("users", "Customers trust reviews", "68% of consumers say they&rsquo;ll only use a business rated four stars or higher (<a href=\"https://www.brightlocal.com/research/local-consumer-review-survey/\" rel=\"noopener\" target=\"_blank\">BrightLocal, 2026</a>). Strong reviews show you&rsquo;re reliable."),
                     ("search", "Better visibility in Google", "A steady stream of recent reviews is one of the signals Google uses for local results, helping more nearby customers find you."),
                     ("trend", "More clicks, more calls", "Better visibility and strong reviews can mean more website visits, calls, quote requests, and messages.")],
-        "how_h2": "One request after every job.", "how_p": "No chasing, no awkward asks. You start it with one click &mdash; the system does the following up.",
+        "how_h2": "One request after every job.", "how_p": "No chasing, no awkward asks. You start it with one tap &mdash; the reminders follow on their own.",
         "steps": None,  # the original four-step row with its mini mockups (feature_blocks.REV_STEPS_HTML), reminder line swapped
         "how_html": REV_STEPS + "\n" + REV_NOTE, "how_cls": " rvf",
         "product_kick": None,
@@ -201,7 +218,7 @@ PAGES = [
                  ("What if they forget?",
                   "Plenty of customers mean to leave a review &mdash; they just forget. " + REV_REMINDER),
                  ("What about my past customers?",
-                  "If you already have a list of past customers, we&rsquo;ll send them the same friendly request, so your profile gets a head start."),
+                  "If you already have a list of past customers, bring it with you. " + PAST_REVIEWS.replace("Bring them with you, and you", "You")),
                  FAQ_LEGAL, FAQ_LAUNCH],
         "faq_p": "The short version on review requests. For everything else, see <a href=\"../faq.html\">the FAQ</a>.",
         "cta_img": "../img/5star-bottomcta-bg.webp", "cta_kick": "Reviews on every job",
@@ -239,7 +256,7 @@ PAGES = [
                   "It gets more useful as your list grows. Every call and website inquiry adds a customer to your list from day "
                   "one, and we can bring over the customers you already have."),
                  ("Is this compliant with Canadian anti-spam rules?",
-                  "We set campaigns up to message your own customers: every text carries your business name and address, and "
+                  "We set campaigns up to message your own customers: every text names your business and links to its mailing address, and "
                   "anyone who replies STOP isn&rsquo;t texted again. We&rsquo;ll flag anything that wouldn&rsquo;t fly under CASL."),
                  ("Can I write the text myself?",
                   "You can add a line of your own, one short sentence with no links or deals, and the rest of the text is "

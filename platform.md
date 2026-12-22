@@ -23,11 +23,11 @@ Your Customer Touchpoints
 
 - **Phone Calls** Incoming and missed calls
 - **Website Forms** New lead inquiries
-- **Customer Messages** Texts and online chats
+- **Customer Messages** Texts to your business number
 
 **NPS Essentials** Calls, texts and forms in one place
 
-Automated Actions
+Done for You
 
 - **Missed Call Replies** Instant text response
 - **Estimate Follow-Ups** Keep quotes moving
@@ -38,11 +38,11 @@ Automated Actions
 
 Open NPS Essentials and see exactly what’s happening across your business. Less searching. Less manual administration. More time for the work that matters.
 
-- **Conversations** Manage all customer messages from one inbox.
-- **Opportunities** Track customers from inquiry to completed job.
-- **Contacts** Keep customer details and history in one place.
+- **Inbox** Every customer conversation in one place.
+- **Estimates** Every quote you’ve sent and where its follow-ups stand.
+- **Customers** Keep customer details and history in one place.
 - **Reports** This month’s calls, quotes and reviews whenever you want them.
-- **Automations** See follow-ups running behind the scenes.
+- **Get More Work** Text past customers when you have room for more jobs.
 
 ## Texts go out automatically, and you can reply yourself any time.
 
@@ -56,11 +56,11 @@ Your relationships stay personal. Your business stays under your control. The re
 - Set your own pricing
 - Decide your schedule
 - Keep your customer relationships
-- We configure the system around you
+- We set it up around how you work
 
 ## What each part does.
 
-Explore the systems working behind your business. Each feature works as part of one connected platform.
+Explore what works behind your business. Every part works together in one app.
 
 - [**Websites & SEO** Attract local customers and convert visitors into new inquiries.](https://northernpeaksystems.ca/features/website)
 - [**Lead Management** Keep conversations, contacts, and opportunities organized.](https://northernpeaksystems.ca/features/crm-and-booking)

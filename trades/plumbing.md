@@ -27,7 +27,7 @@ A homeowner with a burst pipe doesn’t leave a voicemail. They call the next pl
 
 ## Forgotten quotes turn into paid work.
 
-The water heater quote you sent Tuesday doesn’t go quiet. The customer hears from you until they say yes or no.
+The water heater quote you sent Tuesday doesn’t go quiet. The customer gets up to three friendly check-ins, and they stop as soon as they answer.
 
 ## Your Google reviews keep climbing.
 

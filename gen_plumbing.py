@@ -121,15 +121,16 @@ def _reskin(t: dict) -> dict:
             ("Sorry we missed your call. Are you looking to get a quote?",
              "Sorry we missed you. Is this an emergency? Reply here and we&rsquo;ll call you right back.", 2),
             ("Yes, that would be great! When could someone come take a look?", d["reply"], 2),
-            ("<b>Automated Text Sent</b>", "<b>Text Sent Back</b>", 1),
-            ("<b>Opportunity Created</b>", "<b>Lead Captured</b>", 1),
+            ("<b>New Lead Saved</b>", "<b>Lead Captured</b>", 1),
             ("<span>Landscaping Estimate</span>", f"<span>{d['lead']} &bull; Wants someone today</span>", 1),
-            ("Added to pipeline</em>", "Waiting for your call</em>", 1),
-            ("<b>New Opportunity Added</b><span>Sarah Mitchell has been added to your pipeline.</span>",
+            ("In your inbox</em>", "Waiting for your call</em>", 1),
+            ("<b>New Lead</b><span>Sarah Mitchell wants a quote. She&rsquo;s in your inbox.</span>",
              f"<b>New Lead Captured</b><span>Sarah Mitchell replied: {d['lead_lc']}, wants someone today. Call her back.</span>", 1),
         ],
         "txd-efu": [
-            ('<b class="efu-h">Opportunities</b>', '<b class="efu-h">Quotes</b>', 1),
+            ('<b class="efu-h">Estimates</b>', '<b class="efu-h">Quotes</b>', 1),
+            ("Search estimates...", "Search quotes...", 1),
+            ("+ Add Estimate", "+ Add Quote", 1),
             ("<span>Contact / Project</span><span>Estimate</span>", "<span>Customer / Job</span><span>Quote</span>", 1),
             ("<span>Stage</span><span>Last Activity</span>", "<span>Status</span><span>Last Activity</span>", 1),
             ("<small>Backyard Landscaping</small></span><span class=\"efu-amt\">$8,400</span>",
@@ -152,12 +153,11 @@ def _reskin(t: dict) -> dict:
              f"Hi Sarah! Just checking in on the {d['quote']} quote we sent over. Any questions, or anything you&rsquo;d like us to change?", 1),
             ("Hey! Sorry for the delay. The estimate looks good. Let&rsquo;s go ahead and book it.",
              "Sorry for the delay! The quote looks good. Let&rsquo;s book it.", 1),
-            ("<b>Estimate Sent</b><small>Mon, Oct 12</small><p>Estimate emailed to Sarah Mitchell.</p>",
+            ("<b>Estimate Sent</b><small>Mon, Oct 12</small><p>Sarah Mitchell&rsquo;s quote goes on your list.</p>",
              f"<b>Quote Sent</b><small>Mon, Oct 12</small><p>{d['quote_cap']} quote sent to Sarah Mitchell.</p>", 1),
-            ("<p>Friendly text reminder sent automatically.</p>", "<p>A friendly check-in text goes out.</p>", 1),
             ("<p>&ldquo;The estimate looks good. Let&rsquo;s go ahead and book it.&rdquo;</p>",
              "<p>&ldquo;The quote looks good. Let&rsquo;s book it.&rdquo;</p>", 1),
-            ("<b>Estimate Accepted</b><small class=\"efu-ok\">Added to pipeline</small><p>Job moved to won and ready for scheduling.</p>",
+            ("<b>Estimate Accepted</b><small class=\"efu-ok\">Marked won</small><p>Follow-ups stop. The job is yours.</p>",
              f"<b>Quote Accepted</b><small class=\"efu-ok\">Booked</small><p>{d['quote_cap']} booked for Thursday.</p>", 1),
             ("Estimate Accepted</em>", "Quote Accepted</em>", 1),
         ],
@@ -193,17 +193,16 @@ def _reskin(t: dict) -> dict:
              d["reminder_text"], 1),
             ("Yes please! Can we do April 12th?", d["reminder_reply"], 1),
             ("<b>Spring Clean-Up</b><small>Mar 1 &bull; Sent", f"<b>{d['sched'][0][0]}</b><small>{d['sched'][0][1]} &bull; Sent", 1),
-            ("<b>Fall Prep</b><small>Sep 1 &bull; Scheduled</small>", f"<b>{d['sched'][1][0]}</b><small>{d['sched'][1][1]} &bull; Scheduled</small>", 1),
-            ("<b>Snow Removal</b><small>Oct 15 &bull; Scheduled</small>", f"<b>{d['sched'][2][0]}</b><small>{d['sched'][2][1]} &bull; Scheduled</small>", 1),
+            # Get more work sends when the owner has room; nothing is scheduled ahead (no dates on the next reminders).
+            ("<b>Fall Prep</b><small>When you have room</small>", f"<b>{d['sched'][1][0]}</b><small>When you have room</small>", 1),
+            ("<b>Snow Removal</b><small>When you have room</small>", f"<b>{d['sched'][2][0]}</b><small>When you have room</small>", 1),
             ("Landscaping &bull; Jun 2025", f"{d['past'][0]} &bull; Jun 2025", 1),
             ("Deck &bull; May 2025", f"{d['past'][1]} &bull; May 2025", 1),
             ("Yard Renovation &bull; Apr 2025", f"{d['past'][2]} &bull; Apr 2025", 1),
             ("Retaining Wall &bull; Aug 2024", f"{d['past'][3]} &bull; Aug 2024", 1),
             ("Concrete Patio &bull; Jun 2024", f"{d['past'][4]} &bull; Jun 2024", 1),
-            ("<small>Customer added to retention flow</small>", "<small>Customer added to the reminder list</small>", 1),
             ("<small>Spring cleanup reminder sent</small>", f"<small>{d['reminder_small']}</small>", 1),
             ("<small>Books annual service</small>", f"<small>{d['books_small']}</small>", 1),
-            ("<small>Added to recurring reminder sequence</small>", "<small>Hears from you every season</small>", 1),
             ("background-image:url(img/rpx-yard.webp)", NEUTRAL_BG[0], 1),
             ("background-image:url(img/rpx-t1.webp)", NEUTRAL_BG[1], 1),
             ("background-image:url(img/rpx-t2.webp)", NEUTRAL_BG[2], 1),
@@ -232,13 +231,13 @@ def _aria(t: dict) -> dict:
         "txd-mcr": f"Demo of a missed call: a call to {biz} is missed at 2:34 PM, a text goes back at 2:35 asking whether it is an "
                    f"emergency, the homeowner replies at 2:37 that {d['aria_reply']}, and at 2:38 the lead is "
                    "saved in your inbox, waiting for your call back.",
-        "txd-efu": f"Demo of quote follow-up: Sarah Mitchell's {d['jobs'][0][1]} {d['quote']} quote is sent on Monday, October 12. Three days "
+        "txd-efu": f"Demo of quote follow-up: Sarah Mitchell's {d['jobs'][0][1]} {d['quote']} quote is sent on Monday, October 12. Two days "
                    "later a check-in text goes out, she replies that the quote looks good, and the job is booked.",
         "txd-rpx": f"Demo of a review request: {d['aria_paid']} job is finished and a review request text goes to Sarah "
                    f"Mitchell. She taps Leave a Review, gives five stars on Google and posts it. The new review shows on the {biz} "
                    "Google profile.",
         "txd-rtx": f"Demo of repeat work: Sarah Mitchell's finished {d['done_job_lc']} job joins the reminder list. {d['aria_reminder']} "
-                   f"Sarah replies asking for {d['aria_reply_date']}, and the next reminders are lined up. A "
+                   f"Sarah replies asking for {d['aria_reply_date']}, and the next reminders are ready for when there's room. A "
                    "past-customers list shows who is active, reactivated or a repeat customer.",
     }
 
@@ -277,7 +276,7 @@ TRADES: list[dict] = [
              f"A homeowner with a burst pipe doesn&rsquo;t leave a voicemail. They call the next plumber. With {F.PLAN_LABEL} "
              "they hear from you in seconds, so they wait for your call instead.", "txd-mcr"),
             ("quotes", False, "Quotes", 'Forgotten quotes turn into <span class="gold">paid work.</span>',
-             "The water heater quote you sent Tuesday doesn&rsquo;t go quiet. The customer hears from you until they say yes or no.",
+             "The water heater quote you sent Tuesday doesn&rsquo;t go quiet. The customer gets up to three friendly check-ins, and they stop as soon as they answer.",
              "txd-efu"),
             ("reviews", True, "Reviews", 'Your Google reviews <span class="gold">keep climbing.</span>',
              "Every finished job asks for a review. Drains, water heaters, sump pumps. You don&rsquo;t have to remember, and the "
@@ -299,7 +298,7 @@ TRADES: list[dict] = [
             "quote": "water heater swap", "quote_cap": "Water heater swap",
             "paid_job": "Water heater swap", "aria_paid": "a water heater swap", "category": "Plumber",
             "review": "Fast, friendly and tidy. New water heater in by noon.",
-            "reminder": "Spring Reminder", "reminder_sent": "Mar 1", "reminder_to": "Past sump pump customers",
+            "reminder": "Spring Reminder", "reminder_sent": "Mar 1", "reminder_to": "Sump pump customers",
             "done_job": "Sump pump", "done_job_lc": "sump pump", "done_amt": "$1,850",
             "reminder_text": ("Hi Sarah! Spring melt is a few weeks out. Want us to come check the sump pump we put in last spring before the water "
                               "comes?<br><br>We have mornings open the week of April 7."),
@@ -328,7 +327,7 @@ TRADES: list[dict] = [
              "A homeowner with no heat in January doesn&rsquo;t leave a voicemail. They call the next HVAC company. With "
              f"{F.PLAN_LABEL} they hear from you in seconds, so they wait for your call instead.", "txd-mcr"),
             ("quotes", False, "Quotes", 'Forgotten quotes turn into <span class="gold">paid work.</span>',
-             "The AC replacement quote you sent Tuesday doesn&rsquo;t go quiet. The customer hears from you until they say yes or no.",
+             "The AC replacement quote you sent Tuesday doesn&rsquo;t go quiet. The customer gets up to three friendly check-ins, and they stop as soon as they answer.",
              "txd-efu"),
             ("reviews", True, "Reviews", 'Your Google reviews <span class="gold">keep climbing.</span>',
              "Every finished job asks for a review. Furnaces, AC, heat pumps. You don&rsquo;t have to remember, and the next "
@@ -378,7 +377,7 @@ TRADES: list[dict] = [
              "A homeowner with half the house dark doesn&rsquo;t leave a voicemail. They call the next electrician. With "
              f"{F.PLAN_LABEL} they hear from you in seconds, so they wait for your call instead.", "txd-mcr"),
             ("quotes", False, "Quotes", 'Forgotten quotes turn into <span class="gold">paid work.</span>',
-             "The panel upgrade quote you sent Tuesday doesn&rsquo;t go quiet. The customer hears from you until they say yes or no.",
+             "The panel upgrade quote you sent Tuesday doesn&rsquo;t go quiet. The customer gets up to three friendly check-ins, and they stop as soon as they answer.",
              "txd-efu"),
             ("reviews", True, "Reviews", 'Your Google reviews <span class="gold">keep climbing.</span>',
              "Every finished job asks for a review. Panels, EV chargers, service calls. You don&rsquo;t have to remember, and the "
@@ -400,7 +399,7 @@ TRADES: list[dict] = [
             "quote": "panel upgrade", "quote_cap": "Panel upgrade",
             "paid_job": "Panel upgrade", "aria_paid": "a panel upgrade", "category": "Electrician",
             "review": "New panel in by noon, everything labelled.",
-            "reminder": "Annual Reminder", "reminder_sent": "Mar 1", "reminder_to": "Past EV charger customers",
+            "reminder": "Annual Reminder", "reminder_sent": "Mar 1", "reminder_to": "EV charger customers",
             "done_job": "EV charger", "done_job_lc": "EV charger", "done_amt": "$1,900",
             "reminder_text": ("Hi Sarah! It&rsquo;s been a year since we put in your EV charger. Want us to come do the annual check and make sure "
                               "it&rsquo;s running right?<br><br>We have mornings open the week of April 7."),

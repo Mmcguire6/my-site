@@ -76,7 +76,7 @@ CITIES: list[tuple[str, str, list[tuple[str, str, str]]]] = [
 # /locations hub (anchor = slug), with the old URL 301'd to /locations#slug (netlify.toml).
 MERGED: list[tuple[str, str, str]] = [
     ("red-deer", "Red Deer",
-     "Red Deer businesses serve a regional customer base stretching from Olds to Lacombe, and that reach deserves a system that works as hard as you do. Every missed call gets a text back in seconds and every estimate gets followed up, and the website behind it is included. Everything happens remotely: a free 15-minute demo over Google Meet, setup by email, and your site goes live without anyone having to drive Highway 2."),
+     "Red Deer businesses serve a regional customer base stretching from Olds to Lacombe, and that reach deserves follow-up that works as hard as you do. Every missed call gets a text back in seconds and every estimate gets followed up, and the website behind it is included. Everything happens remotely: a free 15-minute demo over Google Meet, a short setup list online, and your line goes live without anyone having to drive Highway 2."),
     ("fort-saskatchewan", "Fort Saskatchewan",
      "Fort Saskatchewan sits on the south bank of the North Saskatchewan River, about 25 km northeast of Edmonton, in the heart of Alberta's Industrial Heartland. For the city's plumbers, electricians, HVAC companies, roofers, landscapers and contractors, every missed call gets a text back in seconds, every estimate gets followed up, and the website is included."),
     ("beaumont", "Beaumont",
@@ -1175,7 +1175,7 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
     <div class="wrap">
         <span class="eyebrow">Service areas</span>
         <h1>Edmonton-based. <em>Working with trades across Canada.</em></h1>
-        <p class="hhero-sub">Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. We&rsquo;re based in Edmonton, Alberta. Our Google Business Profile service area is Edmonton and roughly two hours around it &mdash; Sherwood Park, St. Albert, Spruce Grove, Leduc, Beaumont, Fort Saskatchewan and Red Deer &mdash; and the system itself runs the same for a trade anywhere in Canada.</p>
+        <p class="hhero-sub">Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. We&rsquo;re based in Edmonton, Alberta. Our Google Business Profile service area is Edmonton and roughly two hours around it &mdash; Sherwood Park, St. Albert, Spruce Grove, Leduc, Beaumont, Fort Saskatchewan and Red Deer &mdash; and NPS Essentials works the same for a trade anywhere in Canada.</p>
         <p class="hhero-lede">{plan} {monthly} &middot; or {annual} &middot; No setup fee &middot; No contract &middot; No charge today</p>
         <div class="hhero-actions">
             <a href="book.html" class="btn btn-gold">{book} <span class="arr">→</span></a>
@@ -1195,10 +1195,10 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
         <span class="eyebrow">Why it works anywhere</span>
         <h2 class="section-h">Based in Edmonton. <em>Built for trades anywhere in Canada.</em></h2>
         <p class="section-body">
-            Trades don&rsquo;t need a big-agency retainer or a slow, template-heavy website. They need every missed call answered with a text in seconds, every estimate followed up until the customer replies, and a fast site that tells people in their own town what they do. That&rsquo;s what we build, and none of it needs an in-person meeting: a free 15-minute demo over Google Meet, setup by email, and the system goes live wherever you are.
+            Trades don&rsquo;t need a big-agency retainer or a slow, template-heavy website. They need every missed call answered with a text in seconds, every estimate followed up until the customer replies, and a fast site that tells people in their own town what they do. That&rsquo;s what we build, and none of it needs an in-person meeting: a free 15-minute demo over Google Meet, a short setup list online, and your line goes live wherever you are.
         </p>
         <p class="section-body">
-            You get the same connected system whether you&rsquo;re a roofer in Red Deer, an HVAC company in Sherwood Park, or a landscaper in St. Albert &mdash; built to load fast, say what you do and where, and get visitors to call. One flat price, {monthly}, no setup fee, no contract, and it starts with a free demo.
+            You get the same text-back, follow-up and website whether you&rsquo;re a roofer in Red Deer, an HVAC company in Sherwood Park, or a landscaper in St. Albert &mdash; built to load fast, say what you do and where, and get visitors to call. One flat price, {monthly}, no setup fee, no contract, and it starts with a free demo.
         </p>
     </div>
 </section>

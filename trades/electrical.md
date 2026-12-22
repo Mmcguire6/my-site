@@ -27,7 +27,7 @@ A homeowner with half the house dark doesn’t leave a voicemail. They call the 
 
 ## Forgotten quotes turn into paid work.
 
-The panel upgrade quote you sent Tuesday doesn’t go quiet. The customer hears from you until they say yes or no.
+The panel upgrade quote you sent Tuesday doesn’t go quiet. The customer gets up to three friendly check-ins, and they stop as soon as they answer.
 
 ## Your Google reviews keep climbing.
 
