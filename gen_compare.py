@@ -8,10 +8,11 @@ plus EXTRA_CSS for the comparison table. Header, mobile menu and footer come fro
 sync_nav.apply_nav().
 
 The page answers the buyer question in its first two sentences, gives an honest trade-off, and says
-plainly when an answering service is the better choice. Facts: confirmed product facts only
-($297/month flat, no setup fee, no contract, cancel any time, live within 7-10 days of completing
-setup, text written during setup and changeable any time, replies alert the owner's phone, caller can
-book on the online calendar, the demo is free and over Google Meet). The only statistic is Invoca's
+plainly when an answering service is the better choice. Facts: confirmed product facts only (NPS
+Essentials, Matt's decisions 2026-12-22: price and plan name from site_facts.py; no setup fee, no
+contract, cancel any time; no go-live date is promised; text written during setup and changeable any
+time; replies alert the owner's phone; the call and the texts sit together in the owner's inbox; there
+is no online booking in Essentials; the demo is free and over Google Meet). The only statistic is Invoca's
 27% unanswered-calls figure (May 2024), linked to its source. Answering-service pricing is described
 as a model only (per-minute / per-call, minimums, surcharges, overage, notice) with no dollar figures.
 
@@ -30,6 +31,7 @@ import json
 import re
 from pathlib import Path
 from sync_nav import apply_nav
+import site_facts as F
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "compare"
@@ -66,8 +68,8 @@ ANSWER = [
     ("The honest trade-off is a person versus speed and ownership. A live agent can calm a caller, ask scripted questions "
      "and page whoever is on call, which no text can do. In return you pay by the minute or by the call, the agent usually "
      "can&rsquo;t quote the job, and the conversation sits in the service&rsquo;s system until a message reaches you. "
-     "Text-back costs the same whether you miss five calls or fifty, the caller can book on your calendar without talking "
-     "to anyone, and every text lands on your own customer record. But it is not a live answer: some callers won&rsquo;t "
+     "Text-back costs the same whether you miss five calls or fifty, the caller can tell you what they need by text, "
+     "and every text lands in your own inbox. But it is not a live answer: some callers won&rsquo;t "
      "text, and someone on your side still has to reply. Many shops run both."),
 ]
 
@@ -78,8 +80,8 @@ HOW = [
      "email or a portal and call the customer back."),
     ("Missed-call text-back",
      "Your line rings through to you as it always has. If nobody answers, the caller gets an automatic text in seconds and "
-     "the conversation continues by text on your phone or computer. The call, the texts and any booking sit on one customer "
-     "record in your CRM. That&rsquo;s <a href=\"../features/missed-call-text-back.html\">missed-call text-back</a>."),
+     "the conversation continues by text on your phone or computer. The call and the texts sit together in your own "
+     "inbox. That&rsquo;s <a href=\"../features/missed-call-text-back.html\">missed-call text-back</a>."),
 ]
 
 TABLE_HEAD = ["", "Answering service", "Missed-call text-back", "Both together"]
@@ -91,8 +93,8 @@ TABLE = [
      "A person on live calls; a text if the call rings out or the caller hangs up."),
     ("Who can book or quote the job",
      "The agent takes details and may book into a calendar you share. Quoting stays with you, after a callback.",
-     "The caller can pick a time on your online calendar themselves; you quote by text or on the booked call.",
-     "Either path lands on your calendar; quoting is still yours."),
+     "You do, by text or when you call back. The caller tells you what they need in their reply.",
+     "Either way, booking and quoting stay with you."),
     ("After-hours coverage",
      "Usually offered, often as a separate plan or a surcharge.",
      "Automatic, 24 hours a day, at the same price at 2 a.m. as at 2 p.m.",
@@ -104,7 +106,7 @@ TABLE = [
      "Live for true emergencies, text-back for everything else."),
     ("Monthly cost model",
      "Per-minute or per-call plans, usually with a monthly minimum; the bill rises with call volume.",
-     "$297 a month flat in The Peak System, no per-call fees.",
+     f"{F.MONTHLY_LINE} flat in {F.PLAN_LABEL}, no per-call fees.",
      "The two added together."),
     ("Contract terms",
      "Varies by provider: check minimums, setup fees and the notice period.",
@@ -112,11 +114,12 @@ TABLE = [
      "Each on its own terms."),
     ("Who owns the customer conversation",
      "The agent, relayed to you as a message. The transcript lives in the service&rsquo;s system.",
-     "You. The call, the texts and the booking sit on your customer record.",
+     "You. The call and the texts sit together in your own inbox.",
      "You own the text side; messages from the service have to be entered into your records."),
     ("Setup time",
      "Varies by provider; the service needs your script, FAQs and calendar access before it can go live.",
-     "Live within 7&ndash;10 days of completing setup.",
+     "We set up your line and build your website with you; how long it takes depends on the phone companies&rsquo; "
+     "checks on your new number.",
      "Both, in parallel."),
 ]
 
@@ -144,10 +147,10 @@ TEXTBACK_WINS = [
      "Many people won&rsquo;t leave a message, and they rarely call back once they&rsquo;ve reached the next company. A text "
      "in seconds gives them a reason to stay."),
     ("Keeping the conversation and the record in your hands.",
-     "Every text, the original call and any booking sit together on your customer record, so you&rsquo;re never waiting on "
+     "Every text and the original call sit together in your own inbox, so you&rsquo;re never waiting on "
      "a relayed message or reading someone else&rsquo;s notes."),
     ("Cost.",
-     "A flat $297 a month covers text-back and the rest of The Peak System, with no per-call or per-minute fees. An "
+     f"A flat {F.MONTHLY_LINE} covers text-back and the rest of {F.PLAN_LABEL}, with no per-call or per-minute fees. An "
      "answering service bills by usage, so a busy month costs more."),
 ]
 
@@ -160,8 +163,8 @@ BOTH = [
      "guide to <a href=\"../blog/stop-losing-jobs-to-missed-calls.html\">stopping lost jobs from missed calls</a>."),
 ]
 
-NP_P = (f"{POSITIONING} Missed-call text-back is part of <a href=\"../pricing.html\">The Peak System</a> at $297 a month "
-        "flat, with no contract and no setup fee; cancel any time. We&rsquo;re based in Edmonton, Alberta, "
+NP_P = (f"{POSITIONING} Missed-call text-back is part of <a href=\"../pricing.html\">{F.PLAN_LABEL}</a> at {F.MONTHLY_LINE} "
+        f"flat (or {F.ANNUAL_LINE}), with no contract and no setup fee; cancel any time. We&rsquo;re based in Edmonton, Alberta, "
         "and work with trades across Canada. The demo is free and happens over Google Meet.")
 
 COST_FAQ = ("Most services bill by the minute or by the call, usually on top of a monthly minimum, with extras for after-hours "
@@ -310,7 +313,7 @@ def page_html() -> str:
             <span class="fp-kick">Compare</span>
             <h1 class="fp-h1" id="fp-title">{H1}</h1>
             <p class="fp-sub">A fair comparison for small trades businesses: what the caller experiences, who can book the job, after-hours and emergency calls, the cost model, and who owns the conversation. Including when the answering service is the better choice.</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="compare-hero">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="compare-hero">See pricing</a></div>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="compare-hero">{F.BOOK_LABEL} <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="compare-hero">See pricing</a></div>
             <ul class="fp-pills">
 {pills}
             </ul>
@@ -353,7 +356,7 @@ def page_html() -> str:
 {_table()}
             </table>
         </div>
-        <p class="fp-cap">The middle column is The Peak System&rsquo;s text-back; the answering-service column describes how those services generally work, not any one provider.</p>
+        <p class="fp-cap">The middle column is {F.PLAN_LABEL}&rsquo; text-back; the answering-service column describes how those services generally work, not any one provider.</p>
     </div>
 </section>
 
@@ -397,7 +400,7 @@ def page_html() -> str:
             <span class="fp-kick fp-kick-c">Northern Peak Systems</span>
             <h2 class="fp-h2">What Northern Peak does.</h2>
             <p>{NP_P}</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="compare-cta">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="compare-cta">See pricing</a></div>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="compare-cta">{F.BOOK_LABEL} <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="compare-cta">See pricing</a></div>
         </div>
     </div>
 </section>
@@ -407,7 +410,7 @@ def page_html() -> str:
         <div>
             <span class="fp-kick">Frequently asked questions</span>
             <h2 class="fp-h2">Questions about <span class="gold">the two options.</span></h2>
-            <p class="fp-p">Pricing, contracts and setup time for The Peak System are in <a href="../faq.html">the FAQ</a>.</p>
+            <p class="fp-p">Pricing, contracts and setup time for {F.PLAN_LABEL} are in <a href="../faq.html">the FAQ</a>.</p>
         </div>
         <div class="fp-faq-list">
 {faqs}
