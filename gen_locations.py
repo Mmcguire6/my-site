@@ -150,7 +150,7 @@ LOCAL: dict[str, dict] = {
              "For gas work, yes: the City's gas permit page says contractors must be licensed with the City of Edmonton. Businesses based outside Edmonton apply for an out-of-town (non-resident) business licence, which carries an extra fee. Check the City's business licence page for the rules for your trade.",
              ["gas", "bizlic"]),
             ("Can my website explain EPCOR's backwater valve subsidy?",
-             "Yes. If you install backwater valves or do other rebate-eligible work, we can add a page that explains the program in plain language, links to EPCOR's official details, and makes it easy to book you. Unlimited edits mean we can update it whenever the program changes.",
+             "Yes. If you install backwater valves or do other rebate-eligible work, we can add a page that explains the program in plain language, links to EPCOR's official details, and makes it easy to book you. We make reasonable changes you ask for while you're subscribed, so we can update it when the program changes.",
              ["epcor"]),
         ],
         "src": {
@@ -646,7 +646,7 @@ CITY_PAGE = """<!DOCTYPE html>
             </article>
             <article class="local-card">
                 <h3>Estimates get followed up</h3>
-                <p>Every quote you send gets friendly check-ins on the schedule you set, and they stop the moment the customer replies. <a href="../features/lead-follow-up.html">How estimate follow-up works</a>.</p>
+                <p>Every quote you send gets up to three friendly check-ins, and they stop the moment the customer replies. <a href="../features/lead-follow-up.html">How estimate follow-up works</a>.</p>
             </article>
             <article class="local-card">
                 <h3>The website is included</h3>

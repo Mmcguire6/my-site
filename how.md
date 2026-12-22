@@ -47,7 +47,7 @@ If it’s a fit, we send you a sign-up link. You confirm your email, create your
 
 ### Set up
 
-You fill in a short setup list: your services, your service area, your logo and photos. We never ask for passwords.
+You fill in a short setup list: your details, your hours, your services and your Google listing. For your website, send us your logo and photos. We never ask for passwords.
 
 4
 

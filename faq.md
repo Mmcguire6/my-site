@@ -27,7 +27,7 @@ Yes — the demo costs nothing and there’s no commitment. We’d rather answer
 
 **How do I get started?**
 
-[Book a free demo](https://northernpeaksystems.ca/book), or [send us a message](https://northernpeaksystems.ca/contact) if you’d rather write first. If it’s a fit, we send you a sign-up link, you save a card (nothing is charged today), and you fill in a short setup list with your services, your logo and photos. Our team takes it from there.
+[Book a free demo](https://northernpeaksystems.ca/book), or [send us a message](https://northernpeaksystems.ca/contact) if you’d rather write first. If it’s a fit, we send you a sign-up link, you save a card (nothing is charged today), and you fill in a short setup list: your details, your hours, your services and your Google listing. Send us your logo and photos for your website, and our team takes it from there.
 
 Pricing & plans
 
@@ -75,7 +75,7 @@ When a call to your business goes unanswered, the caller gets a text back within
 
 **Is my data and client information secure?**
 
-Yes. Messages and lead data are handled securely, kept only as long as you want them, and managed with Canadian privacy rules in mind. We walk through the specifics for your business during setup.
+Yes. Your messages and customer details are stored in Canada (Montréal), never sold, and never shared with another business; some providers we use, such as our phone and email providers, are in the United States. We delete your account’s data 90 days after your plan ends, apart from records we must keep. The details are in our [privacy policy](https://northernpeaksystems.ca/privacy).
 
 **Do you do SEO?**
 

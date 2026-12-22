@@ -70,9 +70,9 @@ PAGE_NOTES = {
     "/pricing": ("Pricing", f"{F.PLAN_LABEL}, {F.MONTHLY_LINE} or {F.ANNUAL_LINE}, what it covers, the 14 days, and the pricing FAQ"),
     "/features/missed-call-text-back": ("Missed-call text-back", "the caller gets a text back in seconds and the inquiry is kept organized"),
     "/features/lead-follow-up": ("Estimate follow-up", "automatic check-ins on outstanding estimates that stop when the customer replies"),
-    "/trades/hvac": (f"{F.PLAN_LABEL} for HVAC companies", "outcome-led page for Canadian HVAC companies: missed calls get a text back so the homeowner waits, AC and furnace quotes are followed up until answered, every paid job asks for a review, past furnace customers get a fall tune-up reminder; " + F.MONTHLY_LINE),
+    "/trades/hvac": (f"{F.PLAN_LABEL} for HVAC companies", "outcome-led page for Canadian HVAC companies: missed calls get a text back so the homeowner waits, AC and furnace quotes are followed up until answered, every finished job asks for a review, past furnace customers get a fall tune-up reminder; " + F.MONTHLY_LINE),
     "/trades/plumbing": (f"{F.PLAN_LABEL} for plumbers", "outcome-led page for Canadian owner-operator plumbers: missed calls get a text back so the customer waits for you, forgotten quotes get followed up, Google reviews keep climbing, past customers call back; " + F.MONTHLY_LINE + "; FAQ incl. phone number, emergencies, legality, setup, answering services"),
-    "/trades/electrical": (f"{F.PLAN_LABEL} for electricians", "outcome-led page for Canadian electricians: missed calls get a text back so the homeowner waits, panel and EV-charger quotes are followed up until answered, every paid job asks for a review, past EV-charger customers get an annual check reminder; " + F.MONTHLY_LINE),
+    "/trades/electrical": (f"{F.PLAN_LABEL} for electricians", "outcome-led page for Canadian electricians: missed calls get a text back so the homeowner waits, panel and EV-charger quotes are followed up until answered, every finished job asks for a review, past EV-charger customers get an annual check reminder; " + F.MONTHLY_LINE),
     "/compare/answering-service-vs-missed-call-text-back": ("Answering service vs missed-call text-back",
         "which is better for a small trades business, how each works, a side-by-side table (caller experience, booking, after-hours, "
         "emergencies, cost model, contract terms, who owns the conversation, setup time), when the answering service is the better choice, "
@@ -459,7 +459,8 @@ LLMS_PLANS = [
 LLMS_START = [
     f"Start with a free demo over Google Meet ({SITE}/book). Five steps to your first texted-back call: book a free demo; "
     "sign up with the link we send (confirm your email, create a password, save a card; nothing is charged today); fill "
-    "in a short setup list (services, service area, logo and photos); we set up your new local number and build your "
+    "in a short setup list (your details, hours, services and Google listing) and send your logo and photos; we set "
+    "up your new local number and build your "
     f"website with you; go live, and your {F.TRIAL_DAYS} days start. No go-live date is promised: a new business number "
     "has to clear the phone companies' checks first.",
 ]

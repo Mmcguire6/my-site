@@ -63,9 +63,16 @@ FAQ_LAUNCH = (F.SETUP_QUESTION, F.h(F.SETUP_ANSWER))
 FAQ_SUPPORT = ("What kind of support do I get?",
                "Direct support from the people who set up your line and build your website &mdash; no call centres, no "
                "ticket queues. Reply to any of our emails or call us, and we answer as soon as we can.")
+# Matches privacy.html (version 2.0): where the data is kept, the providers outside Canada, deletion after 90 days.
 FAQ_SECURE = ("Is my data and client information secure?",
-              "Yes. Messages and lead data are handled securely, kept only as long as you want them, and managed with Canadian "
-              "privacy rules in mind. We walk through the specifics for your business during setup.")
+              "Yes. Your messages and customer details are stored in Canada (Montr&eacute;al), never sold, and never shared "
+              "with another business; some providers we use, such as our phone and email providers, are in the United "
+              "States. We delete your account&rsquo;s data 90 days after your plan ends, apart from records we must keep. "
+              "The details are in our <a href=\"../privacy.html\">privacy policy</a>.")
+# The review reminders as the app sends them (Reviews: "Sent. Reminders follow in 3 and 7 days unless they open the
+# link."), used in the FAQ below and swapped into the kept step row at build time.
+REV_REMINDER_OLD = "A friendly reminder follows over the next few weeks."
+REV_REMINDER = "Two friendly reminders follow, 3 and 7 days later, unless they&rsquo;ve already opened the link."
 FAQ_NUMBER = ("Do I need a new phone number?",
               "No. You keep your existing number. We add a local number that rings straight to your phone, and that&rsquo;s the "
               "one that texts people back when you miss a call. Put it on your website, your trucks and your Google listing.")
@@ -106,6 +113,7 @@ def _swap(html: str, old: str, new: str) -> str:
 CRM_CARDS = _swap(_swap(blocks.CRM_CARDS_HTML, _BOOKING_CARD, _REPORT_CARD),
                   '<b class="t">Automated Texts</b>', '<b class="t">Follow-Up Texts</b>')
 REV_NOTE = _swap(blocks.REV_NOTE_HTML, ">Book a Demo ", f">{F.BOOK_LABEL} ")
+REV_STEPS = _swap(blocks.REV_STEPS_HTML, REV_REMINDER_OLD, REV_REMINDER)
 
 # ---------------------------------------------------------------- the pages
 
@@ -127,11 +135,13 @@ RETENTION_PHONE = """<div class="rt-stage" role="img" aria-label="Demo of a seas
   </div>
 </div>"""
 
-RETENTION_LIST = """<div class="rt-list" role="img" aria-label="Demo of the campaign list: a spring reminder sent to the past-customer list, a fall prep reminder scheduled, and a win-back campaign scheduled.">
-  <div class="rt-row"><span class="rt-dot rt-on"></span><div><b>Spring reminder</b><small>Sent Mar 1 &middot; past-customer list</small></div><em>Sent</em></div>
-  <div class="rt-row"><span class="rt-dot"></span><div><b>Fall prep</b><small>Scheduled Sep 1</small></div><em>Scheduled</em></div>
-  <div class="rt-row"><span class="rt-dot"></span><div><b>Win-back</b><small>Customers you haven&rsquo;t seen in a year</small></div><em>Scheduled</em></div>
-  <div class="rt-replies"><div class="rt-krow"><span>Mike T.</span><b>&ldquo;Yes &mdash; book me in&rdquo;</b></div><div class="rt-krow"><span>Dana W.</span><b>&ldquo;Can you come back this fall?&rdquo;</b></div><span class="rt-badge">{bell} Alerts sent to your phone</span></div>
+# One campaign under way, as the app's Get more work page reports it (Contacted, Replies, Booked against a target that
+# stops the texting). The app sends past-customer texts when the owner asks; nothing is scheduled ahead or emailed.
+RETENTION_LIST = """<div class="rt-list" role="img" aria-label="Demo of one campaign under way: 18 of 40 planned past customers texted so far, a few each day; 6 replies in the inbox; 3 of 5 jobs booked, and the texting stops at 5.">
+  <div class="rt-row"><span class="rt-dot rt-on"></span><div><b>Contacted</b><small>18 of 40 planned &middot; a few each day</small></div><em>Under way</em></div>
+  <div class="rt-row"><span class="rt-dot rt-on"></span><div><b>Replies</b><small>In your inbox as leads</small></div><em>6</em></div>
+  <div class="rt-row"><span class="rt-dot"></span><div><b>Booked</b><small>Stops when you hit the target</small></div><em>3 of 5</em></div>
+  <div class="rt-replies"><div class="rt-krow"><span>Mike T.</span><b>&ldquo;Yes &mdash; book me in&rdquo;</b></div><div class="rt-krow"><span>Dana W.</span><b>&ldquo;Anything open next week?&rdquo;</b></div><span class="rt-badge">{bell} Alerts sent to your phone</span></div>
 </div>""".replace("{bell}", svg("bell", "2"))
 
 PAGES = [
@@ -147,8 +157,8 @@ PAGES = [
         "hero_art": blocks.CRM_HERO_IMG, "hero_note": "Example dashboard &bull; Demo data",
         "problem_kick": "Why it matters", "problem_h2": "How do I keep track of every lead?",
         "problem_p": ("Every call, text and form lands in one list in the app, so there&rsquo;s no more chasing leads across texts, "
-                      "voicemail and email. Juggling email, your calendar, spreadsheets, social messages and a phone full of texts? "
-                      "We bring it under one roof so you stay focused on the work."),
+                      "voicemail and email. Juggling missed calls, website forms and a phone full of texts? They all come to one "
+                      "place, so you stay focused on the work."),
         "problem": [("inbox", "Calls, texts and forms in one inbox", "Every way a customer reaches you lands in the same place."),
                     ("list", "Every lead has a next step", "See every lead, stage and opportunity in one clean list."),
                     ("users", "Bring your customers with you", "Your past customers and open quotes come with you, so the list starts full.")],
@@ -183,13 +193,13 @@ PAGES = [
                     ("search", "Better visibility in Google", "A steady stream of recent reviews is one of the signals Google uses for local results, helping more nearby customers find you."),
                     ("trend", "More clicks, more calls", "Better visibility and strong reviews can mean more website visits, calls, quote requests, and messages.")],
         "how_h2": "One request after every job.", "how_p": "No chasing, no awkward asks. You start it with one click &mdash; the system does the following up.",
-        "steps": None,  # the original four-step row with its mini mockups is kept verbatim (feature_blocks.REV_STEPS_HTML)
-        "how_html": blocks.REV_STEPS_HTML + "\n" + REV_NOTE, "how_cls": " rvf",
+        "steps": None,  # the original four-step row with its mini mockups (feature_blocks.REV_STEPS_HTML), reminder line swapped
+        "how_html": REV_STEPS + "\n" + REV_NOTE, "how_cls": " rvf",
         "product_kick": None,
         "faqs": [("Do customers have to leave a review?",
                   "No. Every customer gets the same request and the same Google link &mdash; no filtering, no screening. Anyone who&rsquo;d rather share feedback privately can simply reply to the text, and it comes straight to you."),
                  ("What if they forget?",
-                  "Plenty of customers mean to leave a review &mdash; they just forget. A friendly reminder follows over the next few weeks."),
+                  "Plenty of customers mean to leave a review &mdash; they just forget. " + REV_REMINDER),
                  ("What about my past customers?",
                   "If you already have a list of past customers, we&rsquo;ll send them the same friendly request, so your profile gets a head start."),
                  FAQ_LEGAL, FAQ_LAUNCH],
@@ -202,32 +212,38 @@ PAGES = [
     {
         "slug": "marketing-campaigns", "cta_loc": "feature",
         "title": "Customer Retention | Northern Peak Systems",
-        "desc": ("Win-back, reminder, and seasonal campaigns you send in one click &mdash; to the customer list you already have. "
-                 f"Part of {F.PLAN_LABEL}, {F.MONTHLY_LINE}."),
+        # Copy follows the app's Get more work page (2026-12-22): the owner picks the work, when they have room, who hears
+        # (past customers, quotes that never booked, or both; one town or all) and how many jobs; the text is written for
+        # them, with one optional line of their own; texts go out a few at a time and stop at the target. Texted only.
+        "desc": ("Tell your past customers you&rsquo;ve got room: we text the right ones, a few at a time, and stop when "
+                 f"you&rsquo;re full. Part of {F.PLAN_LABEL}, {F.MONTHLY_LINE}."),
         "kick": "Customer Retention", "ld_name": "Customer Retention", "ld_type": "Past-customer reactivation campaigns for home service businesses",
         "h1": 'Your past customers are your <span class="gold">cheapest leads.</span>',
-        "sub": "One-click campaigns and reminders bring past customers back for repeat work &mdash; texted and emailed to the list you already own.",
-        "pills": ["Pre-built with you in your voice", "One click to send", "Replies land in your inbox"],
+        "sub": "Tell your past customers you&rsquo;ve got room. We text the right ones, a few at a time, and stop when you&rsquo;re full.",
+        "pills": ["You pick the work and the timing", "Texts written for you", "Replies land in your inbox"],
         "hero_art": RETENTION_PHONE, "hero_note": "Demo content &bull; Not a real customer",
         "problem_kick": "Why it matters", "problem_h2": "How do I get more repeat work from past customers?",
-        "problem_p": ("Stay in touch with them: we pre-build reminder, win-back and seasonal campaigns with you, and when it&rsquo;s "
-                      "time, sending one takes a single click. Every past customer is a warm lead for repeat work, but only if you "
-                      "stay in touch."),
-        "problem": [("pen", "Pre-built with you", "Reminder, win-back and seasonal campaigns, written in your voice during setup."),
-                    ("pointer", "One click to send", "Pick the campaign, pick the list, one click. That&rsquo;s genuinely the whole job."),
+        "problem_p": ("Stay in touch with them. When you have room, pick the work you want and when you can do it, and the "
+                      "customers who had that work done before hear from you first. Every past customer is a warm lead for "
+                      "repeat work, but only if you stay in touch."),
+        "problem": [("pen", "Written for you", "Pick the work you want and the text is written for you. Add a line of your own if you like."),
+                    ("pointer", "You choose who hears", "Past customers, people who got a quote and never booked, or both, in every town or just one."),
                     ("bell", "Replies come to you", "Every response lands in your inbox and pings your phone, ready to book.")],
-        "how_h2": "Set up with you, then ready when you are.", "how_p": "We write the campaigns with you during setup, then walk you through them.",
-        "steps": [("send", "We build the campaigns with you", "Win-back, reminder, and seasonal messages written in your voice during setup."),
-                  ("pointer", "You click send", "Pick the campaign, pick the list, one click. That&rsquo;s genuinely the whole job."),
+        "how_h2": "Ready whenever you want work.", "how_p": "We walk you through it during setup. After that, it&rsquo;s there whenever you have room.",
+        "steps": [("send", "Say what you want", "The work you want, when you have room, and how many jobs you&rsquo;re after."),
+                  ("pointer", "Tap Text my customers", "We text the right ones, a few at a time, and stop once that many jobs are booked."),
                   ("msg", "The replies come to you", "Every response lands in your inbox and pings your phone &mdash; ready to book.")],
-        "product_kick": "Your campaigns", "product_h2": "Three campaigns, ready when the season is.",
-        "product_p": "Example campaign list with demo data.", "product_html": RETENTION_LIST, "product_dark": True,
+        "product_kick": "Your campaign", "product_h2": "One campaign, and it stops when you&rsquo;re full.",
+        "product_p": "Example campaign with demo data.", "product_html": RETENTION_LIST, "product_dark": True,
         "faqs": [("I don&rsquo;t have a customer list. Does this still help?",
-                  "The system starts building one from day one &mdash; every call, form, and booking adds to it. Campaigns get more valuable every month."),
+                  "It gets more useful as your list grows. Every call and website inquiry adds a customer to your list from day "
+                  "one, and we can bring over the customers you already have."),
                  ("Is this compliant with Canadian anti-spam rules?",
-                  "We set campaigns up to message your own customers and honour opt-outs &mdash; and we&rsquo;ll flag anything that wouldn&rsquo;t fly under CASL."),
-                 ("Can I write my own campaigns?",
-                  "Absolutely. We&rsquo;ll load your words in &mdash; or draft them for you and you approve."),
+                  "We set campaigns up to message your own customers: every text carries your business name and address, and "
+                  "anyone who replies STOP isn&rsquo;t texted again. We&rsquo;ll flag anything that wouldn&rsquo;t fly under CASL."),
+                 ("Can I write the text myself?",
+                  "You can add a line of your own, one short sentence with no links or deals, and the rest of the text is "
+                  "written for you."),
                  FAQ_LAUNCH, FAQ_SUPPORT],
         "faq_p": "The short version on campaigns and your list. For everything else, see <a href=\"../faq.html\">the FAQ</a>.",
         "cta_img": "../img/custom-website-finalsection-bg.webp", "cta_kick": "Repeat work, without a sales call",

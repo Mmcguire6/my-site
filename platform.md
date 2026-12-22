@@ -7,7 +7,7 @@ Northern Peak Systems · https://northernpeaksystems.ca/platform · Markdown cop
 ---
 Your website, leads, customer conversations, estimates, follow-ups, and reviews — all working together in one place.
 
-NPS Essentials connects the tools your business needs to capture opportunities, turn more inquiries into customers, and build lasting relationships.
+NPS Essentials gives your business one place to capture opportunities, turn more inquiries into customers, and build lasting relationships.
 
 ## What does Northern Peak Systems do?
 
@@ -46,7 +46,7 @@ Open NPS Essentials and see exactly what’s happening across your business. Les
 
 ## Texts go out automatically, and you can reply yourself any time.
 
-NPS Essentials isn’t designed to replace how you run your business. It’s designed to support it. You still decide which jobs to take, how to price your work, when to schedule appointments, and how to communicate with your customers. We configure the system around your existing processes, including your messaging, follow-up timing, and customer communication preferences.
+NPS Essentials isn’t designed to replace how you run your business. It’s designed to support it. You still decide which jobs to take, how to price your work, when to schedule appointments, and how to communicate with your customers. We set it up around how you already work, including your messages and how you like to talk to your customers.
 
 Your relationships stay personal. Your business stays under your control. The repetitive work just gets easier.
 

@@ -9,13 +9,13 @@ Northern Peak Systems is a missed-call text-back and lead follow-up system for C
 
 ## Businesses don’t have a website problem. *They have a missed-call problem.*
 
-Most businesses run a website, a CRM, an email tool, a booking tool, and a review platform — and none of them talk to each other.
+Most businesses juggle a website, a phone full of texts, a pile of quotes and a review profile — and none of it works together.
 
-We connect everything that matters into [one system](https://northernpeaksystems.ca/platform), so your business runs smoother, captures more, and grows stronger.
+[NPS Essentials](https://northernpeaksystems.ca/platform) puts your calls, texts, quotes and review requests in one place, so your business runs smoother, captures more, and grows stronger.
 
 **Missed Call Recovery** [A missed call never becomes a lost customer.](https://northernpeaksystems.ca/features/missed-call-text-back)
 
-**Estimate Follow-Up** [Every lead and estimate gets followed up](https://northernpeaksystems.ca/features/lead-follow-up) until they book — automatically.
+**Estimate Follow-Up** [Every lead and estimate gets followed up](https://northernpeaksystems.ca/features/lead-follow-up) until the customer replies.
 
 **Websites & SEO** A website built and looked after for you, and visitors become leads that land on your phone.
 
@@ -29,7 +29,7 @@ We connect everything that matters into [one system](https://northernpeaksystems
 
 1 **Book a free demo** A short call over Google Meet where we answer your questions and tell you straight if it fits. If it does, you sign up and save a card; [nothing is charged today](https://northernpeaksystems.ca/pricing).
 
-2 **Set up** Tell us about your business and share your logo and photos in a short setup list.
+2 **Set up** Tell us about your business in a short setup list, and send us your logo and photos for your website.
 
 3 **Build** We set up your new local number, the text-back, follow-ups and review requests, and build your website with you.
 

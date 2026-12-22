@@ -85,7 +85,7 @@ DESIGNS_P = ("Concept designs for a dozen trades, showing the style and quality 
              "These are examples, not client sites.")
 
 STEPS = [
-    ("pen", "Tell us about your business", "A short setup list after you sign up: services, service area, your logo and photos."),
+    ("pen", "Tell us about your business", "After you sign up, you send us your services, the area you serve, your logo and photos."),
     ("build", "We build it with you", "Built by hand around your trade and your brand."),
     ("eye", "You review, we adjust", "We walk you through it and make your changes before anything goes live."),
     ("rocket", "It goes live, and we look after it", "We host it, keep it working and make reasonable changes you ask for while you&rsquo;re subscribed."),

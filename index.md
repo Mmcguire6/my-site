@@ -46,13 +46,13 @@ A fast website built for your trade, with every form and call in one inbox.
 - **Optimized for Local Search** Built to help you get found by customers in your area.
 - **Connected to Your Pipeline** Every form, call and text goes straight into your [NPS Essentials](https://northernpeaksystems.ca/platform) inbox.
 
-## Every inquiry, quote and booking in one list.
+## Every inquiry, call and quote in one list.
 
-Every inquiry, conversation, estimate and appointment organized in one place — so you always know where your next opportunity stands.
+Every inquiry, conversation and estimate organized in one place — so you always know where your next opportunity stands.
 
 - **All Leads in One Inbox** Calls, texts, form submissions and chats.
 - **Track Opportunities** See every estimate, follow-up and deal stage.
-- **Bookings & Calendar** Turn conversations into real appointments.
+- **Bring Your Customers With You** Your past customers and open quotes come with you.
 - **Complete Customer History** See past jobs, estimates and all communication.
 
 ## After every job, the customer gets a text asking for a Google review.
@@ -67,9 +67,9 @@ Turn finished projects into five-star reviews with automated review requests and
 
 Stay connected with past customers, send seasonal reminders, and turn previous projects into repeat business.
 
-- **Seasonal Reminders** Automatically reach out before the season starts.
+- **Seasonal Reminders** Text past customers before the busy season, when you have room.
 - **Reactivation Campaigns** Bring back past customers for new work.
-- **Recurring Service Reminders** Keep your business top of mind year after year.
+- **Replies Come to You** Every reply lands in your inbox, ready to book.
 
 ## Built for plumbers, HVAC, electricians, roofers and other trades.
 
