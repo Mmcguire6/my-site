@@ -2,7 +2,7 @@
 
 > Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies.
 
-Northern Peak Systems · https://northernpeaksystems.ca · Markdown copy of the page · Updated 2026-12-06
+Northern Peak Systems · https://northernpeaksystems.ca · Markdown copy of the page · Updated 2026-12-22
 
 ---
 Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies.
@@ -20,11 +20,11 @@ Built for trades like yours
 - Roofing
 - Landscaping
 
-One flat monthly price. No setup fee.
+One flat price. No setup fee.
 
 ## What happens when I miss a call?
 
-[The caller gets a text back in seconds.](https://northernpeaksystems.ca/features/missed-call-text-back) Whether you’re on a jobsite or finished for the day, The Peak System starts the conversation and keeps their inquiry organized. Here’s [how trades stop losing jobs to missed calls](https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls).
+[The caller gets a text back in seconds.](https://northernpeaksystems.ca/features/missed-call-text-back) Whether you’re on a jobsite or finished for the day, NPS Essentials starts the conversation and keeps their inquiry organized. Here’s [how trades stop losing jobs to missed calls](https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls).
 
 - **Instant Missed-Call Recovery** Customers receive a text when you can’t answer.
 - **Turn Inquiries Into Conversations** Start a real conversation within seconds.
@@ -44,7 +44,7 @@ A fast website built for your trade, with every form and call in one inbox.
 
 - **Built for Home Service Businesses** Designed to convert visitors into real inquiries.
 - **Optimized for Local Search** Built to help you get found by customers in your area.
-- **Connected to Your Pipeline** Every form, call and chat goes straight into [The Peak System](https://northernpeaksystems.ca/platform).
+- **Connected to Your Pipeline** Every form, call and text goes straight into your [NPS Essentials](https://northernpeaksystems.ca/platform) inbox.
 
 ## Every inquiry, quote and booking in one list.
 
@@ -73,7 +73,7 @@ Stay connected with past customers, send seasonal reminders, and turn previous p
 
 ## Built for plumbers, HVAC, electricians, roofers and other trades.
 
-From independent contractors to growing service companies, The Peak System connects your leads, customer conversations, estimates and follow-ups in one place.
+From independent contractors to growing service companies, NPS Essentials keeps your leads, customer conversations, quotes and follow-ups in one place.
 
 - **Built for Home Services** Purpose-built for contractors and service businesses.
 - **Across Canada** Working with trades across Canada.
@@ -85,7 +85,7 @@ From independent contractors to growing service companies, The Peak System conne
 - [**HVAC**](https://northernpeaksystems.ca/trades/hvac) Get more installs, maintenance and service calls.
 - **Landscaping** Bring in more seasonal and recurring work.
 - **Concrete** More quote requests for patios, driveways and more.
-- **Handyman Services** A simple system to get more local jobs.
+- **Handyman Services** A simple way to get more local jobs.
 - Painting
 - Pest Control
 - Fencing
@@ -94,17 +94,17 @@ From independent contractors to growing service companies, The Peak System conne
 - Windows & Doors
 - And Many More
 
-**Don’t see your trade?** The Peak System supports a wide range of home-service businesses.
+**Don’t see your trade?** NPS Essentials works for a wide range of home-service businesses.
 
-## Five steps from sign-up to your first texted-back call.
+## Five steps from a free demo to your first texted-back call.
 
-Book a free demo or subscribe online. We do the setup and launch it with you.
+Book a free demo first. We do the setup and launch it with you, and you pay nothing until your office line has been live for 14 days.
 
-1. **Subscribe** Subscribe online in minutes, or book a free demo first. We’ll answer your questions and help you pick the right plan.
-2. **Set Up** Tell us about your business and share your logo and photos in the short setup form we email you.
-3. **Build & Review** We build your website and configure your automations, then walk you through everything and make your changes.
-4. **Go Live** Once you’re happy, we launch your system. Most businesses are live within 7–10 days of completing setup, and we handle the tech and integrations.
-5. **Grow & Scale** We monitor performance, keep optimizing, and help you turn more leads into booked jobs — so you can focus on doing the work you love.
+1. **Book a Free Demo** A short call over Google Meet. We answer your questions and show you how it works for your business.
+2. **Sign Up, $0 Today** If it’s a fit, we send you a sign-up link. You create your password and save a card. Nothing is charged.
+3. **Set Up & Build** You fill in a short setup list. We set up your new local number and build your website, then walk you through it and make your changes.
+4. **Go Live** Your 14 days start when your office line goes live. We email you that day, and again before your first charge.
+5. **Grow & Scale** A monthly report shows your calls, quotes and reviews, and we help you turn more leads into booked jobs — so you can focus on doing the work you love.
 
 Ask us anything on a free demo before you commit.
 
@@ -112,55 +112,61 @@ Ask us anything on a free demo before you commit.
 
 Check out [our FAQ](https://northernpeaksystems.ca/faq) for answers to the most common questions.
 
-**What do I actually get for $297?**
+**What do I actually get for $147?**
 
-Missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website — hosted, set up and supported. No setup fee, no contract, cancel any time.
+Missed calls texted back, quotes followed up, Google review requests, past customers reminded to book again, website inquiries straight to your phone, a monthly report, and a website built and looked after for you. That’s NPS Essentials: $147 a month, or $1,470 a year. No setup fee, no contract, cancel any time. [See pricing](https://northernpeaksystems.ca/pricing).
+
+**When am I charged?**
+
+Not when you sign up. You save a card, and nothing is charged until 14 days after your office line goes live. We email you the day your line goes live, and again before your first charge.
 
 **Do I have to sign a contract?**
 
-No. Month to month, cancel any time, and you keep your domain and your customer list.
+No. Pay monthly or yearly, cancel any time (your plan runs to the end of the period you’ve paid for), and you keep your domain and your customer list.
 
 **Does it work with my current phone and website?**
 
-We set you up with a new local business number that handles your calls and texts. For the website, we build you a new one as part of the $297 — or we wire the automations onto the site you’ve got.
+We set you up with a new local business number that rings straight through to you; your current number keeps working. For the website, we build you one as part of NPS Essentials, or add a quote form to the site you’ve got so its inquiries come straight to your phone.
 
 **How long does setup take?**
 
-7–10 days from your intake to launch. We build the website and set up your follow-up, booking, and review requests, then walk you through it on a short launch call.
+After you sign up, you fill in a short setup list, then we set up your line and build your website with you and walk you through it. Your 14 days start when your office line goes live. You never pay for setup time.
 
 **When will I see results?**
 
-Day one, every missed call gets a text back within seconds and every lead gets followed up. How many turn into customers depends on your volume and your market — and we’ll be honest about that instead of promising the moon.
+From the day your line goes live, every missed call gets a text back within seconds and every lead gets followed up. How many turn into customers depends on your volume and your market — and we’ll be honest about that instead of promising the moon.
 
 ## Everything you need. One simple price.
 
-No per-call fees, no surprise invoices, no long-term contract — just one flat rate for the whole system.
+No per-call fees, no surprise invoices, no long-term contract — just one flat price for everything in NPS Essentials.
 
 - No per-call fees
 - No setup fees
 - Local business number included
 - Cancel any time
 
-Just need the website? **$97/month** covers the build, hosting, security, and updates. [See pricing →](https://northernpeaksystems.ca/pricing)
+Prefer yearly? **$1,470 a year**, two months free. [See pricing →](https://northernpeaksystems.ca/pricing#plans)
 
-The Peak System
+NPS Essentials
 
-**$297** /month
+**$147** /month
 
-Missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website.
+Missed calls texted back, quotes followed up, review requests, past customers reminded, and a website built and looked after for you.
 
-Billed monthly in CAD · No setup fee · No contract
+**No charge today.** Your 14 days start when your office line goes live.
+
+In CAD, no GST added · No setup fee · No contract
 
 ## Ready to stop losing jobs to missed calls?
 
-We’ll build your website and set up the follow-up, booking, and review requests that help more homeowners find you and choose you.
+We’ll build your website and set up the text-backs, quote follow-ups and review requests that help more homeowners find you and choose you.
 
 **Websites & SEO** Get found and turn visitors into calls.
 
-**Automated Follow-Up** Missed calls and estimates followed up.
+**Follow-Up** Missed calls and estimates followed up.
 
 **Reputation Management** More 5-star Google reviews.
 
 **Lead Management** Every lead in one place.
 
-Subscribe online in minutes We handle the setup Live 7–10 days after setup
+No charge today We handle the setup 14 days from go-live
