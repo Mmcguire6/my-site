@@ -17,10 +17,13 @@ get?". No CASL, STOP, consent, data storage, keywords, pipelines, stages or work
 compliance lives in ONE FAQ answer of two sentences that links /privacy. No trial, no guarantee, no
 invented numbers or results. Trade-specific examples only (plumbing: burst pipes, water heaters,
 drains, sump pumps; HVAC: furnaces, AC, heat pumps, maintenance; electrical: panels, EV chargers,
-service calls, renovations). Facts: $297/month, no setup fee, no contract, cancel any time, CAD; new
-local number that rings straight through (the existing number keeps working); live within 7-10 days
-of completing setup; replies alert the owner's phone; the text can ask whether the call is an
-emergency. Emergency wording: only gas smells point to the gas utility or 911 (plumbing, HVAC);
+service calls, renovations). Facts (NPS Essentials, Matt's decisions 2026-12-22): every price, the plan
+name, plan lines, the trial line and the setup answer come from site_facts.py; no setup fee, no
+contract, cancel any time, CAD, no GST; new local number that rings straight through (the existing
+number keeps working); no go-live time is promised; replies alert the owner's phone; the text can ask
+whether the call is an emergency. Only "Book a free demo" (no sign-up link while
+site_facts.APP_SIGNUP_URL is empty). Essentials has no online booking or invoices, so the copy and
+the demo re-skins never claim them. Emergency wording: only gas smells point to the gas utility or 911 (plumbing, HVAC);
 sparking, burning smells or downed lines point to the utility or 911 (electrical).
 
 After running this: python gen_trades.py (the /trades index), python sync_nav.py,
@@ -32,6 +35,7 @@ import json
 import re
 from pathlib import Path
 from sync_nav import apply_nav
+import site_facts as F
 
 ROOT = Path(__file__).parent
 INDEX = ROOT / "index.html"
@@ -55,19 +59,21 @@ PILLARS = [
     ("capture", "Capture", "Every missed call texted back in seconds"),
     ("convert", "Convert", "Every quote followed up until they answer"),
     ("retain", "Retain", "Every finished job asks for a Google review"),
-    ("book", "Book", "Homeowners pick a time on your calendar"),
+    ("book", "Repeat", "Past customers reminded to book again"),
 ]
 GO_HOME_H2 = 'Finish the job, <span class="gold">go home.</span>'
-GO_HOME_P = ("No callbacks from the truck. No quotes to chase at the kitchen table. Every call, text and booking is in one "
+GO_HOME_P = ("No callbacks from the truck. No quotes to chase at the kitchen table. Every call, text and quote is in one "
              "place when you want it, and handled when you don&rsquo;t.")
-PRICE_LEDE = "No per-call fees. No setup fee. No contract. One flat price for the whole system, in Canadian dollars."
-PRICE_CHECKS = ["Missed calls texted back in seconds", "Quotes followed up until they answer",
-                "A review request after every job", "Past customers hear from you again",
-                "Your website, hosted and cared for"]
-PRICE_SUB = "Missed-call text-back, estimate follow-up, review requests and past-customer reactivation, plus the website."
+PRICE_LEDE = (f"No per-call fees. No setup fee. No contract. One flat price for everything in {F.PLAN_LABEL}, in Canadian "
+              "dollars, with no GST added.")
+PRICE_CHECKS = [F.APP_PLAN_LINES[0], F.APP_PLAN_LINES[1], F.APP_PLAN_LINES[2], F.APP_PLAN_LINES[4], F.WEBSITE_LINE]
+PRICE_SUB = F.PLAN_SUMMARY
 CTA_H2 = 'See it text you back <span class="gold">on your own phone.</span>'
 CTA_P = "A free demo over Google Meet. We&rsquo;ll answer your questions and tell you straight if it fits your shop."
-CTA_MINI = ["Subscribe online in minutes", "We handle the setup", "Live 7&ndash;10 days after setup"]
+CTA_MINI = list(F.CTA_MINI)
+BOOK = F.BOOK_LABEL  # every page button; the nav keeps its own "Book a Demo"
+SIGNUP_SPOT = ("<!-- SIGN-UP SPOT: closed today. When site_facts.APP_SIGNUP_URL is set, a \"Sign up\" btn-gold to "
+               "https://my.northernpeaksystems.ca/start?plan=essentials goes first, and the demo button becomes btn-line. -->")
 
 FAQ_NUMBER = ("Do I need a new phone number?",
               "No. You keep your existing number. We add a local number that rings straight to your phone, and that&rsquo;s the "
@@ -88,9 +94,7 @@ def _faqs(people: str, emergency: str) -> list[tuple[str, str]]:
         FAQ_NUMBER,
         ("What happens when it&rsquo;s a real emergency?", emergency),
         FAQ_LEGAL,
-        ("How long until I&rsquo;m live?",
-         f"Most {people} are live within 7&ndash;10 days of completing setup. You fill in one form, we build the website and "
-         "set everything up, then walk you through it on a short call."),
+        (F.SETUP_QUESTION, F.h(F.SETUP_ANSWER)),
         ("Does it work with my answering service?",
          f"Yes, plenty of {people} run both: the service takes the live calls and the text-back catches the ones it misses. "
          "Here&rsquo;s how the two compare: <a href=\"../compare/answering-service-vs-missed-call-text-back.html\">answering "
@@ -159,9 +163,9 @@ def _reskin(t: dict) -> dict:
         ],
         "txd-rpx": [
             ("<b>Job Completed</b><span>Backyard Landscaping</span><small>Completed &bull; Jun 14</small>",
-             f"<b>Invoice Paid</b><span>{d['paid_job']}</span><small>Paid &bull; Jun 14</small>", 1),
+             f"<b>Job Completed</b><span>{d['paid_job']}</span><small>Completed &bull; Jun 14</small>", 1),
             ("Thanks again for choosing Summit Yard &amp; Landscape. If you have a moment, would you mind leaving us a quick review?",
-             f"Thanks for choosing {biz}, and for settling the invoice so quickly. If you have a moment, would you mind leaving us a quick Google review?", 1),
+             f"Thanks again for choosing {biz}. If you have a moment, would you mind leaving us a quick Google review?", 1),
             ("<b>Summit Yard &amp; Landscape</b><span class=\"rpx-rate\"><b>5.0</b><span class=\"rpx-stars\" aria-hidden=\"true\">"
              "&#9733;&#9733;&#9733;&#9733;&#9733;</span><em>(<span class=\"rpx-count\">127</span>)</em></span><small>Landscaping "
              "Contractor</small><small>Calgary, AB</small>",
@@ -230,7 +234,7 @@ def _aria(t: dict) -> dict:
                    "saved in your inbox, waiting for your call back.",
         "txd-efu": f"Demo of quote follow-up: Sarah Mitchell's {d['jobs'][0][1]} {d['quote']} quote is sent on Monday, October 12. Three days "
                    "later a check-in text goes out, she replies that the quote looks good, and the job is booked.",
-        "txd-rpx": f"Demo of a review request: {d['aria_paid']} invoice is paid and a review request text goes to Sarah "
+        "txd-rpx": f"Demo of a review request: {d['aria_paid']} job is finished and a review request text goes to Sarah "
                    f"Mitchell. She taps Leave a Review, gives five stars on Google and posts it. The new review shows on the {biz} "
                    "Google profile.",
         "txd-rtx": f"Demo of repeat work: Sarah Mitchell's finished {d['done_job_lc']} job joins the reminder list. {d['aria_reminder']} "
@@ -258,19 +262,19 @@ def _extra_css(slug: str) -> str:
 TRADES: list[dict] = [
     {
         "slug": "plumbing",
-        "title": "More Booked Jobs for Canadian Plumbers | The Peak System",
-        "desc": ("Miss the call, keep the customer. The Peak System texts back the calls you miss and follows up on the quotes "
-                 "you send, so customers wait for you instead of calling the next plumber. $297 a month, no contract."),
+        "title": "More Booked Jobs for Canadian Plumbers | Northern Peak Systems",
+        "desc": (f"Miss the call, keep the customer. {F.PLAN_LABEL} texts back the calls you miss and follows up on the quotes "
+                 f"you send, so customers wait for you instead of calling the next plumber. {F.MONTHLY_LINE}, no contract."),
         "biz": "Flow Right Plumbing", "av": "FR",
         "eyebrow": "For Canadian plumbers", "band_label": "Built for <br>plumbing work like yours",
-        "people": "plumbers", "ld_name": "The Peak System for Plumbers", "audience": "Plumbing companies", "crumb": "Plumbers",
+        "people": "plumbers", "ld_name": f"{F.PLAN_LABEL} for Plumbers", "audience": "Plumbing companies", "crumb": "Plumbers",
         "h1": 'Miss the call. <span class="l2"><em>Keep the customer.</em></span>',
-        "sub": ("The Peak System texts back the calls you miss and follows up on the quotes you send, so customers wait for "
+        "sub": (f"{F.PLAN_LABEL} texts back the calls you miss and follows up on the quotes you send, so customers wait for "
                 "you instead of calling the next plumber."),
         "band_jobs": ["Burst pipes", "Water heaters", "Drains", "Sump pumps"],
         "sections": [  # (id, light?, eyebrow, h2 html, paragraph html, stage id)
             ("missed-calls", True, "Missed calls", 'Every missed call <span class="gold">gets an answer.</span>',
-             "A homeowner with a burst pipe doesn&rsquo;t leave a voicemail. They call the next plumber. With The Peak System "
+             f"A homeowner with a burst pipe doesn&rsquo;t leave a voicemail. They call the next plumber. With {F.PLAN_LABEL} "
              "they hear from you in seconds, so they wait for your call instead.", "txd-mcr"),
             ("quotes", False, "Quotes", 'Forgotten quotes turn into <span class="gold">paid work.</span>',
              "The water heater quote you sent Tuesday doesn&rsquo;t go quiet. The customer hears from you until they say yes or no.",
@@ -282,7 +286,7 @@ TRADES: list[dict] = [
              "The family whose sump pump you replaced last spring hears from you before the melt. Repeat work, without a sales call.",
              "txd-rtx"),
         ],
-        "price_h2": '$297 a month. <span class="gold">One water heater job pays for months of it.</span>',
+        "price_h2": f'{F.MONTHLY_LINE}. <span class="gold">One water heater job pays for months of it.</span>',
         "emergency": EMERGENCY_GAS,
         "demo": {
             "reply": "No hot water since this morning. Not an emergency, but can someone come today?",
@@ -308,21 +312,21 @@ TRADES: list[dict] = [
     },
     {
         "slug": "hvac",
-        "title": "More Booked Jobs for Canadian HVAC Companies | The Peak System",
-        "desc": ("The furnace quits at 2 a.m. and the homeowner still hears from you. The Peak System texts back the calls you miss "
+        "title": "More Booked Jobs for Canadian HVAC Companies | Northern Peak Systems",
+        "desc": (f"The furnace quits at 2 a.m. and the homeowner still hears from you. {F.PLAN_LABEL} texts back the calls you miss "
                  "and follows up on the quotes you send, so customers wait for you instead of calling the next HVAC company. "
-                 "$297 a month, no contract."),
+                 f"{F.MONTHLY_LINE}, no contract."),
         "biz": "Northstar Heating &amp; Cooling", "av": "NH",
         "eyebrow": "For Canadian HVAC companies", "band_label": "Built for <br>HVAC work like yours",
-        "people": "HVAC companies", "ld_name": "The Peak System for HVAC Companies", "audience": "HVAC companies", "crumb": "HVAC companies",
+        "people": "HVAC companies", "ld_name": f"{F.PLAN_LABEL} for HVAC Companies", "audience": "HVAC companies", "crumb": "HVAC companies",
         "h1": 'The furnace quits at 2 a.m. <span class="l2"><em>They still hear from you.</em></span>',
-        "sub": ("The Peak System texts back the calls you miss and follows up on the quotes you send, so homeowners wait for "
+        "sub": (f"{F.PLAN_LABEL} texts back the calls you miss and follows up on the quotes you send, so homeowners wait for "
                 "you instead of calling the next HVAC company."),
         "band_jobs": ["Furnaces", "Air conditioning", "Heat pumps", "Maintenance plans"],
         "sections": [
             ("missed-calls", True, "Missed calls", 'Every missed call <span class="gold">gets an answer.</span>',
-             "A homeowner with no heat in January doesn&rsquo;t leave a voicemail. They call the next HVAC company. With The Peak "
-             "System they hear from you in seconds, so they wait for your call instead.", "txd-mcr"),
+             "A homeowner with no heat in January doesn&rsquo;t leave a voicemail. They call the next HVAC company. With "
+             f"{F.PLAN_LABEL} they hear from you in seconds, so they wait for your call instead.", "txd-mcr"),
             ("quotes", False, "Quotes", 'Forgotten quotes turn into <span class="gold">paid work.</span>',
              "The AC replacement quote you sent Tuesday doesn&rsquo;t go quiet. The customer hears from you until they say yes or no.",
              "txd-efu"),
@@ -333,7 +337,7 @@ TRADES: list[dict] = [
              "The family whose furnace you installed last fall hears from you before the first frost. Repeat work, without a sales call.",
              "txd-rtx"),
         ],
-        "price_h2": '$297 a month. <span class="gold">One AC install pays for months of it.</span>',
+        "price_h2": f'{F.MONTHLY_LINE}. <span class="gold">One AC install pays for months of it.</span>',
         "emergency": EMERGENCY_GAS,
         "demo": {
             "reply": "Furnace quit overnight and the house is at 12 degrees. Can someone come today?",
@@ -359,20 +363,20 @@ TRADES: list[dict] = [
     },
     {
         "slug": "electrical",
-        "title": "More Booked Jobs for Canadian Electricians | The Peak System",
-        "desc": ("Miss the call, keep the job. The Peak System texts back the calls you miss and follows up on the quotes you send, "
-                 "so customers wait for you instead of calling the next electrician. $297 a month, no contract."),
+        "title": "More Booked Jobs for Canadian Electricians | Northern Peak Systems",
+        "desc": (f"Miss the call, keep the job. {F.PLAN_LABEL} texts back the calls you miss and follows up on the quotes you send, "
+                 f"so customers wait for you instead of calling the next electrician. {F.MONTHLY_LINE}, no contract."),
         "biz": "Bright Line Electric", "av": "BL",
         "eyebrow": "For Canadian electricians", "band_label": "Built for <br>electrical work like yours",
-        "people": "electricians", "ld_name": "The Peak System for Electricians", "audience": "Electrical contractors", "crumb": "Electricians",
+        "people": "electricians", "ld_name": f"{F.PLAN_LABEL} for Electricians", "audience": "Electrical contractors", "crumb": "Electricians",
         "h1": 'Miss the call. <span class="l2"><em>Keep the job.</em></span>',
-        "sub": ("The Peak System texts back the calls you miss and follows up on the quotes you send, so customers wait for "
+        "sub": (f"{F.PLAN_LABEL} texts back the calls you miss and follows up on the quotes you send, so customers wait for "
                 "you instead of calling the next electrician."),
         "band_jobs": ["Panel upgrades", "EV chargers", "Service calls", "Renovations"],
         "sections": [
             ("missed-calls", True, "Missed calls", 'Every missed call <span class="gold">gets an answer.</span>',
-             "A homeowner with half the house dark doesn&rsquo;t leave a voicemail. They call the next electrician. With The Peak "
-             "System they hear from you in seconds, so they wait for your call instead.", "txd-mcr"),
+             "A homeowner with half the house dark doesn&rsquo;t leave a voicemail. They call the next electrician. With "
+             f"{F.PLAN_LABEL} they hear from you in seconds, so they wait for your call instead.", "txd-mcr"),
             ("quotes", False, "Quotes", 'Forgotten quotes turn into <span class="gold">paid work.</span>',
              "The panel upgrade quote you sent Tuesday doesn&rsquo;t go quiet. The customer hears from you until they say yes or no.",
              "txd-efu"),
@@ -383,7 +387,7 @@ TRADES: list[dict] = [
              "The family whose EV charger you installed last spring hears from you when the annual check is due. Repeat work, "
              "without a sales call.", "txd-rtx"),
         ],
-        "price_h2": '$297 a month. <span class="gold">One panel upgrade pays for months of it.</span>',
+        "price_h2": f'{F.MONTHLY_LINE}. <span class="gold">One panel upgrade pays for months of it.</span>',
         "emergency": EMERGENCY_ELECTRICAL,
         "demo": {
             "reply": "Half the kitchen outlets are dead since last night. Not an emergency, but can someone come today?",
@@ -471,9 +475,7 @@ def _ld(t: dict, url: str, faqs: list) -> str:
          "audience": {"@type": "Audience", "audienceType": t["audience"]},
          "description": _plain(t["desc"]), "provider": {"@id": SITE + "/#org"},
          "areaServed": {"@type": "Country", "name": "Canada"}, "url": url,
-         "offers": {"@type": "Offer", "price": "297", "priceCurrency": "CAD",
-                    "priceSpecification": {"@type": "UnitPriceSpecification", "price": "297", "priceCurrency": "CAD",
-                                           "unitText": "month"}}},
+         "offers": F.ld_offers()},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Trades", "item": SITE + "/#trades"},
@@ -518,7 +520,7 @@ def page_html(t: dict) -> str:
         for ic, b, s in PILLARS)
     band = "\n".join(f"                <li>{CHECK}{j}</li>" for j in t["band_jobs"])
     sections = "\n".join(_section(src, aria, reskin, *s) for s in t["sections"])
-    checks = "\n".join(f"                    <li>{CHECK}{c}</li>" for c in PRICE_CHECKS)
+    checks = "\n".join(f"                    <li>{CHECK}{F.h(c)}</li>" for c in PRICE_CHECKS)
     faq_html = "\n".join(f"                <details>\n                    <summary>{q}</summary>\n                    <p>{a}</p>\n                </details>"
                          for q, a in faqs)
     mini = "\n".join(f"            <span>{CHECK}{m}</span>" for m in CTA_MINI)
@@ -572,7 +574,7 @@ def page_html(t: dict) -> str:
             <h1 class="hv3-title">{t['h1']}</h1>
             <p class="hv3-sub">{t['sub']}</p>
             <div class="hv3-actions">
-                <a href="../book.html" class="btn btn-gold" data-cta-loc="{slug}-hero">Book a Demo <span class="arr">&rarr;</span></a>
+                <a href="../book.html" class="btn btn-gold" data-cta-loc="{slug}-hero">{BOOK} <span class="arr">&rarr;</span></a>
                 <a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="{slug}-hero">See pricing</a>
             </div>
             <ul class="hv3-pillars">
@@ -598,7 +600,7 @@ def page_html(t: dict) -> str:
             <span class="eyebrow">Your evenings</span>
             <h2 class="h-lg">{GO_HOME_H2}</h2>
             <p class="lede">{GO_HOME_P}</p>
-            <a href="../book.html" class="btn btn-gold" data-cta-loc="{slug}-go-home">Book a Demo <span class="arr">&rarr;</span></a>
+            <a href="../book.html" class="btn btn-gold" data-cta-loc="{slug}-go-home">{BOOK} <span class="arr">&rarr;</span></a>
         </div>
     </div>
 </section>
@@ -613,15 +615,17 @@ def page_html(t: dict) -> str:
                 <ul class="price-checks">
 {checks}
                 </ul>
-                <p style="margin-top:22px;font-size:13.5px;color:var(--mist);">Just need the website? <b style="color:var(--white);font-weight:600;">$97/month</b>, website only. <a href="../pricing.html" style="color:var(--gold);">See pricing &rarr;</a></p>
+                <p style="margin-top:22px;font-size:13.5px;color:var(--mist);">Prefer yearly? <b style="color:var(--white);font-weight:600;">{F.ANNUAL_LINE}</b>, {F.ANNUAL_NOTE}. <a href="../pricing.html#plans" style="color:var(--gold);">See&nbsp;pricing&nbsp;&rarr;</a></p>
             </div>
             <div class="price-card">
-                <span class="plabel">The Peak System</span>
-                <div class="price-num"><b>$297</b><span>/month</span></div>
-                <p class="price-sub">{PRICE_SUB}</p>
-                <a href="/api/checkout?plan=peak" class="btn btn-gold" data-cta-loc="{slug}-pricing">Get Started <span class="arr">&rarr;</span></a>
-                <a href="../book.html" class="btn btn-line" data-cta-loc="{slug}-pricing">Book a Demo</a>
-                <p class="pnote">Billed monthly in CAD &middot; No setup fee &middot; No contract</p>
+                <span class="plabel">{F.PLAN_LABEL}</span>
+                <div class="price-num"><b>{F.MONTHLY_PRICE_TEXT}</b><span>/month</span></div>
+                <p class="price-sub">{F.h(PRICE_SUB)}</p>
+                <p class="ptrial"><b>{F.TRIAL_LINE.split('. ', 1)[0]}.</b> {F.TRIAL_LINE.split('. ', 1)[1]}</p>
+                {SIGNUP_SPOT}
+                <a href="../book.html" class="btn btn-gold" data-cta-loc="{slug}-pricing">{BOOK} <span class="arr">&rarr;</span></a>
+                <a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="{slug}-pricing">See pricing</a>
+                <p class="pnote">{F.h(F.PRICE_NOTE)}</p>
             </div>
         </div>
     </div>
@@ -648,7 +652,7 @@ def page_html(t: dict) -> str:
         <h2>{CTA_H2}</h2>
         <p>{CTA_P}</p>
         <div class="fcta-actions">
-            <a href="../book.html" class="btn btn-gold" data-cta-loc="{slug}-final">Book a Demo <span class="arr">&rarr;</span></a>
+            <a href="../book.html" class="btn btn-gold" data-cta-loc="{slug}-final">{BOOK} <span class="arr">&rarr;</span></a>
             <a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="{slug}-final">See pricing</a>
         </div>
         <div class="fcta-mini">

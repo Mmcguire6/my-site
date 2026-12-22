@@ -112,6 +112,71 @@ APP_SIGNUP_URL_WHEN_OPEN = f"{APP_URL}/start?plan={PLAN_KEY}"
 # GoHighLevel's client login for legacy (GHL) clients: the "Client Login" link. Never the NPS app's address.
 LEGACY_LOGIN_URL = "https://app.northernpeaksystems.ca/"
 
+# ---------------------------------------------------------------- shared page copy (SITE-5, 2026-12-22)
+
+# Lines the generators put on their pages, worded exactly as SITE-3 wrote them on index.html and pricing.html, so
+# every page says the same thing. Plain text: pass through h() for HTML.
+
+# The price card's one-line summary of what Essentials includes (index.html #pricing).
+PLAN_SUMMARY = (
+    "Missed calls texted back, quotes followed up, review requests, past customers reminded, and a website built "
+    "and looked after for you."
+)
+PRICE_NOTE = "In CAD, no GST added · No setup fee · No contract"  # under a price card (index.html #pricing)
+YEARLY_LINE = f"Prefer yearly? {ANNUAL_LINE}, {ANNUAL_NOTE}."  # beside a monthly price card (index.html #pricing)
+CTA_MINI = ("No charge today", "We handle the setup", f"{TRIAL_DAYS} days from go-live")  # index.html final call to action
+ONE_PLAN_LINE = f"One plan, {MONTHLY_LINE}, no contract."  # pricing.html final call to action
+TERMS_LINE = "No setup fee, no contract, cancel any time."
+# FAQ answers, word for word as on index.html.
+SETUP_QUESTION = "How long does setup take?"
+SETUP_ANSWER = (
+    "After you sign up, you fill in a short setup list, then we set up your line and build your website with you "
+    f"and walk you through it. {TRIAL_LINE.split('. ', 1)[1]} You never pay for setup time."
+)
+CHARGED_QUESTION = "When am I charged?"
+CHARGED_ANSWER = (
+    f"Not when you sign up. You save a card, and nothing is charged until {TRIAL_DAYS} days after your office line "
+    "goes live. We email you the day your line goes live, and again before your first charge."
+)
+# The website answer, word for word as on pricing.html ("What about my website?").
+WEBSITE_ANSWER = (
+    f"{PLAN_LABEL} includes a website built and looked after for you. We build it with you after you sign up, and "
+    "its inquiries come straight to your phone. Already have a website you like? We can add a quote form to it that "
+    "sends inquiries to your phone instead. If you leave, you keep your domain and the content you gave us; the "
+    "website itself comes down when your plan ends."
+)
+
+
+def h(text: str) -> str:
+    """Plain text -> HTML text in the site's style (curly apostrophes, &middot;)."""
+    import html as _html
+
+    return _html.escape(text, quote=False).replace("'", "&rsquo;").replace("·", "&middot;")
+
+
+def ld_offers() -> list[dict]:
+    """The two JSON-LD Offers, exactly as on pricing.html (monthly 147, yearly 1470, CAD)."""
+    def offer(name: str, price: int, unit: str, description: str) -> dict:
+        return {
+            "@type": "Offer",
+            "name": f"{PLAN_LABEL}, {name}",
+            "price": str(price),
+            "priceCurrency": CURRENCY,
+            "priceSpecification": {
+                "@type": "UnitPriceSpecification", "price": str(price), "priceCurrency": CURRENCY,
+                "referenceQuantity": {"@type": "QuantitativeValue", "value": "1", "unitCode": unit},
+            },
+            "description": description,
+        }
+
+    after = f"Nothing is charged until {TRIAL_DAYS} days after your office line goes live."
+    return [
+        offer("monthly", MONTHLY_PRICE, "MON",
+              f"{MONTHLY_LINE}, month to month. No setup fee, no contract, no GST. {after}"),
+        offer("yearly", ANNUAL_PRICE, "ANN",
+              f"{ANNUAL_LINE}: ten months' price for twelve, {ANNUAL_NOTE}. No setup fee, no GST. {after}"),
+    ]
+
 # ---------------------------------------------------------------- retired or unsold (the check script uses these)
 
 # Prices that must never appear on a public page (the legacy clause in terms.html is the one exception, marked
@@ -137,7 +202,11 @@ def self_test() -> list[str]:
     if "app.northernpeaksystems.ca" in APP_URL:
         problems.append("the NPS app must not use app.northernpeaksystems.ca (GoHighLevel's client login)")
     banned = ("integration", "guarantee", "system", "automat", " ai ", "crm")
-    for line in PLAN_LINES + (TRIAL_LINE, CARD_LINE, CANCEL_LINE, GST_LINE, NUMBER_ON_EXIT):
+    shared = (PLAN_SUMMARY, PRICE_NOTE, YEARLY_LINE, ONE_PLAN_LINE, TERMS_LINE, SETUP_ANSWER, CHARGED_ANSWER,
+              WEBSITE_ANSWER) + CTA_MINI
+    if TRIAL_LINE.split('. ', 1)[1] not in SETUP_ANSWER:
+        problems.append("SETUP_ANSWER doesn't carry the approved trial line")
+    for line in PLAN_LINES + (TRIAL_LINE, CARD_LINE, CANCEL_LINE, GST_LINE, NUMBER_ON_EXIT) + shared:
         low = f" {line.lower()} "
         hits = [w for w in banned if w in low.replace("northern peak systems", "")]
         if hits:

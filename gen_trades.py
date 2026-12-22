@@ -12,8 +12,10 @@ Every page answers "what happens when a <trade> company misses a call" in its fi
 shows ONE example timeline labelled as an example (never a real customer), says plainly what to do
 in a real emergency, and links the missed-calls post, both feature pages, /pricing and /faq once.
 Facts: confirmed product facts only (new local number that rings straight through, text written
-during setup and changeable any time, replies from the app, $297/month, no setup fee, no contract,
-cancel any time, live within 7-10 days of completing setup; the sales call is a free demo over Google Meet).
+during setup and changeable any time, replies from the app; the price, plan name and trial line come
+from site_facts.py (NPS Essentials, Matt's decisions 2026-12-22); no setup fee, no contract, cancel
+any time; no go-live time is promised; the sales call is a free demo over Google Meet, and "Book a
+free demo" is the only page button while the public sign-up is closed).
 The only statistic is Invoca's 27% unanswered-calls figure, linked to its source.
 
 After running this: python sync_nav.py (header + Markdown alternate link), python gen_md.py
@@ -25,6 +27,7 @@ import json
 import re
 from pathlib import Path
 from sync_nav import apply_nav
+import site_facts as F
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "trades"
@@ -51,16 +54,16 @@ NUMBER = ("We set you up with a new local business number that rings straight th
 TEXT_WRITTEN = "We write the text with you during setup, and you can change it any time."
 REPLIES = ("The first text is automatic. After that you, your dispatcher or anyone on the crew can reply from the app "
            "on a phone or a computer.")
-COST = ("Missed-call text-back is part of <a href=\"../pricing.html\">The Peak System</a> at $297 a month, billed monthly in "
-        "Canadian dollars, with no setup fee and no contract (cancel any time). That includes estimate "
-        "follow-up, review requests after every job and past-customer reactivation, plus the website.")
+COST = (f"Missed-call text-back is part of <a href=\"../pricing.html\">{F.PLAN_LABEL}</a> at {F.MONTHLY_LINE} (or "
+        f"{F.ANNUAL_LINE}), in Canadian dollars with no GST added, no setup fee and no contract (cancel any time). That "
+        "includes quote follow-up, review requests and reminders to past customers, plus a website built and looked "
+        "after for you.")
 ANYTHING_ELSE = ("Setup time, what happens on the demo, and what you keep if you leave are all in "
                  "<a href=\"../faq.html\">the FAQ</a>.")
 CTA_H2 = 'See it on your own business <span class="gold">in a free demo.</span>'
-CTA_P = "Book a free demo and we&rsquo;ll answer your questions and tell you straight which plan fits your {biz}. "
-PLAN = ("The Peak System is $297 a month: missed-call text-back, estimate follow-up, review requests and past-customer "
-        "reactivation, plus the website. Billed monthly in Canadian dollars, "
-        "no setup fee, no per-call fees, no contract. Most businesses are live within 7&ndash;10 days of completing setup.")
+CTA_P = "Book a free demo and we&rsquo;ll answer your questions and tell you straight if it fits your {biz}. "
+PLAN = (f"{F.PLAN_LABEL} is {F.MONTHLY_LINE}, or {F.ANNUAL_LINE}: {F.h(F.PLAN_SUMMARY[0].lower() + F.PLAN_SUMMARY[1:])} "
+        f"In Canadian dollars with no GST added, no setup fee, no per-call fees, no contract. {F.TRIAL_LINE}")
 
 TRADES: list[dict] = []  # hvac, plumbing and electrical come from gen_plumbing.py (UX sweep 5a, 2026-12-06); this file writes /trades/
 
@@ -166,7 +169,7 @@ def page_html(t: dict) -> str:
             <span class="fp-kick">{t['kick']}</span>
             <h1 class="fp-h1" id="fp-title">{t['h1']}</h1>
             <p class="fp-sub">{t['lede']}</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="trade-hero">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="trade-hero">See pricing</a></div>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="trade-hero">{F.BOOK_LABEL} <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="trade-hero">See pricing</a></div>
             <ul class="fp-pills">
 {pills}
             </ul>
@@ -232,7 +235,7 @@ def page_html(t: dict) -> str:
             <span class="fp-kick">{t['cta_kick']}</span>
             <h2 class="fp-h2">{CTA_H2}</h2>
             <p class="fp-p">{t['cta_p']}</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="trade-cta">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="trade-cta">Get Started</a></div>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="trade-cta">{F.BOOK_LABEL} <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="trade-cta">See pricing</a></div>
         </div>
     </div>
 </section>
@@ -304,7 +307,7 @@ def index_html() -> str:
 }}
 </script>"""
     pills = "\n".join(f'                <li>{CHECK}{p}</li>' for p in
-                      ["Missed calls texted back in seconds", "Quotes followed up until they answer", "Live 7&ndash;10 days after setup"])
+                      ["Missed calls texted back in seconds", "Quotes followed up until they answer", F.h(F.ONE_PLAN_LINE.rstrip("."))])
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -352,7 +355,7 @@ def index_html() -> str:
             <span class="fp-kick">Who it&rsquo;s for</span>
             <h1 class="fp-h1" id="fp-title">Built for the trades that run <span class="gold">from a phone.</span></h1>
             <p class="fp-sub">Plumbers, HVAC companies, electricians and every other trade where the owner answers the phone between jobs. Pick your trade below, or book a free demo and we&rsquo;ll show you how it fits your work.</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="trades-hero">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="trades-hero">See pricing</a></div>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold" data-cta-loc="trades-hero">{F.BOOK_LABEL} <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line" data-cta-loc="trades-hero">See pricing</a></div>
             <ul class="fp-pills">
 {pills}
             </ul>
@@ -378,7 +381,7 @@ def index_html() -> str:
         <div class="fp-head">
             <span class="fp-kick">Don&rsquo;t see your trade?</span>
             <h2 class="fp-h2">If your customers call, text or search, <span class="gold">it works for you too.</span></h2>
-            <p class="fp-p" style="margin-left:auto;margin-right:auto">The Peak System doesn&rsquo;t care what&rsquo;s on the truck. If you run the business from your own phone and lose work when you can&rsquo;t answer, the missed-call text-back, estimate follow-up, review requests and website work the same way.</p>
+            <p class="fp-p" style="margin-left:auto;margin-right:auto">{F.PLAN_LABEL} doesn&rsquo;t care what&rsquo;s on the truck. If you run the business from your own phone and lose work when you can&rsquo;t answer, the missed-call text-back, estimate follow-up, review requests and website work the same way.</p>
             <ul class="ti-chips" style="justify-content:center">
 {chips}
             </ul>
@@ -391,8 +394,8 @@ def index_html() -> str:
         <div class="fp-cta-copy">
             <span class="fp-kick">Next step</span>
             <h2 class="fp-h2">{CTA_H2}</h2>
-            <p class="fp-p">Book a free demo and we&rsquo;ll answer your questions and tell you straight which plan fits your business.</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="trades-cta">Book a Demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="trades-cta">Get Started</a></div>
+            <p class="fp-p">Book a free demo and we&rsquo;ll answer your questions and tell you straight if it fits your business.</p>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="trades-cta">{F.BOOK_LABEL} <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="trades-cta">See pricing</a></div>
         </div>
     </div>
 </section>
