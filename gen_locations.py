@@ -30,7 +30,8 @@ import subprocess
 import tomllib
 from pathlib import Path
 from datetime import date
-from sync_nav import apply_nav  # header, mobile menu and footer come from index.html
+from sync_nav import apply_nav
+import site_facts as F  # NPS Essentials: prices, plan name, trial line, Book a free demo  # header, mobile menu and footer come from index.html
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "locations"
@@ -59,15 +60,15 @@ def write_file(path: Path, text: str, eol: str) -> None:
 CITIES: list[tuple[str, str, list[tuple[str, str, str]]]] = [
     ("Alberta", "AB", [
         ("edmonton", "Edmonton",
-         "Edmonton is home base &mdash; Northern Peak Systems is based here. When an Edmonton plumber, electrician, HVAC company, roofer or landscaper misses a call, the caller gets a text back in seconds, their reply lands in one inbox with the call, and they can book a time online instead of dialing the next name. The website comes with it: built, hosted and cared for from $97/month, with local SEO so you show up when Edmonton homeowners search for your trade."),
+         f"Edmonton is home base &mdash; Northern Peak Systems is based here. When an Edmonton plumber, electrician, HVAC company, roofer or landscaper misses a call, the caller gets a text back in seconds and their reply lands in one inbox with the call, instead of them dialing the next name. The website comes with it, built and looked after for you, all in {F.PLAN_LABEL} at {F.MONTHLY_LINE}."),
         ("st-albert", "St. Albert",
-         "St. Albert homeowners expect a small, owner-run crew to reply as fast as a big company. When you miss a call, The Peak System texts the caller back in seconds and keeps the conversation in one inbox, so the job doesn't go to the next name on Google. Behind it sits a website built for St. Albert contractors, plumbers, electricians and landscapers, hosted and cared for from $97/month."),
+         f"St. Albert homeowners expect a small, owner-run crew to reply as fast as a big company. When you miss a call, {F.PLAN_LABEL} texts the caller back in seconds and keeps the conversation in one inbox, so the job doesn't go to the next name on Google. Behind it sits a website built for St. Albert contractors, plumbers, electricians and landscapers, built and looked after for you, all for {F.MONTHLY_LINE}."),
         ("sherwood-park", "Sherwood Park",
-         "Trades working in Sherwood Park serve everything from homes in town to rural Strathcona County properties and the County's industrial areas, and the phone rings while you're on a job. Every call you miss gets a text back in seconds, every estimate gets followed up until the customer replies, and the website that brings the calls in is included, with hosting and local SEO from $97/month."),
+         f"Trades working in Sherwood Park serve everything from homes in town to rural Strathcona County properties and the County's industrial areas, and the phone rings while you're on a job. Every call you miss gets a text back in seconds, every estimate gets followed up until the customer replies, and the website that brings the calls in is included, built and looked after for you, for {F.MONTHLY_LINE}."),
         ("spruce-grove", "Spruce Grove",
-         "For trades serving Spruce Grove, Stony Plain and rural Parkland County, the work is spread out and the phone rings while you're on a job. The Peak System texts back every missed call in seconds and follows up on every estimate until the customer replies, so a growing crew doesn't lose work between jobs. The website behind it is included and grows with you, from $97/month."),
+         f"For trades serving Spruce Grove, Stony Plain and rural Parkland County, the work is spread out and the phone rings while you're on a job. {F.PLAN_LABEL} texts back every missed call in seconds and follows up on every estimate until the customer replies, so a growing crew doesn't lose work between jobs. The website behind it is included, built and looked after for you, for {F.MONTHLY_LINE}."),
         ("leduc", "Leduc",
-         "Leduc trades serve a busy corridor south of Edmonton: the airport, the Nisku industrial area and nearby Beaumont. Customers call from a parking lot or an office, and when you can't answer, the caller gets a text back in seconds and can book a time online. The fast, mobile-first website behind it is included, with hosting and local SEO from $97/month."),
+         f"Leduc trades serve a busy corridor south of Edmonton: the airport, the Nisku industrial area and nearby Beaumont. Customers call from a parking lot or an office, and when you can't answer, the caller gets a text back in seconds and can reply with what they need. The fast, mobile-first website behind it is included, built and looked after for you, for {F.MONTHLY_LINE}."),
     ]),
 ]
 
@@ -626,8 +627,8 @@ CITY_PAGE = """<!DOCTYPE html>
         <h1>Missed-call text-back and websites <em>for {name} trades.</em></h1>
         <p class="hhero-sub">{intro}</p>
         <div class="hhero-actions">
-            <a href="../book.html" class="btn btn-gold" data-cta-loc="city-hero">Book a Demo <span class="arr">→</span></a>
-            <a href="../pricing.html#plans" class="btn btn-ghost" data-cta-loc="city-hero">Get Started</a>
+            <a href="../book.html" class="btn btn-gold" data-cta-loc="city-hero">{book} <span class="arr">→</span></a>
+            <a href="../pricing.html#plans" class="btn btn-ghost" data-cta-loc="city-hero">See pricing</a>
         </div>
     </div>
 </section>
@@ -637,11 +638,11 @@ CITY_PAGE = """<!DOCTYPE html>
     <div class="wrap">
         <span class="eyebrow">How it works for {name} trades</span>
         <h2 class="section-h">Miss a call in {name}? <em>The caller gets a text back in seconds.</em></h2>
-        <p class="section-lede">The Peak System runs on a new local business number that rings straight through to your phone, so nothing changes in how you answer. The calls you can't take get a text in seconds, and the rest of the system takes it from there.</p>
+        <p class="section-lede">{plan} runs on a new local business number that rings straight through to your phone, so nothing changes in how you answer. The calls you can't take get a text in seconds, and the follow-up takes it from there.</p>
         <div class="local-grid">
             <article class="local-card">
                 <h3>Missed calls get a text back</h3>
-                <p>Within seconds of a missed call, the caller gets a text written with you during setup. Their reply lands in one inbox with the call, and they can book a time on your online calendar. <a href="../features/missed-call-text-back.html">How missed-call text-back works</a>.</p>
+                <p>Within seconds of a missed call, the caller gets a text written with you during setup. Their reply lands in one inbox with the call, so you can call them back or reply by text. <a href="../features/missed-call-text-back.html">How missed-call text-back works</a>.</p>
             </article>
             <article class="local-card">
                 <h3>Estimates get followed up</h3>
@@ -649,7 +650,7 @@ CITY_PAGE = """<!DOCTYPE html>
             </article>
             <article class="local-card">
                 <h3>The website is included</h3>
-                <p>A fast site for your trade, hosted and cared for with unlimited edits and local SEO for $97/month, so {name} homeowners find you and the enquiries land in the same inbox as your calls. <a href="../pricing.html">See both plans</a>.</p>
+                <p>A fast site for your trade, built and looked after for you, and its inquiries land in the same inbox as your calls. <a href="../pricing.html">See pricing</a>.</p>
             </article>
         </div>
     </div>
@@ -689,11 +690,11 @@ CITY_PAGE = """<!DOCTYPE html>
 <!-- PLANS: the one shared block, kept short; details live on the main pages -->
 <section class="section section-dark-2">
     <div class="wrap">
-        <span class="eyebrow">The system</span>
-        <h2 class="section-h">Same system, <em>same price, anywhere.</em></h2>
-        <p class="section-lede">Missed-call text-back is part of The Peak System, $297/month flat, with estimate follow-up, booking, review requests and the website included. Just need the website? The Base System builds it and keeps it hosted, edited and found locally for $97/month. No setup fees, no contracts.</p>
+        <span class="eyebrow">The plan</span>
+        <h2 class="section-h">One plan, <em>same price, anywhere.</em></h2>
+        <p class="section-lede">Missed-call text-back is part of {plan}, {monthly} (or {annual}), with quote follow-up, review requests, reminders to past customers and a website built and looked after for you. No setup fee, no contract, no GST.</p>
         <ul class="nearby-list">
-            <li><a href="../platform.html">The Peak System</a></li>
+            <li><a href="../platform.html">{plan}</a></li>
             <li><a href="../how.html">How it works</a></li>
             <li><a href="../pricing.html">Pricing</a></li>
         </ul>
@@ -704,10 +705,10 @@ CITY_PAGE = """<!DOCTYPE html>
     <div class="wrap">
         <span class="eyebrow">Next step</span>
         <h2>Ready when <em>you are.</em></h2>
-        <p>Subscribe online in minutes and we handle the setup, or book a free demo and we&rsquo;ll answer your questions and recommend the right plan.</p>
+        <p>Book a free demo and we&rsquo;ll answer your questions and tell you straight if it fits your business. {trial}</p>
         <div class="hcta-actions">
-            <a href="../book.html" class="btn btn-gold" data-cta-loc="city-cta">Book a Demo <span class="arr">→</span></a>
-            <a href="../pricing.html#plans" class="btn btn-dark" data-cta-loc="city-cta">Get Started</a>
+            <a href="../book.html" class="btn btn-gold" data-cta-loc="city-cta">{book} <span class="arr">→</span></a>
+            <a href="../pricing.html#plans" class="btn btn-dark" data-cta-loc="city-cta">See pricing</a>
         </div>
     </div>
 </section>
@@ -950,15 +951,6 @@ LOCAL_STYLES = """
 # SCHEMA
 # ---------------------------------------------------------------------------
 
-PLANS = [
-    # (name, monthly price, description) - mirrors the Base System / The Peak System cards
-    ("Base System", "97",
-     "Custom website designed and built. $97/month covers the build, hosting, security, unlimited edits, "
-     "local SEO, and direct support. No setup fees, no contracts."),
-    ("The Peak System", "297",
-     "Everything in the Base System plus Missed Call Recovery, Estimate Follow-Up, Lead Management & booking, "
-     "Reputation Management, and Customer Retention. $297/month flat, no setup fees, no contracts."),
-]
 
 
 def _src_links(slug: str, keys: list[str]) -> str:
@@ -988,24 +980,9 @@ def build_ld_json(slug: str, name: str, province: str) -> str:
     url = f"https://northernpeaksystems.ca/locations/{slug}"
     desc = (f"Missed-call text-back, estimate follow-up and websites for trades in {name}, {province}: every missed "
             f"call gets a text back in seconds, every estimate is followed up until the customer replies. "
-            f"Website included; Base System $97/month, The Peak System $297/month flat. "
-            f"No setup fees, no contracts.")
-    offers = [
-        {
-            "@type": "Offer",
-            "name": plan,
-            "price": price,
-            "priceCurrency": "CAD",
-            "priceSpecification": {
-                "@type": "UnitPriceSpecification",
-                "price": price,
-                "priceCurrency": "CAD",
-                "unitText": "MONTH",
-            },
-            "description": text,
-        }
-        for plan, price, text in PLANS
-    ]
+            f"Website included; {F.PLAN_LABEL}, {F.MONTHLY_LINE} or {F.ANNUAL_LINE}. "
+            f"No setup fee, no contract.")
+    offers = F.ld_offers()  # the two NPS Essentials Offers, as on pricing.html
     graph = [
         {
             "@type": "Service",
@@ -1080,11 +1057,16 @@ def nearby_links_html(nearby_slugs: list[str]) -> str:
     return "\n".join(out)
 
 
+# Offer wording for the page templates (site_facts.py, NPS Essentials).
+PLAN_FIELDS = {"plan": F.PLAN_LABEL, "monthly": F.MONTHLY_LINE, "annual": F.ANNUAL_LINE, "book": F.BOOK_LABEL,
+               "trial": F.TRIAL_LINE}
+
+
 def write_city_page(slug: str, name: str, province: str, intro: str) -> Path:
     extras = EXTRAS.get(slug, {"areas": "the surrounding region", "nearby": []})
     title = f"{name} Websites &amp; Missed-Call Text-Back for Trades | Northern Peak Systems"
     meta_desc = (f"Missed-call text-back, estimate follow-up and websites for {name} trades. Every missed call "
-                 f"gets a text back in seconds; the website is included, from $97/month.")
+                 f"gets a text back in seconds; the website is included, all for {F.MONTHLY_LINE}.")
 
     html = CITY_PAGE.format(
         slug=slug,
@@ -1102,6 +1084,7 @@ def write_city_page(slug: str, name: str, province: str, intro: str) -> Path:
         ld_json=build_ld_json(slug, name, province),
         faq_items=faq_items_html(slug, name, province),
         nearby_links=nearby_links_html(extras["nearby"]),
+        **PLAN_FIELDS,
     )
     path = OUT / f"{slug}.html"
     write_file(path, apply_nav(html, depth=1), "\r\n")
@@ -1128,7 +1111,7 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
 <link rel="canonical" href="https://northernpeaksystems.ca/locations">
 <meta property="og:url" content="https://northernpeaksystems.ca/locations">
 <meta property="og:title" content="Service Areas: Edmonton-Based, Trades Across Canada | Northern Peak Systems">
-<meta property="og:description" content="Based in Edmonton, Alberta, working with trades across Canada. Every missed call texted back in seconds, every estimate followed up, website included from $97/month.">
+<meta property="og:description" content="Based in Edmonton, Alberta, working with trades across Canada. Every missed call texted back in seconds, every estimate followed up, website included, all for {monthly}.">
 <meta property="og:site_name" content="Northern Peak Systems">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -1193,9 +1176,9 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
         <span class="eyebrow">Service areas</span>
         <h1>Edmonton-based. <em>Working with trades across Canada.</em></h1>
         <p class="hhero-sub">Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. We&rsquo;re based in Edmonton, Alberta. Our Google Business Profile service area is Edmonton and roughly two hours around it &mdash; Sherwood Park, St. Albert, Spruce Grove, Leduc, Beaumont, Fort Saskatchewan and Red Deer &mdash; and the system itself runs the same for a trade anywhere in Canada.</p>
-        <p class="hhero-lede">Base System $97/month &middot; The Peak System $297/month flat &middot; No setup fees &middot; No contracts &middot; Live 7&ndash;10 days after setup.</p>
+        <p class="hhero-lede">{plan} {monthly} &middot; or {annual} &middot; No setup fee &middot; No contract &middot; No charge today</p>
         <div class="hhero-actions">
-            <a href="book.html" class="btn btn-gold">Book a Demo <span class="arr">→</span></a>
+            <a href="book.html" class="btn btn-gold">{book} <span class="arr">→</span></a>
             <a href="pricing.html" class="btn btn-ghost">See pricing</a>
         </div>
     </div>
@@ -1212,10 +1195,10 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
         <span class="eyebrow">Why it works anywhere</span>
         <h2 class="section-h">Based in Edmonton. <em>Built for trades anywhere in Canada.</em></h2>
         <p class="section-body">
-            Trades don&rsquo;t need a big-agency retainer or a slow, template-heavy website. They need every missed call answered with a text in seconds, every estimate followed up until the customer replies, and a fast site that shows up when people in their own town search. That&rsquo;s what we build, and none of it needs an in-person meeting: a free 15-minute demo over Google Meet, setup by email, and the system goes live wherever you are.
+            Trades don&rsquo;t need a big-agency retainer or a slow, template-heavy website. They need every missed call answered with a text in seconds, every estimate followed up until the customer replies, and a fast site that tells people in their own town what they do. That&rsquo;s what we build, and none of it needs an in-person meeting: a free 15-minute demo over Google Meet, setup by email, and the system goes live wherever you are.
         </p>
         <p class="section-body">
-            You get the same connected system whether you&rsquo;re a roofer in Red Deer, an HVAC company in Sherwood Park, or a landscaper in St. Albert &mdash; built to load fast, show up for &ldquo;your service + your town&rdquo; searches, and turn visitors into booked jobs. Flat pricing from $97/month, no setup fees, no contracts, and you can subscribe online in minutes or after a free demo.
+            You get the same connected system whether you&rsquo;re a roofer in Red Deer, an HVAC company in Sherwood Park, or a landscaper in St. Albert &mdash; built to load fast, say what you do and where, and get visitors to call. One flat price, {monthly}, no setup fee, no contract, and it starts with a free demo.
         </p>
     </div>
 </section>
@@ -1225,9 +1208,9 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
     <div class="wrap">
         <span class="eyebrow">Next step</span>
         <h2>Don't see your city? <em>We work across Canada.</em></h2>
-        <p>Based in Edmonton, we work with home service businesses across Alberta and the rest of Canada. Book a free demo and we&rsquo;ll answer your questions and recommend the right plan.</p>
+        <p>Based in Edmonton, we work with home service businesses across Alberta and the rest of Canada. Book a free demo and we&rsquo;ll answer your questions and tell you straight if it fits your business.</p>
         <div class="hcta-actions">
-            <a href="book.html" class="btn btn-gold">Book a Demo <span class="arr">→</span></a>
+            <a href="book.html" class="btn btn-gold">{book} <span class="arr">→</span></a>
             <a href="pricing.html" class="btn btn-dark">See pricing</a>
         </div>
     </div>
@@ -1353,6 +1336,7 @@ def build_locations_index() -> Path:
         styles_root=(CITY_STYLES + LOCAL_STYLES).replace("../img/", "img/"),
         prov_blocks="\n".join(blocks),
         hub_css=HUB_CSS.strip(),
+        **PLAN_FIELDS,
     )
     path = ROOT / "locations.html"
     write_file(path, apply_nav(html, depth=0, page="locations.html"), "\r\n")
