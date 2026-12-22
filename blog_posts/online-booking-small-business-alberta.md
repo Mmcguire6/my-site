@@ -6,10 +6,10 @@ description: Plenty of customers try to book after you've closed for the day. He
 keyword: online booking for small business
 category: Lead Generation
 date: 2026-07-18
-modified: 2026-10-21
+modified: 2026-12-22
 read_time: 8
-cta_title: Ready to <em>book jobs</em> while you sleep?
-cta_lead: Online booking built into your website means a customer can lock in a time at 9 p.m. on a Sunday instead of waiting for you to pick up.
+cta_title: Ready to catch <em>after-hours customers?</em>
+cta_lead: A quote form on your website takes a request at 9 p.m. on a Sunday and sends it straight to your phone, and a missed call gets a text back in seconds, so the job is still yours in the morning.
 ---
 
 A lot of booking requests for a local business happen after that business is closed for the day: evenings, weekends, the one quiet hour a homeowner finally gets around to dealing with their furnace or their fence. If the only way to book you is a phone call during business hours, you're not in the running for any of them.
@@ -44,7 +44,7 @@ That's not a small gap. It's real jobs showing up at a locked door. Here are six
 
 **The pain:** Juggling bookings by phone, text, and a paper calendar means double-bookings, forgotten callbacks, and time spent on scheduling admin instead of the job in front of you. Those are hours every week that don't show up as billable work anywhere.
 
-**The fix:** An online booking system that syncs to one calendar and reminds people automatically takes that admin off your plate. It's part of [Lead Management](../features/crm-and-booking.html) in The Peak System.
+**The fix:** An online booking system that syncs to one calendar and reminds people automatically takes that admin off your plate.
 
 ## 6. Your website sells nothing if the only next step is "call now"
 

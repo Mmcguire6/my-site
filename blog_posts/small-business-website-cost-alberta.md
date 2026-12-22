@@ -6,10 +6,10 @@ description: Website quotes range from free DIY builders to big agency bills. He
 keyword: small business website cost
 category: Websites
 date: 2026-07-10
-modified: 2026-10-22
+modified: 2026-12-22
 read_time: 8
 cta_title: Get a website that <em>brings in more work.</em>
-cta_lead: Just need the website? The Base System is $97/month for the build, hosting, security, unlimited edits, and local SEO.
+cta_lead: NPS Essentials is $147 a month: a website built and looked after for you, plus missed calls texted back and quotes followed up.
 ---
 
 Ask what a small-business website costs and you'll get a range so wide it's useless: anywhere from free to tens of thousands of dollars. Technically true, and completely unhelpful when you're just trying to figure out what's fair to pay for your shop, trade, or clinic here in Alberta.
@@ -23,7 +23,7 @@ There are really four ways to get a website, and they land at very different pri
 - **Do it yourself on a builder (Wix, Squarespace, GoDaddy):** a monthly or yearly subscription, and the cheapest route on paper. You supply all the time, the design, and the copy, and these platforms are often slow and hard to rank.
 - **Hire a freelancer:** usually a one-time fee of a few thousand dollars and up for a custom small-business site. Quality swings wildly with the person.
 - **Hire an agency:** usually the priciest route, with strategy, custom design, and development rolled into a bill that can run well past what a freelancer charges. Great work at the top end; a lot of markup and bloat at the low end.
-- **Managed monthly (design-build-host on a subscription):** one predictable monthly bill that rolls hosting, updates, and support together instead of a big upfront hit. That's how we work: [our Base System is **$97/month**](../pricing.html), website included.
+- **Managed monthly (design-build-host on a subscription):** one predictable monthly bill that rolls hosting, updates, and support together instead of a big upfront hit. That's how we work: [NPS Essentials is **$147 a month**](../pricing.html), website included.
 
 If you're paying upfront for a professional build, the number swings hard based on what's actually in the site.
 
@@ -61,13 +61,13 @@ The goal isn't the lowest price or the highest. It's the best **return:** a fast
 
 For most local businesses (a trade, a clinic, a shop) you don't need a big agency build or a slow DIY template. You need a fast, hand-coded site with real pages for your services and towns, built to convert and easy to keep current.
 
-That's the idea behind our **Base System**: **$97/month** covers the website build, hosting, security, unlimited edits, and local SEO. If you also want the site to [text back missed calls](../features/missed-call-text-back.html), follow up on estimates, take online bookings, ask for reviews, and bring past customers back, [**The Peak System**](../platform.html) is **$297/month** flat with all of that included. Either way there's no five-figure upfront bill, no setup fees, and no contracts. You can subscribe online in a few minutes, or book a free demo first: we answer your questions and recommend the right plan, so you're never guessing what you're buying.
+That's the idea behind [**NPS Essentials**](../platform.html): **$147 a month** (or $1,470 a year) covers a website built and looked after for you (we build it with you, host it and make reasonable changes you ask for), and the same plan [texts back missed calls](../features/missed-call-text-back.html), follows up on quotes, asks for reviews and reminds past customers to book again. There's no five-figure upfront bill, no setup fee and no contract. Book a free demo first: we answer your questions and tell you straight if it fits, so you're never guessing what you're buying.
 
 ## Frequently asked questions
 
 ### How much does a small-business website cost in 2026?
 
-It ranges from a cheap DIY subscription to a big agency invoice, and most of the difference comes down to custom design, number of pages, functionality, and whether speed and SEO are done properly. Freelancers typically charge a few thousand dollars and up for a custom site, and agencies usually charge more. Managed monthly plans spread the cost instead: ours start at **$97/month**, website included.
+It ranges from a cheap DIY subscription to a big agency invoice, and most of the difference comes down to custom design, number of pages, functionality, and whether speed and SEO are done properly. Freelancers typically charge a few thousand dollars and up for a custom site, and agencies usually charge more. Managed monthly plans spread the cost instead: ours is **$147 a month**, website included.
 
 ### Why are website quotes so different for the same thing?
 
@@ -83,4 +83,4 @@ It can work for a very simple presence, but for a business that needs leads it u
 
 ### How much should an Alberta contractor or small business pay?
 
-Enough for a fast, clear, well-ranked site, and not a dollar for bloat. For most local Alberta businesses that means either a well-done custom build (typically a few thousand dollars and up) or a managed monthly plan like our **$97/month** Base System that avoids the big upfront bill. The right number is whatever brings in more work than it costs; the wrong one is a bargain site that pulls in nothing.
+Enough for a fast, clear, well-ranked site, and not a dollar for bloat. For most local Alberta businesses that means either a well-done custom build (typically a few thousand dollars and up) or a managed monthly plan like **NPS Essentials at $147 a month**, website included, that avoids the big upfront bill. The right number is whatever brings in more work than it costs; the wrong one is a bargain site that pulls in nothing.

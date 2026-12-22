@@ -15,8 +15,9 @@ inline code, ordered/unordered lists, blockquotes) — no external deps.
 Frontmatter: title, slug, title_tag (optional; " | Northern Peak Systems" is
 always appended), description, keyword, category, date, modified (optional;
 feeds dateModified + sitemap lastmod), read_time, cta_eyebrow / cta_title /
-cta_lead (optional). The CTA offer copy and the "Book a Demo" button are shared
-(CTA_OFFER / CTA_BUTTON below) so every post states the same offer.
+cta_lead (optional). The CTA offer copy and the "Book a free demo" button are shared
+(CTA_OFFER / CTA_BUTTON below) so every post states the same offer; the price, plan name
+and trial line come from site_facts.py (NPS Essentials, Matt's decisions 2026-12-22).
 """
 from __future__ import annotations
 import re, json, html
@@ -25,6 +26,7 @@ from datetime import date
 from sync_nav import apply_nav  # header comes from index.html
 
 from gen_locations import CITY_STYLES
+import site_facts as F
 
 ROOT = Path(__file__).parent
 POSTS_DIR = ROOT / "blog_posts"
@@ -36,12 +38,11 @@ BRAND = "Northern Peak Systems"
 OG_IMAGE = SITE + "/img/og-image.jpg"   # 1200x630
 BOOK_URL = "../book.html"               # live calendar page
 
-# One offer, stated the same way on every post (owner decision, Oct 2026).
-CTA_OFFER = ("Subscribe online in minutes, or book a free demo and we'll answer your questions and "
-             "recommend the right plan. The Peak System is "
-             "$297/month flat, and most businesses are live within 7–10 days of completing setup. "
-             "No contracts · no setup fees.")
-CTA_BUTTON = f'<a href="{BOOK_URL}" class="btn btn-gold">Book a Demo <span class="arr">→</span></a>'
+# One offer, stated the same way on every post (owner decision, Oct 2026; NPS Essentials since 2026-12-22).
+CTA_OFFER = ("Book a free demo and we'll answer your questions and tell you straight if it fits your business. "
+             f"{F.PLAN_LABEL} is {F.MONTHLY_LINE}, or {F.ANNUAL_LINE}. {F.TRIAL_LINE} "
+             "No contract · no setup fee.")
+CTA_BUTTON = f'<a href="{BOOK_URL}" class="btn btn-gold">{F.BOOK_LABEL} <span class="arr">→</span></a>'
 
 # ---------------------------------------------------------------------------
 # Markdown (small, sufficient subset)

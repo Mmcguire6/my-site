@@ -6,7 +6,7 @@ description: Business not showing on Google Maps, or did it disappear? The commo
 keyword: why isn't my business showing up on google maps
 category: Local SEO
 date: 2026-07-16
-modified: 2026-12-01
+modified: 2026-12-22
 read_time: 10
 cta_title: Want to get found by the customers <em>closest to you?</em>
 cta_lead: We build fast, local-first websites with real service and city pages that back up your Google listing, every missed call gets a text back in seconds, and every happy customer gets an automatic review request.
@@ -91,7 +91,7 @@ Ranking on Google Maps isn't luck. It's a checklist most local businesses never 
 
 ## How Northern Peak Systems helps trades across Canada get found
 
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades. [The Peak System](../platform.html) includes Google Business Profile optimization and a website with real service and town pages to back up your listing, and [Reputation Management](../features/review-automation.html) sends those review requests for you after every job. Getting found only pays off if you answer, so when Maps sends you a call you can't take, the caller gets [a text back in seconds](../features/missed-call-text-back.html). Here's how to [stop losing jobs from missed calls](stop-losing-jobs-to-missed-calls.html), and what's in each plan on our [pricing page](../pricing.html). Pricing and setup questions are answered in [the FAQ](../faq.html).
+Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades. [NPS Essentials](../platform.html) includes a website built and looked after for you, with your services and the towns you serve on its pages to back up your listing, and [Reputation Management](../features/review-automation.html) sends those review requests for you after every job. Getting found only pays off if you answer, so when Maps sends you a call you can't take, the caller gets [a text back in seconds](../features/missed-call-text-back.html). Here's how to [stop losing jobs from missed calls](stop-losing-jobs-to-missed-calls.html), and what's in the plan on our [pricing page](../pricing.html). Pricing and setup questions are answered in [the FAQ](../faq.html).
 
 ## Frequently asked questions
 

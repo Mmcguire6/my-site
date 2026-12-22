@@ -6,10 +6,10 @@ description: Your website gets visitors but the phone stays quiet? Here are 7 re
 keyword: contractor website not getting leads
 category: Lead Generation
 date: 2026-06-24
-modified: 2026-10-21
+modified: 2026-12-22
 read_time: 9
 cta_title: Want a site that <em>turns visitors into customers?</em>
-cta_lead: We build fast, clear websites that make it dead-simple to call or book, backed by follow-up that makes sure no lead goes cold.
+cta_lead: We build fast, clear websites that make it dead-simple to call or ask for a quote, backed by follow-up that makes sure no lead goes cold.
 ---
 
 Most people who land on a contractor website look once and leave, and you never even know they were there.
@@ -68,7 +68,7 @@ Fix those seven and the calls start coming, which exposes the last, most expensi
 
 A website that generates leads you never answer is only half a system.
 
-**The fix:** With [The Peak System](../platform.html), your website doesn't stop at the page. When a call comes in and you can't grab it, [Missed Call Text-Back](../features/missed-call-text-back.html) sends the caller a text within seconds so the lead doesn't cool off, and [Estimate Follow-Up](../features/lead-follow-up.html) keeps checking in on open quotes while you're up a ladder. The website brings the lead to the door; the system makes sure it doesn't wander off.
+**The fix:** With [NPS Essentials](../platform.html), your website doesn't stop at the page. When a call comes in and you can't grab it, [Missed Call Text-Back](../features/missed-call-text-back.html) sends the caller a text within seconds so the lead doesn't cool off, and [Estimate Follow-Up](../features/lead-follow-up.html) keeps checking in on open quotes while you're up a ladder. The website brings the lead to the door; the follow-up makes sure it doesn't wander off.
 
 ## Where to start
 
