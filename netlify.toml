@@ -186,6 +186,13 @@
   status = 404
   force = true
 
+# internal instructions for Claude Code (never public)
+[[redirects]]
+  from = "/CLAUDE.md"
+  to = "/404.html"
+  status = 404
+  force = true
+
 # --- 301s for moved/retired pages (generated) ---
 # Local SEO is part of Websites & SEO now (force: the old file may still exist); everything else was deleted.
 [[redirects]]
