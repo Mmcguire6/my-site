@@ -11,7 +11,7 @@ NPS Essentials gives your business one place to capture opportunities, turn more
 
 ## What does Northern Peak Systems do?
 
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies.
+Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies.
 
 Running a home-service business means managing dozens of moving parts. Phone calls, website inquiries, customer messages, estimates, appointments, and follow-ups.
 
@@ -32,7 +32,7 @@ Done for You
 - **Missed Call Replies** Instant text response
 - **Estimate Follow-Ups** Keep quotes moving
 - **Review Requests** Build your reputation
-- **Customer Retention** Bring back past customers
+- **Website Inquiries** Sent to your phone
 
 ## Every lead and where it stands, in one list.
 
@@ -42,7 +42,6 @@ Open NPS Essentials and see exactly what’s happening across your business. Les
 - **Estimates** Every quote you’ve sent and where its follow-ups stand.
 - **Customers** Keep customer details and history in one place.
 - **Reports** This month’s calls, quotes and reviews whenever you want them.
-- **Get More Work** Text past customers when you have room for more jobs.
 
 ## Texts go out automatically, and you can reply yourself any time.
 
@@ -67,7 +66,7 @@ Explore what works behind your business. Every part works together in one app.
 - [**Missed Call Recovery** Respond automatically when you can’t answer the phone.](https://northernpeaksystems.ca/features/missed-call-text-back)
 - [**Estimate Follow-Up** Keep outstanding quotes moving.](https://northernpeaksystems.ca/features/lead-follow-up)
 - [**Reputation Management** Build trust and strengthen your reputation.](https://northernpeaksystems.ca/features/review-automation)
-- [**Customer Retention** Stay connected with previous customers.](https://northernpeaksystems.ca/features/marketing-campaigns)
+- [**Business Number** A dedicated local number for calls and texts, while you keep your existing phone number.](https://northernpeaksystems.ca/pricing#plans)
 
 ## Who is Northern Peak Systems for?
 

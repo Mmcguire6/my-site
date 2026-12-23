@@ -12,7 +12,7 @@ plainly when an answering service is the better choice. Facts: confirmed product
 Essentials, Matt's decisions 2026-12-22: price and plan name from site_facts.py; no setup fee, no
 contract, cancel any time; no go-live date is promised; text written during setup and changeable any
 time; replies alert the owner's phone; the call and the texts sit together in the owner's inbox; there
-is no online booking in Essentials; the demo is free and over Google Meet). The only statistic is Invoca's
+is no online booking in Essentials; the demo is a free 15 minutes over Google Meet). The only statistic is Invoca's
 27% unanswered-calls figure (May 2024), linked to its source. Answering-service pricing is described
 as a model only (per-minute / per-call, minimums, surcharges, overage, notice) with no dollar figures.
 
@@ -45,8 +45,7 @@ TITLE = "Answering Service vs Missed-Call Text-Back for Trades"
 H1 = 'Answering Service vs <span class="gold">Missed-Call Text-Back</span>'
 DESC = ("A fair comparison for small trades businesses: what the caller experiences, cost model, after-hours and "
         "emergency calls, who owns the conversation, and when an answering service is the better choice.")
-POSITIONING = ("Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts "
-               "back every missed call and follows up on every lead and estimate until the customer replies.")
+POSITIONING = F.POSITIONING  # follow-ups as the app sends them (Matt, 2026-12-22)
 
 CHECK = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" '
          'stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>')
@@ -165,7 +164,7 @@ BOTH = [
 
 NP_P = (f"{POSITIONING} Missed-call text-back is part of <a href=\"../pricing.html\">{F.PLAN_LABEL}</a> at {F.MONTHLY_LINE} "
         f"flat (or {F.ANNUAL_LINE}), with no contract and no setup fee; cancel any time. We&rsquo;re based in Edmonton, Alberta, "
-        "and work with trades across Canada. The demo is free and happens over Google Meet.")
+        "and work with trades across Canada. The demo is free: 15 minutes over Google Meet.")
 
 COST_FAQ = ("Most services bill by the minute or by the call, usually on top of a monthly minimum, with extras for after-hours "
             "or holiday coverage and an overage rate once you pass your plan. Published figures vary widely and come mostly "

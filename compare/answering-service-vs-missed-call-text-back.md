@@ -57,7 +57,7 @@ How the two share your number depends on how your calls are routed today, and it
 
 ## What Northern Peak does.
 
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. Missed-call text-back is part of [NPS Essentials](https://northernpeaksystems.ca/pricing) at $147 a month flat (or $1,470 a year), with no contract and no setup fee; cancel any time. We’re based in Edmonton, Alberta, and work with trades across Canada. The demo is free and happens over Google Meet.
+Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies. Missed-call text-back is part of [NPS Essentials](https://northernpeaksystems.ca/pricing) at $147 a month flat (or $1,470 a year), with no contract and no setup fee; cancel any time. We’re based in Edmonton, Alberta, and work with trades across Canada. The demo is free: 15 minutes over Google Meet.
 
 ## Questions about the two options.
 

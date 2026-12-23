@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 """Generate the three remaining feature pages on the lead-follow-up structure (UX sweep 5b, 2026-12-06):
 /features/crm-and-booking (Lead Management), /features/review-automation (Reputation Management),
-/features/marketing-campaigns (Customer Retention).
+/features/marketing-campaigns (a guide to repeat work from past customers since 2026-12-22: reminders to past
+customers are off public pricing, so that page gives advice and never says NPS Essentials does it; see PAGES).
 
 Run from the my-site directory:  python gen_feature_pages.py
 The page CSS is the main <style> block of features/lead-follow-up.html (the fp-* kit), read at build time, plus the
@@ -73,15 +74,13 @@ FAQ_SECURE = ("Is my data and client information secure?",
 # link."), used in the FAQ below and swapped into the kept step row at build time.
 REV_REMINDER_OLD = "A friendly reminder follows over the next few weeks."
 REV_REMINDER = "Two friendly reminders follow, 3 and 7 days later, unless they&rsquo;ve already opened the link."
-FAQ_NUMBER = ("Do I need a new phone number?",
-              "No. You keep your existing number. We add a local number that rings straight to your phone, and that&rsquo;s the "
-              "one that texts people back when you miss a call. Put it on your website, your trucks and your Google listing.")
+FAQ_NUMBER = (F.NUMBER_QUESTION, F.h(F.NUMBER_ANSWER))  # Matt's number decision, 2026-12-22
 FAQ_LEGAL = ("Is this legal in Canada?",
              "Yes. Every text names your business and stops the moment the customer asks, and texts only go to people who have "
              "called or hired you; the details are in our <a href=\"../privacy.html\">privacy policy</a>.")
 FAQ_WHAT = (f"What is {F.PLAN_LABEL}?",
-            "It&rsquo;s missed-call text-back, quote follow-up, review requests and reminders to past customers, plus a "
-            f"website built and looked after for you, in one plan for {F.MONTHLY_LINE}. Most businesses run these as separate "
+            "It&rsquo;s missed-call text-back, quote follow-up and review requests, with a dedicated local business number "
+            f"and a website built and looked after for you, in one plan for {F.MONTHLY_LINE}. Most businesses run these as separate "
             "apps that don&rsquo;t talk to each other; with us they&rsquo;re all in one place.")
 
 # The Lead Management cards, kept verbatim from the original page except the "Online Booking" card (NPS Essentials has
@@ -134,12 +133,12 @@ REV_STEPS = _swap(REV_STEPS, "Finish the job, then enter your customer&rsquo;s n
 
 # ---------------------------------------------------------------- the pages
 
-RETENTION_PHONE = """<div class="rt-stage" role="img" aria-label="Demo of a seasonal reminder: a text goes to past customers asking whether to book them in again this year, and two example replies land in the inbox.">
+RETENTION_PHONE = """<div class="rt-stage" role="img" aria-label="Example of a check-in text: a business asks a past customer whether to book them in again this year, and the customer says yes.">
   <div class="fp-ph fp-ph-light rt-phone">
     <div class="fp-scr fp-scr-light">
       <i class="fp-island"></i>
       <div class="fp-status"><span>9:41</span><span class="fp-sb"><i class="fp-batt"></i></span></div>
-      <div class="fp-ihead"><span class="fp-iback" aria-hidden="true">&lsaquo;</span><i>YB</i><b>Your Business</b><small>Seasonal campaign &middot; sent</small></div>
+      <div class="fp-ihead"><span class="fp-iback" aria-hidden="true">&lsaquo;</span><i>YB</i><b>Your Business</b><small>Text message</small></div>
       <div class="fp-thread fp-ithread rt-thread">
         <div class="fp-b fp-b-in show">Hi Mike! Spring spots are filling up &mdash; want us to book you in again this year?</div>
         <p class="fp-t show">Mon 9:02 AM</p>
@@ -152,20 +151,12 @@ RETENTION_PHONE = """<div class="rt-stage" role="img" aria-label="Demo of a seas
   </div>
 </div>"""
 
-# One campaign under way, as the app's Get more work page reports it (Contacted, Replies, Booked against a target that
-# stops the texting). The app sends past-customer texts when the owner asks; nothing is scheduled ahead or emailed.
-RETENTION_LIST = """<div class="rt-list" role="img" aria-label="Demo of one campaign under way: 18 of 40 planned past customers texted so far, a few each day; 6 replies in the inbox; 3 of 5 jobs booked, and the texting stops at 5.">
-  <div class="rt-row"><span class="rt-dot rt-on"></span><div><b>Contacted</b><small>18 of 40 planned &middot; a few each day</small></div><em>Under way</em></div>
-  <div class="rt-row"><span class="rt-dot rt-on"></span><div><b>Replies</b><small>In your inbox as leads</small></div><em>6</em></div>
-  <div class="rt-row"><span class="rt-dot"></span><div><b>Booked</b><small>Stops when you hit the target</small></div><em>3 of 5</em></div>
-  <div class="rt-replies"><div class="rt-krow"><span>Mike T.</span><b>&ldquo;Yes &mdash; book me in&rdquo;</b></div><div class="rt-krow"><span>Dana W.</span><b>&ldquo;Anything open next week?&rdquo;</b></div><span class="rt-badge">{bell} Alerts sent to your phone</span></div>
-</div>""".replace("{bell}", svg("bell", "2"))
 
 PAGES = [
     {
         "slug": "crm-and-booking", "cta_loc": "feature",
         "title": "Lead Management | Northern Peak Systems",
-        "desc": ("Every call, text and form in one inbox, with every lead and quote followed up until the customer replies. "
+        "desc": ("Every call, text and form in one inbox, and every quote followed up with up to three check-ins over 10 days. "
                  f"Part of {F.PLAN_LABEL}, {F.MONTHLY_LINE}."),
         "kick": "Lead Management", "ld_name": "Lead Management", "ld_type": "Lead management and one inbox for home service businesses",
         "h1": 'Every lead, call&nbsp;and text <span class="gold">in one app.</span>',
@@ -182,7 +173,7 @@ PAGES = [
         "how_h2": "How leads get into your list.", "how_p": "From the first call to the review after the job, every step is in the app.",
         "steps": [("phone", "Someone reaches out", "Call, text, form, or message comes in."),
                   ("bolt", "Captured instantly", "Added to your list without lifting a finger."),
-                  ("refresh", "Followed up", "Follow-up texts handle the chase until they reply."),
+                  ("refresh", "Followed up", "Up to three follow-up texts over 10 days, stopping when they reply."),
                   ("star", "Job done. Review earned.", "Keep your list full with happy customers.")],
         "product_kick": "One app. All the tools.", "product_h2": "What can I do in the app?",
         "product_p": "Example screens with demo data.", "product_html": CRM_CARDS, "product_dark": False, "product_cls": "cbt",
@@ -227,61 +218,54 @@ PAGES = [
         "extra_css": blocks.REV_CSS + "\n.rvf-row{margin-top:clamp(28px,3vw,44px);}\n.rvf-note{margin-top:clamp(24px,3vw,40px);}",
     },
     {
-        "slug": "marketing-campaigns", "cta_loc": "feature",
-        "title": "Customer Retention | Northern Peak Systems",
-        # Copy follows the app's Get more work page (2026-12-22): the owner picks the work, when they have room, who hears
-        # (past customers, quotes that never booked, or both; one town or all) and how many jobs; the text is written for
-        # them, with one optional line of their own; texts go out a few at a time and stop at the target. Texted only.
-        "desc": ("Tell your past customers you&rsquo;ve got room: we text the right ones, a few at a time, and stop when "
-                 f"you&rsquo;re full. Part of {F.PLAN_LABEL}, {F.MONTHLY_LINE}."),
-        "kick": "Customer Retention", "ld_name": "Customer Retention", "ld_type": "Past-customer reactivation campaigns for home service businesses",
+        # A guide, not a feature page (Matt, 2026-12-22): reminders to past customers are off public pricing and off by
+        # default in the app until he turns them back on (site_facts.REACTIVATION_SOLD), so this page gives advice on repeat
+        # work and never says NPS Essentials does it, will do it, or that it's "coming soon". No JSON-LD Offer (guide: True).
+        # The app's Get more work copy that was here is in git history for when it's sold again.
+        "slug": "marketing-campaigns", "cta_loc": "feature", "guide": True,
+        "title": "Repeat Work From Past Customers: A Guide for Trades | Northern Peak Systems",
+        "desc": ("How trades win repeat work from past customers: keep one clean list, check in when the work comes due, and "
+                 "make it easy to reply. A plain-English guide."),
+        "kick": "Repeat work", "ld_name": "Repeat work from past customers",
         "h1": 'Your past customers are your <span class="gold">cheapest leads.</span>',
-        "sub": "Tell your past customers you&rsquo;ve got room. We text the right ones, a few at a time, and stop when you&rsquo;re full.",
-        "pills": ["You pick the work and the timing", "Texts written for you", "Replies land in your inbox"],
-        "hero_art": RETENTION_PHONE, "hero_note": "Demo content &bull; Not a real customer",
+        "sub": ("They already know your work and trust your name. Here&rsquo;s how to stay in touch, so they call you first when "
+                "they need the work done again."),
+        "pills": ["Keep one clean list", "Check in when the work is due", "Make it easy to reply"],
+        "hero_art": RETENTION_PHONE, "hero_note": "Example text &bull; Not a real customer",
         "problem_kick": "Why it matters", "problem_h2": "How do I get more repeat work from past customers?",
-        "problem_p": ("Stay in touch with them. When you have room, pick the work you want and when you can do it, and the "
-                      "customers who had that work done before hear from you first. Every past customer is a warm lead for "
-                      "repeat work, but only if you stay in touch."),
-        "problem": [("pen", "Written for you", "Pick the work you want and the text is written for you. Add a line of your own if you like."),
-                    ("pointer", "You choose who hears", "Past customers, people who got a quote and never booked, or both, in every town or just one."),
-                    ("bell", "Replies come to you", "Every response lands in your inbox and pings your phone, ready to book.")],
-        "how_h2": "Ready whenever you want work.", "how_p": "We walk you through it during setup. After that, it&rsquo;s there whenever you have room.",
-        "steps": [("send", "Say what you want", "The work you want, when you have room, and how many jobs you&rsquo;re after."),
-                  ("pointer", "Tap Text my customers", "We text the right ones, a few at a time, and stop once that many jobs are booked."),
-                  ("msg", "The replies come to you", "Every response lands in your inbox and pings your phone &mdash; ready to book.")],
-        "product_kick": "Your campaign", "product_h2": "One campaign, and it stops when you&rsquo;re full.",
-        "product_p": "Example campaign with demo data.", "product_html": RETENTION_LIST, "product_dark": True,
-        "faqs": [("I don&rsquo;t have a customer list. Does this still help?",
-                  "It gets more useful as your list grows. Every call and website inquiry adds a customer to your list from day "
-                  "one, and we can bring over the customers you already have."),
-                 ("Is this compliant with Canadian anti-spam rules?",
-                  "We set campaigns up to message your own customers: every text names your business and links to its mailing address, and "
-                  "anyone who replies STOP isn&rsquo;t texted again. We&rsquo;ll flag anything that wouldn&rsquo;t fly under CASL."),
-                 ("Can I write the text myself?",
-                  "You can add a line of your own, one short sentence with no links or deals, and the rest of the text is "
-                  "written for you."),
-                 FAQ_LAUNCH, FAQ_SUPPORT],
-        "faq_p": "The short version on campaigns and your list. For everything else, see <a href=\"../faq.html\">the FAQ</a>.",
-        "cta_img": "../img/custom-website-finalsection-bg.webp", "cta_kick": "Repeat work, without a sales call",
-        "cta_h2": 'Turn your customer list <span class="gold">into repeat work.</span>',
-        "cta_p": f"Book a free demo and we&rsquo;ll sketch your first campaign together. Reminders to past customers are <a href=\"../pricing.html\">included in {F.PLAN_LABEL} at {F.MONTHLY_LINE}</a>.",
+        "problem_p": ("Stay in touch with them. A past customer already knows your work, so a short, friendly check-in at the "
+                      "right time gives them an easy reason to book again. Every past customer is a warm lead for repeat work, "
+                      "but only if you stay in touch."),
+        "problem": [("list", "Keep one clean list", "Who you worked for, what you did and when. Without the date of the last job, you can&rsquo;t time a check-in."),
+                    ("cal", "Check in when the work is due", "Seasonal work makes it easy: a furnace tune-up before the cold, a sump pump check before the melt, an annual check a year after an install."),
+                    ("msg", "Make it easy to reply", "One short text that names your business and asks a yes-or-no question. Then answer the replies quickly.")],
+        "how_kick": "Three habits", "how_h2": "Three habits that bring work back.",
+        "how_p": "None of them need a marketing budget, and all of them start with the customers you already have.",
+        "steps": [("users", "Keep the list", "Write down every finished job: who it was for, what you did, and the date."),
+                  ("send", "Time the check-in", "Reach out when the work comes due, with a reason to book, not at random."),
+                  ("msg", "Keep it personal and permitted", "Text people who bought from you in the last two years or asked to hear from you, name your business, and stop when they ask.")],
+        "product_kick": None,
+        "faqs": [("How often should I check in with past customers?",
+                  "When the work comes due: before the season for seasonal work, or about a year after an install for an annual "
+                  "check. Reaching out with a reason gives the customer something easy to say yes to."),
+                 ("Can I text past customers in Canada?",
+                  "Under Canada&rsquo;s anti-spam law (CASL), you can generally message people who bought from you in the last "
+                  "two years, or who have told you they want to hear from you. Name your business in every text, and stop "
+                  "texting anyone who asks you to."),
+                 ("What should the text say?",
+                  "Keep it short: who you are, why you&rsquo;re reaching out now, and a simple question they can answer with "
+                  "a yes. For example: &ldquo;Hi Mike, it&rsquo;s Flow Right Plumbing. Spring melt is a few weeks out. Want us "
+                  "to check the sump pump we put in last year?&rdquo;"),
+                 FAQ_WHAT],
+        "faq_p": "The short version on repeat work. For everything else, see <a href=\"../faq.html\">the FAQ</a>.",
+        "cta_img": "../img/custom-website-finalsection-bg.webp", "cta_kick": "Your next customer",
+        "cta_h2": 'Don&rsquo;t let the next call <span class="gold">go cold either.</span>',
+        "cta_p": (f"Book a free demo to see how {F.PLAN_LABEL} texts back the calls you miss and follows up on your quotes, so new "
+                  f"customers don&rsquo;t slip away. <a href=\"../pricing.html\">See what&rsquo;s included for {F.MONTHLY_LINE}</a>."),
         "extra_css": """
 .rt-stage{position:relative;width:250px;height:520px;margin:0 auto;}
 .rt-phone{left:0;top:0;}
 .rt-thread,.rt-thread > *{opacity:1!important;transform:none!important;visibility:visible!important;}
-.rt-list{max-width:560px;margin:clamp(28px,3vw,44px) auto 0;padding:18px 20px;border:1px solid rgba(255,255,255,0.1);border-radius:16px;background:#121216;font-size:14px;}
-.rt-row{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,0.08);}
-.rt-row b{display:block;color:#fff;font-weight:700;}
-.rt-row small{display:block;color:#a9a49a;font-size:12.5px;margin-top:2px;}
-.rt-row em{margin-left:auto;font-style:normal;font-size:12px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#d2a24c;}
-.rt-dot{width:10px;height:10px;border-radius:50%;border:2px solid #d2a24c;flex:none;}
-.rt-on{background:#d2a24c;}
-.rt-replies{padding-top:14px;display:flex;flex-direction:column;gap:8px;}
-.rt-krow{display:flex;justify-content:space-between;gap:12px;color:#cfc9bd;}
-.rt-krow b{color:#fff;font-weight:600;}
-.rt-badge{display:inline-flex;align-items:center;gap:8px;margin-top:6px;padding:7px 12px;border-radius:999px;background:rgba(210,162,76,0.14);color:#e6be6e;font-size:12.5px;font-weight:700;}
-.rt-badge svg{width:14px;height:14px;}
 """,
     },
 ]
@@ -308,14 +292,20 @@ def _plain(s: str) -> str:
 
 
 def _ld(p: dict, url: str) -> str:
+    if p.get("guide"):  # advice, not something we sell: no Service, no Offer
+        main = {"@type": "Article", "@id": url + "#article", "headline": _plain(p["h1"]), "description": _plain(p["desc"]),
+                "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}, "url": url, "mainEntityOfPage": url}
+    else:
+        main = {"@type": "Service", "@id": url + "#service", "name": p["ld_name"], "serviceType": p["ld_type"],
+                "description": _plain(p["desc"]), "provider": {"@id": SITE + "/#org"},
+                "areaServed": {"@type": "Country", "name": "Canada"}, "url": url,
+                "offers": F.ld_offers()}
     graph = {"@context": "https://schema.org", "@graph": [
-        {"@type": "Service", "@id": url + "#service", "name": p["ld_name"], "serviceType": p["ld_type"],
-         "description": _plain(p["desc"]), "provider": {"@id": SITE + "/#org"},
-         "areaServed": {"@type": "Country", "name": "Canada"}, "url": url,
-         "offers": F.ld_offers()},
+        main,
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
-            {"@type": "ListItem", "position": 2, "name": F.PLAN_LABEL, "item": SITE + "/platform"},
+            {"@type": "ListItem", "position": 2, "name": "Resources" if p.get("guide") else F.PLAN_LABEL,
+             "item": SITE + ("/blog/" if p.get("guide") else "/platform")},
             {"@type": "ListItem", "position": 3, "name": p["ld_name"], "item": url}]}]}
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": _plain(q), "acceptedAnswer": {"@type": "Answer", "text": _plain(a)}} for q, a in p["faqs"]]}
@@ -428,7 +418,7 @@ def page_html(p: dict) -> str:
 <section class="fp-cream fp-sec fp-sec-tight reveal{p.get("how_cls", "")}" id="how-it-works">
     <div class="wrap">
         <div class="fp-head">
-            <span class="fp-kick fp-kick-c">How it works</span>
+            <span class="fp-kick fp-kick-c">{p.get('how_kick', 'How it works')}</span>
             <h2 class="fp-h2">{p['how_h2']}</h2>
             <p>{p['how_p']}</p>
         </div>

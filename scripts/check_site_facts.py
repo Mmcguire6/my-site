@@ -27,12 +27,37 @@ CSS are skipped, except the script rule below). It fails on:
   old-checkout      a link to /api/checkout or /start/... (retired 2026-12-22)
   signup-closed     a link to the app's /start while site_facts.APP_SIGNUP_URL is empty
   script-price      a retired plan key or price inside an inline script (tracking values, calculators)
+  reactivation      while site_facts.REACTIVATION_SOLD is False (Matt, 2026-12-22): any claim that past customers are
+                    reminded, reactivated or brought back (plan lists, pricing cards, JSON-LD, llms.txt, FAQs), the
+                    "Customer Retention" feature name, or "coming soon". The guide page (REACTIVATION_GUIDE_PAGE) may
+                    give advice about past customers, but fails on any "included in" / "part of NPS Essentials" claim,
+                    any JSON-LD Offer, and "coming soon"
+  porting           an offer to move (port) a number in or out: "port your number", "move my number over to ...",
+                    "transfer your number to ...", "port-in", "number porting"
+  number            the retired business-number wording (Matt's final decision, 2026-12-22, which follows Stone
+                    Systems: a dedicated local number comes with the subscription, the customer keeps their existing
+                    number, nothing is ported, owned or forwarded after the plan ends): "30 days" or "thirty days" in a
+                    sentence about a number or forwarding; forwarding "after your plan ends / you leave / you cancel";
+                    "stays with us" / "stays with Northern Peak"; "we keep the number", "keep your business number",
+                    "the number is yours", "yours to keep", "number ownership", "moved to another provider";
+                    the word "port" in any form
+                    ("port", "ported", "porting", "portability", "port-out"); "transfer" or "release" in a sentence
+                    about a number. terms.html must also carry section 9 exactly as Matt wrote it
+                    (site_facts.TERMS_NUMBER_SECTION)
+  demo-format       the demo described as a phone call ("phone call", "by phone", "we'll call you") or as anything
+                    but 15 minutes, or a sentence that puts the demo on Google Meet without saying 15 minutes (the
+                    Privacy Policy's list of providers is exempt); it is a free 15-minute Google Meet
+  followup-wording  an open-ended follow-up promise: "until the customer replies", "until they answer / say yes or
+                    no / book", "follows up forever", "never stops"; the app sends up to three over 10 days
 
 The legacy clause in terms.html is skipped when it sits between <!-- legacy-plans:start --> and
 <!-- legacy-plans:end -->. A sentence a person has reviewed and kept goes in REVIEWED below (page, rule, phrase).
 
 App catalogue checks (northern-peak/packages/core/src, read only): Essentials' label, monthly and yearly price,
-that it is on sale, TRIAL_DAYS, the reassurance line and the yearly note, and the app's Essentials plan lines.
+that it is on sale, TRIAL_DAYS, the reassurance line and the yearly note, the app's Essentials plan lines, and the
+quote follow-up days (send-window.ts FOLLOWUP_OFFSETS_DAYS against site_facts.FOLLOWUP_DAYS). A plan line in
+site_facts.APP_LINES_PENDING_REMOVAL that the app still lists is a NOTE, not a failure (the app drops it at its next
+merge); so is the app's "Move my number over" setup choice, and any number status for porting in the app's types.
 Exit code 1 when anything fails.
 """
 from __future__ import annotations
@@ -61,6 +86,8 @@ REVIEWED = [
     ("blog/why-isnt-my-business-on-google-maps.*", "guarantee", r"promises a guaranteed spot"),
     # A town's business licence fee, sourced; not an NPS price.
     ("locations/spruce-grove.*", "period-price", r"\$440 a year"),
+    # The plain statement on the guide page that Essentials doesn't remind past customers (no date, no "coming soon").
+    ("features/marketing-campaigns.*", "reactivation", r"(?:doesn.t|does not|isn.t|is not)[^.]{0,80}NPS Essentials|NPS Essentials (?:doesn.t|does not)"),
 ]
 
 # ---------------------------------------------------------------- app catalogue
@@ -74,6 +101,9 @@ class AppCatalog:
         self.reassurance: str | None = None
         self.annual_note: str | None = None
         self.cancel_line: str | None = None
+        self.followup_days: tuple[int, ...] | None = None
+        self.number_choices: tuple[str, ...] = ()
+        self.porting_statuses: tuple[str, ...] = ()
 
     @classmethod
     def load(cls, src: Path) -> "AppCatalog | None":
@@ -113,6 +143,14 @@ class AppCatalog:
         if billing.is_file():
             if td := re.search(r"export const TRIAL_DAYS\s*=\s*(\d+)", billing.read_text(encoding="utf-8")):
                 cat.trial_days = int(td.group(1))
+        window = src / "send-window.ts"
+        if window.is_file():
+            if fo := re.search(r"FOLLOWUP_OFFSETS_DAYS\s*=\s*\[([\d,\s]+)\]", window.read_text(encoding="utf-8")):
+                cat.followup_days = tuple(int(x) for x in re.findall(r"\d+", fo.group(1)))
+        types = src / "types.ts"
+        if types.is_file():
+            if ns := re.search(r"NUMBER_STATUSES\s*=\s*\[([^\]]*)\]", types.read_text(encoding="utf-8")):
+                cat.porting_statuses = tuple(s for s in re.findall(r'"(\w+)"', ns.group(1)) if s.startswith("porting"))
         signup = src / "signup.ts"  # being built (ADR 0018); optional
         if signup.is_file():
             st = signup.read_text(encoding="utf-8")
@@ -122,6 +160,8 @@ class AppCatalog:
                 cat.annual_note = n.group(1)
             if c := re.search(r'"(To cancel before you\'re charged: before go-live, reply to any of our emails;[^"]*)"', st):
                 cat.cancel_line = c.group(1)
+            if nc := re.search(r"NUMBER_CHOICES\s*=\s*\[([^\]]*)\]", st):
+                cat.number_choices = tuple(re.findall(r'"(\w+)"', nc.group(1)))
         return cat
 
     def unsold_prices(self) -> set[int]:
@@ -158,8 +198,26 @@ def check_app(cat: AppCatalog) -> tuple[list[str], list[str]]:
     if cat.cancel_line is not None and cat.cancel_line != F.CANCEL_LINE:
         fails.append(f"cancel line: app {cat.cancel_line!r}, site {F.CANCEL_LINE!r}")
     app_lines = tuple(re.sub(r"\benquir", "inquir", s) for s in ess.get("lines", []))
-    if app_lines and app_lines != F.APP_PLAN_LINES:
+    pending = tuple(s for s in app_lines if s in F.APP_LINES_PENDING_REMOVAL)
+    if app_lines and tuple(s for s in app_lines if s not in pending) != F.APP_PLAN_LINES:
         fails.append(f"plan lines differ: app {list(app_lines)}, site {list(F.APP_PLAN_LINES)}")
+    for s in pending:  # Matt, 2026-12-22: the site has dropped it; the app drops it at its next merge
+        notes.append(f"app catalogue still lists {s!r} for Essentials (PLAN_CATALOG.essentials.signupLines in "
+                     "entitlements.ts); the site dropped it 2026-12-22. App change: delete that line")
+    for s in F.APP_LINES_PENDING_REMOVAL:
+        if app_lines and s not in app_lines:
+            notes.append(f"the app no longer lists {s!r}: empty site_facts.APP_LINES_PENDING_REMOVAL")
+    if cat.followup_days is not None and cat.followup_days != F.FOLLOWUP_DAYS:
+        fails.append(f"quote follow-up days: app {list(cat.followup_days)} (send-window.ts FOLLOWUP_OFFSETS_DAYS), "
+                     f"site {list(F.FOLLOWUP_DAYS)}: the site's '{F.FOLLOWUP_SHORT}' no longer matches the app")
+    if "move" in cat.number_choices:
+        notes.append("app setup list still offers 'Move my number over to Northern Peak' (signup.ts NUMBER_CHOICES "
+                     "'move'); Matt's number decision (2026-12-22) removes it: every customer gets a dedicated new "
+                     "number, with optional forwarding from their existing one. App change: drop the 'move' choice")
+    if cat.porting_statuses:
+        notes.append(f"app number statuses still include {list(cat.porting_statuses)} (types.ts NUMBER_STATUSES); "
+                     "no porting feature is built or offered (Matt, 2026-12-22). App change: retire those statuses "
+                     "once no row uses them")
     # Known app-side gaps (Matt's decisions say the app should change, not the site): notes, not failures.
     if "integrations" in cat.essentials_features or "integration" in ess.get("blurb", "").lower():
         notes.append("app catalogue still lists 'integrations' for Essentials (not built; the site never claims it)")
@@ -277,6 +335,64 @@ INTEGRATIONS = re.compile(r"\bintegrat(?:ion|ions|es|ed|ing)\b", re.I)
 LIVE_IN_DAYS = re.compile(r"\b7\s*(?:-|\u2013|\u2014|to)\s*10\s+(?:business\s+)?days\b", re.I)
 SCRIPT_PRICE = re.compile(r"(?:\b(?:value|MONTH|PRICE|price|amount)\b\s*[:=][^;\n]*?\b(97|297|247|397|2470|3970)\b)|(?:base\|peak|peak\|base|['\"](?:peak|base)['\"])")
 OLD_CHECKOUT = re.compile(r"(?:^|/)api/checkout\b|(?:^|/)start/[a-z]")
+# Decision 3 (Matt, 2026-12-22): reminders to past customers are off public pricing while REACTIVATION_SOLD is False.
+APOS = "['\u2019]"
+REACTIVATION = re.compile(
+    r"past[- ]customers?\s+(?:are\s+|get\s+|gets\s+|being\s+|will\s+be\s+)?remind"
+    r"|remind(?:s|ed|ing|ers?)?\s+(?:sent\s+)?(?:to\s+|for\s+|of\s+)?(?:your\s+|our\s+|their\s+)?(?:past|previous|old|former)\s+customers"
+    r"|reminded\s+to\s+book\s+again"
+    r"|past[- ]customer\s+(?:reminders?|reactivation|campaigns?|check-?ins?)"
+    r"|\breactivat\w*"
+    r"|\bbring(?:s|ing)?\s+(?:back\s+)?(?:your\s+)?(?:past\s+|previous\s+)?customers\s+back\b|\bbring(?:s|ing)?\s+back\s+(?:your\s+)?(?:past|previous)\s+customers"
+    r"|\bseasonal\s+(?:reminders?|campaigns?|check-?ins?)"
+    r"|\btext(?:s|ed|ing)?\s+(?:your\s+)?past\s+customers"
+    r"|past\s+customers\s+(?:call\s+(?:you\s+)?back|hear\s+from\s+you)"
+    r"|\bcustomer\s+retention\b"
+    r"|\bcoming\s+soon\b", re.I)
+GUIDE_CLAIM = re.compile(r"(?:included\s+in|part\s+of|comes?\s+with)\s+(?:your\s+)?NPS\s+Essentials|\bcoming\s+soon\b", re.I)
+GUIDE_NEGATION = re.compile(r"\b(?:not|n" + APOS + r"t|no)\b", re.I)
+# Decision 2: no number moved (ported) in or out.
+PORTING = re.compile(
+    r"\b(?:port|transfer|move|bring)(?:s|ed|ing)?\s+(?:in\s+|over\s+)?(?:your|my|their|the)\s+(?:(?:existing|current|old|own|business|phone|cell|office)\s+){0,3}number\s+(?:over\s+)?(?:to|into|in|across)\b"
+    r"|\bport(?:ed|ing)?[- ]in\b|\bnumber\s+port(?:ing|ability)\b|\bport(?:ing)?\s+(?:your|my|their)\s+(?:\w+\s+){0,2}number"
+    r"|\bmove\s+my\s+number\b", re.I)
+# Matt's final business-number decision (2026-12-22, northern-peak/docs/BUSINESS_NUMBER_DECISION_2026-12-22.md).
+THIRTY_DAYS = re.compile(r"\b(?:30|thirty)[\s-]+days?\b|\b30-day\b", re.I)
+NUMBER_OR_FORWARD = re.compile(r"\bnumbers?\b|\bforward", re.I)
+NUMBER_WORD = re.compile(r"\bnumbers?\b", re.I)
+FORWARD_AFTER = re.compile(
+    r"\bforward\w*\b[^.\n]{0,80}?\bafter\s+(?:your\s+(?:plan|subscription)|the\s+(?:plan|subscription)|you\s+(?:leave|cancel)|cancell?ation|it\s+ends)", re.I)
+NUMBER_OLD = re.compile(
+    r"\b(?:stays?|remains?)\s+with\s+(?:us|Northern\s+Peak(?:\s+Systems)?|NPS)\b"
+    r"|\b(?:we|NPS|Northern\s+Peak(?:\s+Systems)?)\s+keeps?\s+(?:the|your)\s+(?:\w+\s+){0,2}number\b"
+    r"|\bkeep(?:s|ing)?\s+(?:the|your|this)\s+(?:(?:business|NPS|new|local|dedicated)\s+){1,3}(?:phone\s+)?number\b"
+    r"|\bkeep(?:s|ing)?\s+the\s+number\b(?!\s+(?:you|your\s+customers|customers|people|they)\s+(?:already|have|know))"
+    r"|\bnumber\s+(?:is|stays|remains)\s+yours\b|\byours\s+to\s+keep\b|\bnumber\s+ownership\b"
+    r"|\bown(?:s|ership\s+of)?\s+(?:the|your)\s+(?:\w+\s+){0,2}number\b"
+    r"|\b(?:moved|taken|transferred)\s+to\s+another\s+(?:provider|carrier|phone\s+company)\b", re.I)
+PORT_WORD = re.compile(r"\bport(?:s|ed|ing|ability|able)?\b(?:[- ](?:in|out)\b)?", re.I)
+TRANSFER_RELEASE = re.compile(r"\btransfer\w*|\breleas\w*", re.I)
+
+
+def _norm(s: str) -> str:
+    return re.sub(r"\s+", " ", s.replace("\u2019", "'")).strip()
+
+
+# Decision 4: the demo is a free 15-minute Google Meet.
+DEMO_PHONE = re.compile(r"\bphone\s+call\b|\bby\s+phone\b|\bover\s+the\s+phone\b|\bon\s+the\s+phone\b|\bzoom\b|\bteams\s+call\b", re.I)
+# (a missed-call text saying "we'll call you right back" is fine: that's the caller, not the demo)
+WE_CALL_YOU = re.compile(r"\bwe(?:" + APOS + r"ll|\s+will)\s+(?:give\s+you\s+a\s+)?call\b(?!\s+(?:you\s+)?(?:right\s+|straight\s+)?back)", re.I)
+DEMO_WORD = re.compile(r"\bdemo\b", re.I)
+GOOGLE_MEET = re.compile(r"\bGoogle\s+Meet\b")
+FIFTEEN = re.compile(r"\b15\b|\bfifteen\b", re.I)
+MINUTES = re.compile(r"\b(\d+)[\s-]*min(?:ute)?s?\b", re.I)
+# Decision 5: quote follow-ups are up to three over 10 days, never open-ended.
+FOLLOWUP_OPEN = re.compile(
+    r"\buntil\s+(?:the\s+|a\s+|each\s+|every\s+|your\s+)?(?:customer|customers|homeowner|homeowners|client|clients|lead|leads|they|someone|people|it|the\s+job)"
+    r"\s+(?:(?:finally|actually)\s+)?(?:reply|replies|replied|respond|responds|answer|answers|book|books|is\s+booked|says?|decides?|gets?\s+back|buy|buys|hires?)\b"
+    r"|\buntil\s+(?:answered|replied|they(?:'re|\u2019re)?\s+booked)\b"
+    r"|\bfollow(?:s|ed|ing)?[- ]?up\s+forever\b|\bnever\s+(?:stops?|gives?\s+up)\b|\bkeeps?\s+(?:on\s+)?(?:following|chasing)\b"
+    r"|\bhandles?\s+the\s+chase\s+until\b", re.I)
 
 
 def check_page(page: Page, retired: set[int], findings: list):
@@ -324,6 +440,56 @@ def check_page(page: Page, retired: set[int], findings: list):
     for m in LIVE_IN_DAYS.finditer(t):
         add("live-in-days", m.start(), context(m))
 
+    guide = Path(page.rel).with_suffix(".html").as_posix() == F.REACTIVATION_GUIDE_PAGE
+    if not F.REACTIVATION_SOLD:
+        if not guide:
+            for m in REACTIVATION.finditer(t):
+                add("reactivation", m.start(), context(m))
+        else:  # advice is fine; any claim that Essentials includes it, or will, is not
+            for m in GUIDE_CLAIM.finditer(t):
+                sentence = _sentence(t, m.start())
+                if "coming soon" in m.group().lower() or not GUIDE_NEGATION.search(sentence):
+                    add("reactivation", m.start(), f"guide page claims it: {sentence}")
+            if page.ldjson and any(True for _, raw in page.ldjson if '"Offer"' in raw):
+                add("reactivation", page.ldjson[0][0], "guide page carries a JSON-LD Offer", src=True)
+    for m in PORTING.finditer(t):
+        add("porting", m.start(), context(m))
+    for m in THIRTY_DAYS.finditer(t):
+        sentence = _sentence(t, m.start())
+        if NUMBER_OR_FORWARD.search(sentence):
+            add("number", m.start(), f"30 days beside a number or forwarding: {sentence}")
+    for m in FORWARD_AFTER.finditer(t):
+        add("number", m.start(), f"forwarding after the plan ends: {context(m)}")
+    for m in NUMBER_OLD.finditer(t):
+        add("number", m.start(), context(m))
+    for m in PORT_WORD.finditer(t):
+        add("number", m.start(), f"porting: {context(m)}")
+    for m in TRANSFER_RELEASE.finditer(t):
+        sentence = _sentence(t, m.start())
+        if NUMBER_WORD.search(sentence):
+            add("number", m.start(), f"{m.group().lower()} beside a number: {sentence}")
+    if page.rel == "terms.html":
+        flat = _norm(t)
+        for para in F.TERMS_NUMBER_SECTION:
+            if _norm(para) not in flat:
+                add("number", 0, f"terms.html section 9 is missing Matt's wording: {para}")
+    for m in WE_CALL_YOU.finditer(t):
+        add("demo-format", m.start(), context(m))
+    for m in DEMO_WORD.finditer(t):
+        sentence = _sentence(t, m.start())
+        if DEMO_PHONE.search(sentence):
+            add("demo-format", m.start(), f"demo as a phone call: {sentence}")
+        for mm in MINUTES.finditer(sentence):
+            if int(mm.group(1)) != F.DEMO_MINUTES:
+                add("demo-format", m.start(), f"demo isn't {F.DEMO_MINUTES} minutes: {sentence}")
+    if page.rel not in ("privacy.html",):
+        for m in GOOGLE_MEET.finditer(t):
+            sentence = _sentence(t, m.start())
+            if not FIFTEEN.search(sentence):
+                add("demo-format", m.start(), f"Google Meet demo without its 15 minutes: {sentence}")
+    for m in FOLLOWUP_OPEN.finditer(t):
+        add("followup-wording", m.start(), context(m))
+
     for pos, href in page.hrefs:
         h = href.strip()
         if OLD_CHECKOUT.search(h.split("#")[0].split("?")[0] + ("?" + h.split("?", 1)[1] if "?" in h else "")):
@@ -354,6 +520,16 @@ def check_page(page: Page, retired: set[int], findings: list):
                 value = None
             if value not in (float(F.MONTHLY_PRICE), float(F.ANNUAL_PRICE)) or cur != F.CURRENCY:
                 add("offer-price", pos, f"Offer price={price!r} currency={cur!r}", src=True)
+
+
+def _sentence(t: str, pos: int, limit: int = 220) -> str:
+    """The sentence (or line) around t[pos], at most `limit` characters either side."""
+    a = max(t.rfind(".", max(0, pos - limit), pos), t.rfind("\n", max(0, pos - limit), pos),
+            t.rfind("!", max(0, pos - limit), pos), t.rfind("?", max(0, pos - limit), pos))
+    ends = [i for i in (t.find(".", pos, pos + limit), t.find("\n", pos, pos + limit), t.find("!", pos, pos + limit),
+                        t.find("?", pos, pos + limit)) if i != -1]
+    b = min(ends) if ends else min(len(t), pos + limit)
+    return re.sub(r"\s+", " ", t[(a + 1 if a != -1 else max(0, pos - limit)):b]).strip()
 
 
 def _offers(node):
@@ -414,8 +590,9 @@ def main(argv=None) -> int:
         for n in notes:
             print(f"NOTE app catalogue: {n}")
         if not fails:
+            days = ", ".join(map(str, cat.followup_days or ())) or "not found"
             print(f"ok   app catalogue ({args.app_src}): {F.PLAN_LABEL} {F.MONTHLY_LINE}, {F.ANNUAL_LINE}, "
-                  f"{F.TRIAL_DAYS}-day trial, plan lines match")
+                  f"{F.TRIAL_DAYS}-day trial, plan lines match (apart from any NOTE above), follow-ups on days {days}")
         failed = failed or bool(fails)
 
     paths = [ROOT / p for p in args.pages] if args.pages else built_pages()

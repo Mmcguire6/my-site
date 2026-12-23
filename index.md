@@ -1,14 +1,14 @@
 # Every missed call texted back. Every lead *followed up.*
 
-> Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies.
+> Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies.
 
 Northern Peak Systems · https://northernpeaksystems.ca · Markdown copy of the page · Updated 2026-12-22
 
 ---
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies.
+Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies.
 
 - **Capture** Every missed call texted back in seconds
-- **Convert** Every estimate followed up until the customer replies
+- **Convert** Up to three follow-ups on every estimate
 - **Retain** Every finished job followed by a review request
 - **Attract** A fast website so nearby customers find you
 
@@ -30,7 +30,7 @@ One flat price. No setup fee.
 - **Turn Inquiries Into Conversations** Start a real conversation within seconds.
 - **Every Reply Comes to You** Their reply lands in your inbox and alerts your phone, so you can call back first.
 
-## Every estimate gets a follow‑up until the customer replies.
+## Every estimate gets up to three follow‑ups over 10 days.
 
 Turn more outstanding estimates into paying jobs with [friendly follow-ups](https://northernpeaksystems.ca/features/lead-follow-up) that keep your business top of mind.
 
@@ -63,14 +63,6 @@ Turn finished projects into five-star reviews with a review request after every 
 - **Easy One-Tap Review** A direct link makes leaving a review simple.
 - **More Visibility & Trust** Showcase real customer reviews and help more local customers find you.
 
-## Reminders that bring past customers back for repeat work.
-
-Stay connected with past customers, send seasonal reminders, and turn previous projects into repeat business.
-
-- **Seasonal Reminders** Text past customers before the busy season, when you have room.
-- **Reactivation Campaigns** Bring back past customers for new work.
-- **Replies Come to You** Every reply lands in your inbox, ready to book.
-
 ## Built for plumbers, HVAC, electricians, roofers and other trades.
 
 From independent contractors to growing service companies, NPS Essentials keeps your leads, customer conversations, quotes and follow-ups in one place.
@@ -100,9 +92,9 @@ From independent contractors to growing service companies, NPS Essentials keeps 
 
 Book a free demo first. We do the setup and launch it with you, and you pay nothing until your office line has been live for 14 days.
 
-1. **Book a Free Demo** A short call over Google Meet. We answer your questions and show you how it works for your business.
+1. **Book a Free Demo** A free 15-minute demo over Google Meet. We answer your questions and show you how it works for your business.
 2. **Sign Up, $0 Today** If it’s a fit, we send you a sign-up link. You create your password and save a card. Nothing is charged.
-3. **Set Up & Build** You fill in a short setup list. We set up your new local number and build your website, then walk you through it and make your changes.
+3. **Set Up & Build** You fill in a short setup list. We set up your dedicated local business number and build your website, then walk you through it and make your changes.
 4. **Go Live** Your 14 days start when your office line goes live. We email you that day, and again before your first charge.
 5. **Grow & Scale** A monthly report shows your calls, quotes and reviews, and we help you turn more leads into booked jobs — so you can focus on doing the work you love.
 
@@ -114,7 +106,7 @@ Check out [our FAQ](https://northernpeaksystems.ca/faq) for answers to the most 
 
 **What do I actually get for $147?**
 
-Missed calls texted back, quotes followed up, Google review requests, past customers reminded to book again, website inquiries straight to your phone, a monthly report, and a website built and looked after for you. That’s NPS Essentials: $147 a month, or $1,470 a year. No setup fee, no contract, cancel any time. [See pricing](https://northernpeaksystems.ca/pricing).
+Missed calls texted back, quotes followed up, Google review requests, website inquiries straight to your phone, a dedicated local business number, a monthly report, and a website built and looked after for you. That’s NPS Essentials: $147 a month, or $1,470 a year. No setup fee, no contract, cancel any time. [See pricing](https://northernpeaksystems.ca/pricing).
 
 **When am I charged?**
 
@@ -126,7 +118,7 @@ No. Pay monthly or yearly, cancel any time (your plan runs to the end of the per
 
 **Does it work with my current phone and website?**
 
-We set you up with a new local business number that rings straight through to you; your current number keeps working. For the website, we build you one as part of NPS Essentials, or add a quote form to the site you’ve got so its inquiries come straight to your phone.
+Yes. You get a dedicated local business number for calls and texts, and you keep your existing phone number. If you like, we can help you forward missed calls from your existing number to your business number, so those callers get a text back too. For the website, we build you one as part of NPS Essentials, or add a quote form to the site you’ve got so its inquiries come straight to your phone.
 
 **How long does setup take?**
 
@@ -151,7 +143,7 @@ NPS Essentials
 
 **$147** /month
 
-Missed calls texted back, quotes followed up, review requests, past customers reminded, and a website built and looked after for you.
+Missed calls texted back, quotes followed up, review requests, website inquiries to your phone, and a website built and looked after for you.
 
 **No charge today.** Your 14 days start when your office line goes live.
 

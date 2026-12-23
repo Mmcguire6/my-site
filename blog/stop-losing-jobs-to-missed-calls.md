@@ -67,7 +67,7 @@ Do the math on your own business: take what an average job is worth to you and m
 
 ## How Northern Peak Systems handles missed calls
 
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. When a call goes unanswered, the caller gets a text in seconds, their reply lands in one inbox with the rest of your calls, texts and forms, and you call or text them back to book the job. See [how NPS Essentials works](https://northernpeaksystems.ca/platform) or the [Missed Call Text-Back feature](https://northernpeaksystems.ca/features/missed-call-text-back).
+Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies. When a call goes unanswered, the caller gets a text in seconds, their reply lands in one inbox with the rest of your calls, texts and forms, and you call or text them back to book the job. See [how NPS Essentials works](https://northernpeaksystems.ca/platform) or the [Missed Call Text-Back feature](https://northernpeaksystems.ca/features/missed-call-text-back).
 
 A good website brings the lead to your door (that's [half the job](https://northernpeaksystems.ca/blog/contractor-website-not-getting-leads)). Answering the call is the other half. Do both, and the leads you work hard to earn turn into work.
 
@@ -97,4 +97,4 @@ Yes. Any trade that gets new work by phone can use it, because the text goes out
 
 ### How much does missed-call text-back cost?
 
-Missed-call text-back is part of [NPS Essentials](https://northernpeaksystems.ca/pricing) at $147 a month (or $1,470 a year), in Canadian dollars with no GST added, no setup fee and no contract (cancel any time). That price also covers quote follow-up, review requests, reminders to past customers and a website built and looked after for you.
+Missed-call text-back is part of [NPS Essentials](https://northernpeaksystems.ca/pricing) at $147 a month (or $1,470 a year), in Canadian dollars with no GST added, no setup fee and no contract (cancel any time). That price also covers quote follow-up, review requests, a dedicated local business number and a website built and looked after for you.

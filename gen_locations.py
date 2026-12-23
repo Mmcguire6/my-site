@@ -64,9 +64,9 @@ CITIES: list[tuple[str, str, list[tuple[str, str, str]]]] = [
         ("st-albert", "St. Albert",
          f"St. Albert homeowners expect a small, owner-run crew to reply as fast as a big company. When you miss a call, {F.PLAN_LABEL} texts the caller back in seconds and keeps the conversation in one inbox, so the job doesn't go to the next name on Google. Behind it sits a website built for St. Albert contractors, plumbers, electricians and landscapers, built and looked after for you, all for {F.MONTHLY_LINE}."),
         ("sherwood-park", "Sherwood Park",
-         f"Trades working in Sherwood Park serve everything from homes in town to rural Strathcona County properties and the County's industrial areas, and the phone rings while you're on a job. Every call you miss gets a text back in seconds, every estimate gets followed up until the customer replies, and the website that brings the calls in is included, built and looked after for you, for {F.MONTHLY_LINE}."),
+         f"Trades working in Sherwood Park serve everything from homes in town to rural Strathcona County properties and the County's industrial areas, and the phone rings while you're on a job. Every call you miss gets a text back in seconds, every estimate gets up to three follow-ups over 10 days, and the website that brings the calls in is included, built and looked after for you, for {F.MONTHLY_LINE}."),
         ("spruce-grove", "Spruce Grove",
-         f"For trades serving Spruce Grove, Stony Plain and rural Parkland County, the work is spread out and the phone rings while you're on a job. {F.PLAN_LABEL} texts back every missed call in seconds and follows up on every estimate until the customer replies, so a growing crew doesn't lose work between jobs. The website behind it is included, built and looked after for you, for {F.MONTHLY_LINE}."),
+         f"For trades serving Spruce Grove, Stony Plain and rural Parkland County, the work is spread out and the phone rings while you're on a job. {F.PLAN_LABEL} texts back every missed call in seconds and follows up on every estimate up to three times over 10 days, so a growing crew doesn't lose work between jobs. The website behind it is included, built and looked after for you, for {F.MONTHLY_LINE}."),
         ("leduc", "Leduc",
          f"Leduc trades serve a busy corridor south of Edmonton: the airport, the Nisku industrial area and nearby Beaumont. Customers call from a parking lot or an office, and when you can't answer, the caller gets a text back in seconds and can reply with what they need. The fast, mobile-first website behind it is included, built and looked after for you, for {F.MONTHLY_LINE}."),
     ]),
@@ -638,7 +638,7 @@ CITY_PAGE = """<!DOCTYPE html>
     <div class="wrap">
         <span class="eyebrow">How it works for {name} trades</span>
         <h2 class="section-h">Miss a call in {name}? <em>The caller gets a text back in seconds.</em></h2>
-        <p class="section-lede">{plan} runs on a new local business number that rings straight through to your phone, so nothing changes in how you answer. The calls you can't take get a text in seconds, and the follow-up takes it from there.</p>
+        <p class="section-lede">{plan} gives you a dedicated local business number for calls and texts that rings straight through to your phone, and you keep your existing phone number. The calls you can't take get a text in seconds, and the follow-up takes it from there.</p>
         <div class="local-grid">
             <article class="local-card">
                 <h3>Missed calls get a text back</h3>
@@ -692,7 +692,7 @@ CITY_PAGE = """<!DOCTYPE html>
     <div class="wrap">
         <span class="eyebrow">The plan</span>
         <h2 class="section-h">One plan, <em>same price, anywhere.</em></h2>
-        <p class="section-lede">Missed-call text-back is part of {plan}, {monthly} (or {annual}), with quote follow-up, review requests, reminders to past customers and a website built and looked after for you. No setup fee, no contract, no GST.</p>
+        <p class="section-lede">Missed-call text-back is part of {plan}, {monthly} (or {annual}), with quote follow-up, review requests, a dedicated local business number and a website built and looked after for you. No setup fee, no contract, no GST.</p>
         <ul class="nearby-list">
             <li><a href="../platform.html">{plan}</a></li>
             <li><a href="../how.html">How it works</a></li>
@@ -979,7 +979,7 @@ def _plain(fragment: str) -> str:
 def build_ld_json(slug: str, name: str, province: str) -> str:
     url = f"https://northernpeaksystems.ca/locations/{slug}"
     desc = (f"Missed-call text-back, estimate follow-up and websites for trades in {name}, {province}: every missed "
-            f"call gets a text back in seconds, every estimate is followed up until the customer replies. "
+            f"call gets a text back in seconds, every estimate gets up to three follow-ups over 10 days. "
             f"Website included; {F.PLAN_LABEL}, {F.MONTHLY_LINE} or {F.ANNUAL_LINE}. "
             f"No setup fee, no contract.")
     offers = F.ld_offers()  # the two NPS Essentials Offers, as on pricing.html
@@ -1175,7 +1175,7 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
     <div class="wrap">
         <span class="eyebrow">Service areas</span>
         <h1>Edmonton-based. <em>Working with trades across Canada.</em></h1>
-        <p class="hhero-sub">Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. We&rsquo;re based in Edmonton, Alberta. Our Google Business Profile service area is Edmonton and roughly two hours around it &mdash; Sherwood Park, St. Albert, Spruce Grove, Leduc, Beaumont, Fort Saskatchewan and Red Deer &mdash; and NPS Essentials works the same for a trade anywhere in Canada.</p>
+        <p class="hhero-sub">Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies. We&rsquo;re based in Edmonton, Alberta. Our Google Business Profile service area is Edmonton and roughly two hours around it &mdash; Sherwood Park, St. Albert, Spruce Grove, Leduc, Beaumont, Fort Saskatchewan and Red Deer &mdash; and NPS Essentials works the same for a trade anywhere in Canada.</p>
         <p class="hhero-lede">{plan} {monthly} &middot; or {annual} &middot; No setup fee &middot; No contract &middot; No charge today</p>
         <div class="hhero-actions">
             <a href="book.html" class="btn btn-gold">{book} <span class="arr">→</span></a>
@@ -1195,7 +1195,7 @@ LOCATIONS_INDEX = """<!DOCTYPE html>
         <span class="eyebrow">Why it works anywhere</span>
         <h2 class="section-h">Based in Edmonton. <em>Built for trades anywhere in Canada.</em></h2>
         <p class="section-body">
-            Trades don&rsquo;t need a big-agency retainer or a slow, template-heavy website. They need every missed call answered with a text in seconds, every estimate followed up until the customer replies, and a fast site that tells people in their own town what they do. That&rsquo;s what we build, and none of it needs an in-person meeting: a free 15-minute demo over Google Meet, a short setup list online, and your line goes live wherever you are.
+            Trades don&rsquo;t need a big-agency retainer or a slow, template-heavy website. They need every missed call answered with a text in seconds, every estimate followed up with up to three check-ins over 10 days, and a fast site that tells people in their own town what they do. That&rsquo;s what we build, and none of it needs an in-person meeting: a free 15-minute demo over Google Meet, a short setup list online, and your line goes live wherever you are.
         </p>
         <p class="section-body">
             You get the same text-back, follow-up and website whether you&rsquo;re a roofer in Red Deer, an HVAC company in Sherwood Park, or a landscaper in St. Albert &mdash; built to load fast, say what you do and where, and get visitors to call. One flat price, {monthly}, no setup fee, no contract, and it starts with a free demo.

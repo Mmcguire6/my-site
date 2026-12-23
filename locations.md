@@ -5,7 +5,7 @@
 Northern Peak Systems · https://northernpeaksystems.ca/locations · Markdown copy of the page · Updated 2026-12-22
 
 ---
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. We’re based in Edmonton, Alberta. Our Google Business Profile service area is Edmonton and roughly two hours around it — Sherwood Park, St. Albert, Spruce Grove, Leduc, Beaumont, Fort Saskatchewan and Red Deer — and NPS Essentials works the same for a trade anywhere in Canada.
+Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies. We’re based in Edmonton, Alberta. Our Google Business Profile service area is Edmonton and roughly two hours around it — Sherwood Park, St. Albert, Spruce Grove, Leduc, Beaumont, Fort Saskatchewan and Red Deer — and NPS Essentials works the same for a trade anywhere in Canada.
 
 NPS Essentials $147 a month · or $1,470 a year · No setup fee · No contract · No charge today
 
@@ -54,7 +54,7 @@ Missed-call text-back, trade by trade
 
 ## Based in Edmonton. *Built for trades anywhere in Canada.*
 
-Trades don’t need a big-agency retainer or a slow, template-heavy website. They need every missed call answered with a text in seconds, every estimate followed up until the customer replies, and a fast site that tells people in their own town what they do. That’s what we build, and none of it needs an in-person meeting: a free 15-minute demo over Google Meet, a short setup list online, and your line goes live wherever you are.
+Trades don’t need a big-agency retainer or a slow, template-heavy website. They need every missed call answered with a text in seconds, every estimate followed up with up to three check-ins over 10 days, and a fast site that tells people in their own town what they do. That’s what we build, and none of it needs an in-person meeting: a free 15-minute demo over Google Meet, a short setup list online, and your line goes live wherever you are.
 
 You get the same text-back, follow-up and website whether you’re a roofer in Red Deer, an HVAC company in Sherwood Park, or a landscaper in St. Albert — built to load fast, say what you do and where, and get visitors to call. One flat price, $147 a month, no setup fee, no contract, and it starts with a free demo.
 

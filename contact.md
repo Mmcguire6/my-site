@@ -30,7 +30,7 @@ Within one business day, you’ll get a personal email back — no auto-replies.
 
 **A real *conversation.***
 
-A free demo over Google Meet. We answer your questions and tell you straight if it fits your business.
+A free 15-minute demo over Google Meet. We answer your questions and tell you straight if it fits your business.
 
 3
 

@@ -102,7 +102,7 @@ INCLUDED = [
     ("image", "Gallery and Google Maps", "Show off your work and help customers find you."),
 ]
 INCLUDED_NOTE = (f"Your website comes with <b>{F.PLAN_LABEL}</b>: {F.MONTHLY_LINE}, or {F.ANNUAL_LINE}, together with "
-                 "missed-call text-back, quote follow-up, review requests and reminders to past customers. "
+                 "missed-call text-back, quote follow-up, review requests and a dedicated local business number. "
                  "<a href=\"../pricing.html\">See pricing</a>.")
 
 # answers copied from /faq so the two never disagree

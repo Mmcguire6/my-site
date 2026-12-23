@@ -95,7 +95,7 @@ PARKED_PAGES = [
         ],
         "faq": [
             ("Will it sound like a robot?", "Call the live line — 587‑415‑7649 — and judge for yourself. That’s why we lead with it. Natural voice, real conversation, and it knows when it can’t help. If it ever sounds off to you, it’s not going live for your customers."),
-            ("Does it work with my current phone number?", "Yes. You keep the number you already have — we point it at the receptionist. Cancel anytime and the number stays yours."),
+            ("Does it work with my current phone number?", "Yes. You get a dedicated local business number for calls and texts, while keeping your existing phone number."),  # Matt, 2026-12-22
             ("What happens when it can't answer a question?", "It says so honestly, takes a message, and texts you immediately. It never invents answers about your business."),
         ],
         "cta": "Hear it answer a real call, right now.",
@@ -254,7 +254,7 @@ PAGES = [
         "custom": True,  # hand-built page (Estimate Follow-Up, Oct 2026); excluded from regeneration
         "label": "Estimate Follow-Up",
         "icon": "chat",
-        "short": "Friendly check-ins on outstanding quotes until the customer replies.",
+        "short": "Up to three friendly check-ins on every quote, over 10 days.",
         "title": "Estimate Follow-Up | Northern Peak Systems",
         "desc": "Every lead gets an instant text, every unclosed quote gets a friendly follow-up, and it all lives in one pipeline — so nothing falls through the cracks. Part of The Peak System, $297/month.",
         "eyebrow": "Included · Estimate Follow-Up",

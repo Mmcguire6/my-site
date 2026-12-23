@@ -25,8 +25,17 @@ const yearly = async (page) => {
   await page.waitForTimeout(400);
 };
 
+// The Platform menu, opened (desktop only): shows the five feature cards after Customer Retention left the menu.
+const platformMenu = async (page) => {
+  await page.hover(".nav-dd-static .nav-dd-toggle");
+  await page.waitForTimeout(500);
+};
+
+// [name, url, before, options]; options.viewportOnly takes the visible window instead of the full page,
+// options.widths limits the widths.
 const PAGES = [
   ["home", "/index.html"],
+  ["menu-platform", "/index.html", platformMenu, { viewportOnly: true, widths: [1280] }],
   ["pricing-monthly", "/pricing.html"],
   ["pricing-yearly", "/pricing.html", yearly],
   ["terms", "/terms.html"],
@@ -34,12 +43,30 @@ const PAGES = [
   ["book", "/book.html"],
   ["how-it-works", "/how.html"],
   ["faq", "/faq.html"],
-  ["customer-retention", "/features/marketing-campaigns.html"],
+  ["repeat-work-guide", "/features/marketing-campaigns.html"],
   ["estimate-follow-up", "/features/lead-follow-up.html"],
   ["plumbing", "/trades/plumbing.html"],
   ["platform", "/platform.html"],
   ["lead-management", "/features/crm-and-booking.html"],
+  // added 2026-12-22 for the business-number, reminders, follow-up and demo changes
+  ["about", "/about.html"],
+  ["contact", "/contact.html"],
+  ["hvac", "/trades/hvac.html"],
+  ["electrical", "/trades/electrical.html"],
+  ["trades", "/trades/index.html"],
+  ["website", "/features/website.html"],
+  ["compare", "/compare/answering-service-vs-missed-call-text-back.html"],
+  ["locations", "/locations.html"],
+  ["edmonton", "/locations/edmonton.html"],
+  ["leduc", "/locations/leduc.html"],
+  ["sherwood-park", "/locations/sherwood-park.html"],
+  ["spruce-grove", "/locations/spruce-grove.html"],
+  ["st-albert", "/locations/st-albert.html"],
+  ["blog-missed-calls", "/blog/stop-losing-jobs-to-missed-calls.html"],
+  ["blog-website-cost", "/blog/small-business-website-cost-alberta.html"],
 ];
+// QA_ONLY=name,name limits the run to those pages.
+const ONLY = (process.env.QA_ONLY || "").split(",").filter(Boolean);
 
 async function scrollThrough(page) {
   // Open every FAQ answer (all are <details>) so the answers are in the picture.
@@ -70,9 +97,20 @@ try {
       reducedMotion: "reduce",
     });
     await context.route(BLOCK, (route) => route.abort());
-    for (const [name, url, before] of PAGES) {
+    for (const [name, url, before, opts = {}] of PAGES) {
+      if (ONLY.length && !ONLY.includes(name)) continue;
+      if (opts.widths && !opts.widths.includes(width)) continue;
       const page = await context.newPage();
       await page.goto(BASE + url, { waitUntil: "networkidle", timeout: 60000 });
+      if (opts.viewportOnly) {
+        await page.waitForTimeout(700);
+        if (before) await before(page);
+        const file = `${name}-${width}.jpg`;
+        await page.screenshot({ path: path.join(OUT, file), type: "jpeg", quality: 85 });
+        made.push(`${file} (window)`);
+        await page.close();
+        continue;
+      }
       if (before) await before(page);
       await scrollThrough(page);
       const height = await page.evaluate(() => document.documentElement.scrollHeight);

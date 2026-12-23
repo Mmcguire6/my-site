@@ -25,9 +25,8 @@ What’s included
 - Quotes get followed up
 - Happy customers get asked for a Google review
 - Website inquiries come straight to your phone
-- Past customers reminded to book again
 - A monthly report on your calls, quotes and reviews
-- A new local number for your business
+- A dedicated local business number for calls and texts
 - Every customer conversation in one inbox
 - This month’s numbers whenever you want them
 - Bring your past customers and open quotes with you
@@ -42,9 +41,9 @@ Questions first? [Book a free demo](https://northernpeaksystems.ca/book) and we�
 
 We do the setup with you. You don’t pay anything until your office line has been live for 14 days.
 
-1. **Book a free demo** A short call over Google Meet. We show you how it works for your business and answer your questions.
+1. **Book a free demo** A free 15-minute demo over Google Meet. We show you how it works for your business and answer your questions.
 2. **Sign up, $0 today** If it’s a fit, we send you a sign-up link. You create your password and save a card. Nothing is charged.
-3. **We set you up** You fill in a short setup list. We set up your new local number and build your website with you.
+3. **We set you up** You fill in a short setup list. We set up your dedicated local business number and build your website with you.
 4. **Go live, then 14 days** Your 14 days start when your office line goes live. Cancel before they end and you pay nothing.
 
 Prefer to talk first? [Book a free demo](https://northernpeaksystems.ca/book) and we’ll tell you straight whether it fits.
@@ -63,7 +62,7 @@ So nothing interrupts your office line when your 14 days end. Saving a card char
 
 **Can I cancel?**
 
-Yes, any time. There’s no contract and no cancellation fee. Before your line goes live, reply to any of our emails and you won’t be charged. After it goes live, cancel in your account under Settings, then Billing. Your plan runs to the end of the period you’ve paid for, then stops.
+Yes, any time. There’s no contract and no cancellation fee. Before your line goes live, reply to any of our emails: you won’t be charged, and we remove the card you saved. After it goes live, cancel in your account under Settings, then Billing. Your plan runs to the end of the period you’ve paid for, then stops.
 
 **What if I don’t want to keep going after the 14 days?**
 
@@ -75,7 +74,7 @@ Monthly is $147 a month, month to month. Yearly is $1,470 paid once for the year
 
 **What happens to my business number if I leave?**
 
-The number stays with Northern Peak Systems. For 30 days after your plan ends, we forward its calls to your cell, so customers who call it still reach you. After that we release the number. It can’t be moved to another provider. Your own number keeps working the whole time.
+Your business number comes with your NPS Essentials subscription, and your existing phone number stays with your current provider the whole time. Section 9 of our [Terms of Service](https://northernpeaksystems.ca/terms#number) explains how the business number works when a subscription ends.
 
 **Do you charge GST?**
 

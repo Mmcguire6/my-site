@@ -53,7 +53,7 @@ You fill in a short setup list: your details, your hours, your services and your
 
 ### We set you up
 
-We set up your new local number and the texts that go out when you miss a call or send a quote, and we build your website with you. Then we walk you through it and make your changes. We handle the tech, so you never have to.
+We set up your dedicated local business number and the texts that go out when you miss a call or send a quote, and we build your website with you. Then we walk you through it and make your changes. We handle the tech, so you never have to.
 
 5
 
@@ -67,13 +67,13 @@ Your office line goes live, so no lead slips through the cracks. Your 14 days st
 
 **Missed-call text-back** Every call you miss gets a text back in seconds, so the caller waits for you instead of calling the next name.
 
-**Estimate follow-up** Every quote you send gets up to three friendly check-ins, and they stop as soon as the customer replies.
+**Estimate follow-up** Every quote you send gets up to three friendly check-ins over 10 days, and they stop as soon as the customer replies.
 
 **Review requests** After every finished job, the customer gets a text with your Google review link.
 
 **One inbox** Every call, text and website inquiry in one inbox, on your phone or computer.
 
-**Past-customer reactivation** Reminders and seasonal campaigns that bring past customers back for repeat work.
+**Your business number** A dedicated local business number for calls and texts, while you keep your existing phone number.
 
 **Your website** A website built and looked after for you, with its inquiries straight to your phone.
 

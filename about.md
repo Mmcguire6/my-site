@@ -1,11 +1,11 @@
 # Every missed call texted back. *Every estimate followed up.*
 
-> Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies.
+> Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies.
 
 Northern Peak Systems · https://northernpeaksystems.ca/about · Markdown copy of the page · Updated 2026-12-22
 
 ---
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies. It comes with a website built and looked after for you, plus review requests and reminders to past customers, all in one place. Based in Edmonton, Alberta, working with trades across Canada.
+Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies. It comes with a dedicated local business number, review requests and a website built and looked after for you, all in one place. Based in Edmonton, Alberta, working with trades across Canada.
 
 ## Businesses don’t have a website problem. *They have a missed-call problem.*
 
@@ -15,7 +15,7 @@ Most businesses juggle a website, a phone full of texts, a pile of quotes and a 
 
 **Missed Call Recovery** [A missed call never becomes a lost customer.](https://northernpeaksystems.ca/features/missed-call-text-back)
 
-**Estimate Follow-Up** [Every lead and estimate gets followed up](https://northernpeaksystems.ca/features/lead-follow-up) until the customer replies.
+**Estimate Follow-Up** [Every estimate gets up to three follow-ups](https://northernpeaksystems.ca/features/lead-follow-up) over 10 days.
 
 **Websites & SEO** A website built and looked after for you, and visitors become leads that land on your phone.
 
@@ -23,15 +23,15 @@ Most businesses juggle a website, a phone full of texts, a pile of quotes and a 
 
 **Reputation Management** More reviews from happy customers, automatically.
 
-**Customer Retention** Past customers hear from you again when it’s time for the next job.
+**Business Number** A dedicated local business number for calls and texts, while you keep your existing phone number.
 
 ## Our process, *step by step.*
 
-1 **Book a free demo** A short call over Google Meet where we answer your questions and tell you straight if it fits. If it does, you sign up and save a card; [nothing is charged today](https://northernpeaksystems.ca/pricing).
+1 **Book a free demo** A free 15-minute demo over Google Meet where we answer your questions and tell you straight if it fits. If it does, you sign up and save a card; [nothing is charged today](https://northernpeaksystems.ca/pricing).
 
 2 **Set up** Tell us about your business in a short setup list, and send us your logo and photos for your website.
 
-3 **Build** We set up your new local number, the text-back, follow-ups and review requests, and build your website with you.
+3 **Build** We set up your dedicated local business number, the text-back, follow-ups and review requests, and build your website with you.
 
 4 **Review** We walk you through it and make your changes before anything goes live.
 

@@ -61,7 +61,7 @@ The goal isn't the lowest price or the highest. It's the best **return:** a fast
 
 For most local businesses (a trade, a clinic, a shop) you don't need a big agency build or a slow DIY template. You need a fast, hand-coded site with real pages for your services and towns, built to convert and easy to keep current.
 
-That's the idea behind [**NPS Essentials**](../platform.html): **$147 a month** (or $1,470 a year) covers a website built and looked after for you (we build it with you, host it and make reasonable changes you ask for), and the same plan [texts back missed calls](../features/missed-call-text-back.html), follows up on quotes, asks for reviews and reminds past customers to book again. There's no five-figure upfront bill, no setup fee and no contract. Book a free demo first: we answer your questions and tell you straight if it fits, so you're never guessing what you're buying.
+That's the idea behind [**NPS Essentials**](../platform.html): **$147 a month** (or $1,470 a year) covers a website built and looked after for you (we build it with you, host it and make reasonable changes you ask for), and the same plan [texts back missed calls](../features/missed-call-text-back.html), follows up on quotes and asks for reviews, with a dedicated local business number for calls and texts. There's no five-figure upfront bill, no setup fee and no contract. Book a free demo first: we answer your questions and tell you straight if it fits, so you're never guessing what you're buying.
 
 ## Frequently asked questions
 

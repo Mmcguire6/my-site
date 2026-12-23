@@ -8,9 +8,9 @@ Northern Peak Systems · https://northernpeaksystems.ca/trades/hvac · Markdown 
 NPS Essentials texts back the calls you miss and follows up on the quotes you send, so homeowners wait for you instead of calling the next HVAC company.
 
 - **Capture** Every missed call texted back in seconds
-- **Convert** Every quote followed up until they answer
+- **Convert** Up to three follow-ups on every quote
 - **Retain** Every finished job asks for a Google review
-- **Repeat** Past customers reminded to book again
+- **Attract** A website built and looked after for you
 
 Built for HVAC work like yours
 
@@ -27,15 +27,11 @@ A homeowner with no heat in January doesn’t leave a voicemail. They call the n
 
 ## Forgotten quotes turn into paid work.
 
-The AC replacement quote you sent Tuesday doesn’t go quiet. The customer gets up to three friendly check-ins, and they stop as soon as they answer.
+The AC replacement quote you sent Tuesday doesn’t go quiet. The customer gets up to three friendly check-ins over 10 days, and they stop as soon as they answer.
 
 ## Your Google reviews keep climbing.
 
 Every finished job asks for a review. Furnaces, AC, heat pumps. You don’t have to remember, and the next homeowner searching Google sees an HVAC company people trust.
-
-## Past customers call you back.
-
-The family whose furnace you installed last fall hears from you before the first frost. Repeat work, without a sales call.
 
 ## Finish the job, go home.
 
@@ -48,7 +44,7 @@ No per-call fees. No setup fee. No contract. One flat price for everything in NP
 - Missed calls get a text back
 - Quotes get followed up
 - Happy customers get asked for a Google review
-- Past customers reminded to book again
+- A dedicated local business number for calls and texts
 - A website built and looked after for you
 
 Prefer yearly? **$1,470 a year**, two months free. [See pricing →](https://northernpeaksystems.ca/pricing#plans)
@@ -57,7 +53,7 @@ NPS Essentials
 
 **$147** /month
 
-Missed calls texted back, quotes followed up, review requests, past customers reminded, and a website built and looked after for you.
+Missed calls texted back, quotes followed up, review requests, website inquiries to your phone, and a website built and looked after for you.
 
 **No charge today.** Your 14 days start when your office line goes live.
 
@@ -69,7 +65,7 @@ More in [our FAQ](https://northernpeaksystems.ca/faq).
 
 **Do I need a new phone number?**
 
-No. You keep your existing number. We add a local number that rings straight to your phone, and that’s the one that texts people back when you miss a call. Put it on your website, your trucks and your Google listing.
+You get a dedicated local business number for calls and texts, and you keep your existing phone number. Calls to the business number ring straight through to you, and it texts people back when you miss a call. Put it on your website, your trucks and your Google listing. If you like, we can help you forward missed calls from your existing number to your business number, so those callers get a text back too.
 
 **What happens when it’s a real emergency?**
 
@@ -89,6 +85,6 @@ Yes, plenty of HVAC companies run both: the service takes the live calls and the
 
 ## See it text you back on your own phone.
 
-A free demo over Google Meet. We’ll answer your questions and tell you straight if it fits your shop.
+A free 15-minute demo over Google Meet. We’ll answer your questions and tell you straight if it fits your shop.
 
 No charge today We handle the setup 14 days from go-live

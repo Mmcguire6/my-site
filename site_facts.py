@@ -5,7 +5,7 @@ This is the one place on the site where a price, the plan name, the trial line, 
 book-a-demo link is written. Generators import it (python gen_x.py adds this folder to sys.path); hand-written
 pages copy from it. scripts/check_site_facts.py checks every built page against it and checks it against the
 app's catalogue in northern-peak/packages/core/src (entitlements.ts PLAN_CATALOG, billing.ts TRIAL_DAYS,
-signup.ts SIGNUP_REASSURANCE), so the website and the app can't drift apart.
+signup.ts SIGNUP_REASSURANCE, send-window.ts FOLLOWUP_OFFSETS_DAYS), so the website and the app can't drift apart.
 
     python -I site_facts.py                    print the facts and run the self-test
     python -I scripts/check_site_facts.py      check every built page (and the app catalogue, when found)
@@ -45,7 +45,7 @@ SOLD_PLANS = (PLAN_KEY,)
 
 # ---------------------------------------------------------------- what Essentials includes
 
-# The first six mirror the app's sign-up plan page (PLAN_CATALOG.essentials.signupLines) word for word, except
+# The first five mirror the app's sign-up plan page (PLAN_CATALOG.essentials.signupLines) word for word, except
 # that the site spells "inquiries" (site style since 2026-12-06) where the app's draft says "enquiries".
 # The check script fails if the app's lines change and these don't follow.
 APP_PLAN_LINES = (
@@ -53,13 +53,21 @@ APP_PLAN_LINES = (
     "Quotes get followed up",  # estimate_followup
     "Happy customers get asked for a Google review",  # review_requests
     "Website inquiries come straight to your phone",  # web_capture
-    "Past customers reminded to book again",  # reactivation
     "A monthly report on your calls, quotes and reviews",  # monthly_report
 )
+# Reminders to past customers (the app's "reactivation", its Get More Work page) are TEMPORARILY OFF public pricing
+# (Matt, 2026-12-22): no plan line, pricing card, JSON-LD, llms.txt summary or FAQ may say Essentials includes them,
+# no page may promise a date, and nothing says "coming soon". While this is False, check_site_facts.py fails on any
+# such claim. The guide page features/marketing-campaigns.html stays, as advice that never says it's included.
+REACTIVATION_SOLD = False
+REACTIVATION_GUIDE_PAGE = "features/marketing-campaigns.html"
+# App plan lines the site has already dropped and the app drops at its next merge. The check script reports these as
+# a NOTE, not a failure, while the app still lists them; once the app has dropped them it asks for this to be emptied.
+APP_LINES_PENDING_REMOVAL = ("Past customers reminded to book again",)  # app: entitlements.ts signupLines (reactivation)
 # What else Essentials includes today. Each was checked against the app on 2026-12-22. No integrations: the app
 # catalogue lists "integrations" but nothing is built, so the site never claims it.
 SITE_PLAN_LINES = (
-    "A new local number for your business",  # every Essentials account gets one (onboarding: number step)
+    "A dedicated local business number for calls and texts",  # every Essentials account gets one (onboarding: number step)
     "Every customer conversation in one inbox",  # inbox
     "This month's numbers whenever you want them",  # basic_reports (the Reports page, month to date)
     "Bring your past customers and open quotes with you",  # imports (More, then Import)
@@ -89,12 +97,69 @@ GST_LINE = (
     "in Canadian dollars. If we register, you get 30 days' notice before tax is added."
 )
 
+# ---------------------------------------------------------------- quote follow-ups (app: send-window.ts)
+
+# What the app does, exactly (Matt, 2026-12-22: "advertise three follow-ups over 10 days"): up to three texts after a
+# quote is marked sent, 2, 5 and 10 days later at 10 a.m. inside the send window (FOLLOWUP_OFFSETS_DAYS), and the rest
+# are cancelled when the customer replies, or the quote is marked won or lost (services jobs.ts cancelPendingForJob).
+# Never "until the customer replies" or any other open-ended promise. The check script compares FOLLOWUP_DAYS with the app.
+FOLLOWUP_DAYS = (2, 5, 10)
+FOLLOWUP_COUNT = len(FOLLOWUP_DAYS)  # 3
+FOLLOWUP_SPAN_DAYS = FOLLOWUP_DAYS[-1]  # 10
+FOLLOWUP_SHORT = f"up to three follow-ups over {FOLLOWUP_SPAN_DAYS} days"
+FOLLOWUP_LINE = f"Every quote gets {FOLLOWUP_SHORT}, and they stop as soon as the customer replies."
+
+# The positioning sentence (site CLAUDE.md), reworded 2026-12-22 for decision 5: its old ending, "follows up on every lead
+# and estimate until the customer replies", promised more than the app does.
+POSITIONING = (
+    "Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every "
+    f"missed call and follows up on every estimate up to three times over {FOLLOWUP_SPAN_DAYS} days, stopping when the "
+    "customer replies."
+)
+
+# ---------------------------------------------------------------- the free demo (book.html)
+
+DEMO_MINUTES = 15
+DEMO_LINE = f"A free {DEMO_MINUTES}-minute demo over Google Meet."  # never a phone call, never "we'll call you"
+
 # ---------------------------------------------------------------- the business number
 
-NUMBER_ON_EXIT = (
-    "Your business number stays with Northern Peak Systems. For 30 days after your plan ends, its calls forward to "
-    "your cell, then we release it. It can't be moved to another provider."
+# Matt's final number decision (2026-12-22, northern-peak/docs/BUSINESS_NUMBER_DECISION_2026-12-22.md), following
+# Stone Systems' approach: every customer gets a dedicated local business number as part of the subscription, and keeps
+# their existing phone number with their current carrier. Nothing is moved (ported) in, no ownership, transfer or
+# port-out is advertised or promised, and there is no forwarding after the plan ends. Marketing copy stays positive and
+# non-technical; the disclosures live in terms.html section 9 (Matt's wording, verbatim) and in onboarding.
+NUMBER_LINE = "Get a dedicated local business number for calls and texts, while keeping your existing phone number."  # Matt's example
+# Onboarding's optional forwarding help (decision 4), in customer words: offered, never promised to work on every phone.
+NUMBER_FORWARD_LINE = (
+    "If you like, we can help you forward missed calls from your existing number to your business number, so those "
+    "callers get a text back too."
 )
+# The FAQ answer to "Do I need a new phone number?" (trades pages, feature pages, faq.html).
+NUMBER_QUESTION = "Do I need a new phone number?"
+NUMBER_ANSWER = (
+    "You get a dedicated local business number for calls and texts, and you keep your existing phone number. Calls to "
+    "the business number ring straight through to you, and it texts people back when you miss a call. Put it on your "
+    "website, your trucks and your Google listing. " + NUMBER_FORWARD_LINE
+)
+# The short answer to "What happens to my business number if I leave?" (pricing.html, faq.html): positive, and it
+# points to the Terms instead of explaining number policy in marketing copy.
+NUMBER_EXIT_QUESTION = "What happens to my business number if I leave?"
+NUMBER_EXIT_ANSWER = (
+    "Your business number comes with your NPS Essentials subscription, and your existing phone number stays with your "
+    "current provider the whole time. Section 9 of our Terms of Service explains how the business number works when a "
+    "subscription ends."
+)
+# Terms of Service section 9, Matt's text word for word (terms.html must carry these three paragraphs exactly).
+TERMS_NUMBER_SECTION = (
+    "NPS Essentials includes a dedicated local business phone number for calling and texting. This number is provided "
+    "as part of your subscription through our telecommunications provider.",
+    "Any existing phone number you have remains with your current provider.",
+    "Access to your NPS business number ends when your subscription ends, subject to applicable law and carrier "
+    "requirements.",
+)
+# Decision 6 (Matt, 2026-12-22): cancel before your line goes live and the card is removed; nothing is ever charged.
+CARD_REMOVED_LINE = "Cancel before your line goes live and nothing is ever charged: we remove the card you saved."
 
 # ---------------------------------------------------------------- links
 
@@ -119,8 +184,8 @@ LEGACY_LOGIN_URL = "https://app.northernpeaksystems.ca/"
 
 # The price card's one-line summary of what Essentials includes (index.html #pricing).
 PLAN_SUMMARY = (
-    "Missed calls texted back, quotes followed up, review requests, past customers reminded, and a website built "
-    "and looked after for you."
+    "Missed calls texted back, quotes followed up, review requests, website inquiries to your phone, and a website "
+    "built and looked after for you."
 )
 PRICE_NOTE = "In CAD, no GST added · No setup fee · No contract"  # under a price card (index.html #pricing)
 YEARLY_LINE = f"Prefer yearly? {ANNUAL_LINE}, {ANNUAL_NOTE}."  # beside a monthly price card (index.html #pricing)
@@ -203,10 +268,30 @@ def self_test() -> list[str]:
         problems.append("the NPS app must not use app.northernpeaksystems.ca (GoHighLevel's client login)")
     banned = ("integration", "guarantee", "system", "automat", " ai ", "crm")
     shared = (PLAN_SUMMARY, PRICE_NOTE, YEARLY_LINE, ONE_PLAN_LINE, TERMS_LINE, SETUP_ANSWER, CHARGED_ANSWER,
-              WEBSITE_ANSWER) + CTA_MINI
+              WEBSITE_ANSWER, FOLLOWUP_LINE, DEMO_LINE, NUMBER_LINE, NUMBER_FORWARD_LINE, NUMBER_ANSWER,
+              NUMBER_EXIT_ANSWER, CARD_REMOVED_LINE) + CTA_MINI
     if TRIAL_LINE.split('. ', 1)[1] not in SETUP_ANSWER:
         problems.append("SETUP_ANSWER doesn't carry the approved trial line")
-    for line in PLAN_LINES + (TRIAL_LINE, CARD_LINE, CANCEL_LINE, GST_LINE, NUMBER_ON_EXIT) + shared:
+    if FOLLOWUP_COUNT != 3 or list(FOLLOWUP_DAYS) != sorted(FOLLOWUP_DAYS):
+        problems.append("FOLLOWUP_DAYS must be three ascending day offsets (the wording says 'up to three')")
+    if "until" in POSITIONING or f"{FOLLOWUP_SPAN_DAYS} days" not in POSITIONING:
+        problems.append("POSITIONING must state the follow-up limit, never an open-ended 'until'")
+    if f"{DEMO_MINUTES}-minute" not in DEMO_LINE or "Google Meet" not in DEMO_LINE:
+        problems.append("DEMO_LINE must say the demo is 15 minutes over Google Meet")
+    if not REACTIVATION_SOLD:
+        for line in PLAN_LINES + (PLAN_SUMMARY, SETUP_ANSWER, WEBSITE_ANSWER):
+            low = line.lower()
+            if "remind" in low or "reactivat" in low or "book again" in low:
+                problems.append(f"reminders to past customers are off public pricing (REACTIVATION_SOLD): {line!r}")
+    if set(APP_LINES_PENDING_REMOVAL) & set(PLAN_LINES):
+        problems.append("a line pending removal from the app is still a site plan line")
+    old_number = ("30 days", "stays with", "release", "port", "transfer", "own the number", "keep the number", "yours to keep")
+    for line in (NUMBER_LINE, NUMBER_FORWARD_LINE, NUMBER_ANSWER, NUMBER_EXIT_ANSWER) + TERMS_NUMBER_SECTION:
+        low = line.lower().replace("stays with your current provider", "")
+        hits = [w for w in old_number if w in low]
+        if hits:
+            problems.append(f"old business-number wording {hits} (Matt's decision, 2026-12-22): {line!r}")
+    for line in PLAN_LINES + (TRIAL_LINE, CARD_LINE, CANCEL_LINE, GST_LINE) + shared:
         low = f" {line.lower()} "
         hits = [w for w in banned if w in low.replace("northern peak systems", "")]
         if hits:
@@ -217,6 +302,9 @@ def self_test() -> list[str]:
 if __name__ == "__main__":
     print(f"{PLAN_LABEL}: {MONTHLY_LINE} or {ANNUAL_LINE} ({ANNUAL_NOTE}), {CURRENCY}")
     print(f"Trial: {TRIAL_LINE}")
+    print(f"Follow-ups: {FOLLOWUP_LINE} (days {FOLLOWUP_DAYS})")
+    print(f"Demo: {DEMO_LINE}")
+    print(f"Reminders to past customers sold: {REACTIVATION_SOLD}")
     print("Plan lines:")
     for line in PLAN_LINES:
         print(f"  - {line}")

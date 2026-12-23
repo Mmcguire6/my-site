@@ -32,8 +32,7 @@ import site_facts as F
 ROOT = Path(__file__).parent
 SITE = "https://northernpeaksystems.ca"
 BRAND = "Northern Peak Systems"
-POSITIONING = ("Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: "
-               "it texts back every missed call and follows up on every lead and estimate until the customer replies.")
+POSITIONING = F.POSITIONING  # follow-ups as the app sends them (Matt, 2026-12-22)
 
 # canonical URL path -> (source file, published Markdown path). Order = order in llms.txt.
 MD_PAGES: dict[str, tuple[str, str]] = {
@@ -63,16 +62,16 @@ COMPARE = {"/compare/answering-service-vs-missed-call-text-back"}
 # One line per page for llms.txt (facts only; descriptions mirror the pages).
 PAGE_NOTES = {
     "/": ("Home", f"what {F.PLAN_LABEL} does for a trades business: missed-call text-back, quote follow-up, "
-                  "review requests and past-customer reminders, with a payback calculator"),
+                  "review requests, a dedicated local business number and a website, with a payback calculator"),
     "/platform": (F.PLAN_LABEL, "each customer's calls, texts and quotes in one record; who it is and isn't for"),
     "/how": ("How it works", "book a free demo, sign up with nothing to pay today, then we set up your line and build "
                              f"your website with you; {F.TRIAL_LINE.split('. ', 1)[1][0].lower()}{F.TRIAL_LINE.split('. ', 1)[1][1:-1]}"),
     "/pricing": ("Pricing", f"{F.PLAN_LABEL}, {F.MONTHLY_LINE} or {F.ANNUAL_LINE}, what it covers, the 14 days, and the pricing FAQ"),
     "/features/missed-call-text-back": ("Missed-call text-back", "the caller gets a text back in seconds and the inquiry is kept organized"),
-    "/features/lead-follow-up": ("Estimate follow-up", "automatic check-ins on outstanding estimates that stop when the customer replies"),
-    "/trades/hvac": (f"{F.PLAN_LABEL} for HVAC companies", "outcome-led page for Canadian HVAC companies: missed calls get a text back so the homeowner waits, AC and furnace quotes are followed up until answered, every finished job asks for a review, past furnace customers get a fall tune-up reminder; " + F.MONTHLY_LINE),
-    "/trades/plumbing": (f"{F.PLAN_LABEL} for plumbers", "outcome-led page for Canadian owner-operator plumbers: missed calls get a text back so the customer waits for you, forgotten quotes get followed up, Google reviews keep climbing, past customers call back; " + F.MONTHLY_LINE + "; FAQ incl. phone number, emergencies, legality, setup, answering services"),
-    "/trades/electrical": (f"{F.PLAN_LABEL} for electricians", "outcome-led page for Canadian electricians: missed calls get a text back so the homeowner waits, panel and EV-charger quotes are followed up until answered, every finished job asks for a review, past EV-charger customers get an annual check reminder; " + F.MONTHLY_LINE),
+    "/features/lead-follow-up": ("Estimate follow-up", "up to three check-ins on each outstanding estimate over 10 days, stopping when the customer replies"),
+    "/trades/hvac": (f"{F.PLAN_LABEL} for HVAC companies", "outcome-led page for Canadian HVAC companies: missed calls get a text back so the homeowner waits, AC and furnace quotes get up to three follow-ups over 10 days, every finished job asks for a review; " + F.MONTHLY_LINE),
+    "/trades/plumbing": (f"{F.PLAN_LABEL} for plumbers", "outcome-led page for Canadian owner-operator plumbers: missed calls get a text back so the customer waits for you, forgotten quotes get up to three follow-ups over 10 days, Google reviews keep climbing; " + F.MONTHLY_LINE + "; FAQ incl. phone number, emergencies, legality, setup, answering services"),
+    "/trades/electrical": (f"{F.PLAN_LABEL} for electricians", "outcome-led page for Canadian electricians: missed calls get a text back so the homeowner waits, panel and EV-charger quotes get up to three follow-ups over 10 days, every finished job asks for a review; " + F.MONTHLY_LINE),
     "/compare/answering-service-vs-missed-call-text-back": ("Answering service vs missed-call text-back",
         "which is better for a small trades business, how each works, a side-by-side table (caller experience, booking, after-hours, "
         "emergencies, cost model, contract terms, who owns the conversation, setup time), when the answering service is the better choice, "
@@ -450,6 +449,9 @@ LLMS_PLANS = [
     (f"{F.PLAN_LABEL}, {F.MONTHLY_LINE} or {F.ANNUAL_LINE} ({F.ANNUAL_NOTE}), in Canadian dollars with no GST. It "
      "includes: " + "; ".join(line[0].lower() + line[1:] for line in F.PLAN_LINES) + ". No setup fee, no per-call "
      "fees, no contract; cancel any time, effective at the end of the period already paid for."),
+    ("Every customer gets a dedicated local business number for calls and texts, while keeping their existing phone "
+     "number."),
+    F.FOLLOWUP_LINE,
     (f"{F.TRIAL_LINE} The card is saved at sign-up; nothing is charged until {F.TRIAL_DAYS} days after the office line "
      "goes live, and we email the day the line goes live and again before the first charge."),
     (f"It is the only plan sold, and it is fully managed: the team sets up the line and builds and looks after the "
@@ -457,10 +459,10 @@ LLMS_PLANS = [
      f"{F.PLAN_LABEL}."),
 ]
 LLMS_START = [
-    f"Start with a free demo over Google Meet ({SITE}/book). Five steps to your first texted-back call: book a free demo; "
+    f"Start with a free 15-minute demo over Google Meet ({SITE}/book). Five steps to your first texted-back call: book a free demo; "
     "sign up with the link we send (confirm your email, create a password, save a card; nothing is charged today); fill "
     "in a short setup list (your details, hours, services and Google listing) and send your logo and photos; we set "
-    "up your new local number and build your "
+    "up your dedicated local business number and build your "
     f"website with you; go live, and your {F.TRIAL_DAYS} days start. No go-live date is promised: a new business number "
     "has to clear the phone companies' checks first.",
 ]

@@ -11,10 +11,11 @@ menu and footer come from index.html via sync_nav.apply_nav().
 Every page answers "what happens when a <trade> company misses a call" in its first 100 words,
 shows ONE example timeline labelled as an example (never a real customer), says plainly what to do
 in a real emergency, and links the missed-calls post, both feature pages, /pricing and /faq once.
-Facts: confirmed product facts only (new local number that rings straight through, text written
+Facts: confirmed product facts only (a dedicated local business number for calls and texts, while the
+customer keeps their existing number (Matt, 2026-12-22), text written
 during setup and changeable any time, replies from the app; the price, plan name and trial line come
 from site_facts.py (NPS Essentials, Matt's decisions 2026-12-22); no setup fee, no contract, cancel
-any time; no go-live time is promised; the sales call is a free demo over Google Meet, and "Book a
+any time; no go-live time is promised; the sales call is a free 15-minute demo over Google Meet, and "Book a
 free demo" is the only page button while the public sign-up is closed).
 The only statistic is Invoca's 27% unanswered-calls figure, linked to its source.
 
@@ -48,16 +49,14 @@ ICONS = {  # fp-step-ic glyphs: phone, message, reply, calendar
 WARN = '<path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/>'
 
 # Shared wording (confirmed facts), so every trade page says it the same way.
-NUMBER = ("We set you up with a new local business number that rings straight through to your phone, so nothing "
-          "changes in how you answer. Missed calls to that number get the automatic text-back. You put the new number "
-          "on your website, Google Business Profile and trucks; your existing number keeps working.")
+NUMBER = F.h(F.NUMBER_ANSWER)  # Matt's number decision, 2026-12-22
 TEXT_WRITTEN = "We write the text with you during setup, and you can change it any time."
 REPLIES = ("The first text is automatic. After that you, your dispatcher or anyone on the crew can reply from the app "
            "on a phone or a computer.")
 COST = (f"Missed-call text-back is part of <a href=\"../pricing.html\">{F.PLAN_LABEL}</a> at {F.MONTHLY_LINE} (or "
         f"{F.ANNUAL_LINE}), in Canadian dollars with no GST added, no setup fee and no contract (cancel any time). That "
-        "includes quote follow-up, review requests and reminders to past customers, plus a website built and looked "
-        "after for you.")
+        "includes quote follow-up, review requests and a dedicated local business number, plus a website built and "
+        "looked after for you.")
 ANYTHING_ELSE = ("Setup time, what happens on the demo, and what you keep if you leave are all in "
                  "<a href=\"../faq.html\">the FAQ</a>.")
 CTA_H2 = 'See it on your own business <span class="gold">in a free demo.</span>'
@@ -307,7 +306,7 @@ def index_html() -> str:
 }}
 </script>"""
     pills = "\n".join(f'                <li>{CHECK}{p}</li>' for p in
-                      ["Missed calls texted back in seconds", "Quotes followed up until they answer", F.h(F.ONE_PLAN_LINE.rstrip("."))])
+                      ["Missed calls texted back in seconds", "Up to three follow-ups on every quote", F.h(F.ONE_PLAN_LINE.rstrip("."))])
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>

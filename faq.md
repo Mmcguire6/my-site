@@ -15,7 +15,7 @@ Getting started
 
 **What does Northern Peak Systems actually do?**
 
-We help home service businesses answer every lead and book more jobs. NPS Essentials is missed-call text-back, quote follow-up, review requests and reminders to past customers, plus a website built and looked after for you. Instead of a pile of disconnected apps that don’t talk to each other, it all works together in one place.
+We help home service businesses answer every lead and book more jobs. NPS Essentials is missed-call text-back, quote follow-up and review requests, with a dedicated local business number and a website built and looked after for you. Instead of a pile of disconnected apps that don’t talk to each other, it all works together in one place.
 
 **What happens on the demo?**
 
@@ -33,7 +33,7 @@ Pricing & plans
 
 **How much does it cost?**
 
-One plan: NPS Essentials, $147 a month, or $1,470 a year (two months free). It covers missed-call text-back, quote follow-up, review requests, reminders to past customers, website inquiries straight to your phone, a monthly report, a new local number and a website built and looked after for you. No setup fee, no contract, no GST. [See pricing](https://northernpeaksystems.ca/pricing).
+One plan: NPS Essentials, $147 a month, or $1,470 a year (two months free). It covers missed-call text-back, quote follow-up, review requests, website inquiries straight to your phone, a monthly report, a dedicated local business number and a website built and looked after for you. No setup fee, no contract, no GST. [See pricing](https://northernpeaksystems.ca/pricing).
 
 **When am I charged?**
 
@@ -57,7 +57,7 @@ No contracts — pay monthly or yearly, and cancel any time. Your plan runs to t
 
 **What’s included?**
 
-Everything in NPS Essentials, for one flat price: missed calls get a text back, quotes get followed up, happy customers get asked for a Google review, website inquiries come straight to your phone, and past customers are reminded to book again. You also get a monthly report, a new local number, one inbox for every customer conversation, this month’s numbers whenever you want them, help bringing your past customers and open quotes with you, and a website built and looked after for you. No add-ons to piece together.
+Everything in NPS Essentials, for one flat price: missed calls get a text back, quotes get followed up, happy customers get asked for a Google review, and website inquiries come straight to your phone. You also get a monthly report, a dedicated local business number for calls and texts, one inbox for every customer conversation, this month’s numbers whenever you want them, help bringing your past customers and open quotes with you, and a website built and looked after for you. No add-ons to piece together.
 
 **Do you charge GST?**
 
@@ -67,7 +67,7 @@ What we build
 
 **What is NPS Essentials?**
 
-It’s missed-call text-back, quote follow-up, review requests and reminders to past customers, plus a website built and looked after for you, in one plan for $147 a month. Most businesses run these as separate apps that don’t talk to each other; with us they’re all in one place.
+It’s missed-call text-back, quote follow-up and review requests, with a dedicated local business number and a website built and looked after for you, in one plan for $147 a month. Most businesses run these as separate apps that don’t talk to each other; with us they’re all in one place.
 
 **What is missed call text-back?**
 
@@ -95,9 +95,13 @@ Ownership & support
 
 Your domain and everything you give us (logo, photos, wording) are yours. The website’s design, code and hosting are part of your subscription, which is how there’s no setup fee. If you leave, you keep your domain and your content; the website itself comes down when your plan ends.
 
+**Do I need a new phone number?**
+
+You get a dedicated local business number for calls and texts, and you keep your existing phone number. Calls to the business number ring straight through to you, and it texts people back when you miss a call. Put it on your website, your trucks and your Google listing. If you like, we can help you forward missed calls from your existing number to your business number, so those callers get a text back too.
+
 **What happens to my business number if I leave?**
 
-The number stays with Northern Peak Systems. For 30 days after your plan ends, we forward its calls to your cell, so customers who call it still reach you. After that we release the number. It can’t be moved to another provider. Your own number keeps working the whole time.
+Your business number comes with your NPS Essentials subscription, and your existing phone number stays with your current provider the whole time. Section 9 of our [Terms of Service](https://northernpeaksystems.ca/terms#number) explains how the business number works when a subscription ends.
 
 **What kind of support do I get?**
 
@@ -109,7 +113,7 @@ We’re based in Edmonton, Alberta, and work with home service businesses across
 
 **What if I want to cancel?**
 
-Cancel any time; there’s no contract and no cancellation fee. Before your line goes live, reply to any of our emails and you won’t be charged. After it goes live, cancel in your account under Settings, then Billing. Your plan runs to the end of the period you’ve paid for, then stops, and you keep your domain and any content you gave us. We’d rather earn your business every month than trap you in it.
+Cancel any time; there’s no contract and no cancellation fee. Before your line goes live, reply to any of our emails: you won’t be charged, and we remove the card you saved. After it goes live, cancel in your account under Settings, then Billing. Your plan runs to the end of the period you’ve paid for, then stops, and you keep your domain and any content you gave us. We’d rather earn your business every month than trap you in it.
 
 **Already a customer?**
 

@@ -6,11 +6,13 @@ Run from the my-site directory:  python gen_plumbing.py
 per-trade generator in the UX sweep, commit 5a, 2026-12-06. gen_trades.py now only writes /trades/.)
 
 Each page is built in the HOMEPAGE design system: the page CSS is index.html's main <style> block,
-read at build time, and the four demo scenes (missed call, estimate follow-up, Google review, past
-customers) are the homepage's own cv-stage mockups, extracted from index.html at build time and
+read at build time, and the three demo scenes (missed call, estimate follow-up, Google review) are
+the homepage's own cv-stage mockups, extracted from index.html at build time and
 re-skinned for a fictional business per trade with count-asserted text replacements. The homepage
 demo script is copied too, so the scenes animate the same way. Header, mobile menu and footer come
-from index.html via sync_nav.apply_nav().
+from index.html via sync_nav.apply_nav(). The past-customers scene and the "Repeat work" section were dropped on
+2026-12-22 with the homepage's section 06: reminders to past customers are off public pricing until Matt turns them
+back on (site_facts.REACTIVATION_SOLD); git history has them.
 
 Copy rules (Matt, 2026-12-05): sell the outcome, not the mechanics. Every section answers "what do I
 get?". No CASL, STOP, consent, data storage, keywords, pipelines, stages or workflows in the body;
@@ -19,8 +21,9 @@ invented numbers or results. Trade-specific examples only (plumbing: burst pipes
 drains, sump pumps; HVAC: furnaces, AC, heat pumps, maintenance; electrical: panels, EV chargers,
 service calls, renovations). Facts (NPS Essentials, Matt's decisions 2026-12-22): every price, the plan
 name, plan lines, the trial line and the setup answer come from site_facts.py; no setup fee, no
-contract, cancel any time, CAD, no GST; new local number that rings straight through (the existing
-number keeps working); no go-live time is promised; replies alert the owner's phone; the text can ask
+contract, cancel any time, CAD, no GST; a dedicated local business number for calls and texts, and the
+customer keeps their existing number (site_facts.NUMBER_ANSWER, Matt's number decision 2026-12-22; never
+porting, ownership or forwarding after the plan ends); no go-live time is promised; replies alert the owner's phone; the text can ask
 whether the call is an emergency. Only "Book a free demo" (no sign-up link while
 site_facts.APP_SIGNUP_URL is empty). Essentials has no online booking or invoices, so the copy and
 the demo re-skins never claim them. Emergency wording: only gas smells point to the gas utility or 911 (plumbing, HVAC);
@@ -50,34 +53,32 @@ PILLAR_ICONS = {
     "capture": '<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>',
     "convert": '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/><path d="m9 15 2 2 4-4"/>',
     "retain": '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',
-    "book": '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/>',
+    "web": '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>',
 }
 
 # ---------------------------------------------------------------- shared copy (same on every trade page)
 
 PILLARS = [
     ("capture", "Capture", "Every missed call texted back in seconds"),
-    ("convert", "Convert", "Every quote followed up until they answer"),
+    ("convert", "Convert", "Up to three follow-ups on every quote"),
     ("retain", "Retain", "Every finished job asks for a Google review"),
-    ("book", "Repeat", "Past customers reminded to book again"),
+    ("web", "Attract", "A website built and looked after for you"),
 ]
 GO_HOME_H2 = 'Finish the job, <span class="gold">go home.</span>'
 GO_HOME_P = ("No callbacks from the truck. No quotes to chase at the kitchen table. Every call, text and quote is in one "
              "place when you want it, and handled when you don&rsquo;t.")
 PRICE_LEDE = (f"No per-call fees. No setup fee. No contract. One flat price for everything in {F.PLAN_LABEL}, in Canadian "
               "dollars, with no GST added.")
-PRICE_CHECKS = [F.APP_PLAN_LINES[0], F.APP_PLAN_LINES[1], F.APP_PLAN_LINES[2], F.APP_PLAN_LINES[4], F.WEBSITE_LINE]
+PRICE_CHECKS = [F.APP_PLAN_LINES[0], F.APP_PLAN_LINES[1], F.APP_PLAN_LINES[2], F.SITE_PLAN_LINES[0], F.WEBSITE_LINE]
 PRICE_SUB = F.PLAN_SUMMARY
 CTA_H2 = 'See it text you back <span class="gold">on your own phone.</span>'
-CTA_P = "A free demo over Google Meet. We&rsquo;ll answer your questions and tell you straight if it fits your shop."
+CTA_P = f"{F.DEMO_LINE} We&rsquo;ll answer your questions and tell you straight if it fits your shop."
 CTA_MINI = list(F.CTA_MINI)
 BOOK = F.BOOK_LABEL  # every page button; the nav keeps its own "Book a Demo"
 SIGNUP_SPOT = ("<!-- SIGN-UP SPOT: closed today. When site_facts.APP_SIGNUP_URL is set, a \"Sign up\" btn-gold to "
                "https://my.northernpeaksystems.ca/start?plan=essentials goes first, and the demo button becomes btn-line. -->")
 
-FAQ_NUMBER = ("Do I need a new phone number?",
-              "No. You keep your existing number. We add a local number that rings straight to your phone, and that&rsquo;s the "
-              "one that texts people back when you miss a call. Put it on your website, your trucks and your Google listing.")
+FAQ_NUMBER = (F.NUMBER_QUESTION, F.h(F.NUMBER_ANSWER))  # Matt's number decision, 2026-12-22
 FAQ_LEGAL = ("Is this legal in Canada?",
              "Yes. Every text names your business and stops the moment the customer asks, and texts only go to people who have "
              "called or hired you; the details are in our <a href=\"../privacy.html\">privacy policy</a>.")
@@ -182,33 +183,6 @@ def _reskin(t: dict) -> dict:
             ("<div class=\"rpx-thumbs\"><i style=\"background-image:url(img/rpx-t1.webp)\"></i><i style=\"background-image:url(img/rpx-t2.webp)\">"
              "</i><i style=\"background-image:url(img/rpx-t3.webp)\"></i></div>", "", 1),
         ],
-        "txd-rtx": [
-            ("<b>Seasonal Reminder</b><small>Sent Mar 1 &bull; 120 past customers</small>",
-             f"<b>{d['reminder']}</b><small>Sent {d['reminder_sent']} &bull; {d['reminder_to']}</small>", 1),
-            ("Landscaping</span><span>", f"{d['done_job']}</span><span>", 1),
-            ("$8,400</span><span>", f"{d['done_amt']}</span><span>", 1),
-            ("Summit Yard &amp; Landscape", biz, 1),
-            ("Hi Sarah! Just a quick check-in as spring is around the corner. Now is a great time to book your annual yard cleanup and get "
-             "your lawn ready for the season.<br><br>Would you like us to put you down for a date in April?",
-             d["reminder_text"], 1),
-            ("Yes please! Can we do April 12th?", d["reminder_reply"], 1),
-            ("<b>Spring Clean-Up</b><small>Mar 1 &bull; Sent", f"<b>{d['sched'][0][0]}</b><small>{d['sched'][0][1]} &bull; Sent", 1),
-            # Get more work sends when the owner has room; nothing is scheduled ahead (no dates on the next reminders).
-            ("<b>Fall Prep</b><small>When you have room</small>", f"<b>{d['sched'][1][0]}</b><small>When you have room</small>", 1),
-            ("<b>Snow Removal</b><small>When you have room</small>", f"<b>{d['sched'][2][0]}</b><small>When you have room</small>", 1),
-            ("Landscaping &bull; Jun 2025", f"{d['past'][0]} &bull; Jun 2025", 1),
-            ("Deck &bull; May 2025", f"{d['past'][1]} &bull; May 2025", 1),
-            ("Yard Renovation &bull; Apr 2025", f"{d['past'][2]} &bull; Apr 2025", 1),
-            ("Retaining Wall &bull; Aug 2024", f"{d['past'][3]} &bull; Aug 2024", 1),
-            ("Concrete Patio &bull; Jun 2024", f"{d['past'][4]} &bull; Jun 2024", 1),
-            ("<small>Spring cleanup reminder sent</small>", f"<small>{d['reminder_small']}</small>", 1),
-            ("<small>Books annual service</small>", f"<small>{d['books_small']}</small>", 1),
-            ("background-image:url(img/rpx-yard.webp)", NEUTRAL_BG[0], 1),
-            ("background-image:url(img/rpx-t1.webp)", NEUTRAL_BG[1], 1),
-            ("background-image:url(img/rpx-t2.webp)", NEUTRAL_BG[2], 1),
-            ("background-image:url(img/rpx-t3.webp)", NEUTRAL_BG[3], 1),
-            ("background-image:url(img/wsx-house.webp)", NEUTRAL_BG[4], 1),
-        ],
     }
 
 
@@ -236,9 +210,6 @@ def _aria(t: dict) -> dict:
         "txd-rpx": f"Demo of a review request: {d['aria_paid']} job is finished and a review request text goes to Sarah "
                    f"Mitchell. She taps Leave a Review, gives five stars on Google and posts it. The new review shows on the {biz} "
                    "Google profile.",
-        "txd-rtx": f"Demo of repeat work: Sarah Mitchell's finished {d['done_job_lc']} job joins the reminder list. {d['aria_reminder']} "
-                   f"Sarah replies asking for {d['aria_reply_date']}, and the next reminders are ready for when there's room. A "
-                   "past-customers list shows who is active, reactivated or a repeat customer.",
     }
 
 
@@ -248,7 +219,7 @@ def _extra_css(slug: str) -> str:
 .pl-center{{max-width:820px;margin:0 auto;text-align:center;}}
 .pl-center .lede{{margin-left:auto;margin-right:auto;}}
 .pl-center .btn{{margin-top:26px;}}
-.rpx-yard,.rtx-photo{{background:url(../img/hero-{slug}-m.webp) center/cover no-repeat !important;}}
+.rpx-yard{{background:url(../img/hero-{slug}-m.webp) center/cover no-repeat !important;}}
 .hv3-trades li svg{{width:16px;height:16px;}}
 /* hero: the photo's dark cabinet covers only the left ~45%, so fade the left side so the headline never sits on the sink at wide widths */
 .hero-v3 .hero-bg::after{{background:linear-gradient(90deg,var(--bg) 0%,rgba(10,10,12,0.92) 34%,rgba(10,10,12,0.45) 58%,rgba(10,10,12,0.08) 78%,rgba(10,10,12,0) 100%),linear-gradient(180deg,rgba(10,10,12,0.35) 0%,rgba(10,10,12,0.6) 60%,var(--bg) 100%);}}
@@ -276,14 +247,11 @@ TRADES: list[dict] = [
              f"A homeowner with a burst pipe doesn&rsquo;t leave a voicemail. They call the next plumber. With {F.PLAN_LABEL} "
              "they hear from you in seconds, so they wait for your call instead.", "txd-mcr"),
             ("quotes", False, "Quotes", 'Forgotten quotes turn into <span class="gold">paid work.</span>',
-             "The water heater quote you sent Tuesday doesn&rsquo;t go quiet. The customer gets up to three friendly check-ins, and they stop as soon as they answer.",
+             "The water heater quote you sent Tuesday doesn&rsquo;t go quiet. The customer gets up to three friendly check-ins over 10 days, and they stop as soon as they answer.",
              "txd-efu"),
             ("reviews", True, "Reviews", 'Your Google reviews <span class="gold">keep climbing.</span>',
              "Every finished job asks for a review. Drains, water heaters, sump pumps. You don&rsquo;t have to remember, and the "
              "next homeowner searching Google sees a plumber people trust.", "txd-rpx"),
-            ("repeat-work", False, "Repeat work", 'Past customers <span class="gold">call you back.</span>',
-             "The family whose sump pump you replaced last spring hears from you before the melt. Repeat work, without a sales call.",
-             "txd-rtx"),
         ],
         "price_h2": f'{F.MONTHLY_LINE}. <span class="gold">One water heater job pays for months of it.</span>',
         "emergency": EMERGENCY_GAS,
@@ -298,15 +266,6 @@ TRADES: list[dict] = [
             "quote": "water heater swap", "quote_cap": "Water heater swap",
             "paid_job": "Water heater swap", "aria_paid": "a water heater swap", "category": "Plumber",
             "review": "Fast, friendly and tidy. New water heater in by noon.",
-            "reminder": "Spring Reminder", "reminder_sent": "Mar 1", "reminder_to": "Sump pump customers",
-            "done_job": "Sump pump", "done_job_lc": "sump pump", "done_amt": "$1,850",
-            "reminder_text": ("Hi Sarah! Spring melt is a few weeks out. Want us to come check the sump pump we put in last spring before the water "
-                              "comes?<br><br>We have mornings open the week of April 7."),
-            "reminder_reply": "Yes please! Can we do April 9th?", "aria_reply_date": "April 9th",
-            "aria_reminder": "A spring check-in text goes to past customers on March 1,",
-            "sched": [("Sump Pump Check", "Mar 1"), ("Freeze-Up Reminder", "Oct 1"), ("Drain Clean Reminder", "Nov 15")],
-            "past": ["Sump pump", "Water heater", "Drain cleaning", "Bathroom rough-in", "Burst pipe repair"],
-            "reminder_small": "Sump pump check reminder sent", "books_small": "Books the check",
         },
     },
     {
@@ -327,14 +286,11 @@ TRADES: list[dict] = [
              "A homeowner with no heat in January doesn&rsquo;t leave a voicemail. They call the next HVAC company. With "
              f"{F.PLAN_LABEL} they hear from you in seconds, so they wait for your call instead.", "txd-mcr"),
             ("quotes", False, "Quotes", 'Forgotten quotes turn into <span class="gold">paid work.</span>',
-             "The AC replacement quote you sent Tuesday doesn&rsquo;t go quiet. The customer gets up to three friendly check-ins, and they stop as soon as they answer.",
+             "The AC replacement quote you sent Tuesday doesn&rsquo;t go quiet. The customer gets up to three friendly check-ins over 10 days, and they stop as soon as they answer.",
              "txd-efu"),
             ("reviews", True, "Reviews", 'Your Google reviews <span class="gold">keep climbing.</span>',
              "Every finished job asks for a review. Furnaces, AC, heat pumps. You don&rsquo;t have to remember, and the next "
              "homeowner searching Google sees an HVAC company people trust.", "txd-rpx"),
-            ("repeat-work", False, "Repeat work", 'Past customers <span class="gold">call you back.</span>',
-             "The family whose furnace you installed last fall hears from you before the first frost. Repeat work, without a sales call.",
-             "txd-rtx"),
         ],
         "price_h2": f'{F.MONTHLY_LINE}. <span class="gold">One AC install pays for months of it.</span>',
         "emergency": EMERGENCY_GAS,
@@ -349,15 +305,6 @@ TRADES: list[dict] = [
             "quote": "AC replacement", "quote_cap": "AC replacement",
             "paid_job": "AC install", "aria_paid": "an AC install", "category": "HVAC contractor",
             "review": "Cool air by dinner time. Clean, quick and fair.",
-            "reminder": "Fall Reminder", "reminder_sent": "Sep 1", "reminder_to": "Past furnace customers",
-            "done_job": "Furnace", "done_job_lc": "furnace", "done_amt": "$5,900",
-            "reminder_text": ("Hi Sarah! First frost is a few weeks out. Want us to come tune up the furnace we put in last fall before the cold "
-                              "comes?<br><br>We have mornings open the week of September 22."),
-            "reminder_reply": "Yes please! Can we do September 24th?", "aria_reply_date": "September 24th",
-            "aria_reminder": "A fall check-in text goes to past customers on September 1,",
-            "sched": [("Furnace Tune-Up", "Sep 1"), ("Filter Reminder", "Nov 1"), ("AC Start-Up Reminder", "Apr 15")],
-            "past": ["Furnace", "AC install", "Heat pump", "Duct cleaning", "Furnace repair"],
-            "reminder_small": "Furnace tune-up reminder sent", "books_small": "Books the tune-up",
         },
     },
     {
@@ -377,14 +324,11 @@ TRADES: list[dict] = [
              "A homeowner with half the house dark doesn&rsquo;t leave a voicemail. They call the next electrician. With "
              f"{F.PLAN_LABEL} they hear from you in seconds, so they wait for your call instead.", "txd-mcr"),
             ("quotes", False, "Quotes", 'Forgotten quotes turn into <span class="gold">paid work.</span>',
-             "The panel upgrade quote you sent Tuesday doesn&rsquo;t go quiet. The customer gets up to three friendly check-ins, and they stop as soon as they answer.",
+             "The panel upgrade quote you sent Tuesday doesn&rsquo;t go quiet. The customer gets up to three friendly check-ins over 10 days, and they stop as soon as they answer.",
              "txd-efu"),
             ("reviews", True, "Reviews", 'Your Google reviews <span class="gold">keep climbing.</span>',
              "Every finished job asks for a review. Panels, EV chargers, service calls. You don&rsquo;t have to remember, and the "
              "next homeowner searching Google sees an electrician people trust.", "txd-rpx"),
-            ("repeat-work", False, "Repeat work", 'Past customers <span class="gold">call you back.</span>',
-             "The family whose EV charger you installed last spring hears from you when the annual check is due. Repeat work, "
-             "without a sales call.", "txd-rtx"),
         ],
         "price_h2": f'{F.MONTHLY_LINE}. <span class="gold">One panel upgrade pays for months of it.</span>',
         "emergency": EMERGENCY_ELECTRICAL,
@@ -399,15 +343,6 @@ TRADES: list[dict] = [
             "quote": "panel upgrade", "quote_cap": "Panel upgrade",
             "paid_job": "Panel upgrade", "aria_paid": "a panel upgrade", "category": "Electrician",
             "review": "New panel in by noon, everything labelled.",
-            "reminder": "Annual Reminder", "reminder_sent": "Mar 1", "reminder_to": "EV charger customers",
-            "done_job": "EV charger", "done_job_lc": "EV charger", "done_amt": "$1,900",
-            "reminder_text": ("Hi Sarah! It&rsquo;s been a year since we put in your EV charger. Want us to come do the annual check and make sure "
-                              "it&rsquo;s running right?<br><br>We have mornings open the week of April 7."),
-            "reminder_reply": "Yes please! Can we do April 9th?", "aria_reply_date": "April 9th",
-            "aria_reminder": "An annual check-in text goes to past customers on March 1,",
-            "sched": [("EV Charger Check", "Mar 1"), ("Panel Check Reminder", "Oct 1"), ("Outdoor Lighting Reminder", "Nov 15")],
-            "past": ["EV charger", "Panel upgrade", "Lighting retrofit", "Hot tub circuit", "Basement wiring"],
-            "reminder_small": "EV charger check reminder sent", "books_small": "Books the check",
         },
     },
 ]
