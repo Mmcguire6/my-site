@@ -1,6 +1,6 @@
 # Things people *ask first.*
 
-> Answers to common questions about Northern Peak Systems — the free demo, pricing, NPS Essentials, websites, ownership, and how we build.
+> Answers to common questions about Northern Peak Systems — the free demo, pricing, NPS Essentials, websites, your business number, and how we build.
 
 Northern Peak Systems · https://northernpeaksystems.ca/faq · Markdown copy of the page · Updated 2026-12-22
 
@@ -89,7 +89,7 @@ That’s fine. We can build you a new one as part of NPS Essentials, or add a qu
 
 After you sign up, you fill in a short setup list, then we set up your line and build your website with you and walk you through it. Your 14 days start when your office line goes live. You never pay for setup time.
 
-Ownership & support
+Your account & support
 
 **Do I own my website?**
 

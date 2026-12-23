@@ -53,7 +53,7 @@ The honest trade-off is a person versus speed and ownership. A live agent can ca
 
 Plenty of trades businesses run both. The answering service takes the live calls, especially after hours and emergencies, and the text-back is the safety net: when the service misses a call, the caller hangs up on hold, or everyone is busy, the text still goes out in seconds and the lead doesn’t walk.
 
-How the two share your number depends on how your calls are routed today, and it’s one of the things we go through on the demo. If you’re weighing the whole missed-call problem, not just this choice, start with our guide to [stopping lost jobs from missed calls](https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls).
+How the two work together depends on how your calls are routed today, and it’s one of the things we go through on the demo. If you’re weighing the whole missed-call problem, not just this choice, start with our guide to [stopping lost jobs from missed calls](https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls).
 
 ## What Northern Peak does.
 
@@ -73,7 +73,7 @@ Most services bill by the minute or by the call, usually on top of a monthly min
 
 **Can I use both?**
 
-Yes. The service answers the live calls and the text-back covers the ones it misses, so a caller who rings out or hangs up still gets a text in seconds. How the two share your number depends on how your calls are routed today, which is one of the things we go through on the demo.
+Yes. The service answers the live calls and the text-back covers the ones it misses, so a caller who rings out or hangs up still gets a text in seconds. How the two work together depends on how your calls are routed today, which is one of the things we go through on the demo.
 
 **Does missed-call text-back work for emergency calls?**
 

@@ -157,7 +157,7 @@ BOTH = [
     ("Plenty of trades businesses run both. The answering service takes the live calls, especially after hours and "
      "emergencies, and the text-back is the safety net: when the service misses a call, the caller hangs up on hold, or "
      "everyone is busy, the text still goes out in seconds and the lead doesn&rsquo;t walk."),
-    ("How the two share your number depends on how your calls are routed today, and it&rsquo;s one of the things we go "
+    ("How the two work together depends on how your calls are routed today, and it&rsquo;s one of the things we go "
      "through on the demo. If you&rsquo;re weighing the whole missed-call problem, not just this choice, start with our "
      "guide to <a href=\"../blog/stop-losing-jobs-to-missed-calls.html\">stopping lost jobs from missed calls</a>."),
 ]
@@ -181,7 +181,7 @@ FAQS = [
     ("How much does an answering service cost in Canada?", COST_FAQ),
     ("Can I use both?",
      "Yes. The service answers the live calls and the text-back covers the ones it misses, so a caller who rings out or "
-     "hangs up still gets a text in seconds. How the two share your number depends on how your calls are routed today, "
+     "hangs up still gets a text in seconds. How the two work together depends on how your calls are routed today, "
      "which is one of the things we go through on the demo."),
     ("Does missed-call text-back work for emergency calls?",
      "It is not a live answer, so for a true emergency the caller is waiting on your reply. The text can ask whether the "

@@ -35,7 +35,10 @@ BAD = {
         "You can transfer the number to another carrier.",
     ],
     "porting": ["Move my number over to Northern Peak.", "Port your existing number to us."],
-    "reactivation": ["Past customers reminded to book again.", "Reactivation campaigns bring them back.", "Coming soon."],
+    "reactivation": ["Past customers reminded to book again.", "Reactivation campaigns bring them back.", "Coming soon.",
+                     "Capture emergency calls, follow up on estimates, and generate repeat business.",
+                     "See how NPS Essentials turns inquiries into repeat customers.",
+                     "Mike Thompson. Past customer &middot; Service reminder", "Seasonal service reminders go out for you."],
     "demo-format": ["Book a 30-minute demo.", "The demo is a quick phone call.", "A short call over Google Meet to see the demo."],
     "followup-wording": ["Every estimate followed up until the customer replies.", "Quotes are followed up until answered.",
                          "We follow up forever."],
@@ -50,6 +53,11 @@ GOOD = [
     "If we register, you get 30 days' notice before tax is added.",
     "Your inbox stays readable for 30 days.",
     "Read our report on support.",
+    "Capture emergency calls, follow up on estimates, and ask for Google reviews.",
+    "See how NPS Essentials turns inquiries into booked jobs.",
+    "Mike Thompson. Review request &middot; Link opened",
+    "Two friendly reminders follow, 3 and 7 days later, unless they've already opened the link.",
+    "Put a call to action at the top and repeat it at the bottom.",
 ]
 
 
@@ -75,5 +83,23 @@ for s in GOOD:
     if got:
         good_ok = False
         print(f"FALSE ALARM {s!r} -> {sorted(got)}")
-print("bad wording caught:", bad_ok, "| good wording passes:", good_ok)
-raise SystemExit(0 if bad_ok and good_ok else 1)
+# Terms section 9: Matt's heading and three paragraphs, character for character, and nothing else.
+F = chk.F
+paras = "".join(f"<p>{x}</p>" for x in F.TERMS_NUMBER_SECTION)
+exact = f'<h2 id="number">9. Your business <em>number</em></h2>{paras}<h2 id="website">10. Your website.</h2>'
+s9_cases = {
+    "exact": (exact, False),
+    "heading with a full stop": (exact.replace("<em>number</em>", "<em>number.</em>"), True),
+    "an extra paragraph": (exact.replace("<h2 id=\"website\">", "<p>It can't be ported.</p><h2 id=\"website\">"), True),
+    "a paragraph missing": (exact.replace(f"<p>{F.TERMS_NUMBER_SECTION[1]}</p>", ""), True),
+    "a word changed": (exact.replace("current provider", "phone company"), True),
+    "no section 9": ("<h2 id=\"website\">10. Your website.</h2>", True),
+}
+s9_ok = True
+for name, (src, should_fail) in s9_cases.items():
+    got = bool(chk.terms_section9_problems(src))
+    if got != should_fail:
+        s9_ok = False
+        print(f"SECTION 9 [{name}] expected {'a failure' if should_fail else 'no failure'}, got {chk.terms_section9_problems(src)}")
+print("bad wording caught:", bad_ok, "| good wording passes:", good_ok, "| section 9 exact:", s9_ok)
+raise SystemExit(0 if bad_ok and good_ok and s9_ok else 1)

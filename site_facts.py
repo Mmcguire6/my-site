@@ -150,7 +150,10 @@ NUMBER_EXIT_ANSWER = (
     "current provider the whole time. Section 9 of our Terms of Service explains how the business number works when a "
     "subscription ends."
 )
-# Terms of Service section 9, Matt's text word for word (terms.html must carry these three paragraphs exactly).
+# Terms of Service section 9, Matt's text word for word: terms.html's <h2 id="number"> reads exactly
+# TERMS_NUMBER_HEADING (no closing full stop, unlike the page's other headings, because Matt's text has none) and the
+# section holds these three paragraphs and nothing else.
+TERMS_NUMBER_HEADING = "9. Your business number"
 TERMS_NUMBER_SECTION = (
     "NPS Essentials includes a dedicated local business phone number for calling and texting. This number is provided "
     "as part of your subscription through our telecommunications provider.",

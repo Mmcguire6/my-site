@@ -104,8 +104,9 @@ After (version 2.1, your text):
 > requirements.
 
 Notes:
-- The heading stays "9. Your business number." in the page's usual heading style (every section heading ends with a
-  full stop); the three paragraphs are exactly your words, nothing added inside them.
+- The heading is "9. Your business number", exactly your words. (This first pass kept the page's usual closing full
+  stop; the verification pass at the end of this file took it off.) The three paragraphs are exactly your words,
+  nothing added inside them.
 - The old "Before you leave, tell your customers your number is changing" tip went with the old section. It isn't
   anywhere else in the Terms now. Say if you want it back somewhere (for example in section 7).
 - The check script now fails if terms.html loses any word of these three paragraphs.
@@ -209,3 +210,39 @@ In plain English: the setup list already asks for the existing number and carrie
 3. **Phone and texts stop at the end of the plan** (sections 7 and 9). Today the app keeps the number in a 30-day
    "grace" state after cancelling; the app has to make sure nothing forwards calls to the former customer in that time.
 4. **The "Before you leave" tip** from old section 9 is gone (see the section 9 notes).
+
+---
+
+## Verification pass (2026-12-22, night)
+
+A second check of the built terms.html and privacy.html against your decision file, character by character for
+section 9, and against the FAQ, pricing and the rest of the site.
+
+### Terms section 9 heading (the only legal change in this pass)
+
+- Before: "9. Your business number." (the page's usual closing full stop)
+- After: "9. Your business number" (your text exactly; no full stop)
+
+In plain English: the three paragraphs already matched your words exactly; the heading had one extra character. It now
+matches too. Every other heading on the page still ends with a full stop, so this one looks slightly different. If you'd
+rather it matched the others, say so and we put the full stop back. The check script now fails unless section 9 is
+exactly your heading followed by your three paragraphs, with nothing added and nothing missing
+(`site_facts.TERMS_NUMBER_HEADING` and `site_facts.TERMS_NUMBER_SECTION`).
+
+### Checked and left alone
+
+- Terms: the summary ("Access to the business number ends when your subscription ends (section 9)"), section 3 (help
+  forwarding missed calls "where your phone company supports it"), section 5, section 7 ("your access to your business
+  number ends ... (section 9)") and section 11 all agree with section 9. No porting, ownership, transfer, release or
+  30 days of forwarding anywhere. The other "30 days" in the Terms are about the inbox after the plan ends, data
+  downloads, failed payments, GST notice and notice of changes, none about the number.
+- Terms section 2: "up to three follow-up texts over 10 days, and they stop as soon as the customer replies, or when you
+  mark the quote won or lost" matches the app (days 2, 5 and 10; the app cancels follow-ups on a reply, on won and on
+  lost).
+- Privacy: nothing changed. Version 2.1 already describes the business number as "a dedicated local business number for
+  calls and texts", records the existing number and its phone company only when forwarding help is wanted, and keeps
+  every retention period.
+- The FAQ and pricing answer to "What happens to my business number if I leave?" points to section 9 and says nothing
+  that section 9 doesn't. The cancel answers ("we remove the card you saved") match sections 5 and 7.
+- Outside the legal pages, the FAQ group that holds the two number questions was called "Ownership & support". It is
+  now "Your account & support", so no page pairs the number with ownership (see the QA index for the other copy fixes).

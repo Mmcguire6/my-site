@@ -24,6 +24,8 @@ you only need to read what changed since the draft you read.
 | home-390-part2.jpg | Homepage on a phone, bottom half: the five steps, the FAQ (answers open), the $147 price card, the calculator and the final call to action. |
 | home-1280.jpg | Homepage on a laptop, whole page. |
 | menu-platform-1280.jpg | The Platform menu, opened: five feature cards (Customer Retention is out; the last card is wide so there's no gap). |
+| menu-trades-1280.jpg | The Trades menu, opened (verification pass, 2026-12-22 night): the Plumbing card reads "Capture emergency calls, follow up on estimates, and ask for Google reviews." (it said "generate repeat business"). |
+| menu-resources-1280.jpg | The Resources menu, opened: How It Works reads "See how NPS Essentials turns inquiries into booked jobs." (it said "repeat customers"). |
 | pricing-monthly-390.jpg | Pricing on a phone with Monthly picked: $147 a month, the trial line, Today $0, the four steps and the pricing FAQ. |
 | pricing-yearly-390.jpg | Pricing on a phone after tapping Yearly: $1,470 a year, "two months free". |
 | pricing-monthly-1280.jpg | Pricing on a laptop, Monthly. |
@@ -104,6 +106,7 @@ Adversarial review fixes (after SITE-6): the site matches the app, the decisions
 - [ ] Locations: "a short setup list online, and your line goes live" (no "setup by email"). Book a free demo: "Pick a time that suits you" (no "we'll call you").
 
 Checks run on this branch
+- 2026-12-22 night (verification pass): `python -I site_facts.py` self-test ok; `python -I scripts/check_site_facts.py --require-app`: 55 pages, 55 clean, app catalogue ok (days 2, 5, 10), same NOTEs as below; `python -I scripts/test_check_site_facts.py`: old wording caught, approved wording passes, section 9 exact; run on the previous commit's index.html, platform.html and terms.html, the new rules flag both old menu lines, the Platform demo row and the section 9 heading; every generator, `sync_nav.py`, `build_sitemap` and `gen_md.py` re-run, and a second run changes nothing; 2,284 internal links and #anchors on 38 pages resolve. The stop rules in Terms section 2 (reply, won, lost) match the app (`jobs.ts` cancels follow-ups on "replied", "won" and lost jobs).
 - 2026-12-22 evening (number decision): `python -I site_facts.py` self-test ok; `python -I scripts/check_site_facts.py --require-app`: 55 pages, 55 clean, app catalogue ok (follow-ups on days 2, 5, 10), with NOTEs for the app's reminder plan line, its "Move my number over" choice and its porting number statuses; `python -I scripts/test_check_site_facts.py`: the new rules catch the old wording and pass the new; 2,525 internal links and #anchors on 38 pages all resolve.
 - `python -I scripts/check_site_facts.py --require-app`: 55 pages, 55 clean; the app catalogue matches ($147, $1,470, 14 days, plan lines). Re-run after the adversarial review: still 55 of 55 clean.
 - Adversarial review: 2,355 internal links on 38 pages and 115 links in llms.txt and the .md copies all resolve; no page scrolls sideways at 390 px; no demo text sticks out of its card at 1,280 px.
@@ -120,6 +123,15 @@ Business number, reminders, follow-ups and the demo (2026-12-22 evening; your fi
 - [ ] The demo is "a free 15-minute demo over Google Meet" everywhere it is described.
 - [ ] Cancel before go-live: "we remove the card you saved" (Terms summary and section 7, pricing and FAQ answers).
 - [ ] The check script now fails on the old number wording, reminders in plan lists, a phone-call demo, a Google Meet demo without its 15 minutes, and open-ended follow-up claims; `site_facts.py` holds the new number lines.
+
+Verification pass (2026-12-22 night): an independent check of the built pages after the change above
+- [ ] Terms section 9 heading is now exactly your words, "9. Your business number", with no closing full stop (every other heading keeps one). The three paragraphs were already word for word. Retaken: terms-*.jpg.
+- [ ] The menu on every page: the Plumbing card no longer says "generate repeat business", and How It Works no longer says "repeat customers" (both pointed at reminders to past customers). Retaken: menu-trades-1280.jpg and menu-resources-1280.jpg (new).
+- [ ] Platform: the demo's Recent Conversations list showed "Mike Thompson, Past customer · Service reminder"; it now shows "Review request · Link opened" (the app records whether the review link was opened). Retaken: platform-*.jpg.
+- [ ] About: "Follow-ups, reminders, and review requests should happen on their own" is now "Quote follow-ups and review requests ...". Retaken: about-*.jpg.
+- [ ] FAQ: the "Ownership & support" group, which holds the two business-number questions, is now "Your account & support", and the page description says "your business number" instead of "ownership", so nothing pairs the number with ownership. Retaken: faq-*.jpg.
+- [ ] Answering service vs text-back: "How the two share your number depends on how your calls are routed today" is now "How the two work together ...", which no longer suggests we use the customer's existing number. Retaken: compare-*.jpg.
+- [ ] The check script now also fails on "generate repeat business", "repeat customers", "service reminders" and a "Past customer · reminder" demo row, and on any terms.html section 9 that isn't exactly your heading and three paragraphs (nothing added, nothing missing).
 
 ## Not changed: for you to decide
 

@@ -29,9 +29,10 @@ CSS are skipped, except the script rule below). It fails on:
   script-price      a retired plan key or price inside an inline script (tracking values, calculators)
   reactivation      while site_facts.REACTIVATION_SOLD is False (Matt, 2026-12-22): any claim that past customers are
                     reminded, reactivated or brought back (plan lists, pricing cards, JSON-LD, llms.txt, FAQs), the
-                    "Customer Retention" feature name, or "coming soon". The guide page (REACTIVATION_GUIDE_PAGE) may
-                    give advice about past customers, but fails on any "included in" / "part of NPS Essentials" claim,
-                    any JSON-LD Offer, and "coming soon"
+                    "Customer Retention" feature name, "generate repeat business" / "repeat customers", "service
+                    reminders", a demo row labelled "Past customer . reminder", or "coming soon". The guide page
+                    (REACTIVATION_GUIDE_PAGE) may give advice about past customers, but fails on any "included in" /
+                    "part of NPS Essentials" claim, any JSON-LD Offer, and "coming soon"
   porting           an offer to move (port) a number in or out: "port your number", "move my number over to ...",
                     "transfer your number to ...", "port-in", "number porting"
   number            the retired business-number wording (Matt's final decision, 2026-12-22, which follows Stone
@@ -43,7 +44,7 @@ CSS are skipped, except the script rule below). It fails on:
                     the word "port" in any form
                     ("port", "ported", "porting", "portability", "port-out"); "transfer" or "release" in a sentence
                     about a number. terms.html must also carry section 9 exactly as Matt wrote it
-                    (site_facts.TERMS_NUMBER_SECTION)
+                    (site_facts.TERMS_NUMBER_HEADING, then site_facts.TERMS_NUMBER_SECTION and nothing else)
   demo-format       the demo described as a phone call ("phone call", "by phone", "we'll call you") or as anything
                     but 15 minutes, or a sentence that puts the demo on Google Meet without saying 15 minutes (the
                     Privacy Policy's list of providers is exempt); it is a free 15-minute Google Meet
@@ -348,6 +349,10 @@ REACTIVATION = re.compile(
     r"|\btext(?:s|ed|ing)?\s+(?:your\s+)?past\s+customers"
     r"|past\s+customers\s+(?:call\s+(?:you\s+)?back|hear\s+from\s+you)"
     r"|\bcustomer\s+retention\b"
+    r"|\b(?:generat|driv|win|winn|get|gett|earn|bring|land)\w*\s+(?:in\s+)?(?:more\s+)?repeat\s+(?:business|work|jobs|customers)\b"
+    r"|\brepeat\s+customers\b"
+    r"|\bservice\s+reminders?\b"
+    r"|past[- ]customers?\W{1,8}(?:service\s+)?(?:reminders?|check-?ins?)\b"
     r"|\bcoming\s+soon\b", re.I)
 GUIDE_CLAIM = re.compile(r"(?:included\s+in|part\s+of|comes?\s+with)\s+(?:your\s+)?NPS\s+Essentials|\bcoming\s+soon\b", re.I)
 GUIDE_NEGATION = re.compile(r"\b(?:not|n" + APOS + r"t|no)\b", re.I)
@@ -473,6 +478,8 @@ def check_page(page: Page, retired: set[int], findings: list):
         for para in F.TERMS_NUMBER_SECTION:
             if _norm(para) not in flat:
                 add("number", 0, f"terms.html section 9 is missing Matt's wording: {para}")
+        for problem in terms_section9_problems(page.src):
+            add("number", 0, problem)
     for m in WE_CALL_YOU.finditer(t):
         add("demo-format", m.start(), context(m))
     for m in DEMO_WORD.finditer(t):
@@ -520,6 +527,30 @@ def check_page(page: Page, retired: set[int], findings: list):
                 value = None
             if value not in (float(F.MONTHLY_PRICE), float(F.ANNUAL_PRICE)) or cur != F.CURRENCY:
                 add("offer-price", pos, f"Offer price={price!r} currency={cur!r}", src=True)
+
+
+SECTION9 = re.compile(r'<h2\b[^>]*\bid="number"[^>]*>(.*?)</h2>(.*?)(?=<h2\b|</div>\s*</div>\s*</section>)', re.S | re.I)
+BLOCK = re.compile(r"<(p|li|h[3-6]|blockquote)\b[^>]*>(.*?)</\1>", re.S | re.I)
+
+
+def _plain(fragment: str) -> str:
+    return re.sub(r"\s+", " ", htmllib.unescape(TAG.sub("", fragment))).strip()
+
+
+def terms_section9_problems(src: str) -> list[str]:
+    """terms.html section 9 must be Matt's heading and his three paragraphs, character for character, and nothing else."""
+    m = SECTION9.search(src)
+    if not m:
+        return ['terms.html has no section 9 heading (<h2 id="number">)']
+    out = []
+    heading = _plain(m.group(1))
+    if heading != F.TERMS_NUMBER_HEADING:
+        out.append(f"terms.html section 9 heading is {heading!r}, Matt's text is {F.TERMS_NUMBER_HEADING!r}")
+    body = re.sub(r"<!--.*?-->", "", m.group(2), flags=re.S)
+    paras = [x for x in (_plain(b.group(2)) for b in BLOCK.finditer(body)) if x]
+    if tuple(paras) != tuple(F.TERMS_NUMBER_SECTION):
+        out.append(f"terms.html section 9 isn't exactly Matt's three paragraphs: {paras!r}")
+    return out
 
 
 def _sentence(t: str, pos: int, limit: int = 220) -> str:

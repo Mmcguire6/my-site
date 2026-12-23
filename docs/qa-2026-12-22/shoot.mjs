@@ -30,12 +30,20 @@ const platformMenu = async (page) => {
   await page.hover(".nav-dd-static .nav-dd-toggle");
   await page.waitForTimeout(500);
 };
+// The Trades and Resources menus, opened (desktop only): the Plumbing card and the How It Works line no longer
+// promise repeat business or repeat customers (reminders to past customers are off public pricing).
+const menuNth = (n) => async (page) => {
+  await page.locator(".nav .nav-dd-toggle").nth(n).hover();
+  await page.waitForTimeout(500);
+};
 
 // [name, url, before, options]; options.viewportOnly takes the visible window instead of the full page,
 // options.widths limits the widths.
 const PAGES = [
   ["home", "/index.html"],
   ["menu-platform", "/index.html", platformMenu, { viewportOnly: true, widths: [1280] }],
+  ["menu-trades", "/index.html", menuNth(1), { viewportOnly: true, widths: [1280] }],
+  ["menu-resources", "/index.html", menuNth(2), { viewportOnly: true, widths: [1280] }],
   ["pricing-monthly", "/pricing.html"],
   ["pricing-yearly", "/pricing.html", yearly],
   ["terms", "/terms.html"],

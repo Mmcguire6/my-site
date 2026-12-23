@@ -39,7 +39,7 @@ Most businesses juggle a website, a phone full of texts, a pile of quotes and a 
 
 **Websites should generate revenue.** A good-looking website isn’t enough. It should bring in leads and new business.
 
-**Your time belongs on the job.** Follow-ups, reminders, and review requests should happen on their own, so you can focus on the work that pays.
+**Your time belongs on the job.** Quote follow-ups and review requests should happen on their own, so you can focus on the work that pays.
 
 **Getting found should be simple.** Your services and your service area on every page of your website — built in from launch, not bolted on.
 
