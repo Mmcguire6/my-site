@@ -128,7 +128,7 @@ footer a:hover{color:var(--gold-2);}
         <li><span class="n">3</span><div><b>Review and launch</b><p>We walk you through everything, make your changes, and go live.</p></div></li>
       </ol>
       <div class="actions">
-        <a class="btn btn-gold" href="https://app.northernpeaksystems.ca/">Client Login<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-gold" href="https://my.northernpeaksystems.ca/login">Sign in<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <span class="fine" style="margin:0">Use this once your sign-in details arrive.</span>
       </div>
       <p class="help">Questions in the meantime? Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a href="tel:+15872005649">(587) 200-5649</a>. Replies come straight to our team.</p>
@@ -146,13 +146,13 @@ footer a:hover{color:var(--gold-2);}
     <div data-state="noaccess" hidden>
       <span class="eyebrow">Northern Peak Systems</span>
       <h1>Looking for your <em>account?</em></h1>
-      <p class="lead">The Client Hub has been retired. Everything now runs through email and the client app.</p>
+      <p class="lead">The Client Hub has been retired. Everything now runs through email and your online office.</p>
       <ol class="steps">
-        <li><span class="n">1</span><div><b>Already a client?</b><p>Sign in to the client app with the details we emailed you.</p></div></li>
+        <li><span class="n">1</span><div><b>Already a client?</b><p>Sign in with your email and password.</p></div></li>
         <li><span class="n">2</span><div><b>Setup, billing or your website</b><p>Reply to any email from us, or use the contact details below. A real person answers.</p></div></li>
       </ol>
       <div class="actions">
-        <a class="btn btn-gold" href="https://app.northernpeaksystems.ca/">Client Login<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-gold" href="https://my.northernpeaksystems.ca/login">Sign in<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-line" href="pricing.html#plans">See pricing</a>
       </div>
       <p class="help">Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a href="tel:+15872005649">(587) 200-5649</a>. Not a customer yet? <a href="book.html">Book a free demo</a>.</p>
@@ -189,7 +189,7 @@ footer a:hover{color:var(--gold-2);}
 <script>
 (function(){
   'use strict';
-  var API='/api/client',APP='https://app.northernpeaksystems.ca/';
+  var API='/api/client';
   function $(s,r){return (r||document).querySelector(s);}
   function all(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));}
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}

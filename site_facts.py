@@ -177,8 +177,9 @@ APP_URL = f"https://{APP_HOST}"
 # /start/* redirect in netlify.toml at it.
 APP_SIGNUP_URL = ""
 APP_SIGNUP_URL_WHEN_OPEN = f"{APP_URL}/start?plan={PLAN_KEY}"
-# GoHighLevel's client login for legacy (GHL) clients: the "Client Login" link. Never the NPS app's address.
-LEGACY_LOGIN_URL = "https://app.northernpeaksystems.ca/"
+# The "Sign in" link in the header, phone menu and footer (Matt, 2026-12-26: nobody uses the old GoHighLevel login at
+# app.northernpeaksystems.ca any more, so no page links to it).
+APP_LOGIN_URL = f"{APP_URL}/login"
 
 # ---------------------------------------------------------------- shared page copy (SITE-5, 2026-12-22)
 

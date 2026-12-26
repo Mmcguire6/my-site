@@ -330,3 +330,9 @@ SITE-1 shipped on 2026-12-22 (commit 4db17f2 on `main`). SITE-2 to SITE-6 are on
 | 2026-12-22 | site_facts.py, scripts/check_site_facts.py, scripts/test_check_site_facts.py, docs/qa-2026-12-22/shoot.mjs | site_facts.TERMS_NUMBER_HEADING; the check fails unless terms.html section 9 is exactly that heading and Matt's three paragraphs, and the reactivation rule also catches "generate repeat business", "repeat customers", "service reminders" and a "Past customer · reminder" demo row; tests added. shoot.mjs also photographs the Trades and Resources menus open. | Keep the fixes from coming back. | — |
 
 After the push: URL Inspection and Request indexing for /, /pricing, /terms, /privacy, /how, /faq, /platform, the six feature pages and the three trade pages. The note above about Missed Call Text-Back being only in the $297 plan is historical (retired 2026-12-22).
+
+## 2026-12-26: Sign in opens the new app
+
+| Date | Page | Change | Why | Result |
+|---|---|---|---|---|
+| 2026-12-26 | every page (header, phone menu, footer), /client.html, site_facts.py, scripts/check_site_facts.py | "Client Login" to the old GoHighLevel login is now "Sign in" to https://my.northernpeaksystems.ca/login. The check fails if a page links to the old login again. | Matt: nobody uses the old login. | |

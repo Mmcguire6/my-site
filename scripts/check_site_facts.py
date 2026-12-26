@@ -503,8 +503,8 @@ def check_page(page: Page, retired: set[int], findings: list):
             add("old-checkout", pos, f"href={h}", src=True)
         if F.APP_HOST in h and "/start" in h and not F.APP_SIGNUP_URL:
             add("signup-closed", pos, f"href={h}", src=True)
-        if "app.northernpeaksystems.ca" in h and "/start" in h:
-            add("old-checkout", pos, f"href={h} (app. is GoHighLevel's client login)", src=True)
+        if "app.northernpeaksystems.ca" in h:
+            add("old-login", pos, f"href={h} (the old GoHighLevel login; sign-in is {F.APP_LOGIN_URL})", src=True)
 
     for pos, code in page.scripts:
         for m in SCRIPT_PRICE.finditer(code):

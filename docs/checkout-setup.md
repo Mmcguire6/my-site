@@ -24,8 +24,8 @@ webhook records the customer in Supabase → welcome email + team notice + GoHig
 the setup form (and, for Peak, the app sign-in) → we build and go live.
 
 The Client Hub (private sign-in links, setup form, uploads, progress, billing page) was retired on 2026-12-06.
-`/client.html` is now only the page Stripe returns to after checkout; Client Login in the site header goes to
-https://app.northernpeaksystems.ca/. Setup information is collected in GoHighLevel, not on the site.
+`/client.html` is now only the page Stripe returns to after checkout; Sign in in the site header goes to
+https://my.northernpeaksystems.ca/login (since 2026-12-26). Setup information is collected in GoHighLevel, not on the site.
 
 Book a Demo is unchanged (`/book` → Google Calendar). Both paths stay on every key page.
 
