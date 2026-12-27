@@ -113,9 +113,8 @@ FAQS = [
      "your Google Business Profile matters most; here&rsquo;s <a href=\"../blog/why-isnt-my-business-on-google-maps.html\">why "
      "a business doesn&rsquo;t show up on Google Maps</a>."),
     ("What if I already have a website?",
-     f"That&rsquo;s fine. We can build you a new one as part of {F.PLAN_LABEL}, or add a quote form to the site you&rsquo;ve "
-     "got so its inquiries come straight to your phone. Book a free demo and we&rsquo;ll tell you straight which makes more "
-     "sense."),
+     f"We&rsquo;ll build you a new one as part of {F.PLAN_LABEL}. Your current one stays up until you&rsquo;ve seen the new "
+     "one and said yes, and you keep your web address."),
     (F.SETUP_QUESTION, F.h(F.SETUP_ANSWER)),
     ("Do I own my website?",
      "Your domain and everything you give us (logo, photos, wording) are yours. The website&rsquo;s design, code and hosting "

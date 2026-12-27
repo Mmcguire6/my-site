@@ -2,7 +2,7 @@
 
 > Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies.
 
-Northern Peak Systems · https://northernpeaksystems.ca · Markdown copy of the page · Updated 2026-12-22
+Northern Peak Systems · https://northernpeaksystems.ca · Markdown copy of the page · Updated 2026-12-27
 
 ---
 Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies.
@@ -116,9 +116,9 @@ Not when you sign up. You save a card, and nothing is charged until 14 days afte
 
 No. Pay monthly or yearly, cancel any time (your plan runs to the end of the period you’ve paid for), and you keep your domain and your customer list.
 
-**Does it work with my current phone and website?**
+**What happens to my current phone number and website?**
 
-Yes. You get a dedicated local business number for calls and texts, and you keep your existing phone number. If you like, we can help you forward missed calls from your existing number to your business number, so those callers get a text back too. For the website, we build you one as part of NPS Essentials, or add a quote form to the site you’ve got so its inquiries come straight to your phone.
+You get a dedicated local business number for calls and texts, and you keep your existing phone number. If you like, we can help you forward missed calls from your existing number to your business number, so those callers get a text back too. Already have a website? We’ll build you a new one as part of NPS Essentials. Your current one stays up until you’ve seen the new one and said yes, and you keep your web address.
 
 **How long does setup take?**
 

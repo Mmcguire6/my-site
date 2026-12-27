@@ -2,7 +2,7 @@
 
 > NPS Essentials is $147 a month, or $1,470 a year (two months free). No setup fee, no contract, no GST. No charge today: your 14 days start when your office line goes live.
 
-Northern Peak Systems · https://northernpeaksystems.ca/pricing · Markdown copy of the page · Updated 2026-12-22
+Northern Peak Systems · https://northernpeaksystems.ca/pricing · Markdown copy of the page · Updated 2026-12-27
 
 ---
 NPS Essentials texts back your missed calls, follows up your quotes, asks happy customers for reviews and comes with a website built and looked after for you. No setup fee, no contract, and nothing to pay until your office line has been live for 14 days.
@@ -86,7 +86,7 @@ No. No setup fee, no per-call fees and no surprise invoices: one flat price. We�
 
 **What about my website?**
 
-NPS Essentials includes [a website built and looked after for you](https://northernpeaksystems.ca/features/website). We build it with you after you sign up, and its inquiries come straight to your phone. Already have a website you like? We can add a quote form to it that sends inquiries to your phone instead. If you leave, you keep your domain and the content you gave us; the website itself comes down when your plan ends.
+NPS Essentials includes [a website built and looked after for you](https://northernpeaksystems.ca/features/website). We build it with you after you sign up, and its inquiries come straight to your phone. Already have a website? We’ll build you a new one as part of NPS Essentials. Your current one stays up until you’ve seen the new one and said yes, and you keep your web address. If you leave, you keep your domain and the content you gave us; the website itself comes down when your plan ends.
 
 **Already a customer?**
 

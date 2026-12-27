@@ -2,7 +2,7 @@
 
 > Answers to common questions about Northern Peak Systems — the free demo, pricing, NPS Essentials, websites, your business number, and how we build.
 
-Northern Peak Systems · https://northernpeaksystems.ca/faq · Markdown copy of the page · Updated 2026-12-22
+Northern Peak Systems · https://northernpeaksystems.ca/faq · Markdown copy of the page · Updated 2026-12-27
 
 ---
 Straight answers about the demo, pricing, what we build, and how it all works. Still stuck? We’re a message away.
@@ -83,7 +83,7 @@ Every website we build lists your services, your service area and your number on
 
 **What if I already have a website?**
 
-That’s fine. We can build you a new one as part of NPS Essentials, or add a quote form to the site you’ve got so its inquiries come straight to your phone. [Book a free demo](https://northernpeaksystems.ca/book) and we’ll tell you straight which makes more sense.
+We’ll build you a new one as part of NPS Essentials. Your current one stays up until you’ve seen the new one and said yes, and you keep your web address.
 
 **How long does setup take?**
 

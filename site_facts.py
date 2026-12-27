@@ -210,8 +210,9 @@ CHARGED_ANSWER = (
 # The website answer, word for word as on pricing.html ("What about my website?").
 WEBSITE_ANSWER = (
     f"{PLAN_LABEL} includes a website built and looked after for you. We build it with you after you sign up, and "
-    "its inquiries come straight to your phone. Already have a website you like? We can add a quote form to it that "
-    "sends inquiries to your phone instead. If you leave, you keep your domain and the content you gave us; the "
+    "its inquiries come straight to your phone. Already have a website? We'll build you "
+    "a new one as part of NPS Essentials. Your current one stays up until you've seen the new one and said yes, and "
+    "you keep your web address. If you leave, you keep your domain and the content you gave us; the "
     "website itself comes down when your plan ends."
 )
 
