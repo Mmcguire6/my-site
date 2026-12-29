@@ -59,6 +59,9 @@
 /* a comparison with three columns of its own */
 .cmp.cols3 tbody th{width:25%}.cmp.cols3 td{width:25%}
 @media (min-width:700px) and (max-width:899px){.cmp.cols3 th,.cmp.cols3 td{padding:13px 12px;font-size:15px}.cmp.cols3 thead th{font-size:21px}}
-@media (min-width:1600px){.close{min-height:640px}.close > img{height:0;min-height:100%;max-height:none}}
+/* the last section's photo is as tall as its words, however many there are */
+@media (min-width:900px){.close{min-height:520px}.close > img{height:0;min-height:100%;max-height:none}}@media (min-width:1600px){.close{min-height:640px}}
+/* a plan tag never sinks into a grey section */
+.grey .in:not(.in-solo){background:#fff}
 .wrap > h2 + .names,.wrap > h2 + .also,.names + .also{margin-top:clamp(22px,2.6vw,34px)}.split h2 + p{margin-top:16px}.dark .when,.sub .when{color:#b4babb}.facts + .chips{margin-top:22px}
 @media (max-width:699px){.cmp.cols3 td{grid-template-columns:8.5em 1fr}}

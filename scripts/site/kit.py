@@ -25,13 +25,13 @@ SITE = F.SITE_URL + "/"
 E = F.EXAMPLE
 WARNINGS: list[str] = []
 
-# Pages with a plain-text copy beside them (written by gen_md.py); only these get the hidden link to it.
-MD_PAGES = {
+# Pages with a plain-text copy beside them (written by site_files.py); only these get the hidden link to it.
+MD_PAGES = (
     "index", "pricing", "essentials", "solo", "how", "faq", "about", "contact", "locations", "features/missed-call-text-back",
-    "features/lead-follow-up", "features/estimates", "features/invoices", "trades/plumbing", "trades/hvac",
+    "features/lead-follow-up", "features/estimates", "features/crm-and-booking", "features/invoices", "trades/plumbing", "trades/hvac",
     "trades/electrical", "compare/answering-service-vs-missed-call-text-back", "blog/stop-losing-jobs-to-missed-calls",
     "blog/why-isnt-my-business-on-google-maps",
-}
+)
 
 # ---------------------------------------------------------------- icons
 
@@ -269,7 +269,7 @@ def nots(L) -> str:
 
 def ticks(L) -> str:
     """The short points under a page's headline."""
-    return f'<ul class="ticks">{"".join(f"<li>{MARK}{x}</li>" for x in L)}</ul>'
+    return f'<ul class="ticks">{"".join(f"<li>{MARK}<span>{x}</span></li>" for x in L)}</ul>'
 
 
 def also(L) -> str:
@@ -573,7 +573,7 @@ def ld_post(title: str, desc: str, page: str, published: str, modified: str = ""
 
 def crumbs_html(L) -> str:
     last = len(L) - 1
-    rows = "".join(f'<li aria-current="page">{esc(a)}</li>' if n == last else f'<li><a href="{_file(u)}">{esc(a)}</a></li>' for n, (a, u) in enumerate(L))
+    rows = "".join(f'<li aria-current="page"><span>{esc(a)}</span></li>' if n == last else f'<li><a href="{_file(u)}">{esc(a)}</a></li>' for n, (a, u) in enumerate(L))
     return f'<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li>{rows}</ol></nav>'
 
 

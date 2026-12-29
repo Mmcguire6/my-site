@@ -74,6 +74,15 @@
     if (q && q.tagName === "DETAILS" && !q.open) { q.open = true; q.scrollIntoView(); }
   };
   window.addEventListener("hashchange", openSpot); openSpot();
+  // The type arrives while the page is still moving to a section, so the place is set again once everything is in.
+  // Not if you've started to move the page yourself.
+  var spot = decodeURIComponent(location.hash.slice(1)), land = spot && (d.getElementById(spot) || d.getElementsByName(spot)[0]), moved = false;
+  if (land) {
+    ["wheel", "touchstart", "keydown", "pointerdown"].forEach(function (e) { window.addEventListener(e, function () { moved = true; }, { once: true, passive: true }); });
+    var toSpot = function () { if (!moved) land.scrollIntoView({ behavior: "instant", block: "start" }); };
+    var settled = function () { toSpot(); if (d.fonts) d.fonts.ready.then(function () { requestAnimationFrame(toSpot); }); };
+    if (d.readyState === "complete") settled(); else window.addEventListener("load", settled);
+  }
   // On a phone the contents of an article start closed, so the text comes first.
   var toc = $(".toc"); if (toc && window.matchMedia("(max-width:999px)").matches) toc.open = false;
 
@@ -89,9 +98,9 @@
   }
 
   // The calculator: whole jobs, rounded up; nothing shown for an empty, zero or broken amount.
-  var keep = $("#keep");
-  if (keep) {
-    var ans = $("#ans"), work = function () {
+  var keep = $("#keep"), ans = $("#ans");
+  if (keep && ans) {
+    var work = function () {
       var p = $('input[name="mplan"]:checked'), k = parseFloat(String(keep.value).replace(/[$,\s]/g, ""));
       if (!(k > 0) || !isFinite(k)) { ans.textContent = "Enter an amount to see the answer."; return; }
       var n = Math.ceil(+p.value / k - 1e-9);
