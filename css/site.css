@@ -167,6 +167,7 @@ p{text-wrap:pretty}
 .phone{position:absolute;left:var(--gut);bottom:-210px;width:240px;border:9px solid #101114;border-radius:38px;overflow:hidden;background:#101114;box-shadow:0 30px 50px -18px rgba(60,38,0,.6)}
 .phone img{border-radius:29px;width:100%}
 .pay{display:none;position:absolute;width:290px;border-radius:14px;box-shadow:0 20px 40px -14px rgba(60,38,0,.55)}
+.nb{white-space:nowrap}
 .scr{width:100%;border-radius:14px;border:1px solid var(--line)}
 .cap{position:absolute;right:12px;top:12px;font-size:13px;font-weight:500;background:#fff;border-radius:6px;padding:4px 9px}
 @media (min-width:1000px){
