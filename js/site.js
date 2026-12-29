@@ -50,6 +50,24 @@
     strip.addEventListener("scroll", ends, { passive: true }); window.addEventListener("resize", ends); ends();
   }
 
+  // Monthly or yearly: changes both cards and both sign-up links. Without scripts the cards show both prices.
+  var bill = $("#bill");
+  if (bill) {
+    var pick = function (iv) {
+      var y = iv === "annual";
+      $$("[data-iv]", bill).forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-iv") === iv ? "true" : "false"); });
+      $$("[data-plan]").forEach(function (c) {
+        var m = c.getAttribute("data-m"), yr = c.getAttribute("data-y");
+        $("[data-amt]", c).textContent = y ? yr : m; $("[data-per]", c).textContent = y ? "CAD a year" : "CAD a month";
+        $("[data-alt]", c).textContent = y ? "or " + m + " CAD a month" : "or " + yr + " CAD a year: two months free";
+      });
+      $$('a[href*="/start?plan="]').forEach(function (a) { var u = new URL(a.href); if (y) u.searchParams.set("interval", "annual"); else u.searchParams.delete("interval"); a.href = u.href; });
+      $("#bill-note").textContent = y ? "Yearly is paid once a year, up front. Unused months aren't refunded." : "";
+    };
+    $$("[data-iv]", bill).forEach(function (b) { b.addEventListener("click", function () { pick(b.getAttribute("data-iv")); }); });
+    bill.hidden = false; if (/[?&]interval=(annual|yearly)\b/.test(location.search)) pick("annual");
+  }
+
   // The example estimate. Whole cents, 5% GST on every line.
   var valve = $("#valve");
   if (valve) {

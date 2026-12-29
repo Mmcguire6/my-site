@@ -24,5 +24,6 @@ Creative Commons / CC0 photos sourced via Openverse (Flickr + StockSnap), croppe
 - `hvac.webp`: 379th ECES HVAC technicians combat rising temperatures (8502255), U.S. Air Force photo by Airman 1st Class Derrick Bole, public domain, https://commons.wikimedia.org/wiki/File:379th_ECES_HVAC_technicians_combat_rising_temperatures_(8502255).jpg
 - `app-missed-call.webp`: our own app, made-up customer
 - `hero-van.webp`, `hero-van-m.webp`: picture supplied by the owner, 2026-12-29
+- `trade-carpentry.webp`, `trade-concrete.webp`, `trade-electrical.webp`, `trade-hvac.webp`, `trade-landscaping.webp`, `trade-painting.webp`, `trade-plumbing.webp`, `trade-roofing.webp`: pictures supplied by the owner, 2026-12-29
 - `app-inbox.webp`: our own app, made-up customers
 - Font: Barlow Condensed (Jeremy Tribby), SIL Open Font License 1.1, Google Fonts
