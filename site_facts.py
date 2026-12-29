@@ -163,7 +163,7 @@ PLAN_LINE = (
     "invoicing and job profit tracking."
 )
 POSITIONING = (
-    f"{BRAND} (NPS) makes field service software for Canadian tradespeople who run their own businesses. {PLAN_LINE} "
+    f"{BRAND} (NPS) is field service software for Canadian trades, built for the person who does the work and runs the business. {PLAN_LINE} "
     "We build and manage your website with either plan."
 )
 PRICE_LINE = f"NPS Essentials is {MONTHLY_LINE}. NPS Solo is {SOLO_MONTHLY_LINE}. No setup fee, no contract."
@@ -171,7 +171,7 @@ YEARLY_LINE = (
     f"Pay yearly and get two months free: {ESSENTIALS['annual_text']} {CURRENCY} for Essentials, "
     f"{SOLO['annual_text']} {CURRENCY} for Solo."
 )
-FOOTER_LINE = "Field service software for Canadian trades. Two plans, no contract."
+FOOTER_LINE = "Field service software built for the person who does the work and runs the business."  # the owner's own line
 _PST_NOTE = " Provincial sales tax is added in B.C., Saskatchewan and Manitoba." if PST_OPEN else ""
 PRICE_NOTE = f"Prices are in Canadian dollars. We don't charge GST or HST today.{_PST_NOTE}"
 POINTS = ("No setup fee", "No per-call fees", "No contract", "Cancel any time")

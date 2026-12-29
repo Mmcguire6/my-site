@@ -91,32 +91,29 @@ She opened your link.
 
 ### NPS Essentials
 
-Take follow-ups off your plate
+Keep quoting the way you do now.
 
-$147 CAD a month or $1,470 CAD a year
+$147/month CAD, or $1,470 CAD a year
 
-Keep writing quotes and invoices the way you do today. Mark a quote as sent and NPS checks in with your customer by text.
+Write quotes and invoices in the tools you already use. Mark a quote as sent in NPS to start automatic follow-ups.
 
-- A website, built and looked after for you
-- A local business number (your office line) and one inbox
-- Missed-call texts for new callers
-- Quote follow-ups
-- Google review requests
+- Missed calls texted back and summed up
+- Quotes followed up for you
+- Google review requests after the job
 
 [Explore Essentials](https://northernpeaksystems.ca/essentials)
 
 ### NPS Solo
 
-Run the job from your phone
+Quote, schedule and invoice in NPS.
 
-$247 CAD a month or $2,470 CAD a year
+$247/month CAD, or $2,470 CAD a year
 
-Start with everything in Essentials. Build the estimate, get it approved, book the visit and send the invoice.
+Everything in Essentials, plus the tools to build a quote, book the work and send the invoice from your phone.
 
-- **Everything in Essentials**
-- Estimates your customer approves online
-- Visits, reminders, notes and photos
-- Invoices and payment tracking
+- Quotes your customer approves online
+- Your schedule, with visit reminders
+- Invoices, and who still owes you
 - What each job made you
 
 [Explore Solo](https://northernpeaksystems.ca/solo)

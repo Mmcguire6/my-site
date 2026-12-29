@@ -27,4 +27,7 @@ Creative Commons / CC0 photos sourced via Openverse (Flickr + StockSnap), croppe
 - `trade-carpentry.webp`, `trade-concrete.webp`, `trade-electrical.webp`, `trade-hvac.webp`, `trade-landscaping.webp`, `trade-painting.webp`, `trade-plumbing.webp`, `trade-roofing.webp`: pictures supplied by the owner, 2026-12-29
 - `app-inbox.webp`: our own app, made-up customers
 - `est-phone`, `est-clear`, `est-without`, `est-with`, `est-approve`, `est-ask`, `est-yes` (.webp): our own app, made-up customer (estimates page)
+- `home-crew-thanks.webp`: stock photo of a crew, words added by us, https://www.pexels.com/photo/group-of-men-standing-side-by-side-11188164/
+- `home-website.webp`: our own example website (Summit Yard & Landscape, a made-up business) on a drawn laptop and phone
+- `home-call-summary.webp`: our own app, made-up customer
 - Font: Barlow Condensed (Jeremy Tribby), SIL Open Font License 1.1, Google Fonts

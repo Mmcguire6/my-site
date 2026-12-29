@@ -55,7 +55,7 @@ def last(plan):
                    plan + "-close", plan=plan, img="hero-van-m" if plan == "essentials" else "electrician", more=K.FAQ_LINK)
 
 
-MINI_SITE = f'''<div class="browser"><div class="browser-bar"><i>copperlark.example</i></div><div class="cl"><div class="cl-nav"><b>{E["plumbing"]}</b><span>{E["phone"]}</span></div><div class="cl-hero"><div><strong>Plumbing done right in Sherwood Park.</strong><span>Ask Mike about a job</span></div><img src="img/site/trade-plumbing.webp" alt="" loading="lazy"></div></div></div>'''
+MINI_SITE = K.website_pic(label=False)
 
 
 # ---------------------------------------------------------------- essentials

@@ -16,8 +16,8 @@ New callers get the text if they rang from a Canadian mobile and didn't hang up 
 
 ## What it does for you
 
-- **Missed-call text-back:** New callers you miss get a text asking what they need. [How the text-back works](https://northernpeaksystems.ca/features/missed-call-text-back)
-- **Quote follow-ups:** Up to three texts over 10 days. They stop when your customer answers. [What the follow-ups say](https://northernpeaksystems.ca/features/lead-follow-up)
+- **Missed-call text-back:** NPS texts new callers back and sums up what they need. [How the text-back works](https://northernpeaksystems.ca/features/missed-call-text-back)
+- **Quote follow-ups:** NPS checks in on your quotes, so you don't have to chase. [What the follow-ups say](https://northernpeaksystems.ca/features/lead-follow-up)
 - **Google review requests:** Tap "Job done" and your customer gets your Google link. [What your customer gets](https://northernpeaksystems.ca/features/review-automation)
 - **Managed website:** We build it and look after it. [See example websites](https://northernpeaksystems.ca/features/website)
 

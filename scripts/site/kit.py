@@ -52,6 +52,7 @@ BACK = ic('<path d="m15 5-7 7 7 7"/>', 2)
 NEXT = ic('<path d="m9 5 7 7-7 7"/>', 2)
 OKAY = ic('<circle cx="12" cy="12" r="9"/><path d="m8.5 12.3 2.5 2.5 4.7-5"/>', 2.2)
 ARR = ic('<circle cx="12" cy="12" r="10"/><path d="M8 12h8M12.5 8.5 16 12l-3.5 3.5"/>', 1.7)
+LOGIN = ic('<path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="m10 17 5-5-5-5"/><path d="M15 12H3"/>', 2.2)
 LEAF = ('<svg class="leaf" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.6 9.9 5.7 7.4 '
         '4.500l1 5.400-3-2.800-.7 1.900-3.200-.500 1.200 3.200L1.200 12.600l5 4.300-.6 1.900 5.700-.8-.2 4.400h1.800l-.2-4.400 '
         '5.700.8-.6-1.900 5-4.300-1.500-.9 1.200-3.200-3.200.500-.7-1.900-3 2.800 1-5.400-2.500 1.200z"/></svg>')
@@ -121,8 +122,8 @@ def both(loc: str, look: str = "gold", extra: str = "") -> str:
 
 # ---------------------------------------------------------------- the menu, the phone menu and the footer
 
-FEAT = [("Missed-call text-back", "New callers you miss get a text asking what they need.", "features/missed-call-text-back.html"),
-        ("Quote follow-ups", "Up to three texts over 10 days. They stop when your customer answers.", "features/lead-follow-up.html"),
+FEAT = [("Missed-call text-back", "NPS texts new callers back and sums up what they need.", "features/missed-call-text-back.html"),
+        ("Quote follow-ups", "NPS checks in on your quotes, so you don't have to chase.", "features/lead-follow-up.html"),
         ("Google review requests", 'Tap "Job done" and your customer gets your Google link.', "features/review-automation.html"),
         ("Managed website", "We build it and look after it.", "features/website.html")]
 SFEAT = [("Estimates and online approvals", "Your customer reads the price and says yes on their phone.", "features/estimates.html"),
@@ -186,7 +187,7 @@ HEADER = f'''<header class="nav" data-nosnippet>
 {_panel("Guides", _list_panel("Plain answers, no sales talk.", "Missed calls, quotes, Google Maps and websites.", GUIDES_MENU))}
 {_panel("About us", _list_panel("Built for the businesses that build everything else.", F.POSITIONING, ABOUT_MENU))}
 </nav>
-<div class="nav-cta"><a class="plain" href="{F.APP_LOGIN_URL}">Sign in</a><a class="btn btn-gold btn-sm" href="{F.BOOK_PAGE}" data-cta-loc="nav">{F.DEMO_LABEL}</a></div>
+<div class="nav-cta"><a class="plain" href="{F.APP_LOGIN_URL}">{LOGIN}Sign in</a><a class="btn btn-gold btn-sm" href="{F.BOOK_PAGE}" data-cta-loc="nav">{F.DEMO_LABEL}</a></div>
 <a class="btn btn-gold btn-sm nav-start" href="{F.BOOK_PAGE}" data-cta-loc="nav">{F.DEMO_LABEL}</a>
 <button class="burger" id="burger" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="mnav">{BURGER}</button>
 </div>
@@ -200,7 +201,7 @@ MNAV = f'''<div class="mnav" id="mnav" role="dialog" aria-modal="true" aria-labe
 <h2>The plans</h2><ul>{_links([("NPS Essentials", "essentials.html"), ("NPS Solo", "solo.html"), ("Pricing", "pricing.html")])}</ul>
 <h2>In both plans</h2><ul>{_links(_names(FEAT))}</ul>
 <h2>In NPS Solo</h2><ul>{_links(_names(SFEAT))}</ul>
-<h2>More</h2><ul>{_links([("Trades", "trades/"), ("How it starts", "how.html"), ("Guides", "blog/"), ("About us", "about.html"), ("Contact", "contact.html"), ("Sign in", F.APP_LOGIN_URL)])}</ul>
+<h2>More</h2><ul>{_links([("Trades", "trades/"), ("How it starts", "how.html"), ("Guides", "blog/"), ("About us", "about.html"), ("Contact", "contact.html")])}<li><a class="signin" href="{F.APP_LOGIN_URL}">{LOGIN}Sign in</a></li></ul>
 </nav></div>'''
 
 # The click counter, on every page with the footer. The page's own places are named by data-cta-loc.
@@ -228,6 +229,14 @@ FOOT = f'''<footer class="foot"><div class="wrap">
 
 BAR = '''<p class="bar" aria-hidden="true"><b>9:41</b><i></i><svg viewBox="0 0 46 12" fill="currentColor"><rect y="7" width="3" height="5" rx="1"/><rect x="4" y="5" width="3" height="7" rx="1"/><rect x="8" y="2.5" width="3" height="9.5" rx="1"/><rect x="12" width="3" height="12" rx="1"/><rect x="22" y="1" width="21" height="10.5" rx="3"/><rect x="44" y="4" width="1.8" height="4.5" rx=".9"/></svg></p>'''
 EXAMPLE_LABEL = E["label"]
+
+
+def website_pic(label: bool = True) -> str:
+    """An example website we could build, on a laptop and a phone. One picture, see-through around the edges."""
+    cap = '<figcaption class="small">Example, not a real business</figcaption>' if label else ""
+    img = ('<img src="img/site/home-website.webp" alt="An example landscaping website on a laptop and on a phone: a stone patio with a fire pit, '
+           'and a button to get a free estimate" loading="lazy">')
+    return f'<figure class="site-pic">{img}{cap}</figure>' if label else img
 
 
 def phone(img: str, alt: str, lazy: bool = False) -> str:
@@ -426,12 +435,16 @@ def plan_card(plan: str, loc: str, h: str = "h2") -> str:
     return f'''<article class="plan full {plan}" data-plan data-m="{m}" data-y="{y}"><header><{h} class="plan-n">{p["label"]}</{h}><p>{p["fit"]}</p></header><div><p class="plan-price"><span data-amt>{m}</span> <small><span data-per>CAD a month</span><br><span data-alt>or {y} CAD a year: {F.ANNUAL_NOTE}</span></small></p><h3 class="inc">What's included</h3><ul>{li}</ul>{extra}{trial(loc, plan)}<p class="small">{F.TRIAL_SMALL}</p>{place()}</div></article>'''
 
 
+def _month(p) -> str:
+    return (f'<p class="plan-price"><span>{p["monthly_text"]}<i>/month</i></span> <small>CAD, or<br>{p["annual_text"]} CAD a year</small></p>')
+
+
 def short_cards(loc: str) -> str:
     """Both plans, short: the pair on the homepage. For trade and city pages too; put under_cards() below them."""
     e, s = F.ESSENTIALS, F.SOLO
     return f'''<div class="plans">
-<article class="plan"><header><h3>{e["label"]}</h3><p>Take follow-ups off your plate</p></header><div><p class="plan-price">{e["monthly_text"]} <small>CAD a month<br>or {e["annual_text"]} CAD a year</small></p><p>Keep writing quotes and invoices the way you do today. Mark a quote as sent and NPS checks in with your customer by text.</p><ul>{ul(["A website, built and looked after for you", "A local business number (your office line) and one inbox", "Missed-call texts for new callers", "Quote follow-ups", "Google review requests"])}</ul>{trial(loc)}<a class="link" href="essentials.html">Explore Essentials</a></div></article>
-<article class="plan solo"><header><h3>{s["label"]}</h3><p>Run the job from your phone</p></header><div><p class="plan-price">{s["monthly_text"]} <small>CAD a month<br>or {s["annual_text"]} CAD a year</small></p><p>Start with everything in Essentials. Build the estimate, get it approved, book the visit and send the invoice.</p><ul>{ul(["<b>Everything in Essentials</b>", "Estimates your customer approves online", "Visits, reminders, notes and photos", "Invoices and payment tracking", "What each job made you"])}</ul>{trial(loc)}<a class="link" href="solo.html">Explore Solo</a></div></article>
+<article class="plan"><header><h3>{e["label"]}</h3><p>Keep quoting the way you do now.</p></header><div>{_month(e)}<p>Write quotes and invoices in the tools you already use. Mark a quote as sent in NPS to start automatic follow-ups.</p><ul>{ul(["Missed calls texted back and summed up", "Quotes followed up for you", "Google review requests after the job"])}</ul>{trial(loc)}<a class="link" href="essentials.html">Explore Essentials</a></div></article>
+<article class="plan solo"><header><h3>{s["label"]}</h3><p>Quote, schedule and invoice in NPS.</p></header><div>{_month(s)}<p>Everything in Essentials, plus the tools to build a quote, book the work and send the invoice from your phone.</p><ul>{ul(["Quotes your customer approves online", "Your schedule, with visit reminders", "Invoices, and who still owes you", "What each job made you"])}</ul>{trial(loc)}<a class="link" href="solo.html">Explore Solo</a></div></article>
 </div>'''
 
 

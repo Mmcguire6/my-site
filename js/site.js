@@ -103,8 +103,10 @@
     var work = function () {
       var p = $('input[name="mplan"]:checked'), k = parseFloat(String(keep.value).replace(/[$,\s]/g, ""));
       if (!(k > 0) || !isFinite(k)) { ans.textContent = "Enter an amount to see the answer."; return; }
-      var n = Math.ceil(+p.value / k - 1e-9);
-      ans.innerHTML = "<b>" + n.toLocaleString("en-CA") + "</b> extra job" + (n === 1 ? "" : "s") + " a month would cover " + p.getAttribute("data-name") + ".";
+      var n = Math.ceil(+p.value / k - 1e-9), left = Math.round((n * k - p.value) * 100) / 100;
+      var money = function (x) { return "$" + x.toLocaleString("en-CA", x % 1 ? { minimumFractionDigits: 2, maximumFractionDigits: 2 } : {}); };
+      ans.innerHTML = "<b>" + (n === 1 ? "Just one extra job" : n.toLocaleString("en-CA") + " extra jobs") + " a month.</b> <span>That would cover your " +
+        money(+p.value) + " subscription" + (left > 0 ? " with " + money(left) + " left over." : ".") + "</span>";
     };
     keep.addEventListener("input", work); $$('input[name="mplan"]').forEach(function (r) { r.addEventListener("change", work); }); work();
   }

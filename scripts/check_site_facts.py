@@ -114,6 +114,8 @@ SKIP_DIRS = {"work", "campground", "blog_posts", "docs", "seo", "scripts", "netl
 REVIEWED = [
     # The owner's own homepage top has no "(NPS)" in it; the header beside it says Northern Peak Systems.
     ("index.html", "nps-explained", r"."),
+    # He took the trial small print out from under the first button (December 29, 2026). It stays by the prices and the last button.
+    ("index.html", "trial-button", r"Run your business"),
     # Advice to contractors about their OWN guarantee, not an NPS promise.
     ("blog/contractor-website-not-getting-leads.*", "guarantee", r"any guarantee right on the page"),
     # Warning about agencies that promise rankings, quoting Google.

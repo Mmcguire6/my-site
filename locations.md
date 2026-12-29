@@ -57,7 +57,7 @@ Each step says if it's in both plans or in NPS Solo.
 
 ## Based in Edmonton. Built for Canadian trades.
 
-Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan.
+Northern Peak Systems (NPS) is field service software for Canadian trades, built for the person who does the work and runs the business. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan.
 
 You need new callers to hear from you when you can't pick up, and your quotes followed up. With NPS Solo, the invoice goes while you still remember the job. None of that needs a meeting: a free 15-minute demo over Google Meet, and a short list.
 

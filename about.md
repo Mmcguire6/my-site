@@ -6,7 +6,7 @@ Northern Peak Systems · https://northernpeaksystems.ca/about · Plain-text copy
 
 ---
 
-Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan. Based in Edmonton, Alberta.
+Northern Peak Systems (NPS) is field service software for Canadian trades, built for the person who does the work and runs the business. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan. Based in Edmonton, Alberta.
 
 No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
 
@@ -27,8 +27,8 @@ NPS Essentials texts new callers back and follows up on your quotes. NPS Solo ad
 
 ### In both plans
 
-- [**Missed-call text-back** New callers you miss get a text asking what they need.](https://northernpeaksystems.ca/features/missed-call-text-back)
-- [**Quote follow-ups** Up to three texts over 10 days. They stop when your customer answers.](https://northernpeaksystems.ca/features/lead-follow-up)
+- [**Missed-call text-back** NPS texts new callers back and sums up what they need.](https://northernpeaksystems.ca/features/missed-call-text-back)
+- [**Quote follow-ups** NPS checks in on your quotes, so you don't have to chase.](https://northernpeaksystems.ca/features/lead-follow-up)
 - [**Google review requests** Tap "Job done" and your customer gets your Google link.](https://northernpeaksystems.ca/features/review-automation)
 - [**Managed website** We build it and look after it.](https://northernpeaksystems.ca/features/website)
 

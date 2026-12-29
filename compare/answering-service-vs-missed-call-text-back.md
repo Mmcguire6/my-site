@@ -81,7 +81,7 @@ If you're weighing the whole missed-call problem, not just this choice, start wi
 
 ## What Northern Peak does
 
-Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan.
+Northern Peak Systems (NPS) is field service software for Canadian trades, built for the person who does the work and runs the business. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan.
 
 Missed-call text-back is in both plans. NPS Essentials is $147 CAD a month and NPS Solo is $247 CAD a month, with no contract and no setup fee. Based in Edmonton, Alberta. The demo is free: 15 minutes over Google Meet.
 
