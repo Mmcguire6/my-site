@@ -216,7 +216,7 @@ Cancel any time; there's no contract and no cancellation fee. Before your line g
 
 ### What happens to my invoices if I leave?
 
-With NPS Solo, you can download a list of your invoices and payments for 30 days after your plan ends. Save a copy of any invoice you want to keep before then.
+With NPS Solo, you can download a list of your invoices and payments for 90 days after your plan ends. Save a copy of any invoice you want to keep before then.
 
 ### Already a customer?
 

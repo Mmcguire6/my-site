@@ -204,7 +204,7 @@ def topics():
            "remove the card you saved. After it goes live, cancel in your account under Settings, then Billing. Your plan runs to the end of the period you've "
            "paid for, then stops. You keep your web address and the words and photos you gave us, and you can download your customer list.", "cancel"),
         _q("What happens to my invoices if I leave?",
-           "With NPS Solo, you can download a list of your invoices and payments for 30 days after your plan ends. Save a copy of any invoice you want to keep "
+           "With NPS Solo, you can download a list of your invoices and payments for 90 days after your plan ends. Save a copy of any invoice you want to keep "
            "before then."),
         _q("Already a customer?",
            f'You keep your current price and terms. To move to {e["label"]} or {s["label"]}, reply to any of our emails.'),
