@@ -776,7 +776,8 @@
   to = "/about"
   status = 301
 
-# Articles that were taken down: each leads to the page that answers the same question now.
+# Draft articles that were never on the live site (they are in old sitemaps on the draft branches). Not forced, so if
+# one is published at its address, the article wins.
 [[redirects]]
   from = "/blog/bad-reviews-costing-you-jobs"
   to = "/features/review-automation"

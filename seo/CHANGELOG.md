@@ -349,7 +349,7 @@ Before the push, save Search Console's last 28 days for every page. Compare afte
 | 2026-12-29 | /essentials, /solo | New: one page for each plan. | /platform described one plan | - |
 | 2026-12-29 | /features/estimates, /features/invoices | New pages. | NPS Solo | online estimates for plumbers; invoicing for plumbers |
 | 2026-12-29 | /pricing, /how, /faq, /about, /contact, /book, /features/*, /trades/*, /compare/*, /locations/*, /blog/* | Rewritten for both plans. Titles marked "keep" in the copy, all six article titles, their addresses and their publish dates are unchanged. | Both plans | as before |
-| 2026-12-29 | /platform, /work | Come down. /platform leads to /essentials, /work to /about. /portfolio, /closecombat and /datafuse lead straight to /about. Nine old articles and three old example pages that opened a 404 now lead to the page that answers the same question. | One step for every old address | - |
+| 2026-12-29 | /platform, /work | Come down. /platform leads to /essentials, /work to /about. /portfolio, /closecombat and /datafuse lead straight to /about. Three old example pages, and the addresses of nine draft articles that were never live, lead to a page that fits instead of a 404. | One step for every old address | - |
 | 2026-12-29 | sitemap.xml, llms.txt, *.md | Made by scripts/site/site_files.py in every build. 35 pages. Plain-text copies added for both plan pages, estimates, scheduling and invoices; platform.md is gone. | Same words everywhere | - |
 
 After the push: inspect and request indexing for /, /pricing, /essentials, /solo, /features/missed-call-text-back, /features/estimates, /features/invoices and the three trade pages.
