@@ -6,10 +6,12 @@ description: Your website gets visitors but the phone stays quiet? Here are 7 re
 keyword: contractor website not getting leads
 category: Lead Generation
 date: 2026-06-24
-modified: 2026-12-22
+modified: 2026-12-29
 read_time: 9
+topic: Websites
+image: site/trade-carpentry
 cta_title: Want a site that <em>turns visitors into customers?</em>
-cta_lead: We build fast, clear websites that make it dead-simple to call or ask for a quote, backed by follow-up that makes sure no lead goes cold.
+cta_lead: We build your website and look after it, and new callers you miss get a text back.
 ---
 
 Most people who land on a contractor website look once and leave, and you never even know they were there.
@@ -68,7 +70,7 @@ Fix those seven and the calls start coming, which exposes the last, most expensi
 
 A website that generates leads you never answer is only half a system.
 
-**The fix:** With [NPS Essentials](../platform.html), your website doesn't stop at the page. When a call comes in and you can't grab it, [Missed Call Text-Back](../features/missed-call-text-back.html) sends the caller a text within seconds so the lead doesn't cool off, and [Estimate Follow-Up](../features/lead-follow-up.html) keeps checking in on open quotes while you're up a ladder. The website brings the lead to the door; the follow-up makes sure it doesn't wander off.
+**The fix:** On either of [our plans](../pricing.html#plans), a new caller you can't pick up for gets [a text asking what they need](../features/missed-call-text-back.html), and a quote that goes quiet gets [up to three follow-ups](../features/lead-follow-up.html). The website brings them to the door. This is what happens when you're up a ladder and they knock.
 
 ## Where to start
 

@@ -6,10 +6,12 @@ description: Business not showing on Google Maps, or did it disappear? The commo
 keyword: why isn't my business showing up on google maps
 category: Local SEO
 date: 2026-07-16
-modified: 2026-12-22
+modified: 2026-12-29
 read_time: 10
+topic: Google Maps
+image: site/trade-hvac
 cta_title: Want to get found by the customers <em>closest to you?</em>
-cta_lead: We build fast, local-first websites with real service and city pages that back up your Google listing, every missed call gets a text back in seconds, and every happy customer gets an automatic review request.
+cta_lead: We build your website with your services and your towns on it, new callers you miss get a text back, and one tap asks a happy customer for a Google review.
 ---
 
 When someone in your town searches "roofer near me" or "furnace repair Edmonton," Google shows a map with a few businesses pinned on it. That map pack is often the first thing a homeowner sees, and the businesses in it are the first ones they call.
@@ -67,7 +69,7 @@ A profile with just a name and phone number looks abandoned next to one with pho
 
 ### 5. Get reviews steadily, not in bursts
 
-Google says more reviews and positive ratings can help your local ranking ([Google, checked Dec 2026](https://support.google.com/business/answer/7091)), and reviews are what homeowners judge you on. In BrightLocal's 2026 Local Consumer Review Survey, **68% of consumers said they'll only use a business with four or more stars**, up from 55% in 2025 ([BrightLocal, 2026](https://www.brightlocal.com/research/local-consumer-review-survey/)). Build a habit of asking every happy customer, and make it one tap: a short link you text them when the job's done. Steady and recent beats a big pile of old. See [Reputation Management](../features/review-automation.html).
+Google says more reviews and positive ratings can help your local ranking ([Google, checked Dec 2026](https://support.google.com/business/answer/7091)), and reviews are what homeowners judge you on. In BrightLocal's 2026 Local Consumer Review Survey, **68% of consumers said they'll only use a business with four or more stars**, up from 55% in 2025 ([BrightLocal, 2026](https://www.brightlocal.com/research/local-consumer-review-survey/)). Build a habit of asking every happy customer, and make it one tap: a short link you text them when the job's done. Steady and recent beats a big pile of old. See [Google review requests](../features/review-automation.html).
 
 ### 6. Back your listing with a website that has real local pages
 
@@ -89,9 +91,9 @@ In order of impact:
 
 Ranking on Google Maps isn't luck. It's a checklist most local businesses never finish. Finish it, and you give yourself a real shot at being one of the few businesses the whole town sees first.
 
-## How Northern Peak Systems helps trades across Canada get found
+## How Northern Peak Systems helps trades get found
 
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades. [NPS Essentials](../platform.html) includes a website built and looked after for you, with your services and the towns you serve on its pages to back up your listing, and [Reputation Management](../features/review-automation.html) sends those review requests for you after every job. Getting found only pays off if you answer, so when Maps sends you a call you can't take, the caller gets [a text back in seconds](../features/missed-call-text-back.html). Here's how to [stop losing jobs from missed calls](stop-losing-jobs-to-missed-calls.html), and what's in the plan on our [pricing page](../pricing.html). Pricing and setup questions are answered in [the FAQ](../faq.html).
+Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan. Both plans include a website with your services and the towns you serve on it, and [one tap that asks a happy customer for a Google review](../features/review-automation.html). When Maps sends you a new caller and you can't pick up, they get [a text back](../features/missed-call-text-back.html). Here's how to [stop losing jobs from missed calls](stop-losing-jobs-to-missed-calls.html). What's in each plan is on our [pricing page](../pricing.html). Pricing and setup questions are answered in [the FAQ](../faq.html).
 
 ## Frequently asked questions
 

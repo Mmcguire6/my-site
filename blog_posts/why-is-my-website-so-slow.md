@@ -6,9 +6,11 @@ description: A slow website costs you customers and rankings. Here's what makes 
 keyword: why is my website slow
 category: Performance
 date: 2026-06-08
-modified: 2026-10-21
+modified: 2026-12-29
 read_time: 8
-cta_lead: Every website we build is hand-coded with no page-builder weight, so it starts fast and stays fast.
+topic: Websites
+image: site/electrician
+cta_lead: We build your website and look after it, so it isn't one more thing you have to fix.
 ---
 
 You click your own website, it loads, and it feels fine. So why does everyone keep telling you it's slow?
@@ -71,8 +73,6 @@ In rough order of impact:
 4. **Cut the bloat at the source.** There's a ceiling to how fast a plugin-heavy page builder can go. Past a point, the highest-impact fix is a leaner foundation: a site built only from the code it actually needs.
 
 That last point is the honest one. You can optimize a heavy site a long way, but you can't out-optimize an architecture that's working against you. A page that ships only the HTML, CSS, and images it needs, with no plugin sprawl and no page-builder overhead, starts fast and stays fast, because there's simply less to load.
-
-That's the approach behind [every site we build](../pricing.html): hand-coded, with no page-builder weight. Not because speed is a bragging right, but because it's the cheapest marketing you'll ever do. Every tenth of a second you give back to your customer, they give back to you in attention.
 
 Speed gets the customer to call. Answering is the other half: here's how trades [stop losing jobs to missed calls](stop-losing-jobs-to-missed-calls.html).
 
