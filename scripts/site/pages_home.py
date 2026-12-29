@@ -39,7 +39,7 @@ def build():
     main = f'''
 <section class="hero"><picture class="hero-bg"><source media="(max-width:959px)" srcset="img/site/hero-van-m.webp" width="1223" height="793"><img src="img/site/hero-van.webp" alt="A tradesman beside his open van at the end of the day, smiling at his phone" width="1983" height="793" fetchpriority="high"></picture>
 <div class="hero-in"><div class="hero-txt">
-<p class="kind">{K.LEAF}Northern Peak Systems (NPS)<i> · </i><span>Field service software for Canadian trades</span></p>
+<p class="kind">{K.LEAF}Built for Canadian trades</p>
 <h1>Run your business <em>from the jobsite.</em></h1>
 <p class="lede">Catch missed calls and follow up on quotes with <b>NPS&nbsp;Essentials</b>. Add estimates, scheduling and invoicing with <b>NPS&nbsp;Solo</b>.</p>
 <div class="acts">{K.trial("home-hero")}<a class="btn btn-line" href="#pricing">Compare plans</a></div>

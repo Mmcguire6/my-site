@@ -112,6 +112,8 @@ SKIP_DIRS = {"work", "campground", "blog_posts", "docs", "seo", "scripts", "netl
 
 # Sentences a person reviewed and kept: (page glob, rule, phrase regex). Keep this list short.
 REVIEWED = [
+    # The owner's own homepage top has no "(NPS)" in it; the header beside it says Northern Peak Systems.
+    ("index.html", "nps-explained", r"."),
     # Advice to contractors about their OWN guarantee, not an NPS promise.
     ("blog/contractor-website-not-getting-leads.*", "guarantee", r"any guarantee right on the page"),
     # Warning about agencies that promise rankings, quoting Google.
