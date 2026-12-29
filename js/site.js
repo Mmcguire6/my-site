@@ -1,0 +1,67 @@
+/* Menu, the example estimate and the calculator. Every page works without it: links are links, the estimate shows its
+   first total, and the calculator says what to enter. */
+(function () {
+  var d = document, $ = function (s, r) { return (r || d).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || d).querySelectorAll(s)); };
+  var yr = $("#yr"); if (yr) yr.textContent = new Date().getFullYear();
+
+  // Wide menu: opens on click or on hover with a mouse; Escape closes it and gives the focus back.
+  var dds = $$(".dd"), hover = window.matchMedia("(hover:hover) and (min-width:1120px)");
+  function set(dd, on) { dd.classList.toggle("open", on); $("button", dd).setAttribute("aria-expanded", on ? "true" : "false"); }
+  function closeAll(but) { dds.forEach(function (x) { if (x !== but) set(x, false); }); }
+  dds.forEach(function (dd) {
+    var t, b = $("button", dd);
+    b.addEventListener("click", function (e) {
+      if (hover.matches && e.detail && dd.classList.contains("open")) return; // the mouse already opened it
+      var on = !dd.classList.contains("open"); closeAll(dd); set(dd, on);
+    });
+    dd.addEventListener("mouseenter", function () { if (hover.matches) { clearTimeout(t); closeAll(dd); set(dd, true); } });
+    dd.addEventListener("mouseleave", function () { if (hover.matches) t = setTimeout(function () { set(dd, false); }, 160); });
+    dd.addEventListener("focusout", function (e) { if (e.relatedTarget && !dd.contains(e.relatedTarget)) set(dd, false); });
+    dd.addEventListener("keydown", function (e) { if (e.key === "Escape" && dd.classList.contains("open")) { set(dd, false); b.focus(); } });
+  });
+  d.addEventListener("click", function (e) { if (!e.target.closest(".dd")) closeAll(); });
+
+  // Phone menu: keeps the focus inside while open.
+  var m = $("#mnav"), open = $("#burger"), shut = $("#mclose");
+  if (m && open && shut) {
+    var toggle = function (on, keep) {
+      m.classList.toggle("open", on); on ? m.removeAttribute("inert") : m.setAttribute("inert", "");
+      open.setAttribute("aria-expanded", on ? "true" : "false"); d.documentElement.style.overflow = on ? "hidden" : "";
+      if (on) shut.focus(); else if (!keep) open.focus();
+    };
+    open.addEventListener("click", function () { toggle(true); });
+    shut.addEventListener("click", function () { toggle(false); });
+    $$("a", m).forEach(function (a) { a.addEventListener("click", function () { toggle(false, true); }); });
+    m.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") return toggle(false);
+      if (e.key !== "Tab") return;
+      var f = $$("a[href],button", m), first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && d.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && d.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+    window.matchMedia("(min-width:1120px)").addEventListener("change", function (e) { if (e.matches && m.classList.contains("open")) toggle(false, true); });
+  }
+
+  // The example estimate. Whole cents, 5% GST on every line.
+  var valve = $("#valve");
+  if (valve) {
+    var cents = function (c) { return "$" + (c / 100).toLocaleString("en-CA", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+    var total = function () {
+      var sub = 318000 + 37500 + (valve.checked ? 64500 : 0), gst = Math.round(sub * 0.05);
+      $("#est-gst").textContent = cents(gst); $("#est-total").textContent = cents(sub + gst); $("#est-ok").textContent = cents(sub + gst);
+    };
+    valve.addEventListener("change", total); total();
+  }
+
+  // The calculator: whole jobs, rounded up; nothing shown for an empty, zero or broken amount.
+  var keep = $("#keep");
+  if (keep) {
+    var ans = $("#ans"), work = function () {
+      var p = $('input[name="mplan"]:checked'), k = parseFloat(String(keep.value).replace(/[$,\s]/g, ""));
+      if (!(k > 0) || !isFinite(k)) { ans.textContent = "Enter an amount to see the answer."; return; }
+      var n = Math.ceil(+p.value / k - 1e-9);
+      ans.innerHTML = "<b>" + n.toLocaleString("en-CA") + "</b> extra job" + (n === 1 ? "" : "s") + " a month would cover " + p.getAttribute("data-name") + ".";
+    };
+    keep.addEventListener("input", work); $$('input[name="mplan"]').forEach(function (r) { r.addEventListener("change", work); }); work();
+  }
+})();

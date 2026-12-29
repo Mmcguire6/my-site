@@ -16,3 +16,11 @@ Creative Commons / CC0 photos sourced via Openverse (Flickr + StockSnap), croppe
 - `img/trades/decks-fences.webp` — Patio Backyard by Jay Mantri, licensed CC0/Public Domain, via Openverse: https://stocksnap.io/photo/patio-backyard-F1AFB213E7
 - `img/trades/tree-service.webp` — Tree Service Photography by jacobavanzato, licensed CC BY, via Openverse: https://www.flickr.com/photos/98915111@N02/15991012910
 - `img/trades/renovations.webp` — Kitchen Interior by Matt Bango, licensed CC0/Public Domain, via Openverse: https://stocksnap.io/photo/kitchen-interior-3ZX53UFU8B
+
+## New homepage photos (img/site)
+
+- `painter.webp`: Guy Man by Michal Jarmoluk, CC0, https://stocksnap.io/photo/guy-man-Q67DPDQSC1
+- `electrician.webp`: Electrician Electricity by Michal Jarmoluk, CC0, https://stocksnap.io/photo/electrician-electricity-5OFPE51CY7
+- `contractor.webp`: Construction Worker by Leeroy, CC0, https://stocksnap.io/photo/construction-worker-6B70C91911
+- `hvac.webp`: 379th ECES HVAC technicians combat rising temperatures (8502255), U.S. Air Force photo by Airman 1st Class Derrick Bole, public domain, https://commons.wikimedia.org/wiki/File:379th_ECES_HVAC_technicians_combat_rising_temperatures_(8502255).jpg
+- `app-missed-call.webp`: our own app, made-up customer
