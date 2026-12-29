@@ -26,4 +26,5 @@ Creative Commons / CC0 photos sourced via Openverse (Flickr + StockSnap), croppe
 - `hero-van.webp`, `hero-van-m.webp`: picture supplied by the owner, 2026-12-29
 - `trade-carpentry.webp`, `trade-concrete.webp`, `trade-electrical.webp`, `trade-hvac.webp`, `trade-landscaping.webp`, `trade-painting.webp`, `trade-plumbing.webp`, `trade-roofing.webp`: pictures supplied by the owner, 2026-12-29
 - `app-inbox.webp`: our own app, made-up customers
+- `est-phone`, `est-clear`, `est-without`, `est-with`, `est-approve`, `est-ask`, `est-yes` (.webp): our own app, made-up customer (estimates page)
 - Font: Barlow Condensed (Jeremy Tribby), SIL Open Font License 1.1, Google Fonts

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Fail when a built page, or the app catalogue, disagrees with site_facts.py (NPS Essentials, 2026-12-22).
+"""Fail when a built page, or the app catalogue, disagrees with site_facts.py (both plans, 2026-12-29).
 
 Run from anywhere (isolated mode is fine; the script finds site_facts.py itself):
 
@@ -14,10 +14,10 @@ Built pages: every .html outside work/, campground/ and the source folders, each
 the <title>, meta content, alt / aria-label / title / placeholder attributes and the JSON-LD (inline scripts and
 CSS are skipped, except the script rule below). It fails on:
 
-  retired-price     $97, $297, $247, $2,470, $397, $3,970 (and any unsold plan price read from the app catalogue)
-  period-price      a "$X a month" / "$X/month" that isn't $147, or a "$X a year" that isn't $1,470
-  offer-price       a JSON-LD Offer whose price isn't 147 or 1470 CAD; a JSON-LD block that doesn't parse
-  plan-name         The Peak System, Peak (not "Northern Peak"), Base System / Base, NPS Solo, NPS Team,
+  retired-price     $97, $297, $397, $3,970 (and any unsold plan price read from the app catalogue)
+  period-price      a "$X a month" / "$X/month" that isn't $147 or $247, or a "$X a year" that isn't $1,470 or $2,470
+  offer-price       a JSON-LD Offer whose price isn't one of those four, in CAD; a JSON-LD block that doesn't parse
+  plan-name         The Peak System, Peak (not "Northern Peak"), Base System / Base, NPS Team,
                     or a misspelt "NPS Essential"
   trial             a trial of any length but 14 days, "charged at checkout", "first month is charged", or a
                     "Your 14 days start ..." sentence that isn't the approved trial line
@@ -25,7 +25,7 @@ CSS are skipped, except the script rule below). It fails on:
   integrations      any integration claim (not built)
   live-in-days      the retired "7-10 days" go-live promise
   old-checkout      a link to /api/checkout or /start/... (retired 2026-12-22)
-  signup-closed     a link to the app's /start while site_facts.APP_SIGNUP_URL is empty
+  signup-closed     a link to the app's /start while site_facts.SIGNUP_OPEN is False, or one that names no sold plan
   script-price      a retired plan key or price inside an inline script (tracking values, calculators)
   reactivation      while site_facts.REACTIVATION_SOLD is False (Matt, 2026-12-22): any claim that past customers are
                     reminded, reactivated or brought back (plan lists, pricing cards, JSON-LD, llms.txt, FAQs), the
@@ -51,11 +51,41 @@ CSS are skipped, except the script rule below). It fails on:
   followup-wording  an open-ended follow-up promise: "until the customer replies", "until they answer / say yes or
                     no / book", "follows up forever", "never stops"; the app sends up to three over 10 days
 
+Added 2026-12-29 (D:/np-wt/setup/website/11-build-changes.md, part 5):
+
+  trial-button      "Start your free trial" that goes anywhere but pricing#plans or a sign-up link, that stands without
+                    TRIAL_SMALL in its section (header: TOP_STRIP or the phone menu), that doesn't carry the plan on
+                    /essentials and /solo, or that appears at all while SIGNUP_OPEN is False
+  button-names      "Get Started", "See the two plans", "Sign up, $0" or "Book a Demo" on a button
+  retired-lines     "Catch the next job", "One plan", "across Canada", "Atlantic Canada" and their like; TODO
+  price-cad         one of the four prices without CAD in its sentence, card or description (CA$ is fine)
+  price-tax         "No GST added", "the price you see is the full price", or a plan card on a page without PRICE_NOTE
+  where             a plan card without the current SOLD_WHERE line, the other value's words anywhere, or hidden data
+                    that sells anywhere but the open provinces
+  example-names     old example businesses, or a made-up number outside 555-0100 to 555-0199
+  nps-explained     the first "NPS" in the main part with no "Northern Peak Systems" before it or beside it
+  own-phone         "on your own phone" beside try, test or call
+  hours             "24/7" or "opens 24" about us, "business day", opening hours in the hidden data
+  trial-once        TRIAL_LINE twice in one section (each plan card may have its own)
+  voice             seamless, streamline, all-in-one, powerful
+  both-plans        a page that sells and doesn't name both plans with their prices
+  missed-call       "every missed call": only new callers get the text
+  zapier, books     Zapier; QuickBooks while BOOKS_ON is False (an article may name it)
+  check-in          "check-in" outside an example text: quotes get follow-ups
+  solo-named        a Solo feature on a page, or in its description, that never says NPS Solo
+  offer-mix         both plans' prices in one hidden entry, or an Essentials entry that mentions Solo's features
+
+Pages in site_facts.RETIRED_PAGES (work.html, platform.html) are still in the folder and are skipped.
+
+    python -I scripts/check_site_facts.py --root DIR       a trial copy made with scripts/site/build.py --out DIR
+                                                           (set NPS_TRY_SOLD_WHERE / NPS_TRY_SIGNUP to match it)
+
 The legacy clause in terms.html is skipped when it sits between <!-- legacy-plans:start --> and
 <!-- legacy-plans:end -->. A sentence a person has reviewed and kept goes in REVIEWED below (page, rule, phrase).
 
-App catalogue checks (northern-peak/packages/core/src, read only): Essentials' label, monthly and yearly price,
-that it is on sale, TRIAL_DAYS, the reassurance line and the yearly note, the app's Essentials plan lines, and the
+App catalogue checks (northern-peak/packages/core/src, read only; the default folder is an older copy, so point
+--app-src at the released app): each sold plan's label, monthly and yearly price, that it is on sale, its lines when the
+app has them, the app's list of open provinces against SOLD_WHERE when the app has one, TRIAL_DAYS, the reassurance line and the yearly note, the app's Essentials plan lines, and the
 quote follow-up days (send-window.ts FOLLOWUP_OFFSETS_DAYS against site_facts.FOLLOWUP_DAYS). A plan line in
 site_facts.APP_LINES_PENDING_REMOVAL that the app still lists is a NOTE, not a failure (the app drops it at its next
 merge); so is the app's "Move my number over" setup choice, and any number status for porting in the app's types.
@@ -68,6 +98,7 @@ import html as htmllib
 import json
 import re
 import sys
+from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -81,6 +112,9 @@ SKIP_DIRS = {"work", "campground", "blog_posts", "docs", "seo", "scripts", "netl
 
 # Sentences a person reviewed and kept: (page glob, rule, phrase regex). Keep this list short.
 REVIEWED = [
+    # The owner's own homepage top: his shorter small line under the button, and no "(NPS)" in the picture he approved.
+    ("index.html", "trial-button", r"without the small line in its section: .*Built for Canadian trades"),
+    ("index.html", "nps-explained", r"."),
     # Advice to contractors about their OWN guarantee, not an NPS promise.
     ("blog/contractor-website-not-getting-leads.*", "guarantee", r"any guarantee right on the page"),
     # Warning about agencies that promise rankings, quoting Google.
@@ -105,6 +139,7 @@ class AppCatalog:
         self.followup_days: tuple[int, ...] | None = None
         self.number_choices: tuple[str, ...] = ()
         self.porting_statuses: tuple[str, ...] = ()
+        self.provinces: tuple[str, ...] | None = None
 
     @classmethod
     def load(cls, src: Path) -> "AppCatalog | None":
@@ -148,6 +183,11 @@ class AppCatalog:
         if window.is_file():
             if fo := re.search(r"FOLLOWUP_OFFSETS_DAYS\s*=\s*\[([\d,\s]+)\]", window.read_text(encoding="utf-8")):
                 cat.followup_days = tuple(int(x) for x in re.findall(r"\d+", fo.group(1)))
+        for ts in sorted(src.glob("*.ts")):
+            found = re.search(r"\b(?:OPEN|SOLD)_PROVINCES\b[^=\n]*=\s*(?:new Set\()?\[([^\]]*)\]", ts.read_text(encoding="utf-8"))
+            if found:
+                cat.provinces = tuple(re.findall(r'"([A-Z]{2})"', found.group(1)))
+                break
         types = src / "types.ts"
         if types.is_file():
             if ns := re.search(r"NUMBER_STATUSES\s*=\s*\[([^\]]*)\]", types.read_text(encoding="utf-8")):
@@ -179,17 +219,29 @@ class AppCatalog:
 def check_app(cat: AppCatalog) -> tuple[list[str], list[str]]:
     """(failures, notes) comparing site_facts with the app catalogue."""
     fails, notes = [], []
+    for key, p in F.PLANS.items():
+        app = cat.plans.get(key)
+        if not app:
+            fails.append(f"app catalogue has no '{key}' plan")
+            continue
+        for what, theirs, ours in (("label", app.get("label"), p["label"]),
+                                   ("monthly price in cents", app.get("monthly"), p["monthly"] * 100),
+                                   ("yearly price in cents", app.get("annual"), p["annual"] * 100)):
+            if theirs != ours:
+                fails.append(f"{key} {what}: app {theirs!r}, site {ours!r}")
+        if not app.get("sellable"):
+            fails.append(f"the site sells {p['label']} and the app doesn't yet ('{key}' has sellable: false)")
+        if key != F.PLAN_KEY and not app.get("lines"):
+            notes.append(f"the app has no sign-up lines for {p['label']} to compare with the site's")
+        elif key == "solo" and tuple(app["lines"]) != F.SOLO_LINES:
+            fails.append(f"NPS Solo lines differ: app {app['lines']}, site {list(F.SOLO_LINES)}")
     ess = cat.plans.get(F.PLAN_KEY)
     if not ess:
-        return [f"app catalogue has no '{F.PLAN_KEY}' plan"], notes
-    if ess.get("label") != F.PLAN_LABEL:
-        fails.append(f"plan label: app {ess.get('label')!r}, site {F.PLAN_LABEL!r}")
-    if ess.get("monthly") != F.MONTHLY_CENTS:
-        fails.append(f"monthly price: app {ess.get('monthly')} cents, site {F.MONTHLY_CENTS}")
-    if ess.get("annual") != F.ANNUAL_CENTS:
-        fails.append(f"yearly price: app {ess.get('annual')} cents, site {F.ANNUAL_CENTS}")
-    if not ess.get("sellable"):
-        fails.append("app catalogue says Essentials is not on sale")
+        return fails, notes
+    if cat.provinces is None:
+        notes.append(f"the app has no list of open provinces yet; the site sells in {F.SOLD_WHERE}")
+    elif set(cat.provinces) != set(F.OPEN_PROVINCE_CODES):
+        fails.append(f"open provinces: app {sorted(cat.provinces)}, site {sorted(F.OPEN_PROVINCE_CODES)} (SOLD_WHERE = {F.SOLD_WHERE!r})")
     if cat.trial_days is not None and cat.trial_days != F.TRIAL_DAYS:
         fails.append(f"trial days: app {cat.trial_days}, site {F.TRIAL_DAYS}")
     if cat.reassurance is not None and cat.reassurance != F.TRIAL_LINE:
@@ -317,14 +369,13 @@ class Page:
 # ---------------------------------------------------------------- the rules
 
 NUM = r"\$\s?(\d{1,3}(?:,\d{3})+|\d+)(?:\.\d{2})?(?![\d,]*\d)"
-MONTHLY = re.compile(NUM + r"\s*(?:CAD\s*)?(?:/\s*mo(?:nth)?\b|a\s+month\b|per\s+month\b|each\s+month\b|monthly\b|/\s*m\b)", re.I)
-YEARLY = re.compile(NUM + r"\s*(?:CAD\s*)?(?:/\s*y(?:ea)?r\b|a\s+year\b|per\s+year\b|each\s+year\b|yearly\b|annually\b|/\s*annum\b)", re.I)
+MONTHLY = re.compile(NUM + r"\s*(?:CAD\s*)?(?:/\s*mo(?:nth)?\b|a\s+month\b|per\s+month\b|each\s+month\b|(?-i:monthly)\b|/\s*m\b)", re.I)
+YEARLY = re.compile(NUM + r"\s*(?:CAD\s*)?(?:/\s*y(?:ea)?r\b|a\s+year\b|per\s+year\b|each\s+year\b|(?-i:yearly)\b|annually\b|/\s*annum\b)", re.I)
 ANY_PRICE = re.compile(NUM)
 PLAN_NAMES = [
     (re.compile(r"\bThe\s+Peak\s+System\b|\bPeak\s+System\b"), "The Peak System (retired)"),
     (re.compile(r"(?<!Northern )(?<!Northern\n)(?<!The )\bPeak\b(?!\s+System\b)(?!\s*season)"), "Peak (retired plan name)"),
     (re.compile(r"\bBase\b(?!\s*camp)"), "Base (retired plan name)"),
-    (re.compile(r"\bNPS\s+Solo\b|\bSolo\s+plan\b"), "NPS Solo (not sold)"),
     (re.compile(r"\bNPS\s+Team\b|\bTeam\s+plan\b"), "NPS Team (not sold)"),
     (re.compile(r"\bNPS\s+Essential\b(?!s)|\bNorthern\s+Peak\s+Essentials\b"), "misspelt plan name (NPS Essentials)"),
 ]
@@ -334,7 +385,7 @@ TRIAL_SENTENCE = re.compile(r"Your\s+\d+\s+(?:free\s+)?days\s+start[^.]*\.")
 GUARANTEE = re.compile(r"\bguarantee(?:d|s)?\b", re.I)
 INTEGRATIONS = re.compile(r"\bintegrat(?:ion|ions|es|ed|ing)\b", re.I)
 LIVE_IN_DAYS = re.compile(r"\b7\s*(?:-|\u2013|\u2014|to)\s*10\s+(?:business\s+)?days\b", re.I)
-SCRIPT_PRICE = re.compile(r"(?:\b(?:value|MONTH|PRICE|price|amount)\b\s*[:=][^;\n]*?\b(97|297|247|397|2470|3970)\b)|(?:base\|peak|peak\|base|['\"](?:peak|base)['\"])")
+SCRIPT_PRICE = re.compile(r"(?:\b(?:value|MONTH|PRICE|price|amount)\b\s*[:=][^;\n]*?\b(97|297|397|3970)\b)|(?:base\|peak|peak\|base|['\"](?:peak|base)['\"])")
 OLD_CHECKOUT = re.compile(r"(?:^|/)api/checkout\b|(?:^|/)start/[a-z]")
 # Decision 3 (Matt, 2026-12-22): reminders to past customers are off public pricing while REACTIVATION_SOLD is False.
 APOS = "['\u2019]"
@@ -409,6 +460,8 @@ def check_page(page: Page, retired: set[int], findings: list):
         findings.append((page.rel, line, rule, snippet.strip()[:140]))
 
     t = page.text
+    monthly = {p["monthly"] for p in F.PLANS.values()}
+    yearly = {p["annual"] for p in F.PLANS.values()}
 
     def context(m, before=40, after=60):
         return re.sub(r"\s+", " ", t[max(0, m.start() - before):m.end() + after])
@@ -419,11 +472,11 @@ def check_page(page: Page, retired: set[int], findings: list):
             add("retired-price", m.start(), context(m))
     for m in MONTHLY.finditer(t):
         n = int(m.group(1).replace(",", ""))
-        if n != F.MONTHLY_PRICE and n not in retired:
+        if n not in monthly and n not in retired:
             add("period-price", m.start(), context(m))
     for m in YEARLY.finditer(t):
         n = int(m.group(1).replace(",", ""))
-        if n != F.ANNUAL_PRICE and n not in retired:
+        if n not in yearly and n not in retired:
             add("period-price", m.start(), context(m))
     for rx, what in PLAN_NAMES:
         for m in rx.finditer(t):
@@ -501,7 +554,7 @@ def check_page(page: Page, retired: set[int], findings: list):
         h = href.strip()
         if OLD_CHECKOUT.search(h.split("#")[0].split("?")[0] + ("?" + h.split("?", 1)[1] if "?" in h else "")):
             add("old-checkout", pos, f"href={h}", src=True)
-        if F.APP_HOST in h and "/start" in h and not F.APP_SIGNUP_URL:
+        if F.APP_HOST in h and "/start" in h and (not F.SIGNUP_OPEN or h.split("&")[0] not in F.APP_SIGNUP_URL.values()):
             add("signup-closed", pos, f"href={h}", src=True)
         if "app.northernpeaksystems.ca" in h:
             add("old-login", pos, f"href={h} (the old GoHighLevel login; sign-in is {F.APP_LOGIN_URL})", src=True)
@@ -525,8 +578,299 @@ def check_page(page: Page, retired: set[int], findings: list):
                 value = float(str(price).replace(",", ""))
             except ValueError:
                 value = None
-            if value not in (float(F.MONTHLY_PRICE), float(F.ANNUAL_PRICE)) or cur != F.CURRENCY:
+            if value not in PRICES or cur != F.CURRENCY:
                 add("offer-price", pos, f"Offer price={price!r} currency={cur!r}", src=True)
+
+    check_words(page, add)
+    if page.is_html:
+        def add_line(rule, line, words):
+            if not any(r == rule and Path(page.rel).match(glob) and re.search(phrase, words) for glob, r, phrase in REVIEWED):
+                findings.append((page.rel, line, rule, words.strip()[:140]))
+        check_tree(page, add_line)
+
+
+# ---------------------------------------------------------------- the rules for the new site (2026-12-29)
+# They read the page as a tree, so "in the same section" and "on a button" mean exactly that.
+
+VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
+QUIET = {"script", "style", "svg", "template"}
+INLINE = {"a", "b", "em", "i", "span", "small", "strong", "u", "sup", "sub", "code", "mark", "abbr", "time", "data"}
+BLOCKS = {"p", "li", "td", "th", "h1", "h2", "h3", "h4", "dt", "dd", "summary", "figcaption", "label", "caption", "legend", "button", "a", "title"}
+
+
+class Node:
+    __slots__ = ("tag", "attrs", "parent", "kids", "line")
+
+    def __init__(self, tag, attrs, parent, line):
+        self.tag, self.attrs, self.parent, self.kids, self.line = tag, dict(attrs), parent, [], line
+
+    def walk(self):
+        yield self
+        for k in self.kids:
+            if isinstance(k, Node):
+                yield from k.walk()
+
+    def text(self, skip=lambda n: False) -> str:
+        out = []
+
+        def go(n):
+            for k in n.kids:
+                if isinstance(k, str):
+                    out.append(k)
+                elif k.tag == "br":
+                    out.append(" ")
+                elif k.tag not in QUIET and not skip(k):
+                    gap = "" if k.tag in INLINE else "\n"
+                    out.append(gap)
+                    go(k)
+                    out.append(gap)
+        go(self)
+        return _norm("".join(out).replace("\u2011", "-"))
+
+    def up(self, test):
+        n = self
+        while n is not None and not test(n):
+            n = n.parent
+        return n
+
+    def has(self, cls: str) -> bool:
+        return cls in (self.attrs.get("class") or "").split()
+
+
+class _Tree(HTMLParser):
+    def __init__(self, src: str):
+        super().__init__(convert_charrefs=True)
+        self.root = self.at = Node("#page", (), None, 1)
+        self.feed(src)
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        n = Node(tag, attrs, self.at, self.getpos()[0])
+        self.at.kids.append(n)
+        if tag not in VOID:
+            self.at = n
+
+    def handle_startendtag(self, tag, attrs):
+        self.at.kids.append(Node(tag, attrs, self.at, self.getpos()[0]))
+
+    def handle_endtag(self, tag):
+        n = self.at
+        while n is not None and n.tag != tag:
+            n = n.parent
+        if n is not None and n.parent is not None:
+            self.at = n.parent
+
+    def handle_data(self, data):
+        self.at.kids.append(data)
+
+
+PRICES = {p[k] for p in F.PLANS.values() for k in ("monthly", "annual")}
+PAIRS = [{float(p["monthly"]), float(p["annual"])} for p in F.PLANS.values()]
+CAD = re.compile(r"\bCAD\b|\bCA\$|\bCanadian dollars\b")
+WRONG_PLACES = [F.place_line(v) for v in F.SOLD_WHERE_VALUES if v != F.SOLD_WHERE]
+WRONG_COUNT = re.compile(r"\b(?:%s)\s+provinces\b" % "|".join(v for v in F.SOLD_WHERE_VALUES if v != F.SOLD_WHERE), re.I)
+OLD_BUTTONS = ("get started", "see the two plans", "sign up, $0", "book a demo")
+EXAMPLE_NAMES = re.compile(r"\b(?:Anchor Plumbing|Ridgeline|Flow Right|Northstar|Bright Line|Summit Yard)\b")
+FAKE_NUMBER = re.compile(r"\b555[-. ]?(\d{4})\b")
+OWN_PHONE = re.compile(r"\bon your own phone\b", re.I)
+TRY_WORDS = re.compile(r"\b(?:try|test|call)(?:s|ed|ing|ies|ied)?\b", re.I)
+HOURS = re.compile(r"\bopens? 24\b|\bbusiness days?\b|\b24/7\b", re.I)
+ABOUT_US = re.compile(r"\b(?:we|us|our|NPS|Northern Peak)\b", re.I)
+VOICE = re.compile(r"\bseamless(?:ly)?\b|\bstreamlin(?:e|es|ed|ing)\b|\ball-in-one\b|\bpowerful(?:ly)?\b", re.I)
+PRICE_TAX = re.compile(r"\bno GST added\b|\bthe price you see is the full price\b", re.I)
+RETIRED_LINES = re.compile(
+    r"(?i:\bcatch the next job\b|\bget paid for the last one\b|\bland the work\b|\bfor Alberta businesses for now\b"
+    r"|\bisn['\u2019]t for Quebec\b|\bacross Canada\b|\banywhere in Canada\b|\bevery province\b|\bAtlantic Canada\b"
+    r"|\byou get the message and call back\b)|\bOne plan\b|\bTODO\b")
+EVERY_MISSED = re.compile(r"\bevery missed call(?:er)?s?\b", re.I)
+CHECK_IN = re.compile(r"\bcheck-ins?\b", re.I)
+SOLO_THINGS = re.compile(r"\bprice book\b|\bjob profit\b|\bwhat (?:each|the|a) job made you\b|\bonline approvals?\b"
+                         r"|\bapproves? (?:it |them |your estimates? )?online\b", re.I)
+NOT_ESSENTIALS = re.compile(r"\bestimates?\b|\bvisits?\b|\binvoices?\b|\bschedul\w+", re.I)
+
+
+def _strings(node):
+    if isinstance(node, str):
+        yield node
+    elif isinstance(node, dict):
+        for v in node.values():
+            yield from _strings(v)
+    elif isinstance(node, list):
+        for v in node:
+            yield from _strings(v)
+
+
+def _dicts(node):
+    if isinstance(node, dict):
+        yield node
+        for v in node.values():
+            yield from _dicts(v)
+    elif isinstance(node, list):
+        for v in node:
+            yield from _dicts(v)
+
+
+def _bare_price(s: str) -> bool:
+    return any(int(m.group(1).replace(",", "")) in PRICES for m in ANY_PRICE.finditer(s)) and not CAD.search(s)
+
+
+def check_words(page: Page, add):
+    """Rules for the words alone: they hold for .html, .md and llms.txt."""
+    t, blog = page.text, page.rel.startswith("blog/")
+
+    def each(rx, rule, test=lambda m, s: True):
+        for m in rx.finditer(t):
+            s = _sentence(t, m.start())
+            if test(m, s):
+                add(rule, m.start(), s)
+
+    each(EXAMPLE_NAMES, "example-names")
+    each(FAKE_NUMBER, "example-names", lambda m, s: not 100 <= int(m.group(1)) <= 199)
+    each(OWN_PHONE, "own-phone", lambda m, s: TRY_WORDS.search(s))
+    if not (blog and page.is_html):  # check_tree reads the articles: they may talk about a plumber's hours
+        each(HOURS, "hours", lambda m, s: not blog or ABOUT_US.search(s))
+    each(VOICE, "voice")
+    each(PRICE_TAX, "price-tax")
+    each(RETIRED_LINES, "retired-lines")
+    each(EVERY_MISSED, "missed-call")
+    each(re.compile(r"\bZapier\b", re.I), "zapier")
+    if not F.BOOKS_ON and not blog:
+        each(re.compile(r"\bQuickBooks\b", re.I), "books")
+    each(WRONG_COUNT, "where")
+    flat = _norm(t)
+    for line in WRONG_PLACES:
+        if line in flat:
+            add("where", 0, f"the other SOLD_WHERE line: {line}")
+    if not page.is_html:
+        for line_no, line in enumerate(page.src.splitlines()):
+            if _bare_price(line):
+                add("price-cad", sum(len(x) + 1 for x in page.src.splitlines()[:line_no]), line, True)
+
+
+def check_tree(page: Page, add_line):
+    """Rules that need to know where on the page something stands. add_line(rule, line, words)."""
+    root = _Tree(LEGACY.sub(lambda m: _blank(m.group()), page.src)).root
+    nodes = list(root.walk())
+    main = next((n for n in nodes if n.tag == "main"), root)
+    whole = root.text()
+    small, line = _norm(F.TRIAL_SMALL), _norm(F.TRIAL_LINE)
+    top = Path(page.rel).with_suffix("").as_posix()
+    part = lambda n: n.up(lambda x: x.tag in ("section", "header", "footer") or x.attrs.get("id") == "mnav" or x.parent is None)
+
+    trial_in_main = False
+    for n in nodes:
+        if n.tag not in ("a", "button"):
+            continue
+        words = n.text()
+        low = words.lower()
+        if any(b in low for b in OLD_BUTTONS) and (n.tag == "button" or n.has("btn")):
+            add_line("button-names", n.line, words)
+        if F.TRIAL_LABEL.lower() not in low:
+            continue
+        inside = main in _above(n)
+        trial_in_main = trial_in_main or inside
+        href = n.attrs.get("href") or ""
+        if not F.SIGNUP_OPEN:
+            add_line("trial-button", n.line, f"{words}: sign-up is closed (SIGNUP_OPEN)")
+            continue
+        to_app = href.split("&")[0] in F.APP_SIGNUP_URL.values()
+        to_plans = re.search(r"(?:^|/)pricing(?:\.html)?#plans$", href) or (top == "pricing" and href == "#plans")
+        if not (to_app or to_plans):
+            add_line("trial-button", n.line, f"goes to {href!r}, not pricing#plans or a sign-up link")
+        if inside and top in F.PLANS and not href.startswith(F.APP_SIGNUP_URL[top]):
+            add_line("trial-button", n.line, f"on /{top} it must carry plan={top}: {href}")
+        home = part(n)
+        if home.tag == "header":
+            ok = _norm(F.TOP_STRIP) in whole or any(x.attrs.get("id") == "mnav" and small in x.text() for x in nodes)
+        else:
+            ok = small in home.text()
+        if not ok:
+            add_line("trial-button", n.line, f"without the small line in its section: {home.text()[:90]}")
+
+    for n in nodes:  # the trial line once in a section, and once in each plan card
+        if n.tag in ("section", "article") and n.text(lambda x: x.tag in ("section", "article")).count(line) > 1:
+            add_line("trial-once", n.line, f"the trial line stands twice in: {n.text()[:80]}")
+
+    for n in nodes:  # the four prices always with CAD
+        for k in n.kids:
+            if isinstance(k, str) and n.tag not in QUIET and _bare_price(_norm(k)):
+                block = n.up(lambda x: x.tag in BLOCKS - {"a"} or x.parent is None)
+                if _bare_price(block.text()):
+                    add_line("price-cad", n.line, block.text())
+        for a in ("content", "alt", "aria-label", "title", "placeholder"):
+            if _bare_price(n.attrs.get(a) or ""):
+                add_line("price-cad", n.line, f"{a}: {n.attrs[a]}")
+
+    plan_cards = [n for n in nodes if n.has("plan") and n.tag in ("article", "div", "li")]
+    if plan_cards and _norm(F.PRICE_NOTE) not in whole:
+        add_line("price-tax", plan_cards[0].line, "a page with a plan card needs PRICE_NOTE")
+    for c in plan_cards:
+        if _norm(F.PLACE_LINE) not in part(c).text():
+            add_line("where", c.line, f"a plan card without the place line in its section: {c.text()[:60]}")
+
+    words = main.text()
+    if m := re.search(r"\bNPS\b", words):  # the first NPS is explained before it, in its sentence, or in the same top part
+        holder = next(n for n in main.walk() if any(isinstance(k, str) and re.search(r"\bNPS\b", k) for k in n.kids) and n.tag not in QUIET)
+        if "Northern Peak Systems" not in words[:m.start()] and "Northern Peak Systems" not in part(holder).text():
+            add_line("nps-explained", holder.line, _sentence(words, m.start()))
+
+    if plan_cards or trial_in_main or any(int(p.group(1).replace(",", "")) in PRICES for p in ANY_PRICE.finditer(words)):
+        for p in F.PLANS.values():
+            if p["label"] not in whole or p["monthly_text"] not in whole:
+                add_line("both-plans", 1, f"this page sells, and doesn't name {p['label']} with its price")
+
+    if page.rel.startswith("blog/"):
+        for n in main.walk():
+            if n.tag in BLOCKS - {"a"} and any(HOURS.search(x) and ABOUT_US.search(x) for x in re.split(r"(?<=[.!?])\s", n.text())):
+                add_line("hours", n.line, n.text())
+    talk = main.text(lambda n: n.has("msg") or n.has("bubbles"))
+    if m := CHECK_IN.search(talk):
+        add_line("check-in", main.line, _sentence(talk, m.start()))
+    if not page.rel.startswith("blog/"):
+        m = SOLO_THINGS.search(words)
+        if m and "NPS Solo" not in words:
+            add_line("solo-named", main.line, f"names a Solo feature and never NPS Solo: {_sentence(words, m.start())}")
+        for n in nodes:
+            says = n.attrs.get("content") or ""
+            if n.tag == "meta" and n.attrs.get("name") == "description" and SOLO_THINGS.search(says) and "NPS Solo" not in says:
+                add_line("solo-named", n.line, says)
+
+    for pos, raw in page.ldjson:
+        at = page.line_of_src(pos)
+        try:
+            data = json.loads(raw)
+        except ValueError:
+            continue  # check_page reports it
+        if "openingHoursSpecification" in raw or '"openingHours"' in raw:
+            add_line("hours", at, "opening hours in the hidden page data")
+        for s in _strings(data):
+            if _bare_price(s):
+                add_line("price-cad", at, s)
+        for d in _dicts(data):
+            if d.get("areaServed") and d.get("offers"):
+                served = [a.get("name") if isinstance(a, dict) else a for a in (d["areaServed"] if isinstance(d["areaServed"], list) else [d["areaServed"]])]
+                if served != list(F.OPEN_PROVINCES):
+                    add_line("where", at, f"hidden data sells in {served}, not the open provinces")
+            if "offers" not in d:
+                continue
+            prices = {_number(o.get("price")) for o in _offers(d["offers"])}
+            if all(prices & pair for pair in PAIRS):
+                add_line("offer-mix", at, f"both plans' prices in one hidden entry: {d.get('name')}")
+            elif prices & PAIRS[0] and (m := NOT_ESSENTIALS.search(" ".join(str(d.get(k, "")) for k in ("name", "serviceType", "description")))):
+                add_line("offer-mix", at, f"an Essentials entry that mentions {m.group()}: {d.get('description')}")
+
+
+def _above(n):
+    while n is not None:
+        yield n
+        n = n.parent
+
+
+def _number(price):
+    try:
+        return float(str(price).replace(",", ""))
+    except ValueError:
+        return None
 
 
 SECTION9 = re.compile(r'<h2\b[^>]*\bid="number"[^>]*>(.*?)</h2>(.*?)(?=<h2\b|</div>\s*</div>\s*</section>)', re.S | re.I)
@@ -574,11 +918,13 @@ def _offers(node):
             yield from _offers(v)
 
 
-def built_pages() -> list[Path]:
+def built_pages(ROOT: Path = ROOT) -> list[Path]:
     out = []
     for p in sorted(ROOT.rglob("*")):
         rel = p.relative_to(ROOT)
         if not p.is_file() or (rel.parts and rel.parts[0] in SKIP_DIRS):
+            continue
+        if rel.with_suffix(".html").as_posix() in F.RETIRED_PAGES:
             continue
         if p.suffix == ".html":
             out.append(p)
@@ -597,7 +943,9 @@ def main(argv=None) -> int:
     ap.add_argument("--app-src", type=Path, default=DEFAULT_APP_SRC, help="northern-peak/packages/core/src")
     ap.add_argument("--require-app", action="store_true", help="fail when the app catalogue isn't found")
     ap.add_argument("--summary", action="store_true", help="one line per failing page")
+    ap.add_argument("--root", type=Path, default=ROOT, help="check the pages in this folder instead of the site")
     args = ap.parse_args(argv)
+    root = args.root.resolve()
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
@@ -615,25 +963,25 @@ def main(argv=None) -> int:
     else:
         fails, notes = check_app(cat)
         retired |= cat.unsold_prices()
-        retired -= {F.MONTHLY_PRICE, F.ANNUAL_PRICE}
+        retired -= PRICES
         for f in fails:
             print(f"FAIL app catalogue: {f}")
         for n in notes:
             print(f"NOTE app catalogue: {n}")
         if not fails:
             days = ", ".join(map(str, cat.followup_days or ())) or "not found"
-            print(f"ok   app catalogue ({args.app_src}): {F.PLAN_LABEL} {F.MONTHLY_LINE}, {F.ANNUAL_LINE}, "
+            print(f"ok   app catalogue ({args.app_src}): {', '.join(p['label'] + ' ' + p['monthly_line'] for p in F.PLANS.values())}, "
                   f"{F.TRIAL_DAYS}-day trial, plan lines match (apart from any NOTE above), follow-ups on days {days}")
         failed = failed or bool(fails)
 
-    paths = [ROOT / p for p in args.pages] if args.pages else built_pages()
+    paths = [root / p for p in args.pages] if args.pages else built_pages(root)
     findings: list = []
     for path in paths:
         if not path.is_file():
             print(f"FAIL {path}: not found")
             failed = True
             continue
-        rel = path.relative_to(ROOT).as_posix()
+        rel = path.relative_to(root).as_posix()
         check_page(Page(path, rel), retired, findings)
 
     by_page: dict[str, list] = {}

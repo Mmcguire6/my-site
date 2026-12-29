@@ -68,6 +68,15 @@
     bill.hidden = false; if (/[?&]interval=(annual|yearly)\b/.test(location.search)) pick("annual");
   }
 
+  // A link to one question (faq#number-if-i-leave) opens that question.
+  var openSpot = function () {
+    var id = location.hash.slice(1), q = id && d.getElementById(id);
+    if (q && q.tagName === "DETAILS" && !q.open) { q.open = true; q.scrollIntoView(); }
+  };
+  window.addEventListener("hashchange", openSpot); openSpot();
+  // On a phone the contents of an article start closed, so the text comes first.
+  var toc = $(".toc"); if (toc && window.matchMedia("(max-width:999px)").matches) toc.open = false;
+
   // The example estimate. Whole cents, 5% GST on every line.
   var valve = $("#valve");
   if (valve) {
