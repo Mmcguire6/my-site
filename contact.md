@@ -20,7 +20,3 @@ Your trade, and what you'd like off your plate. A line or two is plenty.
 1. **We write back.** Our team reads your note and answers by email, with a question or two if we need them.
 2. **You see one job, step by step.** A free 15-minute demo over Google Meet.
 3. **You pick a plan.** $147 or $247 CAD a month, with 14 days free.
-
-## You do the work. *Let NPS do the chasing.*
-
-14 days free. No setup fee. Cancel any time.

@@ -36,4 +36,5 @@ Creative Commons / CC0 photos sourced via Openverse (Flickr + StockSnap), croppe
 - `card-follow.webp`: https://www.pexels.com/photo/9869384/
 - `card-invoice.webp`: https://www.pexels.com/photo/6720550/
 - `card-costs.webp`: https://unsplash.com/photos/1621905251189-08b45d6a269e
+- `cta-mountains.webp`, `cta-mountains-m.webp`: the mountain banner, supplied by the owner (2026-12-29)
 - Font: Barlow Condensed (Jeremy Tribby), SIL Open Font License 1.1, Google Fonts

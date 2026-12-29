@@ -322,7 +322,7 @@ def contact():
         ("You pick a plan.", f"{F.BOTH_PRICES_LINE}, with {F.TRIAL_DAYS} days free."),
     ]))
     main = "\n".join(["", head, after,
-                      K.close("You do the work. <em>Let NPS do the chasing.</em>", "", "contact-close", img="trade-painting", acts=K.trial("contact-close", look="ink")), ""])
+                      K.trialbar("contact-close"), ""])
     page = {"@type": "ContactPage", "@id": K.SITE + "contact", "url": K.SITE + "contact", "name": "Contact Northern Peak Systems", "about": {"@id": K.SITE + "#org"}}
     K.write("contact", "Contact Northern Peak Systems",
             "Tell us what's eating your evenings: calls, quotes, invoices, or all three. Our team writes back and shows you what we can take off your plate.",
@@ -383,7 +383,7 @@ def book():
 <p class="bk-alt">Calendar not loading? <a href="{CALENDAR_PAGE}" target="_blank" rel="noopener">Open the booking page directly</a>, or <a href="contact.html">send a message instead</a>.</p>
 <div class="bk-frame"><iframe src="{CALENDAR}" title="Pick a time for a free demo with Northern Peak Systems"></iframe></div>
 </div><p class="bk-more">{K.FAQ_LINK}</p></div></section>
-{K.trialbar("book-band", "Ready to start? You don't need a demo first.")}
+{K.trialbar("book-band", "Ready to start?", "Skip the demo.")}
 '''
     page = {"@type": "WebPage", "@id": K.SITE + "book", "url": K.SITE + "book", "name": "Book a free demo", "description": F.DEMO_LINE, "about": {"@id": K.SITE + "#org"}}
     K.write("book", K.with_name("Book a Free 15-Minute Demo"),

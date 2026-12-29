@@ -40,9 +40,10 @@ STEPS = [  # heading, words, picture, look, plan, link words, link
 
 def build() -> None:
     top = f'''<section class="sub walk-top"><div class="wrap sub-in"><div class="sub-txt"><!--crumbs--><p class="kind">How it works</p><h1>One bathroom job, <em>from first call to Google review.</em></h1><p class="lede">Ivy wants a bathroom in her basement. Here's how Northern Peak Systems (NPS) helps Mike win the job, do it and get paid.</p></div></div></section>'''
-    li = "".join(f'<li><div class="walk-t"><i aria-hidden="true">{n}</i>{tag}<h2>{head}</h2><p>{words}</p>{K.link(more, to)}</div><div class="walk-p {look}">{pic}</div></li>'
-                 for n, (head, words, pic, look, tag, more, to) in enumerate(STEPS, 1))
-    main = "\n".join(["", top, f'<section class="sec"><div class="wrap"><ol class="walk">{li}</ol></div></section>', K.trialbar("walk-band"),
+    li = [f'<li><div class="walk-t"><i aria-hidden="true">{n}</i>{tag}<h2>{head}</h2><p>{words}</p>{K.link(more, to)}</div><div class="walk-p {look}">{pic}</div></li>'
+                 for n, (head, words, pic, look, tag, more, to) in enumerate(STEPS, 1)]
+    part = lambda some, start: f'<section class="sec"><div class="wrap"><ol class="walk" start="{start}">{"".join(some)}</ol></div></section>'
+    main = "\n".join(["", top, part(li[:4], 1), K.trialbar("walk-band"), part(li[4:], 5),
                       K.close("Now picture it on your next job", "Bring a job you do often. In 15 minutes over Google Meet, we'll show you what your customer sees and what lands on your phone.", "walk-close", img="hero-van-m", more=K.link(F.COMPARE_LABEL, F.PRICING_URL)), ""])
     K.write(PAGE, K.with_name("How It Works: One Job, Step by Step"),
             "Follow one bathroom job from the missed call to the Google review: the text back, the quote, the visit, the invoice and what was left, with NPS Essentials and NPS Solo.",

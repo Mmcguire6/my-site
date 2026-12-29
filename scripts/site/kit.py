@@ -402,10 +402,11 @@ FAQ_LINK = '<a class="link" href="faq.html">Questions first? Read the short answ
 FAQ_SHORT = '<a class="link" href="faq.html">Read the short answers</a>'  # where the heading already says "Questions first?"
 
 
-def trialbar(loc: str, head: str = "You do the work. Let NPS do the chasing.") -> str:
-    """A gold band with one line and the trial button."""
-    return (f'<section class="trialbar"><div class="wrap"><div><p><b>{head}</b></p>{small_print()}</div>'
-            f'{trial(loc, look="ink")}</div></section>')
+def trialbar(loc: str, one: str = "You do the work.", two: str = "NPS follows up.") -> str:
+    """The mountain banner in the middle of a page: two short lines and the trial button (the owner's design, 2026-12-29)."""
+    go = trial(loc).replace('</a>', ' <span aria-hidden="true">&rarr;</span></a>')
+    return (f'<section class="trialbar"><div class="wrap"><p class="kind">{LEAF}Built for Canadian trades</p>'
+            f'<h2>{one} <em>{two}</em></h2>{go}</div></section>')
 
 
 # ---------------------------------------------------------------- plan cards and prices
