@@ -1,190 +1,96 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" href="favicon.ico?v=3" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=3">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
-
 <title>You're in | Northern Peak Systems</title>
 <meta name="description" content="Your Northern Peak Systems subscription is confirmed. Here's what happens next.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#0b0b0d">
-
-<style>
-@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter-400-normal.woff2) format('woff2');}
-@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/inter-500-normal.woff2) format('woff2');}
-@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/inter-600-normal.woff2) format('woff2');}
-@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/inter-700-normal.woff2) format('woff2');}
-@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/plus-jakarta-sans-700-normal.woff2) format('woff2');}
-@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/plus-jakarta-sans-800-normal.woff2) format('woff2');}
-:root{
-  --bg:#0a0a0c; --bg-2:#0f0f12; --card:#131317;
-  --line:rgba(255,255,255,0.08); --line-2:rgba(255,255,255,0.14);
-  --gold:#d2a24c; --gold-2:#e6be6e; --gold-deep:#a97c33;
-  --gold-line:rgba(210,162,76,0.28); --gold-soft:rgba(210,162,76,0.12);
-  --white:#f5f2ec; --mist:#a9a49a; --mist-2:#7b766c;
-  --ok:#7fc99a; --warn:#e2b45c;
-  --font:'Inter',system-ui,-apple-system,"Segoe UI",sans-serif;
-  --display:'Plus Jakarta Sans','Inter',system-ui,sans-serif;
-}
-*{box-sizing:border-box;margin:0;padding:0;}
-html{-webkit-text-size-adjust:100%;}
-body{background:var(--bg);color:var(--white);font:16px/1.6 var(--font);min-height:100vh;display:flex;flex-direction:column;overflow-x:hidden;
-  background-image:radial-gradient(ellipse 70% 45% at 50% -10%,rgba(210,162,76,0.14),transparent 70%);}
-a{color:var(--gold-2);}
-img{display:block;max-width:100%;}
-[hidden]{display:none!important;}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
-
-.top{padding:28px 20px 0;display:flex;justify-content:center;}
-.top img{width:min(230px,60vw);height:auto;}
-
-main{flex:1;display:flex;align-items:flex-start;justify-content:center;padding:36px 20px 56px;width:100%;min-width:0;}
-.card{width:100%;min-width:0;max-width:640px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px 28px 30px;
-  box-shadow:0 30px 80px rgba(0,0,0,0.45);}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;}
-.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px var(--gold-soft);}
-.eyebrow.warn{color:var(--warn);} .eyebrow.warn::before{background:var(--warn);box-shadow:0 0 0 4px rgba(226,180,92,0.14);}
-h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5.4vw,38px);line-height:1.12;letter-spacing:-0.02em;margin-bottom:14px;}
-h1 em{font-style:normal;color:var(--gold-2);}
-h1:focus{outline:none;}
-.lead{color:var(--mist);font-size:17px;margin-bottom:22px;}
-.lead b{color:var(--white);font-weight:600;}
-
-.plan{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--bg-2);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 26px;}
-.plan .k{font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--mist-2);display:block;margin-bottom:4px;}
-.plan .v{font-family:var(--display);font-weight:800;font-size:20px;}
-.plan .v small{font-family:var(--font);font-weight:500;font-size:13px;color:var(--mist);margin-left:4px;}
-.plan .r{font-size:13px;color:var(--mist);max-width:230px;}
-
-h2{font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:0.01em;color:var(--white);margin:0 0 14px;}
-ol.steps{list-style:none;display:grid;gap:14px;margin-bottom:26px;}
-ol.steps li{display:grid;grid-template-columns:32px 1fr;gap:14px;align-items:start;}
-ol.steps .n{width:32px;height:32px;border-radius:50%;background:var(--gold);color:#181207;font-weight:800;font-size:14px;display:grid;place-items:center;}
-ol.steps b{display:block;font-weight:600;color:var(--white);margin-bottom:2px;}
-ol.steps p{color:var(--mist);font-size:15px;}
-
-.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:4px 0 22px;}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid transparent;line-height:1.2;cursor:pointer;font-family:var(--font);}
-.btn-gold{background:var(--gold);color:#181207;}
-.btn-gold:hover{background:var(--gold-2);}
-.btn-line{background:transparent;color:var(--white);border-color:var(--line-2);}
-.btn-line:hover{border-color:var(--gold-line);background:var(--gold-soft);}
-.btn svg{width:18px;height:18px;}
-
-.help{border-top:1px solid var(--line);padding-top:18px;color:var(--mist);font-size:14.5px;}
-.help a{overflow-wrap:anywhere;}
-.fine{color:var(--mist-2);font-size:13px;margin-top:14px;}
-
-.boot{display:flex;flex-direction:column;align-items:center;gap:14px;padding:30px 0 10px;color:var(--mist);}
-.boot img{width:44px;height:44px;}
-.spin{width:22px;height:22px;border-radius:50%;border:2px solid var(--line-2);border-top-color:var(--gold);animation:spin 0.9s linear infinite;}
-@keyframes spin{to{transform:rotate(360deg);}}
-
-footer{padding:0 20px 28px;text-align:center;color:var(--mist-2);font-size:13px;}
-footer a{color:var(--mist);text-decoration:none;margin:0 8px;}
-footer a:hover{color:var(--gold-2);}
-
-@media (max-width:480px){
-  .card{padding:26px 20px 24px;border-radius:16px;}
-  .plan{padding:14px 16px;}
-  .btn{width:100%;justify-content:center;}
-}
-@media (prefers-reduced-motion:reduce){.spin{animation:none;}}
-</style>
-
+<link rel="icon" href="favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=3">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
+<meta name="theme-color" content="#111617">
+<link rel="stylesheet" href="css/site.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CR8009ZP6T"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CR8009ZP6T');</script>
-<script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","wh3e6pv2u4");</script>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","wh3e6pv2u4");</script>
 </head>
-<body>
+<body class="cu">
 
-<header class="top"><a href="/"><img src="img/nps-logo-white-notag.webp" alt="Northern Peak Systems" width="1432" height="312"></a></header>
+<header class="cu-top"><a href="/"><img src="img/nps-logo-white-notag.webp" alt="Northern Peak Systems" width="1432" height="312"></a></header>
 
 <main>
-  <div class="card" id="card" aria-live="polite">
+  <div class="cu-card" id="card" aria-live="polite">
 
     <!-- confirming the payment with Stripe -->
     <div data-state="loading">
-      <div class="boot"><img src="img/nps-mark.webp" alt="" width="48" height="48"><div class="spin" aria-hidden="true"></div><p role="status">Confirming your payment&hellip;</p></div>
+      <div class="cu-boot"><div class="cu-spin" aria-hidden="true"></div><p role="status">Confirming your payment&hellip;</p></div>
     </div>
 
     <!-- paid -->
     <div data-state="ok" hidden>
-      <span class="eyebrow">Subscription confirmed</span>
+      <p class="kind">Subscription confirmed</p>
       <h1>You&rsquo;re in<span data-name></span>. <em>We take it from here.</em></h1>
-      <p class="lead">Thanks for subscribing to <b data-plan>Northern Peak Systems</b>. Your receipt is on its way from Stripe, our payment processor.</p>
-      <div class="plan">
-        <div><span class="k">Your plan</span><span class="v" data-plan>&nbsp;</span></div>
-        <div><span class="k">Price</span><span class="v"><span data-amount></span><small>CAD / month</small></span></div>
-      </div>
+      <p class="lede">Thanks for subscribing to <b data-plan>Northern Peak Systems</b>. Your receipt is on its way from Stripe, our payment processor.</p>
+      <dl class="cu-plan">
+        <div><dt>Your plan</dt><dd data-plan>&nbsp;</dd></div>
+        <div><dt>Price</dt><dd><span data-amount></span> <small>CAD / month</small></dd></div>
+      </dl>
       <h2>What happens next</h2>
-      <ol class="steps">
-        <li><span class="n">1</span><div><b>Watch your inbox</b><p>Within one business day we email you a short setup list: a few questions about your business and a place to share your logo and photos.<span> If your plan includes the client app, your sign-in details come by email too.</span></p></div></li>
-        <li><span class="n">2</span><div><b>We build</b><p>Our team builds your website and sets up your line. No technical work on your side.</p></div></li>
-        <li><span class="n">3</span><div><b>Review and launch</b><p>We walk you through everything, make your changes, and go live.</p></div></li>
+      <ol class="steps down">
+        <li><i aria-hidden="true">1</i><div><h3>Watch your inbox</h3><p>We email you a short setup list as soon as we can: a few questions about your business and a place to share your logo and photos. If your plan comes with a login, those details come by email too.</p></div></li>
+        <li><i aria-hidden="true">2</i><div><h3>We build</h3><p>Our team builds your website and sets up your line. No technical work on your side.</p></div></li>
+        <li><i aria-hidden="true">3</i><div><h3>Review and launch</h3><p>We walk you through everything, make your changes, and go live.</p></div></li>
       </ol>
-      <div class="actions">
-        <a class="btn btn-gold" href="https://my.northernpeaksystems.ca/login">Sign in<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <span class="fine" style="margin:0">Use this once your sign-in details arrive.</span>
-      </div>
-      <p class="help">Questions in the meantime? Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a href="tel:+15872005649">(587) 200-5649</a>. Replies come straight to our team.</p>
+      <div class="acts"><a class="btn btn-gold" href="https://my.northernpeaksystems.ca/login">Sign in</a></div>
+      <p class="small">Use this once your sign-in details arrive.</p>
+      <p class="cu-help">Questions in the meantime? Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a class="nb" href="tel:+15872005649">(587) 200-5649</a>. Replies come straight to our team.</p>
     </div>
 
     <!-- bank payment still clearing -->
     <div data-state="pending" hidden>
-      <span class="eyebrow warn">Payment processing</span>
+      <p class="kind">Payment processing</p>
       <h1>Almost there.</h1>
-      <p class="lead">Your bank is still clearing the payment. That can take a day or two. As soon as it clears we email your confirmation and your setup list. Nothing else to do right now.</p>
-      <p class="help">Questions? Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a href="tel:+15872005649">(587) 200-5649</a>.</p>
+      <p class="lede">Your bank is still clearing the payment. That can take a day or two. As soon as it clears we email your confirmation and your setup list. Nothing else to do right now.</p>
+      <p class="cu-help">Questions? Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a class="nb" href="tel:+15872005649">(587) 200-5649</a>.</p>
     </div>
 
     <!-- no session, an old link, an expired or unpaid session -->
     <div data-state="noaccess" hidden>
-      <span class="eyebrow">Northern Peak Systems</span>
+      <p class="kind">Northern Peak Systems</p>
       <h1>Looking for your <em>account?</em></h1>
-      <p class="lead">The Client Hub has been retired. Everything now runs through email and your online office.</p>
-      <ol class="steps">
-        <li><span class="n">1</span><div><b>Already a client?</b><p>Sign in with your email and password.</p></div></li>
-        <li><span class="n">2</span><div><b>Setup, billing or your website</b><p>Reply to any email from us, or use the contact details below. A real person answers.</p></div></li>
-      </ol>
-      <div class="actions">
-        <a class="btn btn-gold" href="https://my.northernpeaksystems.ca/login">Sign in<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn btn-line" href="pricing.html#plans">See pricing</a>
-      </div>
-      <p class="help">Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a href="tel:+15872005649">(587) 200-5649</a>. Not a customer yet? <a href="book.html">Book a free demo</a>.</p>
+      <p class="lede">Sign in below. For anything else, reply to any of our emails.</p>
+      <div class="acts"><a class="btn btn-gold" href="https://my.northernpeaksystems.ca/login">Sign in</a></div>
+      <ul class="names">
+        <li><h2 class="h3">Already a client?</h2><p>Sign in with your email and password.</p></li>
+        <li><h2 class="h3">Setup, billing or your website</h2><p>Reply to any email from us, or use the contact details below. Our team answers.</p></li>
+      </ul>
+      <p class="cu-help">Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a class="nb" href="tel:+15872005649">(587) 200-5649</a>. Not a customer yet? <a href="book.html">Book a free demo</a> or <a href="pricing.html#plans">see pricing</a>.</p>
     </div>
 
     <!-- payment didn't go through -->
     <div data-state="unpaid" hidden>
-      <span class="eyebrow warn">Payment not completed</span>
+      <p class="kind">Payment not completed</p>
       <h1>Your payment didn&rsquo;t go through.</h1>
-      <p class="lead">No subscription was started and nothing was charged. You can try again with another card, or talk to us first.</p>
-      <div class="actions">
-        <a class="btn btn-gold" href="pricing.html#plans">Back to pricing</a>
-        <a class="btn btn-line" href="book.html">Book a free demo</a>
-      </div>
-      <p class="help">Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a href="tel:+15872005649">(587) 200-5649</a>.</p>
+      <p class="lede">No subscription was started and nothing was charged. You can try again with another card, or talk to us first.</p>
+      <div class="acts"><a class="btn btn-gold" href="pricing.html#plans">Back to pricing</a><a class="btn btn-line" href="book.html">Book a free demo</a></div>
+      <p class="cu-help">Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a class="nb" href="tel:+15872005649">(587) 200-5649</a>.</p>
     </div>
 
     <!-- we couldn't reach the server -->
     <div data-state="unavailable" hidden>
-      <span class="eyebrow warn">One moment</span>
+      <p class="kind">One moment</p>
       <h1>We couldn&rsquo;t confirm your payment just now.</h1>
-      <p class="lead">If Stripe emailed you a receipt, your subscription went through and your welcome email is on its way. Try again in a minute, or get in touch and we&rsquo;ll check for you.</p>
-      <div class="actions">
-        <button type="button" class="btn btn-gold" data-retry>Try again</button>
-      </div>
-      <p class="help">Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a href="tel:+15872005649">(587) 200-5649</a>.</p>
+      <p class="lede">If Stripe emailed you a receipt, your subscription went through and your welcome email is on its way. Try again in a minute, or get in touch and we&rsquo;ll check for you.</p>
+      <div class="acts"><button type="button" class="btn btn-gold" data-retry>Try again</button></div>
+      <p class="cu-help">Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a class="nb" href="tel:+15872005649">(587) 200-5649</a>.</p>
     </div>
 
   </div>
 </main>
 
-<footer><a href="/">Home</a><a href="pricing.html">Pricing</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></footer>
+<footer class="cu-foot"><a href="/">Home</a><a href="pricing.html">Pricing</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></footer>
 
 <script>
 (function(){

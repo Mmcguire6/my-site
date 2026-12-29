@@ -1,889 +1,314 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" href="favicon.ico?v=3" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=3">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Terms of Service | Northern Peak Systems</title>
 <meta name="description" content="The terms for NPS Essentials and for using northernpeaksystems.ca: signing up, your 14 days, billing, cancelling, your business number, your website and your data.">
 <meta name="robots" content="noindex">
-<link rel="canonical" href="https://northernpeaksystems.ca/terms">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<style>
-@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter-400-normal.woff2) format('woff2');}
-@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/inter-500-normal.woff2) format('woff2');}
-@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/inter-600-normal.woff2) format('woff2');}
-@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/inter-700-normal.woff2) format('woff2');}
-@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/plus-jakarta-sans-700-normal.woff2) format('woff2');}
-@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/plus-jakarta-sans-800-normal.woff2) format('woff2');}
-@font-face{font-family:'Inter';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/inter-800-normal.woff2) format('woff2');}
-
-:root{
-  --bg:#0a0a0c; --bg-2:#0f0f12; --bg-3:#131317; --bg-4:#17171c;
-  --line:rgba(255,255,255,0.10); --line-2:rgba(255,255,255,0.16);
-  --gold:#d2a24c; --gold-2:#e6be6e; --gold-soft:rgba(210,162,76,0.13);
-  --white:#f5f2ec; --mist:#a9a49a; --mist-2:#7b766c; --ink:#16140f;
-  --cream:#f5f2ec; --ink-1:#16140f; --ink-2:#6f695d;
-  --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
-  --display:'Plus Jakarta Sans','Inter',system-ui,sans-serif;
-}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;overflow-x:clip;}
-body{font-family:var(--sans);color:var(--white);background:var(--bg);line-height:1.6;overflow-x:clip;overflow-wrap:break-word;}
-a{color:inherit;text-decoration:none;}
-img{max-width:100%;display:block;}
-button{font-family:inherit;cursor:pointer;}
-.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(20px,4vw,52px);}
-.eyebrow{font-size:14px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);display:inline-flex;gap:8px;align-items:center;}
-.gold{color:var(--gold);}
-section{position:relative;}
-
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:12px 58px;border-radius:9px;transition:transform .2s,background .2s,box-shadow .2s,border-color .2s,color .2s;border:1px solid transparent;white-space:nowrap;}
-.btn .arr{transition:transform .22s;}
-.btn:hover .arr{transform:translateX(4px);}
-.btn-gold{background:linear-gradient(180deg,#e0b360,#c2903c);color:#181207;box-shadow:0 16px 40px -16px rgba(210,162,76,0.55);}
-.btn-gold:hover{background:linear-gradient(180deg,#eabf6c,#cd9a42);transform:translateY(-2px);}
-.btn-ghost{background:#15171a;color:var(--white);border-color:var(--line-2);}
-.btn-ghost:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px);}
-.btn-dark{background:#15140f;color:#fff;}
-.btn-dark:hover{background:#000;transform:translateY(-2px);}
-
-/* ===== NAV ===== */
-.nav{position:sticky;top:0;z-index:50;background:rgba(10,10,12,0.85);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:74px;}
-.brand{flex-shrink:0;}
-.brand-logo{height:48px;width:auto;display:block;}
-.nav-links{display:flex;align-items:center;gap:26px;}
-.nav-links > a{font-size:15px;color:#d8d3c9;transition:color .18s;position:relative;padding:6px 0;}
-.nav-links > a:hover,.nav-links > a.active{color:var(--white);}
-.nav-links > a.on{color:var(--gold);}
-.nav-links > a.on::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--gold);border-radius:2px;}
-.nav-dd{position:relative;}
-.nav-dd::after{content:"";position:absolute;top:100%;left:-12px;right:-12px;height:16px;}
-.nav-dd-toggle{background:none;border:none;padding:0;font-family:inherit;font-size:15.5px;color:#dcd7cc;display:inline-flex;align-items:center;gap:5px;cursor:pointer;transition:color .18s;}
-.nav-dd-toggle svg{width:10px;height:10px;transition:transform .2s;}
-.nav-dd:hover .nav-dd-toggle{color:var(--white);}
-.nav-dd:hover .nav-dd-toggle svg{transform:rotate(180deg);}
-.nav-dd-menu{position:absolute;top:calc(100% + 14px);left:50%;transform:translateX(-50%) translateY(8px);min-width:188px;background:var(--bg-3);border:1px solid var(--line-2);border-radius:12px;padding:8px;display:flex;flex-direction:column;gap:1px;box-shadow:0 26px 54px -22px rgba(0,0,0,0.85);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s;z-index:70;}
-.nav-dd:hover .nav-dd-menu{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0);}
-.nav-dd-menu a{display:block;padding:9px 14px;font-size:13.5px;color:var(--mist);border-radius:7px;white-space:nowrap;transition:background .15s,color .15s;}
-.nav-dd-menu a:hover{background:var(--bg-4);color:var(--white);}
-.nav-dd-menu.cols{display:grid;grid-template-columns:1fr 1fr;min-width:300px;}
-.nav-dd-menu .dd-all{grid-column:1 / -1;color:var(--gold);border-top:1px solid var(--line);margin-top:5px;padding-top:11px;}
-.nav-cta{display:flex;align-items:center;gap:14px;}
-.nav-cta .btn{padding:10px 32px;}
-.nav-burger{display:none;width:42px;height:42px;border:1px solid var(--line-2);border-radius:9px;background:transparent;color:var(--white);align-items:center;justify-content:center;}
-.nav-burger svg{width:20px;height:20px;}
-@media(max-width:980px){.nav-links,.nav-cta .btn{display:none;}.nav-burger{display:inline-flex;}}
-.mnav{position:fixed;inset:0;z-index:60;background:var(--bg);transform:translateY(-100%);transition:transform .4s cubic-bezier(.5,0,.1,1);display:flex;flex-direction:column;padding:24px clamp(22px,6vw,40px);overflow-y:auto;}
-.mnav.open{transform:translateY(0);}
-.mnav-top{display:flex;align-items:center;justify-content:space-between;height:50px;}
-.mnav-top .brand-logo{height:38px;}
-.mnav-close{width:42px;height:42px;border:1px solid var(--line-2);border-radius:9px;background:transparent;color:var(--white);display:flex;align-items:center;justify-content:center;}
-.mnav-links{display:flex;flex-direction:column;gap:6px;margin-top:40px;}
-.mnav-links a{font-family:var(--display);font-size:clamp(26px,5.5vw,34px);color:var(--white);padding:8px 0;border-bottom:1px solid var(--line);}
-.mnav-links a .gold{font-style:normal;}
-.mnav-foot{margin-top:auto;padding-top:24px;display:flex;flex-direction:column;gap:16px;}
-
-/* ===== LEGAL HERO ===== */
-.legal-hero{background:#000;position:relative;overflow:hidden;border-bottom:1px solid var(--line);}
-.legal-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 100% at 0% 0%,rgba(210,162,76,0.16),transparent 55%),linear-gradient(to top,var(--bg) 2%,transparent 60%);}
-.legal-hero .wrap{position:relative;z-index:1;padding-top:clamp(64px,9vw,120px);padding-bottom:clamp(40px,5vw,68px);}
-.legal-hero h1{font-family:var(--display);font-weight:700;font-size:clamp(40px,6vw,80px);line-height:1.0;letter-spacing:-0.02em;margin:16px 0 16px;max-width:16ch;}
-.legal-hero h1 em{font-style:normal;color:var(--gold);}
-.legal-meta{font-size:13.5px;letter-spacing:0.04em;color:var(--mist-2);text-transform:uppercase;}
-
-/* ===== LEGAL BODY ===== */
-.legal-body{background:var(--bg);padding:clamp(48px,6vw,84px) 0 clamp(64px,8vw,112px);}
-.legal-prose{max-width:760px;font-size:16px;line-height:1.85;color:var(--mist);overflow-wrap:anywhere;}
-.legal-prose h2{font-family:var(--display);font-weight:700;font-size:clamp(23px,2.6vw,31px);color:var(--white);margin:2.4em 0 0.5em;letter-spacing:-0.012em;line-height:1.2;}
-.legal-prose h2:first-child{margin-top:0;}
-.legal-prose h2 em{font-style:normal;color:var(--gold);}
-.legal-prose p{margin:0.9em 0;}
-.legal-prose strong{color:var(--white);font-weight:600;}
-.legal-prose ul{list-style:none;padding:0;margin:1.1em 0;display:flex;flex-direction:column;gap:9px;}
-.legal-prose li{padding-left:24px;position:relative;}
-.legal-prose li::before{content:"";position:absolute;left:2px;top:11px;width:9px;height:9px;border-radius:2px;background:var(--gold-soft);border:1px solid rgba(210,162,76,0.5);}
-.legal-prose a{color:var(--gold-2);border-bottom:1px solid rgba(210,162,76,0.4);padding-bottom:1px;transition:color .2s,border-color .2s;}
-.legal-prose a:hover{color:var(--white);border-bottom-color:var(--gold);}
-.legal-note{margin-top:2.5em;font-style:italic;color:var(--mist-2);font-size:14px;}
-
-/* ===== LEGAL SUMMARY + CONTENTS (SITE-4, 2026-12-22) ===== */
-.legal-prose h2{scroll-margin-top:96px;}
-.legal-summary{border:1px solid rgba(210,162,76,0.45);background:linear-gradient(180deg,rgba(210,162,76,0.10),rgba(210,162,76,0.03));border-radius:14px;padding:clamp(20px,3.4vw,32px);margin:0 0 2.4em;}
-.legal-summary h2{margin-top:0;}
-.legal-summary p:last-child,.legal-summary ul:last-child{margin-bottom:0;}
-.legal-summary li strong{color:var(--white);}
-.legal-toc{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0 20px;margin:0 0 1em;}
-.legal-toc-h{font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--mist-2);margin:0 0 10px !important;}
-.legal-toc ol{margin:0;padding-left:1.4em;columns:2;column-gap:36px;font-size:14.5px;line-height:1.7;}
-.legal-toc li{break-inside:avoid;padding:2px 0 2px 4px;}
-.legal-toc li::before{display:none;}
-.legal-toc a{border-bottom:0;color:var(--mist);}
-.legal-toc a:hover{color:var(--gold-2);}
-@media(max-width:620px){.legal-toc ol{columns:1;}}
-
-/* ===== FOOTER ===== */
-.foot{background:#0a0b0c;border-top:1px solid var(--line);padding:clamp(56px,7vw,88px) 0 40px;}
-.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:clamp(30px,4vw,56px);}
-.foot-brand .brand-logo{height:56px;}
-.foot-copy{font-size:13px;color:var(--mist-2);line-height:1.7;margin-top:18px;}
-.foot-col h4{font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--mist-2);margin-bottom:18px;font-weight:700;}
-.foot-col a{display:block;font-size:14px;color:var(--mist);padding:6px 0;transition:color .18s;}
-.foot-col a:hover{color:var(--gold);}
-.foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center;margin-top:clamp(44px,5vw,64px);padding-top:26px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mist-2);}
-.foot-social{display:flex;gap:14px;align-items:center;}
-.foot-social a{width:36px;height:36px;border:1px solid var(--line-2);border-radius:9px;display:flex;align-items:center;justify-content:center;color:var(--mist);transition:color .18s,border-color .18s;}
-.foot-social a:hover{color:var(--gold);border-color:var(--gold);}
-.foot-social svg{width:17px;height:17px;}
-
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);}
-.reveal.in{opacity:1;transform:none;}
-
-@media(max-width:980px){
-  .foot-grid{grid-template-columns:1fr 1fr;}
-}
-@media(max-width:560px){
-  .foot-grid{grid-template-columns:1fr;}
-  .legal-prose{font-size:15px;line-height:1.75;}
-}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none;}}
-.nav .wrap,.foot .wrap{max-width:1480px;padding:0 clamp(18px,3.2vw,44px);}
-.nav-inner{height:76px;}
-.nav-login{display:inline-flex;align-items:center;font-size:12.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:var(--white);border:1px solid var(--line-2);border-radius:9px;padding:9px 22px;transition:border-color .18s,color .18s;margin-right:2px;}
-.nav-login:hover{border-color:var(--gold);color:var(--gold);}
-@media(max-width:1120px){.nav-login{display:none;}}
-</style>
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-CR8009ZP6T"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CR8009ZP6T');</script>
-<script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","wh3e6pv2u4");</script>
-<style id="nav-mega-css">
-/* products mega menu */
-.nav-dd-static{position:static;}
-.nav-dd-static::after{display:none;}
-.nav-dd-menu.mega{top:100%;width:min(980px,calc(100vw - 28px));background:#101014;border:1px solid rgba(210,162,76,0.28);border-radius:0 0 18px 18px;padding:0;overflow:hidden;box-shadow:0 46px 90px -30px rgba(0,0,0,0.85);}
-.mega2-grid{display:grid;grid-template-columns:255px 1fr;}
-.mega2-rail{position:relative;background:#14110b url('/img/northern-peak-hero-bg.webp') bottom center/cover no-repeat;padding:22px 22px 150px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;}
-.mega2-rail::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#16120c 0%,rgba(22,18,12,0.82) 45%,rgba(22,18,12,0.1) 100%);}
-.mega2-rail > *{position:relative;z-index:1;}
-.m2-eyebrow{font-size:9.5px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:#d2a24c;}
-.m2-title{font-family:var(--display,inherit);font-size:24px;font-weight:800;color:#fff;line-height:1.12;letter-spacing:-0.01em;}
-.m2-title span{color:#d2a24c;}
-.mega2-rail p{font-size:12px;color:#cfc9bd;line-height:1.55;white-space:normal;}
-.m2-btn{display:inline-flex;align-items:center;gap:7px;font-size:10px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#d2a24c;border:1px solid rgba(210,162,76,0.5);border-radius:8px;padding:9px 14px;margin-top:4px;transition:border-color .15s,color .15s;}
-.m2-btn:hover{border-color:#d2a24c;color:#e6be6e;}
-.mega2-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.07);}
-.nav-dd-menu a.m2-card{display:block;background:#101014;padding:14px 16px;border-radius:0;white-space:normal;transition:background .15s;}
-.nav-dd-menu a.m2-card:hover{background:#17171c;}
-.m2-card .ic{display:flex;width:30px;height:30px;border-radius:8px;background:rgba(210,162,76,0.12);border:1px solid rgba(210,162,76,0.3);align-items:center;justify-content:center;color:#d2a24c;margin-bottom:9px;}
-.m2-card .ic svg{width:15px;height:15px;}
-.m2-card b{display:block;font-size:12.5px;font-weight:700;color:#fff;line-height:1.3;}
-.m2-card span{display:block;font-size:11px;color:#a9a49a;line-height:1.45;margin-top:3px;}
-.m2-foot{grid-column:span 2;background:#101014;padding:14px 16px;display:flex;gap:12px;align-items:flex-start;}
-.m2-foot .chk{width:30px;height:30px;border-radius:50%;background:linear-gradient(180deg,#e0b360,#c2903c);color:#181207;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-.m2-foot .chk svg{width:15px;height:15px;}
-.m2-foot b{display:block;font-size:12.5px;font-weight:700;color:#fff;}
-.m2-foot p{font-size:11px;color:#a9a49a;line-height:1.5;margin-top:3px;white-space:normal;}
-.m2-strip{display:flex;gap:14px;margin-top:10px;flex-wrap:wrap;}
-.m2-strip span{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:9px;color:#7b766c;}
-.m2-strip svg{width:13px;height:13px;color:#d2a24c;}
-.nav-cta .btn-line{background:transparent;color:#d2a24c;border:1px solid rgba(210,162,76,0.35);}
-.nav-cta .btn-line:hover{border-color:#d2a24c;color:#e6be6e;transform:translateY(-2px);}
-</style>
+<link rel="icon" href="favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=3">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
+<meta name="theme-color" content="#111617">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Northern Peak Systems">
+<meta property="og:url" content="https://northernpeaksystems.ca/terms">
 <meta property="og:title" content="Terms of Service | Northern Peak Systems">
 <meta property="og:description" content="The terms for NPS Essentials and for using northernpeaksystems.ca: signing up, your 14 days, billing, cancelling, your business number, your website and your data.">
-<meta property="og:url" content="https://northernpeaksystems.ca/terms">
+<meta property="og:site_name" content="Northern Peak Systems">
 <meta property="og:image" content="https://northernpeaksystems.ca/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://northernpeaksystems.ca/img/og-image.jpg">
-<style id="nav-sync-css">
-.nav,.mnav{--bg:#0a0a0c; --bg-2:#0f0f12; --card:#131317; --card-2:#17171c; --line:rgba(255,255,255,0.08); --line-2:rgba(255,255,255,0.14); --gold:#d2a24c; --gold-2:#e6be6e; --gold-deep:#a97c33; --gold-line:rgba(210,162,76,0.28); --gold-soft:rgba(210,162,76,0.12); --white:#f5f2ec; --mist:#a9a49a; --mist-2:#7b766c; --cream:#f7f5f0; --ink:#16140f; --ink-2:#6f695d; --cream-line:#e8e2d4; --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif; --display:'Plus Jakarta Sans','Inter',system-ui,sans-serif;}
-@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/plus-jakarta-sans-700-normal.woff2) format('woff2');}
-@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/plus-jakarta-sans-800-normal.woff2) format('woff2');}
-.nav .wrap,.foot .wrap{max-width:1480px;margin:0 auto;padding:0 clamp(18px,3.2vw,44px);}
-.nav .btn,.mnav .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;padding:12px 58px;border-radius:10px;border:1px solid transparent;transition:transform .2s,background .2s,box-shadow .2s,border-color .2s,color .2s;}
-.nav .btn .arr,.mnav .btn .arr{transition:transform .22s;}
-.nav .btn:hover .arr,.mnav .btn:hover .arr{transform:translateX(4px);}
-.nav .btn-gold,.mnav .btn-gold{background:linear-gradient(180deg,#e0b360,#c2903c);color:#181207;box-shadow:0 16px 40px -14px rgba(210,162,76,0.5);}
-.nav .btn-gold:hover,.mnav .btn-gold:hover{background:linear-gradient(180deg,#eabf6c,#cd9a42);transform:translateY(-2px);box-shadow:0 22px 48px -14px rgba(210,162,76,0.6);}
-.nav .btn-line,.mnav .btn-line{background:transparent;color:var(--gold);border-color:var(--gold-line);}
-.nav .btn-line:hover,.mnav .btn-line:hover{border-color:var(--gold);color:var(--gold-2);transform:translateY(-2px);}
-.nav{position:sticky;top:0;z-index:50;background:rgba(10,10,12,0.85);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px;}
-.brand{display:inline-flex;flex-shrink:0;}
-.brand-logo{height:46px;width:auto;display:block;}
-.nav-links{display:flex;align-items:center;gap:26px;}
-.nav-links > a{font-size:15px;color:#d8d3c9;transition:color .18s;position:relative;padding:6px 0;}
-.nav-links > a:hover{color:var(--white);}
-.nav-links > a.on{color:var(--gold);}
-.nav-links > a.on::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--gold);border-radius:2px;}
-.nav-dd{position:relative;}
-.nav-dd::after{content:"";position:absolute;top:100%;left:-12px;right:-12px;height:16px;}
-.nav-dd-toggle{background:none;border:none;padding:6px 0;font-family:inherit;font-size:15px;color:#d8d3c9;display:inline-flex;align-items:center;gap:5px;cursor:pointer;transition:color .18s;}
-.nav-dd-toggle svg{width:10px;height:10px;transition:transform .2s;}
-.nav-dd:hover .nav-dd-toggle{color:var(--white);}
-.nav-dd:hover .nav-dd-toggle svg{transform:rotate(180deg);}
-.nav-dd-menu{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%) translateY(8px);min-width:190px;background:var(--card-2);border:1px solid var(--line-2);border-radius:12px;padding:8px;display:flex;flex-direction:column;gap:1px;box-shadow:0 26px 54px -22px rgba(0,0,0,0.85);opacity:0;visibility:hidden;transition:opacity .18s ease .25s,transform .18s ease .25s,visibility 0s linear .45s;z-index:70;}
-.nav-dd:hover .nav-dd-menu{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0);transition-delay:0s,0s,0s;}
-.nav-dd-menu a{display:block;padding:9px 14px;font-size:13.5px;color:var(--mist);border-radius:7px;white-space:nowrap;transition:background .15s,color .15s;}
-.nav-dd-menu a:hover{background:rgba(255,255,255,0.05);color:var(--white);}
-.nav-dd-menu.cols{display:grid;grid-template-columns:1fr 1fr;min-width:300px;}
-.nav-dd-menu .dd-all{grid-column:1 / -1;color:var(--gold);border-top:1px solid var(--line);margin-top:5px;padding-top:11px;}
-.nav-dd-static{position:static;}
-.nav-dd-static::after{display:none;}
-.nav-dd-menu.mega{top:100%;width:min(980px,calc(100vw - 28px));background:#101014;border:1px solid rgba(210,162,76,0.28);border-radius:0 0 18px 18px;padding:0;overflow:hidden;box-shadow:0 46px 90px -30px rgba(0,0,0,0.85);}
-.mega2-grid{display:grid;grid-template-columns:255px 1fr;}
-.mega2-rail{position:relative;background:#14110b url('/img/northern-peak-hero-bg.webp') bottom center/cover no-repeat;padding:22px 22px 150px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;}
-.mega2-rail::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#16120c 0%,rgba(22,18,12,0.82) 45%,rgba(22,18,12,0.1) 100%);}
-.mega2-rail > *{position:relative;z-index:1;}
-.m2-eyebrow{font-size:9.5px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:#d2a24c;}
-.m2-title{font-family:var(--display,inherit);font-size:24px;font-weight:800;color:#fff;line-height:1.12;letter-spacing:-0.01em;}
-.m2-title span{color:#d2a24c;}
-.mega2-rail p{font-size:12px;color:#cfc9bd;line-height:1.55;white-space:normal;}
-.m2-btn{display:inline-flex;align-items:center;gap:7px;font-size:10px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#d2a24c;border:1px solid rgba(210,162,76,0.5);border-radius:8px;padding:9px 14px;margin-top:4px;transition:border-color .15s,color .15s;}
-.m2-btn:hover{border-color:#d2a24c;color:#e6be6e;}
-.mega2-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.07);}
-.nav-dd-menu a.m2-card{display:block;background:#101014;padding:14px 16px;border-radius:0;white-space:normal;transition:background .15s;}
-.nav-dd-menu a.m2-card:hover{background:#17171c;}
-.m2-card .ic{display:flex;width:30px;height:30px;border-radius:8px;background:rgba(210,162,76,0.12);border:1px solid rgba(210,162,76,0.3);align-items:center;justify-content:center;color:#d2a24c;margin-bottom:9px;}
-.m2-card .ic svg{width:15px;height:15px;}
-.m2-card b{display:block;font-size:12.5px;font-weight:700;color:#fff;line-height:1.3;}
-.m2-card span{display:block;font-size:11px;color:#a9a49a;line-height:1.45;margin-top:3px;}
-.nav-dd-menu .m2-card.soon{display:block;background:#101014;padding:14px 16px;white-space:normal;cursor:default;}
-.m2-card.soon .ic{background:rgba(255,255,255,0.04);border-color:rgba(255,255,255,0.12);color:#7b766c;}
-.m2-card.soon b{color:#cfc9bd;}
-.m2-card .m2-soon{display:inline-block;margin:0 0 0 6px;padding:2px 7px;border:1px solid rgba(210,162,76,0.4);border-radius:999px;font-size:8.5px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;line-height:1.4;color:#d2a24c;vertical-align:1px;}
-.nav-dd-menu.mega.mega-ind{width:min(1080px,calc(100vw - 48px));border-radius:16px;border-color:rgba(210,162,76,0.22);}
-.ix-grid{display:grid;grid-template-columns:330px 1fr;}
-.ix-rail{display:flex;flex-direction:column;align-items:flex-start;padding:26px 24px 22px;background:linear-gradient(180deg,rgba(18,17,16,0.97) 0%,rgba(24,20,15,0.92) 50%,rgba(28,22,16,0.6) 100%),url('/img/northern-peak-hero-bg.webp') right bottom/cover no-repeat;border-right:1px solid rgba(255,255,255,0.07);}
-.ix-title{margin-top:8px;font-family:var(--display);font-size:24px;font-weight:800;line-height:1.12;letter-spacing:-0.02em;color:#fff;}
-.ix-title span{display:block;color:var(--gold-2);}
-.ix-rail p{margin-top:9px;font-size:12.5px;line-height:1.55;color:#d6d0c4;white-space:normal;}
-.nav-dd-menu a.ix-btn{display:inline-flex;margin:16px 0 18px;padding:10px 20px;border-radius:8px;color:#181207;font-size:13.5px;}
-.nav-dd-menu a.ix-btn:hover{background:linear-gradient(180deg,#eabf6c,#cd9a42);color:#181207;}
-.ix-feats{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);width:100%;margin-top:auto;padding-top:16px;border-top:1px solid rgba(255,255,255,0.1);}
-.ix-feats li{display:flex;flex-direction:column;gap:8px;padding:0 10px;border-left:1px solid rgba(255,255,255,0.1);font-size:11px;line-height:1.38;color:#cfc9bd;white-space:normal;}
-.ix-feats li:first-child{padding-left:0;border-left:0;}
-.ix-fic,.ix-ic{display:grid;place-items:center;flex:none;border:1px solid rgba(210,162,76,0.35);background:linear-gradient(180deg,#2a2216,#15120d);color:var(--gold-2);}
-.ix-fic{width:30px;height:30px;border-radius:8px;}
-.ix-fic svg{width:16px;height:16px;}
-.ix-main{display:flex;flex-direction:column;gap:12px;padding:14px;background:#0c0c0f;}
-.ix-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
-.nav-dd-menu a.ix-card{display:flex;align-items:stretch;padding:0;border:1px solid rgba(255,255,255,0.09);border-radius:10px;overflow:hidden;background:#111114;white-space:normal;color:inherit;transition:border-color .18s,background .18s;}
-.nav-dd-menu a.ix-card:hover{border-color:rgba(210,162,76,0.45);background:#15151a;color:inherit;}
-.ix-body{display:flex;flex-direction:column;gap:6px;flex:1;min-width:0;padding:14px 10px 14px 16px;}
-.ix-head{display:flex;align-items:center;gap:8px;}
-.ix-ic{width:30px;height:30px;border-radius:8px;}
-.ix-ic svg{width:16px;height:16px;}
-.ix-head b{font-size:14px;font-weight:700;line-height:1.2;color:#fff;}
-.ix-desc{font-size:12px;line-height:1.45;color:#a9a49a;}
-.ix-go{flex:none;align-self:center;display:grid;place-items:center;width:26px;height:26px;margin-right:14px;border-radius:50%;border:1.5px solid rgba(255,255,255,0.45);color:#fff;transition:background .18s,border-color .18s,color .18s;}
-.ix-go svg{width:11px;height:11px;}
-.ix-card:hover .ix-go{background:var(--gold);border-color:var(--gold);color:#181207;}
-.ix-more{display:flex;align-items:center;gap:14px;padding:12px 4px 2px;border-top:1px solid rgba(255,255,255,0.08);}
-.ix-more .ix-ic{width:32px;height:32px;border-radius:8px;}
-.ix-more .ix-ic svg{width:17px;height:17px;}
-.ix-more-h small{display:block;font-size:9.5px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);}
-.ix-more-h b{display:block;margin-top:2px;font-size:14px;font-weight:700;color:#fff;white-space:nowrap;}
-.ix-more p{flex:1;min-width:0;padding:0 14px;border-left:1px solid rgba(255,255,255,0.1);border-right:1px solid rgba(255,255,255,0.1);font-size:11.5px;line-height:1.45;color:#a9a49a;white-space:normal;}
-.nav-dd-menu a.ix-more-btn{flex:none;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:1px solid rgba(210,162,76,0.55);border-radius:8px;font-size:12.5px;font-weight:600;color:var(--gold-2);white-space:nowrap;}
-.nav-dd-menu a.ix-more-btn:hover{border-color:var(--gold);background:rgba(210,162,76,0.08);color:var(--gold-2);}
-.ix-more-btn svg{width:13px;height:13px;}
-.nav-dd-menu.mega.mega-xl{width:min(1080px,calc(100vw - 48px));border-radius:16px;border-color:rgba(210,162,76,0.22);}
-.mx-grid{display:grid;grid-template-columns:330px 1fr;}
-.mx-rail{position:relative;display:flex;flex-direction:column;align-items:flex-start;padding:26px 24px 0;overflow:hidden;background:radial-gradient(90% 60% at 40% 92%,#2a2013 0%,rgba(42,32,19,0) 70%),linear-gradient(180deg,#121110 0%,#18140f 55%,#1c1610 100%);border-right:1px solid rgba(255,255,255,0.07);}
-.mx-eyebrow{font-size:10px;font-weight:700;letter-spacing:0.26em;text-transform:uppercase;color:var(--gold);}
-.mx-title{margin-top:8px;font-family:var(--display);font-size:26px;font-weight:800;line-height:1.1;letter-spacing:-0.02em;color:#fff;}
-.mx-title span{color:var(--gold-2);}
-a.mx-title{display:block;width:fit-content;transition:opacity .2s;}
-a.mx-title:hover{opacity:.82;}
-a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px;}
-.mx-rail p{max-width:30ch;margin-top:8px;font-size:13px;line-height:1.5;color:#d6d0c4;white-space:normal;}
-.nav-dd-menu a.mx-btn{display:inline-flex;margin-top:16px;margin-bottom:14px;padding:10px 20px;border-radius:8px;color:#181207;font-size:13.5px;}
-.nav-dd-menu a.mx-btn:hover{background:linear-gradient(180deg,#eabf6c,#cd9a42);color:#181207;}
-.mx-shot{display:block;width:calc(100% + 24px);max-width:none;height:auto;margin-top:auto;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 22%);mask-image:linear-gradient(180deg,transparent 0%,#000 22%);}
-.mx-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.08);}
-.mx-cards>.mx-card:last-child:nth-child(3n+2){grid-column:span 2;}
-.nav-dd-menu a.mx-card{display:flex;flex-direction:column;align-items:flex-start;padding:20px 20px 18px;border-radius:0;background:#0f0f12;white-space:normal;color:inherit;transition:background .18s;}
-.nav-dd-menu a.mx-card:hover{background:#16161b;}
-.mx-top{display:flex;align-items:flex-start;justify-content:space-between;width:100%;}
-.mx-ic{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;border:1px solid rgba(210,162,76,0.35);background:linear-gradient(180deg,#2a2216,#15120d);color:var(--gold-2);}
-.mx-ic svg{width:19px;height:19px;}
-.mx-go{display:grid;place-items:center;width:26px;height:26px;margin-top:4px;border-radius:50%;border:1.5px solid rgba(255,255,255,0.45);color:#fff;transition:background .18s,border-color .18s,color .18s;}
-.mx-go svg{width:12px;height:12px;}
-.mx-card:hover .mx-go{background:var(--gold);border-color:var(--gold);color:#181207;}
-.mx-card b{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-top:12px;font-size:15px;font-weight:700;line-height:1.25;color:#fff;}
-.mx-soon{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:12px;color:#cfc9bd;}
-.mx-badge{padding:2px 8px;border:1px solid rgba(210,162,76,0.65);border-radius:999px;font-size:8.5px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--gold-2);}
-.mx-desc{margin-top:5px;font-size:12.5px;line-height:1.45;color:#a9a49a;}
-.mx-more{display:inline-flex;align-items:center;gap:7px;margin-top:auto;padding-top:12px;font-size:12.5px;font-weight:600;color:var(--gold-2);}
-.mx-more svg{width:13px;height:13px;transition:transform .2s;}
-.mx-card:hover .mx-more svg{transform:translateX(3px);}
-.nav-dd-menu.mega-res{display:block;width:780px;max-width:calc(100vw - 48px);padding:0;background:#101014;border:1px solid rgba(210,162,76,0.3);border-radius:16px;box-shadow:0 46px 90px -30px rgba(0,0,0,0.85);}
-.nav-dd-menu.mega-res::before{content:"";position:absolute;top:-7px;left:50%;width:12px;height:12px;background:#151310;border-top:1px solid rgba(210,162,76,0.3);border-left:1px solid rgba(210,162,76,0.3);transform:translateX(-50%) rotate(45deg);}
-.mega-res-grid{display:grid;grid-template-columns:320px 1fr;overflow:hidden;border-radius:16px;}
-.mega-res-rail{display:flex;flex-direction:column;align-items:flex-start;padding:26px 24px 0;background:radial-gradient(90% 55% at 45% 95%,#2a2013 0%,rgba(42,32,19,0) 70%),linear-gradient(180deg,#131210 0%,#17140f 60%,#1d1710 100%);border-right:1px solid rgba(255,255,255,0.07);}
-.mega-res-title{margin-top:8px;font-family:var(--display);font-size:24px;font-weight:800;line-height:1.12;letter-spacing:-0.02em;color:#fff;}
-.mega-res-title span{color:var(--gold-2);}
-.mega-res-rail p{margin-top:9px;font-size:12.5px;line-height:1.55;color:#cfc9bd;white-space:normal;}
-.mega-res-art{display:block;width:calc(100% + 48px);max-width:none;height:auto;margin:14px -24px 0;-webkit-mask-image:radial-gradient(120% 105% at 50% 100%,#000 55%,transparent 100%);mask-image:radial-gradient(120% 105% at 50% 100%,#000 55%,transparent 100%);}
-.mega-res-list{display:flex;flex-direction:column;justify-content:center;padding:8px 24px;}
-.nav-dd-menu a.mega-res-item{display:flex;align-items:center;gap:16px;padding:18px 2px;border-radius:0;border-bottom:1px solid rgba(255,255,255,0.08);background:none;white-space:normal;color:inherit;}
-.nav-dd-menu a.mega-res-item:last-child{border-bottom:0;}
-.nav-dd-menu a.mega-res-item:hover{background:none;color:inherit;}
-.mega-res-ic{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:10px;border:1px solid rgba(210,162,76,0.35);background:linear-gradient(180deg,#2a2216,#15120d);color:var(--gold-2);}
-.mega-res-ic svg{width:21px;height:21px;}
-.mega-res-txt{flex:1;min-width:0;}
-.mega-res-txt b{display:block;font-size:15px;font-weight:700;color:#fff;transition:color .18s;}
-.mega-res-txt span{display:block;margin-top:3px;font-size:12.5px;line-height:1.45;color:#a9a49a;}
-.mega-res-go{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px solid rgba(255,255,255,0.45);color:#fff;transition:background .18s,border-color .18s,color .18s;}
-.mega-res-go svg{width:13px;height:13px;}
-.mega-res-item:hover .mega-res-go{background:var(--gold);border-color:var(--gold);color:#181207;}
-.mega-res-item:hover .mega-res-txt b{color:var(--gold-2);}
-.nav-dd-menu.mega-co{display:block;left:auto;right:calc(50% - 340px);width:980px;max-width:calc(100vw - 48px);padding:0;background:#101014;border:1px solid rgba(210,162,76,0.3);border-radius:16px;box-shadow:0 46px 90px -30px rgba(0,0,0,0.85);transform:translateY(8px);}
-.nav-dd:hover .nav-dd-menu.mega-co{transform:translateY(0);}
-.nav-dd-menu.mega-co::before{content:"";position:absolute;top:-7px;right:334px;width:12px;height:12px;background:#141311;border-top:1px solid rgba(210,162,76,0.3);border-left:1px solid rgba(210,162,76,0.3);transform:rotate(45deg);}
-.mega-co-grid{display:grid;grid-template-columns:320px 320px 1fr;min-height:330px;overflow:hidden;border-radius:16px;}
-.mega-co-rail{display:flex;flex-direction:column;align-items:flex-start;padding:26px 24px 22px;background:linear-gradient(180deg,#131210 0%,#16130f 100%);border-right:1px solid rgba(255,255,255,0.07);}
-.mega-co-title{margin-top:8px;font-family:var(--display);font-size:23px;font-weight:800;line-height:1.12;letter-spacing:-0.02em;color:#fff;}
-.mega-co-title span{display:block;color:var(--gold-2);}
-.mega-co-rail p{margin:9px 0 16px;font-size:12.5px;line-height:1.55;color:#cfc9bd;white-space:normal;}
-.mega-co-loc{display:flex;align-items:flex-start;gap:12px;width:100%;margin-top:auto;padding-top:16px;border-top:1px solid rgba(255,255,255,0.1);}
-.mega-co-loc svg{flex:none;width:22px;height:22px;margin-top:1px;color:var(--gold);}
-.mega-co-loc b{display:block;font-size:10.5px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:#d8d3c9;}
-.mega-co-loc span{display:block;margin-top:4px;font-size:11.5px;line-height:1.45;color:#a9a49a;white-space:normal;}
-.mega-co-cards{display:flex;flex-direction:column;justify-content:center;gap:12px;padding:22px 18px;}
-.nav-dd-menu a.mega-co-card{display:flex;align-items:flex-start;gap:12px;padding:16px 14px;border:1px solid rgba(255,255,255,0.09);border-radius:12px;background:rgba(20,20,24,0.92);white-space:normal;color:inherit;transition:border-color .18s,background .18s;}
-.nav-dd-menu a.mega-co-card:hover{border-color:rgba(210,162,76,0.45);background:#17171c;color:inherit;}
-.mega-co-ic{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:10px;border:1px solid rgba(210,162,76,0.35);background:linear-gradient(180deg,#2a2216,#15120d);color:var(--gold-2);}
-.mega-co-ic svg{width:20px;height:20px;}
-.mega-co-txt{flex:1;min-width:0;}
-.mega-co-txt b{display:block;font-size:14px;font-weight:700;color:#fff;}
-.mega-co-txt span{display:block;margin-top:4px;font-size:12px;line-height:1.45;color:#a9a49a;}
-.mega-co-go{flex:none;align-self:center;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1.5px solid rgba(255,255,255,0.45);color:#fff;transition:background .18s,border-color .18s,color .18s;}
-.mega-co-go svg{width:12px;height:12px;}
-.mega-co-card:hover .mega-co-go{background:var(--gold);border-color:var(--gold);color:#181207;}
-.mega-co-art{position:relative;overflow:hidden;}
-.mega-co-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%;}
-.mega-co-art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#101014 0%,rgba(16,16,20,0.35) 30%,rgba(16,16,20,0) 60%);}
-.nav-dd > .nav-dd-toggle{position:relative;}
-.nav-dd > .nav-dd-toggle::after{content:"";position:absolute;left:0;right:0;bottom:-15px;height:3px;border-radius:2px;background:var(--gold);transform:scaleX(0);transition:transform .2s;}
-.nav-dd:hover > .nav-dd-toggle{color:var(--gold-2);}
-.nav-dd:hover > .nav-dd-toggle::after{transform:scaleX(1);}
-.nav-dd:hover > .nav-dd-toggle svg{transform:rotate(180deg);}
-.nav-dd-toggle svg{transition:transform .2s;}
-.m2-foot{grid-column:span 2;background:#101014;padding:14px 16px;display:flex;gap:12px;align-items:flex-start;}
-.m2-foot .chk{width:30px;height:30px;border-radius:50%;background:linear-gradient(180deg,#e0b360,#c2903c);color:#181207;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-.m2-foot .chk svg{width:15px;height:15px;}
-.m2-foot b{display:block;font-size:12.5px;font-weight:700;color:#fff;}
-.m2-foot p{font-size:11px;color:#a9a49a;line-height:1.5;margin-top:3px;white-space:normal;}
-.m2-strip{display:flex;gap:14px;margin-top:10px;flex-wrap:wrap;}
-.m2-strip span{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:9px;color:#7b766c;}
-.m2-strip svg{width:13px;height:13px;color:#d2a24c;}
-.nav-cta{display:flex;align-items:center;gap:14px;}
-.nav-cta .btn{padding:10px 32px;}
-.nav-burger{display:none;width:42px;height:42px;border:1px solid var(--line-2);border-radius:9px;background:transparent;color:var(--white);align-items:center;justify-content:center;}
-.nav-burger svg{width:20px;height:20px;}
-@media(max-width:1120px){.nav-links,.nav-cta .btn{display:none;}.nav-burger{display:inline-flex;}}
-.mnav{position:fixed;inset:0;z-index:60;background:var(--bg);transform:translateY(-100%);transition:transform .4s cubic-bezier(.5,0,.1,1);display:flex;flex-direction:column;padding:24px clamp(22px,6vw,40px);overflow-y:auto;}
-.mnav.open{transform:translateY(0);}
-.mnav-top{display:flex;align-items:center;justify-content:space-between;height:50px;}
-.mnav-close{width:42px;height:42px;border:1px solid var(--line-2);border-radius:9px;background:transparent;color:var(--white);display:flex;align-items:center;justify-content:center;}
-.mnav-links{display:flex;flex-direction:column;gap:2px;margin-top:34px;}
-.mnav-links a{font-size:clamp(24px,5vw,30px);font-weight:700;color:var(--white);padding:10px 0;border-bottom:1px solid var(--line);}
-.mnav-foot{margin-top:auto;padding-top:24px;display:flex;flex-direction:column;gap:14px;}
-.nav .wrap,.hero-v3 .wrap{max-width:1660px;}
-.nav .btn-tc,.mnav .btn-tc{text-transform:none;letter-spacing:0;font-size:clamp(15px,1.05vw,18px);padding:clamp(15px,1.15vw,20px) clamp(28px,3vw,52px);border-radius:8px;}
-.foot{background:#060607;border-top:1px solid var(--line);padding:clamp(56px,7vw,88px) 0 40px;}
-.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:clamp(30px,4vw,56px);}
-.foot-nav{display:contents;}
-.foot-brand .brand-logo{height:52px;}
-.foot-copy{font-size:13px;color:var(--mist-2);line-height:1.7;margin-top:18px;max-width:32ch;}
-.foot-col h4{font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--mist-2);margin-bottom:18px;font-weight:700;}
-.foot-col a{display:block;font-size:14px;color:var(--mist);padding:6px 0;transition:color .18s;}
-.foot-col a:hover{color:var(--gold);}
-.foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center;margin-top:clamp(44px,5vw,64px);padding-top:26px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mist-2);}
-.foot-social{display:flex;gap:14px;align-items:center;}
-.foot-social a{width:36px;height:36px;border:1px solid var(--line-2);border-radius:9px;display:flex;align-items:center;justify-content:center;color:var(--mist);transition:color .18s,border-color .18s;}
-.foot-social a:hover{color:var(--gold);border-color:var(--gold);}
-.foot-social svg{width:17px;height:17px;}
-@media(max-width:940px){.foot-grid{grid-template-columns:1fr 1fr;}}
-@media(max-width:520px){.foot-grid{grid-template-columns:1fr;}}
-.nav-login{display:inline-flex;align-items:center;font-size:12.5px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:var(--white);border:1px solid var(--line-2);border-radius:9px;padding:9px 22px;transition:border-color .18s,color .18s;margin-right:2px;}
-.nav-login:hover{border-color:var(--gold);color:var(--gold);}
-@media(max-width:1120px){.nav-login{display:none;}}
-.nav-login{gap:8px;padding:8px 4px;border:0;font-size:15px;font-weight:500;letter-spacing:0;text-transform:none;}
-.nav-login svg{width:20px;height:20px;}
-.nav-login:hover{color:var(--gold-2);}
-.nav-cta .btn-tc{padding:12px 26px;font-size:15.5px;}
-.nav-cta .nav-demo{color:var(--white);border-color:rgba(255,255,255,0.3);}
-.nav-cta .nav-demo:hover{border-color:var(--gold);color:var(--gold-2);}
-.nav-cta .btn-tc{white-space:nowrap;}
-@media(max-width:1360px){.nav-cta{gap:10px;}.nav-cta .btn-tc{padding:11px 18px;font-size:14.5px;}}
-@media(max-width:1279px){.nav-cta{gap:8px;}.nav-cta .btn-tc{padding:10px 14px;font-size:13.5px;}.nav-login{font-size:0;gap:0;padding:8px;}.nav-login svg{width:21px;height:21px;}}
-.mnav-login{display:block;padding:10px 0;text-align:center;font-size:15px;font-weight:600;color:var(--mist);}
-.mnav-login:hover{color:var(--gold-2);}
-</style>
+<link rel="preload" href="/fonts/barlow-condensed-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-
-<!-- NAV -->
+<a class="skip" href="#main">Skip to the page</a>
 <header class="nav" data-nosnippet>
-    <div class="wrap nav-inner">
-        <a href="/" class="brand" aria-label="Northern Peak Systems, home">
-            <img src="img/nps-logo-white-notag.webp" alt="Northern Peak Systems" class="brand-logo" width="1432" height="312">
-        </a>
-        <nav class="nav-links" aria-label="Primary">
-            <div class="nav-dd nav-dd-static">
-                <button type="button" class="nav-dd-toggle" aria-haspopup="true">Platform <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
-                <div class="nav-dd-menu mega mega-xl">
-                    <div class="mx-grid">
-                        <aside class="mx-rail">
-                            <span class="mx-eyebrow">Everything in one plan</span>
-                            <a href="platform.html" class="mx-title">NPS <span>Essentials</span></a>
-                            <p>Missed-call text-back, quote follow-up, review requests and your website, in one plan.</p>
-                            <a href="platform.html" class="btn btn-gold btn-tc mx-btn">Explore NPS Essentials <span class="arr">&rarr;</span></a>
-                            <img src="img/platform-preview.webp" alt="" class="mx-shot" width="560" height="304" loading="lazy" decoding="async">
-                        </aside>
-                        <div class="mx-cards">
-                        <a href="features/missed-call-text-back.html" class="mx-card"><span class="mx-top"><span class="mx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span class="mx-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span><b>Missed Call Recovery</b><span class="mx-desc">Text back every missed caller in seconds, so the job stays yours.</span><span class="mx-more">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-                        <a href="features/lead-follow-up.html" class="mx-card"><span class="mx-top"><span class="mx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></span><span class="mx-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span><b>Estimate Follow-Up</b><span class="mx-desc">Up to three friendly check-ins on every quote, over 10 days.</span><span class="mx-more">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-                        <a href="features/website.html" class="mx-card"><span class="mx-top"><span class="mx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span><span class="mx-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span><b>Websites &amp; SEO</b><span class="mx-desc">A website built for your trade, with inquiries sent to your phone.</span><span class="mx-more">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-                        <a href="features/crm-and-booking.html" class="mx-card"><span class="mx-top"><span class="mx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="mx-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span><b>Lead Management</b><span class="mx-desc">Capture inquiries, manage conversations, and keep every opportunity organized.</span><span class="mx-more">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-                        <a href="features/review-automation.html" class="mx-card"><span class="mx-top"><span class="mx-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></span><span class="mx-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span><b>Reputation Management</b><span class="mx-desc">Generate Google reviews and build trust with future customers.</span><span class="mx-more">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="nav-dd nav-dd-static">
-                <button type="button" class="nav-dd-toggle" aria-haspopup="true">Trades <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
-                <div class="nav-dd-menu mega mega-ind">
-                    <div class="ix-grid">
-                        <aside class="ix-rail">
-                            <span class="mx-eyebrow">Built for your industry</span>
-                            <div class="ix-title">Built for the trades. <span>Designed for growth.</span></div>
-                            <p>Built for owner-operators who run the business from their own phone. NPS Essentials catches the calls you miss, follows up on every lead and estimate, and turns more inquiries into paying jobs.</p>
-                            <a href="trades/" class="btn btn-gold btn-tc ix-btn">Explore All Industries <span class="arr">&rarr;</span></a>
-                            <ul class="ix-feats">
-                                <li><span class="ix-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>Messages written for your trade</li>
-                                <li><span class="ix-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-6M12 20V9M19 20V4"/></svg></span>Built for 1&ndash;5 truck operations</li>
-                                <li><span class="ix-fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>Alberta-based, working with trades across Canada</li>
-                            </ul>
-                        </aside>
-                        <div class="ix-main">
-                            <div class="ix-cards">
-                                <a href="trades/plumbing.html" class="ix-card"><span class="ix-body"><span class="ix-head"><span class="ix-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h8a3 3 0 0 1 3 3v2h3a2 2 0 0 1 2 2v3h-4v-2h-2a2 2 0 0 1-2-2v-1h-8z"/><path d="M8 8V5h4"/><path d="M18 21.5a1.2 1.2 0 0 1-2.4 0c0-.7 1.2-2 1.2-2s1.2 1.3 1.2 2z"/></svg></span><b>Plumbing</b></span><span class="ix-desc">Capture emergency calls, follow up on estimates, and ask for Google reviews.</span></span><span class="ix-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-                                <a href="trades/hvac.html" class="ix-card"><span class="ix-body"><span class="ix-head"><span class="ix-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="1.6"/><path d="M12 10.4c0-2.5.6-4.6 2.6-4.6 1.4 0 2 1.4 1.3 2.6-.8 1.3-2.4 1.8-3.9 2M13.6 12c2.5 0 4.6.6 4.6 2.6 0 1.4-1.4 2-2.6 1.3-1.3-.8-1.8-2.4-2-3.9M12 13.6c0 2.5-.6 4.6-2.6 4.6-1.4 0-2-1.4-1.3-2.6.8-1.3 2.4-1.8 3.9-2M10.4 12c-2.5 0-4.6-.6-4.6-2.6 0-1.4 1.4-2 2.6-1.3 1.3.8 1.8 2.4 2 3.9"/></svg></span><b>HVAC</b></span><span class="ix-desc">Turn service inquiries into booked tune-ups and installs.</span></span><span class="ix-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-                                <a href="trades/electrical.html" class="ix-card"><span class="ix-body"><span class="ix-head"><span class="ix-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><b>Electrical</b></span><span class="ix-desc">Manage new inquiries, follow up on quotes, and build customer relationships.</span></span><span class="ix-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-                            </div>
-                            <div class="ix-more">
-                                <span class="ix-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
-                                <span class="ix-more-h"><small>Built for every trade</small><b>Don&rsquo;t see your industry?</b></span>
-                                <p>If you run the business from your own phone and your customers call, text, or search, it works for you too.</p>
-                                <a href="trades/" class="ix-more-btn">Explore All Industries <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <a href="pricing.html">Pricing</a>
-            <div class="nav-dd">
-                <button type="button" class="nav-dd-toggle" aria-haspopup="true">Resources <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
-                <div class="nav-dd-menu mega-res">
-                    <div class="mega-res-grid">
-                        <aside class="mega-res-rail">
-                            <span class="mx-eyebrow">Learn &amp; explore</span>
-                            <div class="mega-res-title">Resources to help your business <span>grow.</span></div>
-                            <p>Plain-English guides on missed calls, follow-up, Google Maps and websites.</p>
-                            <img src="img/resources-peaks.webp" alt="" class="mega-res-art" width="600" height="242" loading="lazy" decoding="async">
-                        </aside>
-                        <div class="mega-res-list">
-                            <a href="how.html" class="mega-res-item"><span class="mega-res-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg></span><span class="mega-res-txt"><b>How It Works</b><span>See how NPS Essentials turns inquiries into booked jobs.</span></span><span class="mega-res-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-                            <a href="blog/" class="mega-res-item"><span class="mega-res-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></span><span class="mega-res-txt"><b>Insights &amp; Articles</b><span>Practical strategies for growing a home-service business.</span></span><span class="mega-res-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-                            <a href="faq.html" class="mega-res-item"><span class="mega-res-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></span><span class="mega-res-txt"><b>Help &amp; FAQs</b><span>Everything you need to know before getting started.</span></span><span class="mega-res-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-<a href="compare/answering-service-vs-missed-call-text-back.html" class="mega-res-item"><span class="mega-res-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></span><span class="mega-res-txt"><b>Answering Service vs Text-Back</b><span>A fair side-by-side for small trades businesses.</span></span><span class="mega-res-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-<a href="locations.html" class="mega-res-item"><span class="mega-res-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></span><span class="mega-res-txt"><b>Service Areas</b><span>Edmonton-based, working with trades across Canada.</span></span><span class="mega-res-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="nav-dd">
-                <button type="button" class="nav-dd-toggle" aria-haspopup="true">Company <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
-                <div class="nav-dd-menu mega-co">
-                    <div class="mega-co-grid">
-                        <aside class="mega-co-rail">
-                            <span class="mx-eyebrow">Northern Peak Systems</span>
-                            <div class="mega-co-title">Built for the<br>businesses that <span>build everything else.</span></div>
-                            <p>Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies.</p>
-                            <div class="mega-co-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Based in Edmonton, Alberta</b><span>Working with trades across Canada.</span></div></div>
-                        </aside>
-                        <div class="mega-co-cards">
-                            <a href="about.html" class="mega-co-card"><span class="mega-co-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="mega-co-txt"><b>About Northern Peak Systems</b><span>Our mission, approach, and the people behind the platform.</span></span><span class="mega-co-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-                            <a href="contact.html" class="mega-co-card"><span class="mega-co-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span class="mega-co-txt"><b>Contact Us</b><span>Have questions? Connect directly with our team.</span></span><span class="mega-co-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-                        </div>
-                        <div class="mega-co-art"><img src="img/company-office.webp" alt="" width="490" height="678" loading="lazy" decoding="async"></div>
-                    </div>
-                </div>
-            </div>
-        </nav>
-        <div class="nav-cta">
-            <a href="https://my.northernpeaksystems.ca/login" class="nav-login"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>Sign in</a>
-            <a href="book.html" class="btn btn-line btn-tc nav-demo">Book a Demo</a>
-            <a href="pricing.html#plans" class="btn btn-gold btn-tc nav-start">Get Started <span class="arr">&rarr;</span></a>
-            <button type="button" class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
-            </button>
-        </div>
-    </div>
+<div class="wrap nav-inner">
+<a href="/" class="brand" aria-label="Northern Peak Systems, home"><img src="img/nps-logo-white-notag.webp" alt="Northern Peak Systems" class="brand-logo" width="1432" height="312"></a>
+<nav class="nav-links" aria-label="Main">
+<div class="dd"><button type="button" aria-expanded="false">What you get <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="mega"><div class="wrap"><div class="mega-in mega-plans">
+<div><span class="in">In both plans</span><ul><li><a href="features/missed-call-text-back.html"><b>Missed-call text-back</b><span>New callers you miss get a text asking what they need.</span></a></li><li><a href="features/lead-follow-up.html"><b>Quote follow-ups</b><span>Up to three texts over 10 days. They stop when your customer answers.</span></a></li><li><a href="features/review-automation.html"><b>Google review requests</b><span>Tap "Job done" and your customer gets your Google link.</span></a></li><li><a href="features/website.html"><b>Managed website</b><span>We build it and look after it.</span></a></li></ul><a class="link" href="essentials.html">Explore NPS Essentials, $147 CAD a month</a></div>
+<div><span class="in in-solo">In NPS Solo</span><ul><li><a href="features/estimates.html"><b>Estimates and online approvals</b><span>Your customer reads the price and says yes on their phone.</span></a></li><li><a href="features/crm-and-booking.html"><b>Scheduling and visit reminders</b><span>Book the visit. They get a reminder the evening before.</span></a></li><li><a href="features/invoices.html"><b>Invoices and payment tracking</b><span>Send the invoice. See who still owes you.</span></a></li><li><a href="features/invoices.html#what-it-made"><b>Job profit</b><span>What you billed, less your costs and your time.</span></a></li></ul><a class="link" href="solo.html">Explore NPS Solo, $247 CAD a month</a></div>
+<figure class="app app-card" aria-label="Example: a $4,200 job with $2,006 left after its costs. In NPS Solo." role="img" style="align-self:start"><div class="app-pad"><b style="font-size:16px">Job profit</b></div>
+<div class="app-row"><span>Invoiced, before tax</span><span>$4,200.00</span></div><div class="app-row"><span>Parts and permit</span><span>$1,070.00</span></div><div class="app-row"><span>Concrete, gravel and a saw blade</span><span>$214.00</span></div><div class="app-row"><span>Your time, 14 h</span><span>$910.00</span></div><div class="app-row" style="font-size:18px"><b>Left</b><b>$2,006.00</b></div></figure></div></div></div></div>
+<div class="dd"><button type="button" aria-expanded="false">Trades <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="mega"><div class="wrap"><div class="mega-in mega-list"><div><p class="mega-h" style="color:inherit;margin:0">Built for the owner who still does the work.</p><p>If you price the job, do the job and send the bill yourself, this was made for you.</p></div><ul><li><a href="trades/plumbing.html"><b>Plumbing</b><span>From the burst pipe to the paid invoice, with NPS Solo.</span></a></li><li><a href="trades/hvac.html"><b>HVAC</b><span>No heat gets marked urgent. The furnace quote gets followed up.</span></a></li><li><a href="trades/electrical.html"><b>Electrical</b><span>With NPS Solo, they approve the panel upgrade on their phone.</span></a></li><li><a href="trades/"><b>See all trades</b><span>If your customers call you and you send the bill, it works for you too.</span></a></li></ul></div></div></div></div>
+<a href="pricing.html">Pricing</a>
+<div class="dd"><button type="button" aria-expanded="false">Guides <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="mega"><div class="wrap"><div class="mega-in mega-list"><div><p class="mega-h" style="color:inherit;margin:0">Plain answers, no sales talk.</p><p>Missed calls, quotes, Google Maps and websites.</p></div><ul><li><a href="how.html"><b>How it starts</b><span>A short list from you. We do the setup.</span></a></li><li><a href="blog/"><b>Articles</b><span>Short reads for owners.</span></a></li><li><a href="faq.html"><b>Questions</b><span>Straight answers before you spend a dollar.</span></a></li><li><a href="compare/answering-service-vs-missed-call-text-back.html"><b>Answering Service vs Text-Back</b><span>A fair side-by-side for small trades businesses.</span></a></li><li><a href="locations.html"><b>Where we work</b><span>Based in Edmonton, with both plans in eight provinces.</span></a></li></ul></div></div></div></div>
+<div class="dd"><button type="button" aria-expanded="false">About us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="mega"><div class="wrap"><div class="mega-in mega-list"><div><p class="mega-h" style="color:inherit;margin:0">Built for the businesses that build everything else.</p><p>Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan.</p></div><ul><li><a href="about.html"><b>About us</b><span>Who we are and why we built this.</span></a></li><li><a href="contact.html"><b>Contact us</b><span>Ask our team anything.</span></a></li></ul></div></div></div></div>
+</nav>
+<div class="nav-cta"><a class="plain" href="https://my.northernpeaksystems.ca/login">Sign in</a><a class="btn btn-gold btn-sm" href="book.html" data-cta-loc="nav">Book a free demo</a></div>
+<a class="btn btn-gold btn-sm nav-start" href="book.html" data-cta-loc="nav">Book a free demo</a>
+<button class="burger" id="burger" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="mnav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
 </header>
-
-<!-- MOBILE MENU -->
-<div class="mnav" id="mnav" inert>
-    <div class="mnav-top">
-        <span class="brand"><img src="img/nps-logo-white-notag.webp" alt="Northern Peak Systems" class="brand-logo" width="1432" height="312"></span>
-        <button type="button" class="mnav-close" id="mclose" aria-label="Close menu">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
-        </button>
-    </div>
-    <nav class="mnav-links" aria-label="Mobile">
-        <a href="platform.html">Platform</a>
-        <a href="trades/">Trades</a>
-        <a href="pricing.html">Pricing</a>
-        <a href="how.html">How it works</a>
-        <a href="blog/">Blog</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-    <div class="mnav-foot">
-        <a href="pricing.html#plans" class="btn btn-gold">Get Started <span class="arr">&rarr;</span></a>
-        <a href="book.html" class="btn btn-line">Book a Demo</a>
-        <a href="https://my.northernpeaksystems.ca/login" class="mnav-login">Sign in</a>
-    </div>
+<div class="mnav" id="mnav" role="dialog" aria-modal="true" aria-label="Menu" inert>
+<div class="mnav-top"><img src="img/nps-logo-white-notag.webp" alt="" class="brand-logo" width="1432" height="312"><button class="burger" id="mclose" type="button" aria-label="Close the menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+<nav aria-label="Menu">
+<a class="btn btn-gold" href="pricing.html#plans" data-cta-loc="mnav">Start your free trial</a>
+<p class="small">No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.</p>
+<a class="btn btn-line" href="book.html" data-cta-loc="mnav">Book a free demo</a>
+<h2>The plans</h2><ul><li><a href="essentials.html">NPS Essentials</a></li><li><a href="solo.html">NPS Solo</a></li><li><a href="pricing.html">Pricing</a></li></ul>
+<h2>In both plans</h2><ul><li><a href="features/missed-call-text-back.html">Missed-call text-back</a></li><li><a href="features/lead-follow-up.html">Quote follow-ups</a></li><li><a href="features/review-automation.html">Google review requests</a></li><li><a href="features/website.html">Managed website</a></li></ul>
+<h2>In NPS Solo</h2><ul><li><a href="features/estimates.html">Estimates and online approvals</a></li><li><a href="features/crm-and-booking.html">Scheduling and visit reminders</a></li><li><a href="features/invoices.html">Invoices and payment tracking</a></li><li><a href="features/invoices.html#what-it-made">Job profit</a></li></ul>
+<h2>More</h2><ul><li><a href="trades/">Trades</a></li><li><a href="how.html">How it starts</a></li><li><a href="blog/">Guides</a></li><li><a href="about.html">About us</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://my.northernpeaksystems.ca/login">Sign in</a></li></ul>
+</nav></div>
+<main id="main"><section class="sub art-top"><div class="wrap sub-in"><div class="sub-txt"><p class="kind">Legal</p><h1>Terms of <em>Service.</em></h1><p class="meta"><span><!-- version:start -->Version 2.2 &middot; Last updated December 27, 2026<!-- version:end --></span></p></div></div></section><div class="art legal"><div class="wrap art-in"><aside><details class="toc" open><summary>On this page</summary><ol>
+<!-- contents:start -->
+<li><a href="#who">Who we are</a></li>
+<li><a href="#essentials">What NPS Essentials includes</a></li>
+<li><a href="#signup">Signing up</a></li>
+<li><a href="#price">Price, GST and payment</a></li>
+<li><a href="#trial">Your 14 days</a></li>
+<li><a href="#renewals">Renewals and failed payments</a></li>
+<li><a href="#cancel">Cancelling</a></li>
+<li><a href="#refunds">Refunds</a></li>
+<li><a href="#number">Your business number</a></li>
+<li><a href="#website">Your website</a></li>
+<li><a href="#messages">Your customers and your messages</a></li>
+<li><a href="#use">Acceptable use</a></li>
+<li><a href="#account">Your account and our support access</a></li>
+<li><a href="#data">Your data</a></li>
+<li><a href="#availability">Availability and support</a></li>
+<li><a href="#suspend">Pausing or ending the service</a></li>
+<li><a href="#older">Older plans</a></li>
+<li><a href="#ownership">Ownership and your content</a></li>
+<li><a href="#liability">Liability</a></li>
+<li><a href="#indemnity">Indemnity</a></li>
+<li><a href="#changes">Changes to these terms and prices</a></li>
+<li><a href="#law">Governing law</a></li>
+<li><a href="#site">Using this website</a></li>
+<li><a href="#contact">Contact</a></li>
+<!-- contents:end -->
+</ol></details></aside><article class="prose">
+<!-- words:start -->
+<div class="legal-summary">
+<h2 id="summary">The plain-English <em>summary.</em></h2>
+<p>These terms are our agreement with your business when you sign up for NPS Essentials, and they also cover using this website. Here&rsquo;s what matters most. The full terms below say exactly how each part works, and they&rsquo;re what counts.</p>
+<ul>
+<li><strong>One plan, NPS Essentials:</strong> $147 a month, or $1,470 a year (ten months&rsquo; price for twelve), in Canadian dollars. No GST is charged, no setup fee, no contract.</li>
+<li><strong>No charge today. Your 14 days start when your office line goes live.</strong> You save a card when you sign up, and nothing is charged until 14 days after your office line goes live. We email you the day it goes live, and again before your first charge.</li>
+<li><strong>Cancel any time.</strong> Your plan runs to the end of the period you&rsquo;ve paid for, then stops. Cancel before your line goes live and we remove the card you saved; cancel before your 14 days end and you pay nothing. Time already billed isn&rsquo;t refunded, yearly plans included; a charge made by mistake, or twice, is refunded in full.</li>
+<li><strong>Your business number:</strong> NPS Essentials includes a dedicated local business number for calls and texts. Any number you already have stays with your current provider. Access to the business number ends when your subscription ends (section 9).</li>
+<li><strong>Your website:</strong> we build it and look after it while you&rsquo;re subscribed. You keep your domain, the content you gave us and your customer data. The website comes down when your plan ends.</li>
+<li><strong>Your customers, your messages.</strong> Texts go out in your business&rsquo;s name. Only bring us people who bought from you or asked you for a quote. Anyone who replies STOP isn&rsquo;t texted again unless they reply START.</li>
+<li><strong>Your data is yours.</strong> Download it any time. We delete it 90 days after your plan ends, apart from records we must keep.</li>
+<li><strong>Limits:</strong> our liability is capped at what you paid us in the 12 months before a claim. Alberta law applies.</li>
+</ul>
+<p>Questions about any of it? Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> and we&rsquo;ll explain in plain language.</p>
 </div>
 
-<main id="main">
+<h2 id="who">1. Who we <em>are.</em></h2>
+<p>Northern Peak Systems is a business operated by Matthew McGuire in Edmonton, Alberta (&ldquo;Northern Peak Systems,&rdquo; &ldquo;we,&rdquo; &ldquo;us&rdquo;). &ldquo;You&rdquo; means the business that signs up for NPS Essentials, and the person who signs up for it.</p>
+<p>By creating your account or using NPS Essentials, you agree to these terms for your business, and you confirm that you&rsquo;re at least 18 and allowed to agree on the business&rsquo;s behalf. NPS Essentials is a service for businesses.</p>
+<p>These terms, our <a href="privacy.html">Privacy Policy</a>, the plan and billing you chose, and anything we confirm with you in writing (email is fine) make up our whole agreement. If something we confirmed in writing differs from these terms, what we confirmed in writing applies.</p>
 
-<!-- HERO -->
-<section class="legal-hero">
-    <div class="wrap">
-        <span class="eyebrow">Legal</span>
-        <h1>Terms of <em>Service.</em></h1>
-        <p class="legal-meta">Version 2.2 &middot; Last updated December 27, 2026</p>
-    </div>
-</section>
+<h2 id="essentials">2. What NPS Essentials <em>includes.</em></h2>
+<p>NPS Essentials is one plan. While you&rsquo;re subscribed, it includes:</p>
+<ul>
+<li>Missed calls get a text back</li>
+<li>Quotes get followed up</li>
+<li>Happy customers get asked for a Google review</li>
+<li>Website inquiries come straight to your phone</li>
+<li>A monthly report on your calls, quotes and reviews</li>
+<li>A dedicated local business number for calls and texts</li>
+<li>Every customer conversation in one inbox</li>
+<li>This month&rsquo;s numbers whenever you want them</li>
+<li>Bring your past customers and open quotes with you</li>
+<li>A website built and looked after for you</li>
+</ul>
+<p><strong>Quote <span class="nb">follow-ups</span>.</strong> When you send a quote, the customer gets up to three follow-up texts over 10 days, and they stop as soon as the customer replies, or when you mark the quote won or lost.</p>
+<p><strong>Room for photos and files.</strong> Your account holds up to 2 GB of photos and files, such as pictures your customers text you. Nothing is deleted to make room: when it&rsquo;s full, new files can&rsquo;t be added until you delete some.</p>
+<p><strong>What it isn&rsquo;t.</strong> NPS Essentials isn&rsquo;t an answering service or an emergency service. Calls to your business number ring through to your cell. If you can&rsquo;t pick up, the caller gets a text from your business, and that text is not a live answer: the caller waits for your reply. We don&rsquo;t promise any number of calls, jobs, quotes or reviews.</p>
 
-<!-- BODY -->
-<section class="legal-body">
-    <div class="wrap">
-        <div class="legal-prose reveal">
+<h2 id="signup">3. Signing <em>up.</em></h2>
+<p>Today, sign-up starts with a free demo. If NPS Essentials is a fit, we email you a sign-up link. To sign up you:</p>
+<ul>
+<li>confirm your email address (the link we email you does that);</li>
+<li>create your password;</li>
+<li>confirm monthly or yearly billing; and</li>
+<li>save a card. Saving it charges nothing: today you pay $0.</li>
+</ul>
+<p>Your account is set up the moment your card is saved. A setup list then takes you through the rest: your business details, your business number and your website. If you&rsquo;d like missed calls on a number you already have to get a text back too, we can help you forward them to your business number, where your phone company supports it. We set up your line with you, and test it before it goes live.</p>
+<p>If you sign up on our website rather than after a demo, we check each new account before it can text or email customers or take website inquiries.</p>
+<p>Each login is for one person and one business. The details you give us must be true and kept up to date, including the cell number your calls forward to.</p>
 
-            <div class="legal-summary">
-                <h2 id="summary">The plain-English <em>summary.</em></h2>
-                <p>These terms are our agreement with your business when you sign up for NPS Essentials, and they also cover using this website. Here&rsquo;s what matters most. The full terms below say exactly how each part works, and they&rsquo;re what counts.</p>
-                <ul>
-                    <li><strong>One plan, NPS Essentials:</strong> $147 a month, or $1,470 a year (ten months&rsquo; price for twelve), in Canadian dollars. No GST is charged, no setup fee, no contract.</li>
-                    <li><strong>No charge today. Your 14 days start when your office line goes live.</strong> You save a card when you sign up, and nothing is charged until 14 days after your office line goes live. We email you the day it goes live, and again before your first charge.</li>
-                    <li><strong>Cancel any time.</strong> Your plan runs to the end of the period you&rsquo;ve paid for, then stops. Cancel before your line goes live and we remove the card you saved; cancel before your 14 days end and you pay nothing. Time already billed isn&rsquo;t refunded, yearly plans included; a charge made by mistake, or twice, is refunded in full.</li>
-                    <li><strong>Your business number:</strong> NPS Essentials includes a dedicated local business number for calls and texts. Any number you already have stays with your current provider. Access to the business number ends when your subscription ends (section 9).</li>
-                    <li><strong>Your website:</strong> we build it and look after it while you&rsquo;re subscribed. You keep your domain, the content you gave us and your customer data. The website comes down when your plan ends.</li>
-                    <li><strong>Your customers, your messages.</strong> Texts go out in your business&rsquo;s name. Only bring us people who bought from you or asked you for a quote. Anyone who replies STOP isn&rsquo;t texted again unless they reply START.</li>
-                    <li><strong>Your data is yours.</strong> Download it any time. We delete it 90 days after your plan ends, apart from records we must keep.</li>
-                    <li><strong>Limits:</strong> our liability is capped at what you paid us in the 12 months before a claim. Alberta law applies.</li>
-                </ul>
-                <p>Questions about any of it? Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> and we&rsquo;ll explain in plain language.</p>
-            </div>
+<h2 id="price">4. Price, GST and <em>payment.</em></h2>
+<p><strong>The price.</strong> NPS Essentials is $147 a month, or $1,470 a year (ten months&rsquo; price for twelve, so two months free), in Canadian dollars. There&rsquo;s no setup fee and no per-call fee: one flat price.</p>
+<p><strong>GST.</strong> No GST is charged. Northern Peak Systems isn&rsquo;t registered for GST, so the price you see is the full price, in Canadian dollars. If we register, you get 30 days&rsquo; notice before tax is added.</p>
+<p><strong>Your card.</strong> Payments are processed by Stripe, our payment processor. Your card details go straight to Stripe; we never see or store your full card number. By saving a card, you authorize us to charge it for NPS Essentials when your 14 days end and at each renewal after that, at the price and billing period you chose, until you cancel. You can change your card any time in the app under Settings, then Billing.</p>
+<p><strong>Monthly or yearly.</strong> To switch between monthly and yearly billing, reply to any of our emails. We&rsquo;ll confirm the price and the date the change takes effect before we make it.</p>
 
-            <nav class="legal-toc" aria-label="On this page">
-                <p class="legal-toc-h">On this page</p>
-                <ol>
-                    <li><a href="#who">Who we are</a></li>
-                    <li><a href="#essentials">What NPS Essentials includes</a></li>
-                    <li><a href="#signup">Signing up</a></li>
-                    <li><a href="#price">Price, GST and payment</a></li>
-                    <li><a href="#trial">Your 14 days</a></li>
-                    <li><a href="#renewals">Renewals and failed payments</a></li>
-                    <li><a href="#cancel">Cancelling</a></li>
-                    <li><a href="#refunds">Refunds</a></li>
-                    <li><a href="#number">Your business number</a></li>
-                    <li><a href="#website">Your website</a></li>
-                    <li><a href="#messages">Your customers and your messages</a></li>
-                    <li><a href="#use">Acceptable use</a></li>
-                    <li><a href="#account">Your account and our support access</a></li>
-                    <li><a href="#data">Your data</a></li>
-                    <li><a href="#availability">Availability and support</a></li>
-                    <li><a href="#suspend">Pausing or ending the service</a></li>
-                    <li><a href="#older">Older plans</a></li>
-                    <li><a href="#ownership">Ownership and your content</a></li>
-                    <li><a href="#liability">Liability</a></li>
-                    <li><a href="#indemnity">Indemnity</a></li>
-                    <li><a href="#changes">Changes to these terms and prices</a></li>
-                    <li><a href="#law">Governing law</a></li>
-                    <li><a href="#site">Using this website</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ol>
-            </nav>
+<h2 id="trial">5. Your 14 <em>days.</em></h2>
+<p><strong>No charge today. Your 14 days start when your office line goes live.</strong></p>
+<ul>
+<li><strong>Go-live.</strong> Your office line goes live on the day we switch your business number on for your customers, after your setup is done and tested. We email you that day.</li>
+<li><strong>Nothing before go-live.</strong> Nothing is charged before your line goes live, however long setup takes. If your line never goes live, you&rsquo;re never charged.</li>
+<li><strong>After the 14 days.</strong> The 14 days run from the day your line goes live. When they end, your first charge is made on the card you saved: $147 on monthly billing, or $1,470 on yearly billing.</li>
+<li><strong>A reminder first.</strong> We email you again before your first charge.</li>
+<li><strong>Stopping before you&rsquo;re charged.</strong> To cancel before you&rsquo;re charged: before go-live, reply to any of our emails; after go-live, use Settings, then Billing. You can also reply to any of our emails after go-live. Cancel before your line goes live and nothing is ever charged, and we&rsquo;ll remove the card you saved. Cancel before your 14 days end and you pay nothing.</li>
+<li><strong>Once per business.</strong> The 14 days happen once. They don&rsquo;t start again if your line is set up again later.</li>
+</ul>
 
-            <h2 id="who">1. Who we <em>are.</em></h2>
-            <p>Northern Peak Systems is a business operated by Matthew McGuire in Edmonton, Alberta (&ldquo;Northern Peak Systems,&rdquo; &ldquo;we,&rdquo; &ldquo;us&rdquo;). &ldquo;You&rdquo; means the business that signs up for NPS Essentials, and the person who signs up for it.</p>
-            <p>By creating your account or using NPS Essentials, you agree to these terms for your business, and you confirm that you&rsquo;re at least 18 and allowed to agree on the business&rsquo;s behalf. NPS Essentials is a service for businesses.</p>
-            <p>These terms, our <a href="privacy.html">Privacy Policy</a>, the plan and billing you chose, and anything we confirm with you in writing (email is fine) make up our whole agreement. If something we confirmed in writing differs from these terms, what we confirmed in writing applies.</p>
+<h2 id="renewals">6. Renewals and failed <em>payments.</em></h2>
+<p><strong>Renewals.</strong> After your 14 days, monthly billing renews every month and yearly billing renews every year, on the same date, until you cancel. Each renewal is charged to the card you saved. You can see your invoices in Settings, then Billing.</p>
+<p><strong>If a payment doesn&rsquo;t go through:</strong></p>
+<ul>
+<li>we email you right away, so you can update your card in Settings, then Billing;</li>
+<li>after 7 days, we remind you again;</li>
+<li>after 14 days, quote <span class="nb">follow-ups</span> and review requests pause until it&rsquo;s fixed. Calls and texts still come in;</li>
+<li>after 30 days, we end your plan, and &ldquo;When your plan ends&rdquo; in section 7 applies.</li>
+</ul>
+<p>Paying what&rsquo;s owed before your plan ends puts everything back as it was.</p>
 
-            <h2 id="essentials">2. What NPS Essentials <em>includes.</em></h2>
-            <p>NPS Essentials is one plan. While you&rsquo;re subscribed, it includes:</p>
-            <ul>
-                <li>Missed calls get a text back</li>
-                <li>Quotes get followed up</li>
-                <li>Happy customers get asked for a Google review</li>
-                <li>Website inquiries come straight to your phone</li>
-                <li>A monthly report on your calls, quotes and reviews</li>
-                <li>A dedicated local business number for calls and texts</li>
-                <li>Every customer conversation in one inbox</li>
-                <li>This month&rsquo;s numbers whenever you want them</li>
-                <li>Bring your past customers and open quotes with you</li>
-                <li>A website built and looked after for you</li>
-            </ul>
-            <p><strong>Quote follow-ups.</strong> When you send a quote, the customer gets up to three follow-up texts over 10 days, and they stop as soon as the customer replies, or when you mark the quote won or lost.</p>
-            <p><strong>Room for photos and files.</strong> Your account holds up to 2 GB of photos and files, such as pictures your customers text you. Nothing is deleted to make room: when it&rsquo;s full, new files can&rsquo;t be added until you delete some.</p>
-            <p><strong>What it isn&rsquo;t.</strong> NPS Essentials isn&rsquo;t an answering service or an emergency service. Calls to your business number ring through to your cell. If you can&rsquo;t pick up, the caller gets a text from your business, and that text is not a live answer: the caller waits for your reply. We don&rsquo;t promise any number of calls, jobs, quotes or reviews.</p>
+<h2 id="cancel">7. <em>Cancelling.</em></h2>
+<p>There&rsquo;s no contract and no cancellation fee. You can cancel any time:</p>
+<ul>
+<li><strong>Before your line goes live:</strong> reply to any of our emails, or email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a>. Nothing is charged, and we remove the card you saved.</li>
+<li><strong>After it goes live:</strong> in the app, open Settings, then Billing, and cancel there. Or reply to any of our emails and we&rsquo;ll do it for you.</li>
+</ul>
+<p>Your plan then runs to the end of the period you&rsquo;ve already paid for (or, during your 14 days, to the end of those days) and stops. You aren&rsquo;t charged again.</p>
+<p><strong>When your plan ends</strong>, for any reason:</p>
+<ul>
+<li>quote <span class="nb">follow-ups</span> and review requests stop, and messages can no longer be sent from your account;</li>
+<li>your account becomes read-only: your inbox stays readable for 30 days, and you can download your customers, jobs and conversations from Settings, then Billing;</li>
+<li>your access to your business number ends, and calls and texts to it no longer reach you through NPS Essentials (section 9);</li>
+<li>your website comes down (section 10);</li>
+<li>we email you to confirm your plan has ended; and</li>
+<li>your data is deleted 90 days after your plan ends, apart from records we must keep (section 14).</li>
+</ul>
 
-            <h2 id="signup">3. Signing <em>up.</em></h2>
-            <p>Today, sign-up starts with a free demo. If NPS Essentials is a fit, we email you a sign-up link. To sign up you:</p>
-            <ul>
-                <li>confirm your email address (the link we email you does that);</li>
-                <li>create your password;</li>
-                <li>confirm monthly or yearly billing; and</li>
-                <li>save a card. Saving it charges nothing: today you pay $0.</li>
-            </ul>
-            <p>Your account is set up the moment your card is saved. A setup list then takes you through the rest: your business details, your business number and your website. If you&rsquo;d like missed calls on a number you already have to get a text back too, we can help you forward them to your business number, where your phone company supports it. We set up your line with you, and test it before it goes live.</p>
-            <p>If you sign up on our website rather than after a demo, we check each new account before it can text or email customers or take website inquiries.</p>
-            <p>Each login is for one person and one business. The details you give us must be true and kept up to date, including the cell number your calls forward to.</p>
+<h2 id="refunds">8. <em>Refunds.</em></h2>
+<p>We don&rsquo;t refund time that has already been billed. That includes unused months on a yearly plan and the rest of a month when you cancel partway through: your plan keeps running to the end of the period you&rsquo;ve paid for instead.</p>
+<p>If we charge you by mistake, such as a duplicate charge or a charge after your cancellation took effect, we refund it in full. If we end your plan when you haven&rsquo;t broken these terms (section 16), we refund the unused part of any period you&rsquo;ve paid for.</p>
 
-            <h2 id="price">4. Price, GST and <em>payment.</em></h2>
-            <p><strong>The price.</strong> NPS Essentials is $147 a month, or $1,470 a year (ten months&rsquo; price for twelve, so two months free), in Canadian dollars. There&rsquo;s no setup fee and no per-call fee: one flat price.</p>
-            <p><strong>GST.</strong> No GST is charged. Northern Peak Systems isn&rsquo;t registered for GST, so the price you see is the full price, in Canadian dollars. If we register, you get 30 days&rsquo; notice before tax is added.</p>
-            <p><strong>Your card.</strong> Payments are processed by Stripe, our payment processor. Your card details go straight to Stripe; we never see or store your full card number. By saving a card, you authorize us to charge it for NPS Essentials when your 14 days end and at each renewal after that, at the price and billing period you chose, until you cancel. You can change your card any time in the app under Settings, then Billing.</p>
-            <p><strong>Monthly or yearly.</strong> To switch between monthly and yearly billing, reply to any of our emails. We&rsquo;ll confirm the price and the date the change takes effect before we make it.</p>
+<h2 id="number">9. Your business <em>number</em></h2>
+<p>NPS Essentials includes a dedicated local business phone number for calling and texting. This number is provided as part of your subscription through our telecommunications provider.</p>
+<p>Any existing phone number you have remains with your current provider.</p>
+<p>Access to your NPS business number ends when your subscription ends, subject to applicable law and carrier requirements.</p>
 
-            <h2 id="trial">5. Your 14 <em>days.</em></h2>
-            <p><strong>No charge today. Your 14 days start when your office line goes live.</strong></p>
-            <ul>
-                <li><strong>Go-live.</strong> Your office line goes live on the day we switch your business number on for your customers, after your setup is done and tested. We email you that day.</li>
-                <li><strong>Nothing before go-live.</strong> Nothing is charged before your line goes live, however long setup takes. If your line never goes live, you&rsquo;re never charged.</li>
-                <li><strong>After the 14 days.</strong> The 14 days run from the day your line goes live. When they end, your first charge is made on the card you saved: $147 on monthly billing, or $1,470 on yearly billing.</li>
-                <li><strong>A reminder first.</strong> We email you again before your first charge.</li>
-                <li><strong>Stopping before you&rsquo;re charged.</strong> To cancel before you&rsquo;re charged: before go-live, reply to any of our emails; after go-live, use Settings, then Billing. You can also reply to any of our emails after go-live. Cancel before your line goes live and nothing is ever charged, and we&rsquo;ll remove the card you saved. Cancel before your 14 days end and you pay nothing.</li>
-                <li><strong>Once per business.</strong> The 14 days happen once. They don&rsquo;t start again if your line is set up again later.</li>
-            </ul>
+<h2 id="website">10. Your <em>website.</em></h2>
+<p>NPS Essentials includes a website built and looked after for you. We build it with you after you sign up, put it online, and look after it while you&rsquo;re subscribed: we host it, keep it working and make reasonable changes you ask for. We build each website by hand, with you, so there&rsquo;s no fixed build time. If you already have a website, we&rsquo;ll build you a new one. Your current one stays up until you&rsquo;ve seen the new one and said yes, and you keep your web address. To put the new website at your address, we may ask for your login where you bought it. We only use that login to set up your website.</p>
+<p><strong>What goes on it.</strong> You give us your logo, photos, wording and business details, and you confirm you have the right to use them. We can refuse to publish, or take down, anything on your website that&rsquo;s unlawful, misleading, infringes someone else&rsquo;s rights or breaks these terms, and we&rsquo;ll tell you why.</p>
+<p><strong>What you keep</strong>, whatever happens:</p>
+<ul>
+<li><strong>Your domain.</strong> If it&rsquo;s registered in your business&rsquo;s name, it&rsquo;s yours. If we registered it for you, we&rsquo;ll move it into your business&rsquo;s name when you ask, including when you leave.</li>
+<li><strong>Your content:</strong> the logo, photos, wording and anything else you gave us.</li>
+<li><strong>Your customer data</strong>, including the inquiries your website sent you (section 14).</li>
+</ul>
+<p><strong>What&rsquo;s part of the subscription.</strong> The website&rsquo;s design, code and hosting are part of your subscription; they aren&rsquo;t sold to you. When your plan ends, we stop hosting the website and it comes down.</p>
+<p><strong>Showing our work.</strong> We may show your website (a screenshot, its address and a short description) as an example of our work, unless you tell us not to.</p>
 
-            <h2 id="renewals">6. Renewals and failed <em>payments.</em></h2>
-            <p><strong>Renewals.</strong> After your 14 days, monthly billing renews every month and yearly billing renews every year, on the same date, until you cancel. Each renewal is charged to the card you saved. You can see your invoices in Settings, then Billing.</p>
-            <p><strong>If a payment doesn&rsquo;t go through:</strong></p>
-            <ul>
-                <li>we email you right away, so you can update your card in Settings, then Billing;</li>
-                <li>after 7 days, we remind you again;</li>
-                <li>after 14 days, quote follow-ups and review requests pause until it&rsquo;s fixed. Calls and texts still come in;</li>
-                <li>after 30 days, we end your plan, and &ldquo;When your plan ends&rdquo; in section 7 applies.</li>
-            </ul>
-            <p>Paying what&rsquo;s owed before your plan ends puts everything back as it was.</p>
+<h2 id="messages">11. Your customers and your <em>messages.</em></h2>
+<p>NPS Essentials texts your customers for you: missed-call texts, quote <span class="nb">follow-ups</span>, review requests, and the messages you send from your inbox. Canada&rsquo;s Anti-Spam Legislation (CASL) and the phone companies&rsquo; rules apply to these messages, and your business is the sender. This is how we both handle them:</p>
+<ul>
+<li><strong>Messages go out in your name.</strong> They come from your business number and name your business. Use your real business name, never a misleading one.</li>
+<li><strong>Only people who know you.</strong> When you bring us past customers or open quotes, or add a customer yourself, you confirm that each person bought from you (and you give us the date of their last job) or asked you for a quote, or has otherwise agreed to hear from your business. Never give us purchased, rented, shared or scraped lists.</li>
+<li><strong>CASL&rsquo;s time limits.</strong> Automatic texts to a past customer go out only within two years of their last purchase, unless they&rsquo;ve told you they want to hear from you, and never when there&rsquo;s no date for their last job. Quote <span class="nb">follow-ups</span> go only to the person the quote is for.</li>
+<li><strong>We keep the consent records for you.</strong> For each person, we record why they can be messaged (such as the date of the job, the quote request, or the inquiry form and its exact wording) and when. We&rsquo;ll give you these records when you ask, or if someone complains.</li>
+<li><strong>STOP always works.</strong> Anyone who replies STOP (or UNSUBSCRIBE, CANCEL, END or QUIT) isn&rsquo;t texted again by your business through NPS Essentials, unless they reply START. Only they can turn texts back on. The first text your business sends anyone ends with &ldquo;Reply STOP to opt out.&rdquo; Don&rsquo;t ask us to message someone who has opted out, or add them back another way.</li>
+<li><strong>Reasonable hours.</strong> Quote <span class="nb">follow-ups</span> and review requests go out between 9 a.m. and 8 p.m. your time, Monday to Saturday, and not on Sundays or statutory holidays, unless we&rsquo;ve agreed other hours with you. A missed-call text goes out right away.</li>
+<li><strong>A daily limit.</strong> To protect your number with the phone companies, there&rsquo;s a daily limit on quote <span class="nb">follow-ups</span> and review requests. Anything over it goes out the next day.</li>
+<li><strong>Phone company registration.</strong> Phone companies may require your business to be registered for texting. You&rsquo;ll give us accurate details for this (your business&rsquo;s legal name, business number, address and a contact person), and you authorize us to register your business with the phone companies on your behalf. Phone companies may delay, limit or block messages, including while a registration is reviewed.</li>
+<li><strong>Reviews.</strong> Don&rsquo;t offer anything in return for a review, and follow Google&rsquo;s rules for reviews.</li>
+</ul>
+<p>You&rsquo;re responsible for having consent from the people you ask us to message. We&rsquo;re responsible for running NPS Essentials the way this section describes: adding the opt-out wording, stopping at STOP, and keeping the consent records.</p>
 
-            <h2 id="cancel">7. <em>Cancelling.</em></h2>
-            <p>There&rsquo;s no contract and no cancellation fee. You can cancel any time:</p>
-            <ul>
-                <li><strong>Before your line goes live:</strong> reply to any of our emails, or email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a>. Nothing is charged, and we remove the card you saved.</li>
-                <li><strong>After it goes live:</strong> in the app, open Settings, then Billing, and cancel there. Or reply to any of our emails and we&rsquo;ll do it for you.</li>
-            </ul>
-            <p>Your plan then runs to the end of the period you&rsquo;ve already paid for (or, during your 14 days, to the end of those days) and stops. You aren&rsquo;t charged again.</p>
-            <p><strong>When your plan ends</strong>, for any reason:</p>
-            <ul>
-                <li>quote follow-ups and review requests stop, and messages can no longer be sent from your account;</li>
-                <li>your account becomes read-only: your inbox stays readable for 30 days, and you can download your customers, jobs and conversations from Settings, then Billing;</li>
-                <li>your access to your business number ends, and calls and texts to it no longer reach you through NPS Essentials (section 9);</li>
-                <li>your website comes down (section 10);</li>
-                <li>we email you to confirm your plan has ended; and</li>
-                <li>your data is deleted 90 days after your plan ends, apart from records we must keep (section 14).</li>
-            </ul>
+<h2 id="use">12. Acceptable <em>use.</em></h2>
+<p>You won&rsquo;t use NPS Essentials, your business number or your website to:</p>
+<ul>
+<li>send anything the phone companies don&rsquo;t allow, such as sexual content, hate speech, or messages about alcohol, firearms, tobacco, vaping or cannabis;</li>
+<li>send messages that are misleading, threatening, harassing or unlawful;</li>
+<li>message people who haven&rsquo;t agreed to hear from you, or text in a way the phone companies treat as spam;</li>
+<li>pretend to be someone else, or send for any business other than the one on your account;</li>
+<li>break the law, including privacy and anti-spam laws, or anyone else&rsquo;s rights;</li>
+<li>get into another business&rsquo;s account, interfere with the service, or test or work around its security; or</li>
+<li>resell the service.</li>
+</ul>
+<p>If you do, we can pause your messages or your account (section 16).</p>
 
-            <h2 id="refunds">8. <em>Refunds.</em></h2>
-            <p>We don&rsquo;t refund time that has already been billed. That includes unused months on a yearly plan and the rest of a month when you cancel partway through: your plan keeps running to the end of the period you&rsquo;ve paid for instead.</p>
-            <p>If we charge you by mistake, such as a duplicate charge or a charge after your cancellation took effect, we refund it in full. If we end your plan when you haven&rsquo;t broken these terms (section 16), we refund the unused part of any period you&rsquo;ve paid for.</p>
+<h2 id="account">13. Your account and our support <em>access.</em></h2>
+<p><strong>Your login.</strong> Keep your password to yourself. You&rsquo;re responsible for what&rsquo;s done with your login. Tell us straight away if you think someone else has used it.</p>
+<p><strong>Support access.</strong> To set up your account, help you, or look into a problem with it, our team can open your account. We look without changing anything unless a change is needed. Making a change needs an extra security check and is limited to 15 minutes at a time, and every time we open your account is recorded. Our support access can&rsquo;t open your card and invoice page. By agreeing to these terms, you agree to this support access.</p>
 
-            <h2 id="number">9. Your business <em>number</em></h2>
-            <p>NPS Essentials includes a dedicated local business phone number for calling and texting. This number is provided as part of your subscription through our telecommunications provider.</p>
-            <p>Any existing phone number you have remains with your current provider.</p>
-            <p>Access to your NPS business number ends when your subscription ends, subject to applicable law and carrier requirements.</p>
+<h2 id="data">14. Your <em>data.</em></h2>
+<p>The customers, conversations, quotes, call records, voicemails, photos and other records in your account belong to your business. We handle them only to provide NPS Essentials to you, as our <a href="privacy.html">Privacy Policy</a> describes. We don&rsquo;t sell them, share them with other businesses we work with, or use them to market anything of our own.</p>
+<ul>
+<li><strong>Download it any time.</strong> In Settings, then Billing, you can download your customers, jobs and conversations as spreadsheet (CSV) files, while you&rsquo;re subscribed and for at least 30 days after your plan ends. Voicemails, photos and other files aren&rsquo;t in those downloads yet: ask us and we&rsquo;ll send them to you.</li>
+<li><strong>After your plan ends.</strong> 90 days after your plan ends, we delete your account&rsquo;s data, apart from records we must keep: our own billing and tax records, the consent and opt-out records that show messages were sent with permission, and anything the law requires us to keep or a legal claim needs. The Privacy Policy says how long each of those is kept.</li>
+<li><strong>Deleting sooner.</strong> Ask us to delete a customer&rsquo;s information, or all of your data, and we&rsquo;ll do it, apart from the records above.</li>
+<li><strong>Your customers&rsquo; privacy.</strong> For your customers&rsquo; information, we&rsquo;re your service provider. You&rsquo;re responsible for telling your customers how your business uses their information, and for having their permission where the law requires it.</li>
+</ul>
 
-            <h2 id="website">10. Your <em>website.</em></h2>
-            <p>NPS Essentials includes a website built and looked after for you. We build it with you after you sign up, put it online, and look after it while you&rsquo;re subscribed: we host it, keep it working and make reasonable changes you ask for. We build each website by hand, with you, so there&rsquo;s no fixed build time. If you already have a website, we&rsquo;ll build you a new one. Your current one stays up until you&rsquo;ve seen the new one and said yes, and you keep your web address. To put the new website at your address, we may ask for your login where you bought it. We only use that login to set up your website.</p>
-            <p><strong>What goes on it.</strong> You give us your logo, photos, wording and business details, and you confirm you have the right to use them. We can refuse to publish, or take down, anything on your website that&rsquo;s unlawful, misleading, infringes someone else&rsquo;s rights or breaks these terms, and we&rsquo;ll tell you why.</p>
-            <p><strong>What you keep</strong>, whatever happens:</p>
-            <ul>
-                <li><strong>Your domain.</strong> If it&rsquo;s registered in your business&rsquo;s name, it&rsquo;s yours. If we registered it for you, we&rsquo;ll move it into your business&rsquo;s name when you ask, including when you leave.</li>
-                <li><strong>Your content:</strong> the logo, photos, wording and anything else you gave us.</li>
-                <li><strong>Your customer data</strong>, including the inquiries your website sent you (section 14).</li>
-            </ul>
-            <p><strong>What&rsquo;s part of the subscription.</strong> The website&rsquo;s design, code and hosting are part of your subscription; they aren&rsquo;t sold to you. When your plan ends, we stop hosting the website and it comes down.</p>
-            <p><strong>Showing our work.</strong> We may show your website (a screenshot, its address and a short description) as an example of our work, unless you tell us not to.</p>
+<h2 id="availability">15. Availability and <em>support.</em></h2>
+<p>We work to keep NPS Essentials running at all hours, but we can&rsquo;t promise it will never be interrupted, or that every text or call will get through. Texts and calls rely on phone companies and other providers we don&rsquo;t control, and delays, failed deliveries and outages can happen. Now and then we may need to pause the service briefly for maintenance; we&rsquo;ll keep that short and do it at quiet times where we can.</p>
+<p>We improve the app over time. If a change would take away something NPS Essentials includes, we&rsquo;ll tell you at least 30 days before (section 21).</p>
+<p><strong>Support.</strong> Reply to any of our emails, email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a>, or call <a href="tel:+15872005649">(587) 200-5649</a>. We answer as soon as we can.</p>
 
-            <h2 id="messages">11. Your customers and your <em>messages.</em></h2>
-            <p>NPS Essentials texts your customers for you: missed-call texts, quote follow-ups, review requests, and the messages you send from your inbox. Canada&rsquo;s Anti-Spam Legislation (CASL) and the phone companies&rsquo; rules apply to these messages, and your business is the sender. This is how we both handle them:</p>
-            <ul>
-                <li><strong>Messages go out in your name.</strong> They come from your business number and name your business. Use your real business name, never a misleading one.</li>
-                <li><strong>Only people who know you.</strong> When you bring us past customers or open quotes, or add a customer yourself, you confirm that each person bought from you (and you give us the date of their last job) or asked you for a quote, or has otherwise agreed to hear from your business. Never give us purchased, rented, shared or scraped lists.</li>
-                <li><strong>CASL&rsquo;s time limits.</strong> Automatic texts to a past customer go out only within two years of their last purchase, unless they&rsquo;ve told you they want to hear from you, and never when there&rsquo;s no date for their last job. Quote follow-ups go only to the person the quote is for.</li>
-                <li><strong>We keep the consent records for you.</strong> For each person, we record why they can be messaged (such as the date of the job, the quote request, or the inquiry form and its exact wording) and when. We&rsquo;ll give you these records when you ask, or if someone complains.</li>
-                <li><strong>STOP always works.</strong> Anyone who replies STOP (or UNSUBSCRIBE, CANCEL, END or QUIT) isn&rsquo;t texted again by your business through NPS Essentials, unless they reply START. Only they can turn texts back on. The first text your business sends anyone ends with &ldquo;Reply STOP to opt out.&rdquo; Don&rsquo;t ask us to message someone who has opted out, or add them back another way.</li>
-                <li><strong>Reasonable hours.</strong> Quote follow-ups and review requests go out between 9 a.m. and 8 p.m. your time, Monday to Saturday, and not on Sundays or statutory holidays, unless we&rsquo;ve agreed other hours with you. A missed-call text goes out right away.</li>
-                <li><strong>A daily limit.</strong> To protect your number with the phone companies, there&rsquo;s a daily limit on quote follow-ups and review requests. Anything over it goes out the next day.</li>
-                <li><strong>Phone company registration.</strong> Phone companies may require your business to be registered for texting. You&rsquo;ll give us accurate details for this (your business&rsquo;s legal name, business number, address and a contact person), and you authorize us to register your business with the phone companies on your behalf. Phone companies may delay, limit or block messages, including while a registration is reviewed.</li>
-                <li><strong>Reviews.</strong> Don&rsquo;t offer anything in return for a review, and follow Google&rsquo;s rules for reviews.</li>
-            </ul>
-            <p>You&rsquo;re responsible for having consent from the people you ask us to message. We&rsquo;re responsible for running NPS Essentials the way this section describes: adding the opt-out wording, stopping at STOP, and keeping the consent records.</p>
+<h2 id="suspend">16. Pausing or ending the <em>service.</em></h2>
+<ul>
+<li><strong>Pausing.</strong> We can pause your messages or your account, straight away if needed, if you break section 11 or 12, if a phone company or the law requires it, or to protect your customers, other businesses or the service. We&rsquo;ll tell you why and what will fix it, unless the law stops us.</li>
+<li><strong>Failed payments</strong> follow section 6.</li>
+<li><strong>Ending your plan.</strong> We can end your plan for a serious or repeated breach of these terms. We can also stop offering NPS Essentials, with at least 30 days&rsquo; notice by email; then we refund the unused part of any period you&rsquo;ve paid for.</li>
+<li>However your plan ends, &ldquo;When your plan ends&rdquo; in section 7 and section 14 apply.</li>
+</ul>
 
-            <h2 id="use">12. Acceptable <em>use.</em></h2>
-            <p>You won&rsquo;t use NPS Essentials, your business number or your website to:</p>
-            <ul>
-                <li>send anything the phone companies don&rsquo;t allow, such as sexual content, hate speech, or messages about alcohol, firearms, tobacco, vaping or cannabis;</li>
-                <li>send messages that are misleading, threatening, harassing or unlawful;</li>
-                <li>message people who haven&rsquo;t agreed to hear from you, or text in a way the phone companies treat as spam;</li>
-                <li>pretend to be someone else, or send for any business other than the one on your account;</li>
-                <li>break the law, including privacy and anti-spam laws, or anyone else&rsquo;s rights;</li>
-                <li>get into another business&rsquo;s account, interfere with the service, or test or work around its security; or</li>
-                <li>resell the service.</li>
-            </ul>
-            <p>If you do, we can pause your messages or your account (section 16).</p>
+<h2 id="older">17. Older <em>plans.</em></h2>
+<!-- legacy-plans:start -->
+<p>If you subscribed to the Base System ($97 a month) or The Peak System ($297 a month) before December 22, 2026, you keep your current terms (the version of this page dated December 1, 2026), including your price, until you move to NPS Essentials. Those terms, not these, apply to that subscription. If your setup runs on HighLevel (GoHighLevel), it stays there, and you keep signing in at app.northernpeaksystems.ca, until we agree a move with you. Ask us and we&rsquo;ll email you a copy of your current terms.</p>
+<!-- legacy-plans:end -->
+<p>To move to NPS Essentials, reply to any of our emails. These terms apply from the day you move.</p>
 
-            <h2 id="account">13. Your account and our support <em>access.</em></h2>
-            <p><strong>Your login.</strong> Keep your password to yourself. You&rsquo;re responsible for what&rsquo;s done with your login. Tell us straight away if you think someone else has used it.</p>
-            <p><strong>Support access.</strong> To set up your account, help you, or look into a problem with it, our team can open your account. We look without changing anything unless a change is needed. Making a change needs an extra security check and is limited to 15 minutes at a time, and every time we open your account is recorded. Our support access can&rsquo;t open your card and invoice page. By agreeing to these terms, you agree to this support access.</p>
+<h2 id="ownership">18. Ownership and your <em>content.</em></h2>
+<p>The app, our websites, the designs and code we write, and our wording and message templates belong to Northern Peak Systems or the companies we license them from. While you&rsquo;re subscribed, you can use them for your business under these terms.</p>
+<p>Your content stays yours: your logo, photos, wording and business details, and your customers&rsquo; messages and records. You give us permission to store, copy, show and send it only as needed to provide NPS Essentials (including putting it on your website), and you confirm you have the right to give us that permission.</p>
 
-            <h2 id="data">14. Your <em>data.</em></h2>
-            <p>The customers, conversations, quotes, call records, voicemails, photos and other records in your account belong to your business. We handle them only to provide NPS Essentials to you, as our <a href="privacy.html">Privacy Policy</a> describes. We don&rsquo;t sell them, share them with other businesses we work with, or use them to market anything of our own.</p>
-            <ul>
-                <li><strong>Download it any time.</strong> In Settings, then Billing, you can download your customers, jobs and conversations as spreadsheet (CSV) files, while you&rsquo;re subscribed and for at least 30 days after your plan ends. Voicemails, photos and other files aren&rsquo;t in those downloads yet: ask us and we&rsquo;ll send them to you.</li>
-                <li><strong>After your plan ends.</strong> 90 days after your plan ends, we delete your account&rsquo;s data, apart from records we must keep: our own billing and tax records, the consent and opt-out records that show messages were sent with permission, and anything the law requires us to keep or a legal claim needs. The Privacy Policy says how long each of those is kept.</li>
-                <li><strong>Deleting sooner.</strong> Ask us to delete a customer&rsquo;s information, or all of your data, and we&rsquo;ll do it, apart from the records above.</li>
-                <li><strong>Your customers&rsquo; privacy.</strong> For your customers&rsquo; information, we&rsquo;re your service provider. You&rsquo;re responsible for telling your customers how your business uses their information, and for having their permission where the law requires it.</li>
-            </ul>
+<h2 id="liability">19. <em>Liability.</em></h2>
+<p>We provide NPS Essentials with reasonable care and skill. To the extent the law allows:</p>
+<ul>
+<li>our total liability for all claims about the service is limited to the fees you paid us in the 12 months before the claim arose;</li>
+<li>we&rsquo;re not liable for indirect or consequential losses, such as lost profits, lost jobs or lost business; and</li>
+<li>we&rsquo;re not liable for losses caused by phone companies or other providers, such as texts that are delayed, filtered or not delivered, calls that don&rsquo;t connect, or outages of the phone or internet networks, or by anything else outside our reasonable control.</li>
+</ul>
+<p>Nothing in these terms limits liability for fraud, gross negligence, wilful misconduct, or anything else the law doesn&rsquo;t allow to be limited.</p>
 
-            <h2 id="availability">15. Availability and <em>support.</em></h2>
-            <p>We work to keep NPS Essentials running at all hours, but we can&rsquo;t promise it will never be interrupted, or that every text or call will get through. Texts and calls rely on phone companies and other providers we don&rsquo;t control, and delays, failed deliveries and outages can happen. Now and then we may need to pause the service briefly for maintenance; we&rsquo;ll keep that short and do it at quiet times where we can.</p>
-            <p>We improve the app over time. If a change would take away something NPS Essentials includes, we&rsquo;ll tell you at least 30 days before (section 21).</p>
-            <p><strong>Support.</strong> Reply to any of our emails, email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a>, or call <a href="tel:+15872005649">(587) 200-5649</a>. We answer as soon as we can.</p>
+<h2 id="indemnity">20. <em>Indemnity.</em></h2>
+<p>You&rsquo;ll cover our losses and reasonable costs, including legal fees, from claims, complaints, fines or penalties that arise because a person you asked us to message hadn&rsquo;t agreed to hear from you; because your content (including what&rsquo;s on your website) is unlawful or infringes someone&rsquo;s rights; or because you broke these terms or the law. We&rsquo;ll tell you promptly about any such claim and let you help respond to it.</p>
 
-            <h2 id="suspend">16. Pausing or ending the <em>service.</em></h2>
-            <ul>
-                <li><strong>Pausing.</strong> We can pause your messages or your account, straight away if needed, if you break section 11 or 12, if a phone company or the law requires it, or to protect your customers, other businesses or the service. We&rsquo;ll tell you why and what will fix it, unless the law stops us.</li>
-                <li><strong>Failed payments</strong> follow section 6.</li>
-                <li><strong>Ending your plan.</strong> We can end your plan for a serious or repeated breach of these terms. We can also stop offering NPS Essentials, with at least 30 days&rsquo; notice by email; then we refund the unused part of any period you&rsquo;ve paid for.</li>
-                <li>However your plan ends, &ldquo;When your plan ends&rdquo; in section 7 and section 14 apply.</li>
-            </ul>
+<h2 id="changes">21. Changes to these terms and <em>prices.</em></h2>
+<p>We may update these terms as NPS Essentials and the law change. The version and date at the top of this page show the current terms. If a change affects you, we&rsquo;ll email you at least 30 days before it takes effect. If you don&rsquo;t agree, you can cancel before then and pay nothing more.</p>
+<p>A price change works the same way: at least 30 days&rsquo; notice by email, and it applies from your first renewal after that notice. Changes the law requires, or that only make things better for you, can take effect sooner. We keep earlier versions of these terms; ask and we&rsquo;ll send you the one you agreed to.</p>
 
-            <h2 id="older">17. Older <em>plans.</em></h2>
-            <!-- legacy-plans:start -->
-            <p>If you subscribed to the Base System ($97 a month) or The Peak System ($297 a month) before December 22, 2026, you keep your current terms (the version of this page dated December 1, 2026), including your price, until you move to NPS Essentials. Those terms, not these, apply to that subscription. If your setup runs on HighLevel (GoHighLevel), it stays there, and you keep signing in at app.northernpeaksystems.ca, until we agree a move with you. Ask us and we&rsquo;ll email you a copy of your current terms.</p>
-            <!-- legacy-plans:end -->
-            <p>To move to NPS Essentials, reply to any of our emails. These terms apply from the day you move.</p>
+<h2 id="law">22. Governing <em>law.</em></h2>
+<p>These terms are governed by the laws of the Province of Alberta and the federal laws of Canada that apply there. Disputes will be resolved in the courts of Alberta, unless a law that protects you says otherwise. If a law gives you rights that these terms can&rsquo;t take away, those rights apply. If any part of these terms can&rsquo;t be enforced, the rest still applies.</p>
 
-            <h2 id="ownership">18. Ownership and your <em>content.</em></h2>
-            <p>The app, our websites, the designs and code we write, and our wording and message templates belong to Northern Peak Systems or the companies we license them from. While you&rsquo;re subscribed, you can use them for your business under these terms.</p>
-            <p>Your content stays yours: your logo, photos, wording and business details, and your customers&rsquo; messages and records. You give us permission to store, copy, show and send it only as needed to provide NPS Essentials (including putting it on your website), and you confirm you have the right to give us that permission.</p>
+<h2 id="site">23. Using this <em>website.</em></h2>
+<p>You may browse, link to and quote northernpeaksystems.ca freely. Don&rsquo;t scrape or republish large parts of it without permission, send bulk or computer-generated inquiries through its forms, or interfere with how it runs.</p>
 
-            <h2 id="liability">19. <em>Liability.</em></h2>
-            <p>We provide NPS Essentials with reasonable care and skill. To the extent the law allows:</p>
-            <ul>
-                <li>our total liability for all claims about the service is limited to the fees you paid us in the 12 months before the claim arose;</li>
-                <li>we&rsquo;re not liable for indirect or consequential losses, such as lost profits, lost jobs or lost business; and</li>
-                <li>we&rsquo;re not liable for losses caused by phone companies or other providers, such as texts that are delayed, filtered or not delivered, calls that don&rsquo;t connect, or outages of the phone or internet networks, or by anything else outside our reasonable control.</li>
-            </ul>
-            <p>Nothing in these terms limits liability for fraud, gross negligence, wilful misconduct, or anything else the law doesn&rsquo;t allow to be limited.</p>
+<h2 id="contact">24. <em>Contact.</em></h2>
+<p>Questions about these terms? Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a href="tel:+15872005649">(587) 200-5649</a>.</p>
+<p>Northern Peak Systems &middot; Edmonton, Alberta, Canada</p>
 
-            <h2 id="indemnity">20. <em>Indemnity.</em></h2>
-            <p>You&rsquo;ll cover our losses and reasonable costs, including legal fees, from claims, complaints, fines or penalties that arise because a person you asked us to message hadn&rsquo;t agreed to hear from you; because your content (including what&rsquo;s on your website) is unlawful or infringes someone&rsquo;s rights; or because you broke these terms or the law. We&rsquo;ll tell you promptly about any such claim and let you help respond to it.</p>
-
-            <h2 id="changes">21. Changes to these terms and <em>prices.</em></h2>
-            <p>We may update these terms as NPS Essentials and the law change. The version and date at the top of this page show the current terms. If a change affects you, we&rsquo;ll email you at least 30 days before it takes effect. If you don&rsquo;t agree, you can cancel before then and pay nothing more.</p>
-            <p>A price change works the same way: at least 30 days&rsquo; notice by email, and it applies from your first renewal after that notice. Changes the law requires, or that only make things better for you, can take effect sooner. We keep earlier versions of these terms; ask and we&rsquo;ll send you the one you agreed to.</p>
-
-            <h2 id="law">22. Governing <em>law.</em></h2>
-            <p>These terms are governed by the laws of the Province of Alberta and the federal laws of Canada that apply there. Disputes will be resolved in the courts of Alberta, unless a law that protects you says otherwise. If a law gives you rights that these terms can&rsquo;t take away, those rights apply. If any part of these terms can&rsquo;t be enforced, the rest still applies.</p>
-
-            <h2 id="site">23. Using this <em>website.</em></h2>
-            <p>You may browse, link to and quote northernpeaksystems.ca freely. Don&rsquo;t scrape or republish large parts of it without permission, send bulk or computer-generated inquiries through its forms, or interfere with how it runs.</p>
-
-            <h2 id="contact">24. <em>Contact.</em></h2>
-            <p>Questions about these terms? Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a href="tel:+15872005649">(587) 200-5649</a>.</p>
-            <p>Northern Peak Systems &middot; Edmonton, Alberta, Canada</p>
-
-            <p class="legal-note">These terms are written in plain language on purpose. They&rsquo;re the agreement you accept when you create your NPS Essentials account; there&rsquo;s no separate contract to sign. Version 2.2, December 27, 2026.</p>
-
-        </div>
-    </div>
-</section>
-
-</main>
-
-<!-- FOOTER -->
-<footer class="foot">
-    <div class="wrap">
-        <div class="foot-grid">
-            <div class="foot-brand">
-                <span class="brand"><img src="img/nps-logo-white-notag.webp" alt="Northern Peak Systems" class="brand-logo" width="1432" height="312"></span>
-                <p class="foot-copy">Websites, follow-up and reviews for home service businesses. One flat monthly price, no contract.</p>
-            </div>
-            <nav class="foot-nav" aria-label="Footer">
-                <div class="foot-col">
-                    <h4>Platform</h4>
-                    <a href="platform.html">NPS Essentials</a>
-                    <a href="features/missed-call-text-back.html">Missed Call Recovery</a>
-                    <a href="features/lead-follow-up.html">Estimate Follow-Up</a>
-                    <a href="features/website.html">Websites &amp; SEO</a>
-                    <a href="features/crm-and-booking.html">Lead Management</a>
-                    <a href="features/review-automation.html">Reputation Management</a>
-                </div>
-                <div class="foot-col">
-                    <h4>Company</h4>
-                    <a href="about.html">About</a>
-                    <a href="how.html">How it works</a>
-                    <a href="pricing.html">Pricing</a>
-                    <a href="blog/">Blog</a>
-                    <a href="contact.html">Contact</a>
-                </div>
-                <div class="foot-col">
-                    <h4>Support</h4>
-                    <a href="faq.html">FAQ</a>
-                    <a href="locations.html">Service areas</a>
-                    <a href="tel:+15872005649">Call (587) 200-5649</a>
-                    <a href="mailto:matt@northernpeaksystems.ca">Email us</a>
-                    <a href="https://my.northernpeaksystems.ca/login">Sign in</a>
-                    <a href="book.html">Book a Demo</a>
-                </div>
-            </nav>
-        </div>
-        <div class="foot-bottom">
-            <span>&copy; <span id="yr">2026</span> Northern Peak Systems &middot; Based in Edmonton, Alberta, working with trades across Canada.</span>
-            <div class="foot-social">
-                <a href="https://www.linkedin.com/in/matthew-mcguire-44666b389" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 8.5h-3v11h3v-11zM5 7a1.7 1.7 0 1 0 0-3.4A1.7 1.7 0 0 0 5 7zm15.5 12.5v-6c0-3-1.6-4.4-3.8-4.4-1.7 0-2.5 1-3 1.6V8.5h-3v11h3v-6.1c0-1.4.9-2.1 1.9-2.1s1.9.7 1.9 2.1v6.1h3z"/></svg></a>
-                <a href="privacy.html" aria-label="Privacy" style="width:auto;padding:0 14px;font-size:13px;">Privacy</a>
-                <a href="terms.html" aria-label="Terms" style="width:auto;padding:0 14px;font-size:13px;">Terms</a>
-            </div>
-        </div>
-    </div>
+<p class="legal-note">These terms are written in plain language on purpose. They&rsquo;re the agreement you accept when you create your NPS Essentials account; there&rsquo;s no separate contract to sign. Version 2.2, December 27, 2026.</p>
+<!-- words:end -->
+</article></div></div></main>
+<footer class="foot"><div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand"><img src="img/nps-logo-white-notag.webp" alt="Northern Peak Systems" class="brand-logo" width="1432" height="312" loading="lazy"><p class="foot-copy">Field service software for Canadian trades. Two plans, no contract.</p></div>
+<nav aria-label="In both plans"><h2>In both plans</h2><ul><li><a href="essentials.html">NPS Essentials, $147 CAD a month</a></li><li><a href="features/missed-call-text-back.html">Missed-call text-back</a></li><li><a href="features/lead-follow-up.html">Quote follow-ups</a></li><li><a href="features/review-automation.html">Google review requests</a></li><li><a href="features/website.html">Managed website</a></li></ul></nav>
+<nav aria-label="In NPS Solo"><h2>In NPS Solo</h2><ul><li><a href="solo.html">NPS Solo, $247 CAD a month</a></li><li><a href="features/estimates.html">Estimates and online approvals</a></li><li><a href="features/crm-and-booking.html">Scheduling and visit reminders</a></li><li><a href="features/invoices.html">Invoices and payment tracking</a></li><li><a href="features/invoices.html#what-it-made">Job profit</a></li></ul></nav>
+<nav aria-label="Company"><h2>Company</h2><ul><li><a href="about.html">About us</a></li><li><a href="how.html">How it starts</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="blog/">Guides</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+<nav aria-label="Help"><h2>Help</h2><ul><li><a href="faq.html">Questions</a></li><li><a href="locations.html">Where we work</a></li><li><a href="tel:+15872005649"><span class="nb">Call (587) 200-5649</span></a></li><li><a href="mailto:matt@northernpeaksystems.ca">Email us</a></li><li><a href="https://my.northernpeaksystems.ca/login">Sign in</a></li><li><a href="book.html">Book a free demo</a></li></ul></nav>
+</div>
+<div class="foot-end"><span>&copy; <span id="yr">2026</span> Northern Peak Systems. Based in Edmonton, Alberta.</span><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://www.linkedin.com/in/matthew-mcguire-44666b389" target="_blank" rel="noopener">LinkedIn</a></div></div>
+</div>
 <script>
-/* Conversion tracking (synced into every page with the footer): Get Started, sign-up and Book a Demo clicks
+/* Conversion tracking (synced into every page with the footer): free trial, sign-up and Book a Demo clicks
    go to GA4 + Clarity, and first-touch campaign tags (utm_*, ref, gclid) are carried into sign-up links to
    the NPS app (my.northernpeaksystems.ca/start, none while the public sign-up is closed) so we know where a
-   customer came from. Values are NPS Essentials' prices (site_facts.py). No personal or payment data is sent. */
+   customer came from. Values are the two plans' prices (site_facts.py). No personal or payment data is sent. */
 (function(){
   var KEYS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','ref','gclid','fbclid'],A='nps_attr';
   function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
@@ -893,27 +318,19 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
     var h=a.getAttribute('href')||'',where=a.getAttribute('data-cta-loc')||((a.closest('section[id],header,footer,.mnav')||{}).id||(a.closest('header')?'nav':location.pathname));
-    var m=h.match(/my\.northernpeaksystems\.ca\/start\?(?:[^#]*&)?plan=(essentials)/);
-    if(m){var yr=/[?&]interval=(?:annual|yearly)\b/.test(h);ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where,currency:'CAD',value:yr?1470:147});
+    var m=h.match(/my\.northernpeaksystems\.ca\/start\?(?:[^#]*&)?plan=(essentials|solo)/);
+    if(m){var yr=/[?&]interval=(?:annual|yearly)\b/.test(h);ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where,currency:'CAD',value:m[1]==="solo"?(yr?2470:247):(yr?1470:147)});
       try{var at=JSON.parse(store(A)||'null');if(at){var u=new URL(a.href,location.href);KEYS.forEach(function(k){if(at[k]&&!u.searchParams.has(k))u.searchParams.set(k,at[k]);});a.href=u.href;}}catch(x){}
       return;}
-    if(/pricing(\.html)?#plans/.test(h)&&/get started/i.test(a.textContent)){ev('get_started_click',{cta_location:where});return;}
+    if(/pricing(\.html)?#plans/.test(h)&&/free trial/i.test(a.textContent)){ev('get_started_click',{cta_location:where});return;}
     if(/(^|\/)book(\.html)?([?#]|$)/.test(h))ev('book_demo_click',{cta_location:where});
   },true);
 })();
 </script>
 </footer>
-
-<script>
-document.getElementById('yr').textContent=new Date().getFullYear();
-var burger=document.getElementById('burger'),mnav=document.getElementById('mnav'),mclose=document.getElementById('mclose');
-function openM(){mnav.classList.add('open');mnav.removeAttribute('inert');mnav.setAttribute('aria-hidden','false');burger.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
-function closeM(){mnav.classList.remove('open');mnav.setAttribute('inert','');mnav.setAttribute('aria-hidden','true');burger.setAttribute('aria-expanded','false');document.body.style.overflow='';}
-burger.addEventListener('click',openM);mclose.addEventListener('click',closeM);
-mnav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeM);});
-
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.12});
-document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
-</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CR8009ZP6T"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CR8009ZP6T');</script>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","wh3e6pv2u4");</script>
+<script src="js/site.js" defer></script>
 </body>
 </html>
