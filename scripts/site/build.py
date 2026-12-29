@@ -23,7 +23,7 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-GROUPS = ("home", "plans", "estimates", "features-a", "features-b", "company", "local-blog")
+GROUPS = ("home", "walkthrough", "plans", "estimates", "features-a", "features-b", "website", "company", "local-blog")
 
 
 def main() -> int:

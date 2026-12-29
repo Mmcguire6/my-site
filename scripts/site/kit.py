@@ -111,7 +111,7 @@ def link(words: str, to: str) -> str:
 
 
 def small_print(extra: str = "") -> str:
-    """The line that stands under every gold button."""
+    """The short line under a gold button. Leave it out where the ticks already say the same."""
     return f'<p class="small">{esc(F.TRIAL_SMALL)}{" " + extra if extra else ""}</p>'
 
 
@@ -134,7 +134,8 @@ TRADES_MENU = [("Plumbing", "From the burst pipe to the paid invoice, with NPS S
                ("HVAC", "No heat gets marked urgent. The furnace quote gets followed up.", "trades/hvac.html"),
                ("Electrical", "With NPS Solo, they approve the panel upgrade on their phone.", "trades/electrical.html"),
                ("See all trades", "If your customers call you and you send the bill, it works for you too.", "trades/")]
-GUIDES_MENU = [("How it starts", "A short list from you. We do the setup.", "how.html"),
+GUIDES_MENU = [("How it works", "Follow one job from the missed call to the Google review.", "how-it-works.html"),
+               ("How it starts", "A short list from you. We do the setup.", "how.html"),
                ("Articles", "Short reads for owners.", "blog/"),
                ("Questions", "Straight answers before you spend a dollar.", "faq.html"),
                ("Answering Service vs Text-Back", "A fair side-by-side for small trades businesses.",
@@ -201,7 +202,7 @@ MNAV = f'''<div class="mnav" id="mnav" role="dialog" aria-modal="true" aria-labe
 <h2>The plans</h2><ul>{_links([("NPS Essentials", "essentials.html"), ("NPS Solo", "solo.html"), ("Pricing", "pricing.html")])}</ul>
 <h2>In both plans</h2><ul>{_links(_names(FEAT))}</ul>
 <h2>In NPS Solo</h2><ul>{_links(_names(SFEAT))}</ul>
-<h2>More</h2><ul>{_links([("Trades", "trades/"), ("How it starts", "how.html"), ("Guides", "blog/"), ("About us", "about.html"), ("Contact", "contact.html")])}<li><a class="signin" href="{F.APP_LOGIN_URL}">{LOGIN}Sign in</a></li></ul>
+<h2>More</h2><ul>{_links([("Trades", "trades/"), ("How it works", "how-it-works.html"), ("How it starts", "how.html"), ("Guides", "blog/"), ("About us", "about.html"), ("Contact", "contact.html")])}<li><a class="signin" href="{F.APP_LOGIN_URL}">{LOGIN}Sign in</a></li></ul>
 </nav></div>'''
 
 # The click counter, on every page with the footer. The page's own places are named by data-cta-loc.
@@ -217,7 +218,7 @@ FOOT = f'''<footer class="foot"><div class="wrap">
 <div class="foot-brand"><img src="img/nps-logo-white-notag.webp" alt="Northern Peak Systems" {_logo} loading="lazy"><p class="foot-copy">{F.FOOTER_LINE}</p></div>
 <nav aria-label="In both plans"><h2>In both plans</h2><ul>{_links([(f"NPS Essentials, {F.MONTHLY_LINE}", "essentials.html")] + _names(FEAT))}</ul></nav>
 <nav aria-label="In NPS Solo"><h2>In NPS Solo</h2><ul>{_links([(f"NPS Solo, {F.SOLO_MONTHLY_LINE}", "solo.html")] + _names(SFEAT))}</ul></nav>
-<nav aria-label="Company"><h2>Company</h2><ul>{_links([("About us", "about.html"), ("How it starts", "how.html"), ("Pricing", "pricing.html"), ("Guides", "blog/"), ("Contact", "contact.html")])}</ul></nav>
+<nav aria-label="Company"><h2>Company</h2><ul>{_links([("About us", "about.html"), ("How it works", "how-it-works.html"), ("How it starts", "how.html"), ("Pricing", "pricing.html"), ("Guides", "blog/"), ("Contact", "contact.html")])}</ul></nav>
 <nav aria-label="Help"><h2>Help</h2><ul>{_links([("Questions", "faq.html"), ("Where we work", "locations.html")])}<li><a href="{F.PHONE_HREF}"><span class="nb">Call {F.PHONE}</span></a></li>{_links([("Email us", "mailto:" + F.EMAIL), ("Sign in", F.APP_LOGIN_URL), (F.DEMO_LABEL, F.BOOK_PAGE)])}</ul></nav>
 </div>
 <div class="foot-end"><span>&copy; <span id="yr">2026</span> Northern Peak Systems. {F.BASED_LINE}</span><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div>
@@ -233,7 +234,7 @@ EXAMPLE_LABEL = E["label"]
 
 def website_pic(label: bool = True) -> str:
     """An example website we could build, on a laptop and a phone. One picture, see-through around the edges."""
-    cap = '<figcaption class="small">Example, not a real business</figcaption>' if label else ""
+    cap = '<figcaption class="small">Example website</figcaption>' if label else ""
     img = ('<img src="img/site/home-website.webp" alt="An example landscaping website on a laptop and on a phone: a stone patio with a fire pit, '
            'and a button to get a free estimate" loading="lazy">')
     return f'<figure class="site-pic">{img}{cap}</figure>' if label else img
@@ -393,7 +394,7 @@ def close(head: str, lede: str, loc: str, *, img: str = "electrician", alt: str 
     look = f' class="{look}"' if look else ""
     acts = acts or trial(loc, plan, "ink") + demo(loc)
     small = (small if small.startswith("<") else f'<p class="small">{small}</p>') if small else small_print()
-    return (f'<section class="close"{f" id={chr(34)}{id}{chr(34)}" if id else ""} aria-labelledby="h-close"><div class="close-txt"><div><h2 id="h-close">{head}</h2><p class="lede">{lede}</p>'
+    return (f'<section class="close"{f" id={chr(34)}{id}{chr(34)}" if id else ""} aria-labelledby="h-close"><div class="close-txt"><div><h2 id="h-close">{head}</h2>{f"<p class={chr(34)}lede{chr(34)}>{lede}</p>" if lede else ""}'
             f'<div class="acts">{acts}</div>{small}{more}</div></div><img{look} src="img/site/{img}.webp" alt="{attr(alt)}" loading="lazy" width="{size[0]}" height="{size[1]}"></section>')
 
 
@@ -401,9 +402,10 @@ FAQ_LINK = '<a class="link" href="faq.html">Questions first? Read the short answ
 FAQ_SHORT = '<a class="link" href="faq.html">Read the short answers</a>'  # where the heading already says "Questions first?"
 
 
-def callbar() -> str:
-    return (f'<section class="callbar"><div class="wrap"><div><p><b>Rather call?</b></p><p class="small">A computer voice may answer and take a message. The call may be recorded.</p></div>'
-            f'<a class="btn btn-ink" href="{F.PHONE_HREF}">{F.PHONE}</a></div></section>')
+def trialbar(loc: str, head: str = "You do the work. Let NPS do the chasing.") -> str:
+    """A gold band with one line and the trial button."""
+    return (f'<section class="trialbar"><div class="wrap"><div><p><b>{head}</b></p>{small_print()}</div>'
+            f'{trial(loc, look="ink")}</div></section>')
 
 
 # ---------------------------------------------------------------- plan cards and prices
@@ -413,26 +415,12 @@ def points() -> str:
     return '<ul class="points">' + "".join(f"<li>{p}</li>" for p in F.POINTS) + "</ul>"
 
 
-def price_note() -> str:
-    return f'<p class="small">{F.PRICE_NOTE}</p>'
-
-
-def place() -> str:
-    return f'<p class="small">{F.PLACE_LINE}</p>'
-
-
-def know(extra=(), white: bool = False, h: str = 'h2 class="h3"') -> str:
-    """What you should know first: what the plans don't do."""
-    return f'<div class="know{" white" if white else ""}"><{h}>What you should know first</{h.split()[0]}><ul>{nots(list(F.KNOW_FIRST) + list(extra))}</ul></div>'
-
-
 def plan_card(plan: str, loc: str, h: str = "h2") -> str:
-    """One plan's full card: every line, the sign-up button for that plan, the small line and where it's sold."""
+    """One plan's full card: every line, the sign-up button for that plan and the short line."""
     p = F.PLANS[plan]
     li = ul(p["lines"]).replace("<span>Everything in NPS Essentials</span>", "<span><b>Everything in NPS Essentials</b></span>")
-    extra = f'<p class="small">{F.SOLO_LINES_NOTE}</p>' if plan == "solo" else ""
     m, y = p["monthly_text"], p["annual_text"]
-    return f'''<article class="plan full {plan}" data-plan data-m="{m}" data-y="{y}"><header><{h} class="plan-n">{p["label"]}</{h}><p>{p["fit"]}</p></header><div><p class="plan-price"><span data-amt>{m}</span> <small><span data-per>CAD a month</span><br><span data-alt>or {y} CAD a year: {F.ANNUAL_NOTE}</span></small></p><h3 class="inc">What's included</h3><ul>{li}</ul>{extra}{trial(loc, plan)}<p class="small">{F.TRIAL_SMALL}</p>{place()}</div></article>'''
+    return f'''<article class="plan full {plan}" data-plan data-m="{m}" data-y="{y}"><header><{h} class="plan-n">{p["label"]}</{h}><p>{p["fit"]}</p></header><div><p class="plan-price"><span data-amt>{m}</span> <small><span data-per>CAD a month</span><br><span data-alt>or {y} CAD a year: {F.ANNUAL_NOTE}</span></small></p><h3 class="inc">What's included</h3><ul>{li}</ul>{trial(loc, plan)}{small_print()}</div></article>'''
 
 
 def _month(p) -> str:
@@ -449,9 +437,8 @@ def short_cards(loc: str) -> str:
 
 
 def under_cards() -> str:
-    """The small lines and the "what you should know first" box that belong under both cards."""
-    return (f'<div class="under"><div>{small_print("With Solo, going live is also when you can start sending estimates and invoices.")}{price_note()}{place()}'
-            f'<a class="link" href="pricing.html">See everything in each plan</a></div>\n{know(h="h3")}</div>')
+    """The short line and the way to the full comparison, under both cards."""
+    return f'<div class="under-row">{small_print()}<a class="link" href="pricing.html">See everything in each plan</a></div>'
 
 
 def plans_section(loc: str, head: str = "Which plan fits the way you work?", id: str = "pricing", tone: str = "") -> str:
@@ -480,8 +467,7 @@ def table(caption: str, heads, groups, cls: str = "cmp") -> str:
 
 # ---------------------------------------------------------------- questions
 
-_ANSWER_LINKS = (("Leave your email", "contact.html"), ("Section 9 of our Terms of Service", "terms.html#number"),
-                 ("our privacy policy", "privacy.html"), ("Book a free demo", "book.html"))
+_ANSWER_LINKS = (("Leave your email", "contact.html"), ("our privacy policy", "privacy.html"), ("Book a free demo", "book.html"))
 
 
 def qa_items(*keys, ids=None) -> list:
@@ -634,7 +620,7 @@ def put(path: Path, text: str) -> bool:
 
 
 CSS_FIRST, CSS_LAST = ("base", "plans", "kit"), ("foot",)
-CSS_GROUPS = ("estimates", "features-a", "features-b", "company", "local-blog")
+CSS_GROUPS = ("cards", "estimates", "features-a", "features-b", "website", "company", "local-blog")
 
 
 def build_css() -> None:

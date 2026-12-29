@@ -53,14 +53,15 @@ CSS are skipped, except the script rule below). It fails on:
 
 Added 2026-12-29 (D:/np-wt/setup/website/11-build-changes.md, part 5):
 
-  trial-button      "Start your free trial" that goes anywhere but pricing#plans or a sign-up link, that stands without
-                    TRIAL_SMALL in its section (header: TOP_STRIP or the phone menu), that doesn't carry the plan on
+  trial-button      "Start your free trial" that goes anywhere but pricing#plans or a sign-up link, that doesn't carry the plan on
                     /essentials and /solo, or that appears at all while SIGNUP_OPEN is False
   button-names      "Get Started", "See the two plans", "Sign up, $0" or "Book a Demo" on a button
   retired-lines     "Catch the next job", "One plan", "across Canada", "Atlantic Canada" and their like; TODO
   price-cad         one of the four prices without CAD in its sentence, card or description (CA$ is fine)
-  price-tax         "No GST added", "the price you see is the full price", or a plan card on a page without PRICE_NOTE
-  where             a plan card without the current SOLD_WHERE line, the other value's words anywhere, or hidden data
+  price-tax         "No GST added" or "the price you see is the full price"
+  fine-print        a disclaimer outside terms.html and privacy.html ("Sell the vacation, not the headache", owner,
+                    2026-12-29), or a pricing page that doesn't say when the saved card is charged
+  where             the other SOLD_WHERE value's words anywhere, or hidden data
                     that sells anywhere but the open provinces
   example-names     old example businesses, or a made-up number outside 555-0100 to 555-0199
   nps-explained     the first "NPS" in the main part with no "Northern Peak Systems" before it or beside it
@@ -730,6 +731,16 @@ def _bare_price(s: str) -> bool:
     return any(int(m.group(1).replace(",", "")) in PRICES for m in ANY_PRICE.finditer(s)) and not CAD.search(s)
 
 
+# The owner, 2026-12-29: "leave the legal jargon to the privacy and terms pages".
+LEGAL_PAGES = ("terms.html", "terms.md", "privacy.html", "privacy.md", "llms.txt")
+FINE_PRINT = re.compile(
+    r"not a real (?:customer|business)|not real customers|made[- ]up (?:job|customer|business)|may be recorded|computer voice|"
+    r"not a promise|napkin math|this is arithmetic|reply STOP|don.t charge GST|GST or HST today|hang up right away|"
+    r"You save a card at sign-up, and it.s charged|doesn.t account for|subject to applicable|what you should know first|"
+    r"\bno obligation\b|\bno pressure\b|\bor if neither (?:does|fits)\b|\bif it (?:isn|doesn).t (?:a )?fit\b|\bif it doesn.t, we.ll say so\b|\bno set date\b|"
+    r"\bUS data\b|\bthat study is old\b|smells? gas|provincial sales tax is added|\bbusiness licen[cs]e\b", re.I)
+
+
 def check_words(page: Page, add):
     """Rules for the words alone: they hold for .html, .md and llms.txt."""
     t, blog = page.text, page.rel.startswith("blog/")
@@ -746,6 +757,8 @@ def check_words(page: Page, add):
     if not (blog and page.is_html):  # check_tree reads the articles: they may talk about a plumber's hours
         each(HOURS, "hours", lambda m, s: not blog or ABOUT_US.search(s))
     each(VOICE, "voice")
+    if page.rel not in LEGAL_PAGES:
+        each(FINE_PRINT, "fine-print")
     each(PRICE_TAX, "price-tax")
     each(RETIRED_LINES, "retired-lines")
     each(EVERY_MISSED, "missed-call")
@@ -769,7 +782,7 @@ def check_tree(page: Page, add_line):
     nodes = list(root.walk())
     main = next((n for n in nodes if n.tag == "main"), root)
     whole = root.text()
-    small, line = _norm(F.TRIAL_SMALL), _norm(F.TRIAL_LINE)
+    line = _norm(F.TRIAL_LINE)
     top = Path(page.rel).with_suffix("").as_posix()
     part = lambda n: n.up(lambda x: x.tag in ("section", "header", "footer") or x.attrs.get("id") == "mnav" or x.parent is None)
 
@@ -795,13 +808,6 @@ def check_tree(page: Page, add_line):
             add_line("trial-button", n.line, f"goes to {href!r}, not pricing#plans or a sign-up link")
         if inside and top in F.PLANS and not href.startswith(F.APP_SIGNUP_URL[top]):
             add_line("trial-button", n.line, f"on /{top} it must carry plan={top}: {href}")
-        home = part(n)
-        if home.tag == "header":
-            ok = _norm(F.TOP_STRIP) in whole or any(x.attrs.get("id") == "mnav" and small in x.text() for x in nodes)
-        else:
-            ok = small in home.text()
-        if not ok:
-            add_line("trial-button", n.line, f"without the small line in its section: {home.text()[:90]}")
 
     for n in nodes:  # the trial line once in a section, and once in each plan card
         if n.tag in ("section", "article") and n.text(lambda x: x.tag in ("section", "article")).count(line) > 1:
@@ -818,11 +824,8 @@ def check_tree(page: Page, add_line):
                 add_line("price-cad", n.line, f"{a}: {n.attrs[a]}")
 
     plan_cards = [n for n in nodes if n.has("plan") and n.tag in ("article", "div", "li")]
-    if plan_cards and _norm(F.PRICE_NOTE) not in whole:
-        add_line("price-tax", plan_cards[0].line, "a page with a plan card needs PRICE_NOTE")
-    for c in plan_cards:
-        if _norm(F.PLACE_LINE) not in part(c).text():
-            add_line("where", c.line, f"a plan card without the place line in its section: {c.text()[:60]}")
+    if top == "pricing" and not re.search(r"we charge the card you saved", main.text(), re.I):
+        add_line("fine-print", main.line, "the pricing page must say, in plain words, when the saved card is charged")
 
     words = main.text()
     if m := re.search(r"\bNPS\b", words):  # the first NPS is explained before it, in its sentence, or in the same top part

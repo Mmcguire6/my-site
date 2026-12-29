@@ -284,14 +284,8 @@ p{text-wrap:pretty}
 .plan li svg{width:20px;height:20px;margin-top:3px;color:var(--gold-ink)}
 .plan .btn{margin-top:auto}.plan .link{margin:8px auto 0}
 @media (min-width:860px){.plans{grid-template-columns:1fr 1fr;gap:20px}}
-.under{display:grid;gap:26px;margin-top:28px}
-.under .small + .small{margin-top:10px}
-.know{background:var(--grey);border-radius:14px;padding:clamp(20px,2.4vw,28px)}
-.know li{display:grid;grid-template-columns:22px 1fr;gap:12px;margin-top:12px}
-.know svg{width:20px;height:20px;margin-top:3px}
-@media (min-width:960px){.under{grid-template-columns:1fr 1.1fr;gap:48px;margin-top:36px}}
-.callbar{background:var(--gold)}
-.callbar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 40px;padding-top:20px;padding-bottom:20px;font-size:20px}.callbar .small{color:#3d2f0c;margin-top:2px}
+.trialbar{background:var(--gold)}
+.trialbar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 40px;padding-top:20px;padding-bottom:20px;font-size:20px}.trialbar .small{color:#3d2f0c;margin-top:2px}
 /* ---- Home: the website ---- */
 .site-grid{display:grid;gap:36px;align-items:center}
 .site-grid .lede{margin-top:20px;color:var(--ink-2)}
@@ -341,5 +335,6 @@ p{text-wrap:pretty}
 .close .lede{margin-top:16px;color:#3d2f0c}.close .acts{margin-top:24px}.close .small{margin-top:12px;color:#3d2f0c;max-width:46ch}.close .link{margin-top:8px;text-decoration-color:var(--ink)}
 .close > img{width:100%;height:300px;object-fit:cover;object-position:50% 42%}
 @media (min-width:900px){.close{display:grid;grid-template-columns:1fr 1fr}.close-txt{display:grid;align-items:center;padding-left:max(var(--gut),calc((100vw - var(--max))/2))}.close > img{height:100%;min-height:520px;max-height:640px}}
-@media (max-width:599px){.btn{min-height:52px}.acts .btn{width:100%}body{font-size:16px}.callbar .btn{width:100%}.math .ans{min-height:0}}
+@media (max-width:599px){.btn{min-height:52px}.acts .btn{width:100%}body{font-size:16px}.trialbar .btn{width:100%}.math .ans{min-height:0}}
 .signin{display:inline-flex!important;align-items:center;gap:9px}.signin svg,.nav-cta .plain svg{width:18px;height:18px;flex:none}
+.under-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 28px;margin-top:26px}.under-row .small{margin:0}

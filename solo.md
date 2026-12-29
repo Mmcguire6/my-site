@@ -8,9 +8,7 @@ Northern Peak Systems · https://northernpeaksystems.ca/solo · Plain-text copy 
 
 Start with the customer's message. Build an estimate, get it approved online and put the job on your schedule. When the work is done, send the invoice and see what's still owing. Everything in NPS Essentials is included.
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first. Going live is also when you can start sending estimates and invoices.
-
-Your customers pay you by e-transfer, cash or cheque. They can't pay by card through NPS.
+14 days free. No setup fee. Cancel any time.
 
 ## What NPS Solo adds
 
@@ -57,24 +55,12 @@ $247 CAD a month or $2,470 CAD a year: two months free
 - Reminders for invoices still owed
 - What each job made you
 
-What a job made you uses the costs and hours you enter.
+14 days free. No setup fee. Cancel any time.
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
-
-For trades in B.C., Alberta, Saskatchewan, Manitoba, Ontario, New Brunswick, Nova Scotia and P.E.I.
-
-## What you should know first
-
-- Your customers can't pay by card through NPS. They pay you by e-transfer, cash or cheque.
-- One login, for you. There are no logins for a crew.
-- Nobody answers your calls for you. Your cell rings. If you miss it, the caller can leave a voicemail, and most new callers on a mobile get a text.
-- It's one calendar for one person. Your customers can't book themselves in.
 - No setup fee
 - No per-call fees
 - No contract
 - Cancel any time
-
-Prices are in Canadian dollars. We don't charge GST or HST today. Provincial sales tax is added in B.C., Saskatchewan and Manitoba.
 
 ## Questions
 
@@ -82,23 +68,27 @@ Prices are in Canadian dollars. We don't charge GST or HST today. Provincial sal
 
 ### How do my customers pay me?
 
-The way they do now: e-transfer, cash or cheque. The invoice shows them how, with a button that copies your e-transfer address. The money goes straight to you, and we take nothing off your invoices. They can't pay by card through us.
+The way they do now: e-transfer, cash or cheque, straight to you. The invoice shows them how, with a button that copies your e-transfer address. We take nothing off your invoices.
+
+### Can my customers pay by card through NPS?
+
+No. They pay you by e-transfer, cash or cheque, straight to you, and we take nothing off your invoices. With Solo, the invoice shows them how.
 
 ### How do I know who has paid?
 
-You tap "Got paid" when the money lands, for all of it or part of it. We can't see your bank account, so that tap is yours. After that you always see who still owes you, oldest first.
+You tap "Got paid" when the money lands, for all of it or part of it. After that you always see who still owes you, oldest first.
 
 ### Will you remind customers who haven't paid?
 
-Yes, once you turn it on. We send up to three polite reminders: the day it's due, then 3 and 10 days after. They stop when you mark it paid. If your customer writes back, they stop until you start them again. If an invoice is due the day you send it, the first reminder goes 3 days later.
+Yes, once you turn it on. They get up to three polite reminders: the day it's due, then 3 and 10 days after. The reminders stop when you mark it paid.
 
 ### When does my customer get the invoice?
 
-The email goes right away. Texts go Monday to Saturday, 9 to 8, not on holidays, and we don't send two texts asking for something on the same day. Before you send, the screen shows when the text will go.
+The email goes right away. The text waits for a decent hour: Monday to Saturday, 9 to 8, and never on a holiday.
 
 ### How do you work out what a job made me?
 
-What you billed, less the parts, anything you bought for that job, and your hours at the rate you set. It's before tax, and your truck, insurance and rent aren't in it. It uses the costs and hours you put in. If a part has no cost or your hours are missing, it says so. Nobody sees it but you.
+What you billed, less the parts, anything you bought for that job, and your hours at the rate you set. Nobody sees it but you.
 
 ### Do my customers need an account?
 
@@ -106,12 +96,12 @@ No. Your estimate or invoice opens from a link in a text or an email.
 
 ### Does it add tax to my invoices?
 
-With NPS Solo, yes. You enter your GST/HST number and your rates once, and the tax is added up on every invoice. Check your rates with your accountant.
+Yes, with NPS Solo. Enter your GST/HST number and your rates once, and the tax is added up on every invoice.
 
 ## See it on a job like yours
 
 Bring an example of a job you do often. In 15 minutes over Google Meet (a video call, on your phone or computer), we'll show you what the customer sees, what lands on your phone and how each plan handles the work.
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+14 days free. No setup fee. Cancel any time.
 
 [Questions first? Read the short answers.](https://northernpeaksystems.ca/faq)

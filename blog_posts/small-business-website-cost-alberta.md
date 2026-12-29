@@ -63,7 +63,7 @@ The goal isn't the lowest price or the highest. It's the best **return:** a fast
 
 For most local businesses (a trade, a clinic, a shop) you don't need a big agency build or a slow DIY template. You need a fast site with real pages for your services and towns, built to convert and easy to keep current.
 
-That's the idea behind [our two plans](../pricing.html#plans). Each one covers a website built and looked after for you: we build it with you, keep it running and make reasonable changes you ask for. NPS Essentials ($147 CAD a month) also [texts back new callers you miss](../features/missed-call-text-back.html), follows up on your quotes and asks for reviews. NPS Solo ($247 CAD a month) adds estimates, visits and invoices. No setup fee and no contract.
+That's the idea behind [our two plans](../pricing.html#plans). Each one covers a website built and looked after for you: we build it with you and keep it running, and when something needs changing, you just ask. NPS Essentials ($147 CAD a month) also [texts back new callers you miss](../features/missed-call-text-back.html), follows up on your quotes and asks for reviews. NPS Solo ($247 CAD a month) adds estimates, visits and invoices. No setup fee and no contract.
 
 ## Frequently asked questions
 

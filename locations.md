@@ -8,21 +8,21 @@ Northern Peak Systems · https://northernpeaksystems.ca/locations · Plain-text 
 
 We're based in Edmonton, Alberta. Close to home that means Sherwood Park, St. Albert, Spruce Grove, Leduc, Beaumont, Fort Saskatchewan and Red Deer. Everything happens online and by phone.
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+14 days free. No setup fee. Cancel any time.
 
-**NPS Essentials $147 CAD a month · NPS Solo $247 CAD a month** No setup fee · No contract · No charge today
+**NPS Essentials $147 CAD a month · NPS Solo $247 CAD a month**
 
 ## Cities with their own page
 
 - **Edmonton:** Home base. Floods, deep freezes and a building boom keep the phone ringing. [Trades in Edmonton](https://northernpeaksystems.ca/locations/edmonton)
-- **St. Albert:** Older houses, and a licence for every contractor. [Trades in St. Albert](https://northernpeaksystems.ca/locations/st-albert)
+- **St. Albert:** A city of homeowners, in a lot of older houses. [Trades in St. Albert](https://northernpeaksystems.ca/locations/st-albert)
 - **Sherwood Park:** Homes in town, rural county properties and the industrial areas. [Trades in Sherwood Park](https://northernpeaksystems.ca/locations/sherwood-park)
 - **Spruce Grove:** Spread-out work across Spruce Grove, Stony Plain and Parkland County. [Trades in Spruce Grove](https://northernpeaksystems.ca/locations/spruce-grove)
 - **Leduc:** The airport, Nisku and the corridor south of Edmonton. [Trades in Leduc](https://northernpeaksystems.ca/locations/leduc)
 
 ## Also in the service area
 
-Three more cities we work in, without a page of their own
+Three more cities we work in.
 
 ### Red Deer
 
@@ -53,22 +53,18 @@ Beaumont sits just minutes south of Edmonton, close to the QE2 Highway and Edmon
 
 ## See one of your own jobs, *step by step.*
 
-Each step says if it's in both plans or in NPS Solo.
-
 ## Based in Edmonton. Built for Canadian trades.
 
 Northern Peak Systems (NPS) is field service software for Canadian trades, built for the person who does the work and runs the business. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan.
 
-You need new callers to hear from you when you can't pick up, and your quotes followed up. With NPS Solo, the invoice goes while you still remember the job. None of that needs a meeting: a free 15-minute demo over Google Meet, and a short list.
-
-It's the same two plans and the same two prices for a roofer in Red Deer, an HVAC company in Sherwood Park or a landscaper in St. Albert.
+You need new callers to hear from you when you can't pick up, and your quotes followed up. With NPS Solo, the invoice goes while you still remember the job.
 
 [How it starts](https://northernpeaksystems.ca/how)
 
 ## Don't see your city?
 
-Both plans are for businesses in British Columbia, Alberta, Saskatchewan, Manitoba, Ontario, New Brunswick, Nova Scotia and Prince Edward Island. Somewhere else? [Leave your email](https://northernpeaksystems.ca/contact) and we'll write to you if we open there.
+We work with trades in eight provinces, online and by phone. Book a free demo and we'll show you which plan fits.
 
-Book a free demo and we'll tell you which plan fits, or if neither does.
+14 days free. No setup fee. Cancel any time.
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+[Where can I use NPS?](https://northernpeaksystems.ca/faq#where-can-i-use-nps)

@@ -49,6 +49,7 @@ def _census(code: str) -> str:
 
 
 # Every figure below is from the source beside it (checked 2026-10-21). No number goes in without one.
+# "figures": the picture shows money someone could take for a real customer's, so it says "Example job".
 # "numbers": (figure, what it is, sources). "cards" and "faq": (heading, words, sources). "src": key: (name, address).
 CITIES = [
     {
@@ -65,22 +66,19 @@ CITIES = [
         ],
         "cards": [
             ("Storm season fills basements", "Record rain in June and July 2026 overwhelmed Edmonton's sewers again and again. The Insurance Bureau of Canada put the May 31–June 2 flooding alone at more than $80 million in insured losses in the Edmonton area. When basements flood, homeowners start calling plumbers. A new caller who writes \"flood\" reaches you marked urgent.", ["ibc26"]),
-            ("Deep freezes mean after-hours calls", "In January 2024, Edmonton spent four straight days between -40 and -45°C. The Insurance Bureau of Canada says that cold snap caused more than $180 million in insured damage across Western Canada, much of it from frozen and burst pipes. No-heat and burst-pipe calls don't wait for business hours. A new caller gets your text at any hour, and what they write reaches you marked urgent. It isn't a live answer, so they're waiting on you.", ["freeze"]),
+            ("Deep freezes mean after-hours calls", "In January 2024, Edmonton spent four straight days between -40 and -45°C. The Insurance Bureau of Canada says that cold snap caused more than $180 million in insured damage across Western Canada, much of it from frozen and burst pipes. No-heat and burst-pipe calls don't wait for business hours. A new caller gets your text at any hour, and \"no heat\" reaches you marked urgent.", ["freeze"]),
         ],
         "areas": "the mature neighbourhoods around downtown, newer districts like West Henday, Ellerslie and Horse Hill, and the rest of the capital region",
         "faq": [
-            ("Do contractors need a City of Edmonton business licence?", "For gas work, yes: the City's gas permit page says contractors must be licensed with the City of Edmonton. Businesses based outside Edmonton apply for an out-of-town (non-resident) business licence, which carries an extra fee. Check the City's business licence page for the rules for your trade.", ["gas", "bizlic"]),
-            ("Can my website explain EPCOR's backwater valve subsidy?", "Yes. If you install backwater valves or do other rebate-eligible work, we can add a page that explains the program in plain language, links to EPCOR's official details, and makes it easy to reach you. We make reasonable changes you ask for while you're subscribed, so we can update it when the program changes.", ["epcor"]),
+            ("Can my website explain EPCOR's backwater valve subsidy?", "Yes. We can add a page that explains the program in plain language, links to EPCOR's details and makes it easy to reach you. When the program changes, tell us and we update the page.", ["epcor"]),
         ],
-        "shared": ("emergency", "everyone_text"),
+        "shared": ("who_answers", "which_plan"),
         "src": {
             "census": ("Statistics Canada, 2021 Census Profile: Edmonton", _census("2021A00054811061")),
             "cmhc": ("CMHC Housing Market Information Portal", "https://www03.cmhc-schl.gc.ca/hmip-pimh/en/TableMapChart/Table?TableId=1.1.1.9&amp;GeographyId=0340&amp;GeographyTypeId=3&amp;DisplayAs=Table&amp;GeograghyName=Edmonton"),
             "ibc26": ("Insurance Bureau of Canada, Sep 22, 2026", "https://www.ibc.ca/news-insights/news/summer-storms-across-alberta-saskatchewan-and-manitoba-cause-more-than-1-8-billion-in-insured-losses"),
             "freeze": ("Insurance Bureau of Canada, Mar 11, 2024", "https://www.ibc.ca/news-insights/news/western-canada-deep-freeze-causes-over-180-million-in-insured-damage"),
             "epcor": ("EPCOR, Backwater Valve Subsidy", "https://www.epcor.com/ca/en/ab/edmonton/safety/home/flood-prevention-at-home/backwater-valve-subsidy.html"),
-            "gas": ("City of Edmonton, Gas Permits", "https://www.edmonton.ca/residential_neighbourhoods/gas-permit"),
-            "bizlic": ("City of Edmonton, Business Licences", "https://www.edmonton.ca/business_economy/licences_permits/apply-for-a-business-licence"),
         },
     },
     {
@@ -88,28 +86,23 @@ CITIES = [
         "intro": "St. Albert is a city of homeowners, in a lot of houses built in the 1960s and '70s. Older houses keep plumbers busy, and the next one calls while you're still in the last one. A new caller gets a text from your business, you keep working, and NPS Solo adds the estimate, the visit and the invoice.",
         "photo": "electrician", "pos": "50% 62%", "close": "hvac", "trade": "plumbing", "tone": "gold",
         "pic": lambda: K.phone("app-ess-call", "A missed call on the phone: a new caller wants to add a bathroom in the basement, at 6 Regency Dr, Sherwood Park, with buttons to call or text back"),
-        "h": "Owner-occupied homes, older houses, <em>and a licence for every contractor.</em>",
-        "lede": "St. Albert is a city of owner-occupied houses, a lot of them built in the 1960s and '70s, and it has its own rules for contractors coming in from Edmonton.",
+        "h": "A city of homeowners, <em>in houses that keep the trades busy.</em>",
+        "lede": "St. Albert is a city of owner-occupied houses, a lot of them built in the 1960s and '70s.",
         "numbers": [
             ("68,232", "people in St. Albert at the 2021 Census, up 4.0% from 2016", ["census"]),
             ("82.9%", "of households own their home", ["census"]),  # 21,505 of 25,935, our sum
             ("8,345", "homes built from 1961 to 1980, the city's biggest building period", ["census"]),
         ],
         "cards": [
-            ("Your Edmonton licence doesn't count here", "Anyone doing business in St. Albert needs a City of St. Albert business licence, including businesses based elsewhere, and a licence from another municipality doesn't count. The out-of-town licence is $683 if issued by April 30, against $150 for a business located in the city, and the fee drops later in the year.", ["fees", "apply"]),
             ("June 2026: sewers at capacity", "On June 21, 2026, heavy rain pushed St. Albert's wastewater system to capacity. With local flooding and sewer backups reported, the City sent an Alberta Emergency Alert asking every resident to stop non-essential water use until the next afternoon. On a day like that, a text back while you're on the job gives the homeowner a reason to wait for you.", ["aea", "ban"]),
         ],
         "areas": "Mission, Braeside along the Sturgeon River, Akinsdale, Erin Ridge, Jensen Lakes, downtown, and the Sturgeon County edge",
-        "faq": [
-            ("Do I need a St. Albert business licence if I'm based in Edmonton?", "Yes. The City of St. Albert says anyone doing business in St. Albert needs a City business licence, including businesses based elsewhere, and a licence from another municipality doesn't count. The out-of-town licence is $683 if issued by April 30, dropping to $512.25 from May 1 and $341.50 from September 1.", ["fees", "apply"]),
-        ],
+        "faq": [],
         "shared": ("keep_number", "who_answers", "which_plan"),
         "src": {
             "census": ("Statistics Canada, 2021 Census Profile: St. Albert", _census("2021A00054811062")),
             "aea": ("Alberta Emergency Alert, Jun 21, 2026", "https://www.alberta.ca/aea/cap/2026/06/21/2026-06-21T13_56_15-06_00=CityofSt.Albert=EE0F1336-A979-4E49-AA2D-755F589CA1B8.htm"),
             "ban": ("City of St. Albert, water use ban lifted", "https://stalbert.ca/cosa/news/releases/residents-must-cease-non-essential-water-use-immediately/"),
-            "fees": ("City of St. Albert, Licence Types &amp; Fees", "https://stalbert.ca/dev/business/stalbert/licensing/types-and-fees/"),
-            "apply": ("City of St. Albert, Apply for a Business Licence", "https://stalbert.ca/dev/business/stalbert/licensing/apply/"),
         },
     },
     {
@@ -117,31 +110,23 @@ CITIES = [
         "intro": "Sherwood Park work runs from homes in town to acreages out in Strathcona County and the industrial areas. The phone rings while you're driving between them. Quotes get followed up without you, and with NPS Solo your customer is told before you make the drive.",
         "photo": "", "pos": "", "close": "electrician", "trade": "hvac", "tone": "dark",
         "pic": lambda: K.shot("app-on-my-way", "On my way, with 20 min picked, and the text that goes out: Hi Ivy, Mike from Copperlark Plumbing is on the way, about 20 minutes out. See you shortly.", "loc-shot"),
-        "h": "No business licence, a lot of older houses, <em>and a county that keeps growing.</em>",
-        "lede": "Sherwood Park isn't a town or a city: it's the urban part of Strathcona County, and the Province treats it as equivalent to a city. It started as a planned hamlet in the 1950s, and it's still growing.",
+        "h": "A lot of older houses, <em>and a county that keeps growing.</em>",
+        "lede": "Sherwood Park started as a planned hamlet in the 1950s, and it's still growing.",
         "numbers": [
             ("103,829", "residents in Strathcona County at its 2024 census, 75,575 of them in Sherwood Park's urban area", ["census24"]),
             ("86.8%", "of county households own their home (2021 Census)", ["census"]),  # 32,215 of 37,130, our sum
             ("1 in 3", "county homes were built in 1980 or earlier (2021 Census)", ["census"]),  # 12,165 of 37,130, our sum
         ],
-        "cards": [
-            ("No business licence needed", "Strathcona County doesn't require business licences and has no extra municipal registration for businesses, unlike neighbouring Edmonton and St. Albert. Running a business from home does need a development permit, and trade permits go through the County's ePermits system.", ["bizlic"]),
-            ("Like-for-like swaps need no permit", "Replacing a furnace or water heater with a similar unit that doesn't change the venting or piping needs no permit in Strathcona County; a replacement that does change them needs a $90 gas permit under the 2026 fee schedule. Decks more than two feet above grade need a building permit, and basement development needs a building permit plus an electrical permit for new wiring.", ["fees", "deck", "basement"]),
-        ],
+        "cards": [],
         "areas": "Summerwood, Emerald Hills, Salisbury Village, Cambrian Crossing, Lakeland Ridge, Heritage Hills, Glen Allan and Sherwood Heights, plus rural hamlets like Ardrossan, Josephburg and South Cooking Lake",
         "faq": [
-            ("Do I need a business licence to work in Sherwood Park?", "No. Strathcona County says it doesn't require business licences and has no additional registration requirements for businesses. Federal and provincial rules still apply, a home-based business needs a development permit, and trade permits (electrical, plumbing, gas) go through the County's ePermits system.", ["bizlic"]),
-            ("Is Sherwood Park a city?", "Not officially. Sherwood Park is the urban part of Strathcona County, which became a specialized municipality in 1996. The Province treats Sherwood Park and the Urban Service Area around it as equivalent to a city for programs and grants.", ["status"]),
+            ("Is Sherwood Park a city?", "Not officially. It's the urban part of Strathcona County, and the Province treats it as equivalent to a city.", ["status"]),
         ],
         "shared": ("quoting_software", "employees"),
         "src": {
             "census": ("Statistics Canada, 2021 Census Profile: Strathcona County", _census("2021A00054811052")),
             "census24": ("Strathcona County, 2024 municipal census", "https://www.strathcona.ca/council-county/news/news/2024/9/17/census-24-3"),
             "status": ("Strathcona County, A specialized municipality", "https://strathcona.ca/local-government/about-strathcona-county/specialized-municipality-status/"),
-            "bizlic": ("Strathcona County, Permits, licenses and registration", "https://www.strathcona.ca/business-and-development/business/supports/start-your-business/permits-licenses-and-registration/"),
-            "fees": ("Strathcona County, 2026 Fees, Rates and Charges Bylaw", "https://storagecdn.strathcona.ca/files/files/mco-bylaw-43-2025-2026-fees-rates-and-charges.pdf"),
-            "deck": ("Strathcona County, Building an uncovered deck", "https://www.strathcona.ca/your-property-utilities/residential-permits/residential-improvement/building-an-uncovered-deck/"),
-            "basement": ("Strathcona County, Basement development", "https://www.strathcona.ca/your-property-utilities/residential-permits/residential-improvement/basement-development/"),
         },
     },
     {
@@ -149,7 +134,7 @@ CITIES = [
         "intro": "Spruce Grove, Stony Plain and Parkland County are a lot of driving, and a lot of new houses. You can't write to people from behind the wheel. A new caller hears from your business anyway, and with NPS Solo the last customer has the invoice before you pull out.",
         "photo": "trade-concrete", "pos": "", "close": "hero-van-m", "trade": "plumbing", "tone": "gold",
         "pic": lambda: K.phone("app-send-invoice", "Mike's invoice INV-0023 for Ivy Chen on his phone, $3,410.00 of $4,410.00 left to pay, with a Send invoice button"),
-        "h": "One licence for two towns, <em>and a city still building fast.</em>",
+        "h": "Young homes, <em>and a city still building fast.</em>",
         "lede": "Spruce Grove sits about 11 kilometres west of Edmonton, next to Stony Plain and rural Parkland County. Its homes are young, its permit counts keep climbing, and 2026 brought historic rainfall.",
         "numbers": [
             ("38,985", "residents at Spruce Grove's 2023 census, after ten years of 3.41% average yearly growth", ["mcensus"]),
@@ -157,28 +142,21 @@ CITIES = [
             ("4,517", "electrical, plumbing and gas permits issued January to September 2026", ["permits"]),
         ],
         "cards": [
-            ("One licence, two communities", "Spruce Grove requires a business licence from everyone providing goods or services in the city, contractors and sub-contractors included, and contractors need one to apply for trade permits. Under the Intermunicipal Business Licence Arrangement, Spruce Grove and Stony Plain businesses can get the other community's licence at no charge, and Parkland County businesses can get a $150 flat-rate intermunicipal licence.", ["bizlic", "apply"]),
-            ("Stony Plain and Parkland County", "Stony Plain also licenses every business working in town; for businesses based outside Stony Plain, Spruce Grove and Parkland County, the licence is $440 a year. Parkland County doesn't require a business licence at all, and about 89% of its homes are single-detached houses spread over 2,375 square kilometres.", ["stony", "parkland", "parkland_census"]),
+            ("Houses spread wide", "About 89% of Parkland County's homes are single-detached houses, spread over 2,375 square kilometres. That's a lot of time behind the wheel, and a new caller still hears from your business.", ["parkland_census"]),
         ],
         "areas": "Spruce Grove, Stony Plain, rural Parkland County, and the Acheson area along Highway 16",
-        "faq": [
-            ("Does my Spruce Grove business licence cover Stony Plain?", "It can. Under the Intermunicipal Business Licence Arrangement, eligible Spruce Grove and Stony Plain businesses can get the other community's licence at no charge, and Parkland County businesses can get a reduced $150 flat-rate intermunicipal licence. Contractors applying for trade permits in Spruce Grove need a valid Spruce Grove licence.", ["apply", "stony", "bizlic"]),
-        ],
-        "shared": ("new_number", "invoice_tax", "solo_setup"),
+        "faq": [],
+        "shared": ("keep_number", "which_plan", "no_account"),
         "src": {
             "mcensus": ("City of Spruce Grove, Census", "https://www.sprucegrove.org/government/census/"),
             "permits": ("City of Spruce Grove, Safety Codes Permits Summary, Sep 2026", "https://www.sprucegrove.org/media/10065/safety-codes-permits-summary-september-2026.pdf"),
-            "bizlic": ("City of Spruce Grove, Business Licensing", "https://www.sprucegrove.org/business/business-licensing"),
-            "apply": ("City of Spruce Grove, Apply for a Business Licence", "https://sprucegrove.org/business/business-licensing/apply-for-a-business-licence"),
-            "stony": ("Town of Stony Plain, Business Licences", "https://www.stonyplain.com/work/business-licences/"),
-            "parkland": ("Parkland County, Business Development Process", "https://www.parklandcounty.com/en/business-and-development/business-development-process.aspx"),
             "parkland_census": ("Statistics Canada, 2021 Census Profile: Parkland County", _census("2021A00054811034")),
         },
     },
     {
         "slug": "leduc", "name": "Leduc",
         "intro": "Leduc trades work a busy stretch south of Edmonton: the airport, Nisku and nearby Beaumont. 2025 was the city's biggest building year yet. When everybody calls at once, new callers get a text back, and with NPS Solo you can see which finished jobs still have to be billed.",
-        "photo": "trade-roofing", "pos": "", "close": "trade-landscaping", "trade": "electrical", "tone": "dark",
+        "photo": "trade-roofing", "pos": "", "close": "trade-landscaping", "trade": "electrical", "tone": "dark", "figures": True,
         "pic": lambda: K.phone("locations-owed", "The Invoices screen: $6,602.00 owed, $844.20 of it late, and a list of who owes you, oldest first"),
         "h": "A record building year <em>next door to the airport.</em>",
         "lede": "Leduc sits next door to Edmonton International Airport along Highway 2, about 15 minutes south of Edmonton, and 2025 was its biggest building year yet.",
@@ -192,16 +170,13 @@ CITIES = [
             ("Beaumont is growing even faster", "Next door, Beaumont went from 17,457 people in 2016 to 20,888 in 2021, and the Government of Alberta estimates 26,305 for 2025, up 6.32% in a single year.", ["beaumont_census", "beaumont"]),
         ],
         "areas": "downtown Leduc, Woodbend, West Creek Estates, Black Stone, Meadowview Park and Southfork, plus Beaumont, Nisku and the airport corridor",
-        "faq": [
-            ("Do I need a Leduc business licence if I'm based in Edmonton?", "Yes. The City of Leduc says every business operating in Leduc needs a City business licence. A one-year non-resident licence costs $390, or $195 if you apply after October 1.", ["bizlic"]),
-        ],
-        "shared": ("everyone_text", "cards", "move_plan"),
+        "faq": [],
+        "shared": ("keep_number", "cards", "move_plan"),
         "src": {
             "census": ("Statistics Canada, 2021 Census Profile: Leduc", _census("2021A00054811016")),
             "amr": ("City of Leduc, 2025 Annual Monitoring Report", "https://www.leduc.ca/wp-content/uploads/2026/05/Leduc-2025-Annual-Monitoring-Report.pdf"),
             "beaumont_census": ("Statistics Canada, 2021 Census Profile: Beaumont", _census("2021A00054811013")),
             "beaumont": ("Government of Alberta, Regional Dashboard: Beaumont", "https://regionaldashboard.alberta.ca/region/beaumont/population/"),
-            "bizlic": ("City of Leduc, Business Licences", "https://leduc.ca/business-licences-permits"),
         },
     },
 ]
@@ -258,25 +233,26 @@ def city(c: dict) -> None:
     top = K.page_top(
         f"<span class='nb'>Missed-call</span> <span class='nb'>text-back,</span> invoices and websites <em>for {head} trades.</em>", K.esc(c["intro"]),
         kind=f"{name}, Alberta · Now taking new customers", acts=K.trial(f'{c["slug"]}-top') + K.demo(f'{c["slug"]}-top'),
-        small=F.TRIAL_SMALL, fine=f"<b>{OUR_NUMBERS}</b><br>Two plans from {BY}", **city_picture(c), label=E["label"])
+        small=F.TRIAL_SMALL, fine=f"<b>{OUR_NUMBERS}</b><br>Two plans from {BY}", **city_picture(c), label=E["label"] if c.get("figures") else "")
     top = top.replace('<section class="sub', '<section id="top" class="loc-top sub', 1)
 
     who, asks = E["owner"], CALLS[c["trade"]]
     calls = f'''<section class="sec" aria-labelledby="h-calls"><div class="wrap">
 <div class="split"><div class="split-txt"><h2 id="h-calls">Miss a call in {head}? <em>New callers get a text back.</em></h2><p class="lede">When you can't pick up, a new caller gets a text from your business asking what they need, and their answer comes to your phone. You get a local business number that rings the cell you already carry, and you keep the number you have.</p>{K.link("How missed-call text-back works", "features/missed-call-text-back.html")}</div>
-<div class="split-pic">{K.photo("site/trade-" + c["trade"], over=K.bubbles([("me", f"Hey, it's {who} with {E[c['trade']]}. Sorry I missed your call. What can I help you with? Reply STOP to opt out."), ("them", asks)], E["label"]))}</div></div>
+<div class="split-pic">{K.photo("site/trade-" + c["trade"], over=K.bubbles([("me", f"Hey, it's {who} with {E[c['trade']]}. Sorry I missed your call. What can I help you with?"), ("them", asks)]))}</div></div>
 <div class="loc-do"><div>{K.IN}<ul class="names">
 <li><h3>You hear about every call you miss.</h3><p>Voicemails, texts and hidden numbers too.</p></li>
 <li><h3><a href="features/lead-follow-up.html">Quote follow-ups</a></h3><p>Up to three texts in your name over 10 days, and they stop when your customer answers.</p></li>
 <li><h3><a href="features/website.html">Managed website</a></h3><p>We build it and look after it.</p></li></ul></div>
-<div class="loc-solo">{K.SOLO}<h3>Estimates, visits and invoices</h3><p>Your customer says yes to the price on their phone, gets a reminder before you come, and gets the invoice before you start the truck.</p>{K.link("Explore NPS Solo", "solo.html")}<figure>{K.shot("est-approve", f"The button on the customer's phone that says Approve version 1, {F.cents(E['total'])}")}</figure></div></div>
-<p class="small fine">{F.CALLERS_NOTE}</p></div></section>'''
+<div class="loc-solo">{K.SOLO}<h3>Estimates, visits and invoices</h3><p>Your customer says yes to the price on their phone, gets a reminder before you come, and gets the invoice before you start the truck.</p>{K.link("Explore NPS Solo", "solo.html")}<figure>{K.shot("est-approve", f"The button on the customer's phone that says Approve version 1, {F.cents(E['total'])}")}</figure></div></div></div></section>'''
 
-    facts = K.section(c["h"], numbers(c["numbers"], c["src"]), tone=c["tone"], id="local", lede=K.esc(c["lede"]), cls="loc-local")
     cards = "".join(f'<li><h3>{K.esc(a)}</h3><p>{K.esc(b)}</p>{sources(c["src"], s)}</li>' for a, b, s in c["cards"])
     near = K.chips([(f"Trades in {n}", u) for n, u in K.CITIES if n != name] + [("All service areas", "locations.html")])
-    work = f'''<section class="sec grey loc-work" aria-label="Working in {name}"><div class="wrap"><ul class="loc-cards">{cards}</ul>
-<div class="loc-where"><p><b>Where we work in {name}:</b> {K.esc(c["areas"])}.</p>{near}</div></div></section>'''
+    where = f'<div class="loc-where"><p><b>Where we work in {name}:</b> {K.esc(c["areas"])}.</p>{near}</div>'
+    # Two local stories stand side by side with the places under them; one stands beside the places; none: the places follow the numbers.
+    side = " loc-beside" if len(c["cards"]) == 1 else ""
+    work = f'<section class="sec grey" aria-label="Working in {name}"><div class="wrap{side}"><ul class="loc-cards">{cards}</ul>{where}</div></section>' if cards else ""
+    facts = K.section(c["h"], numbers(c["numbers"], c["src"]) + ("" if cards else where), tone=c["tone"], id="local", lede=K.esc(c["lede"]), cls="loc-local")
 
     ess, solo = F.PLAN_LINE.split(". ", 1)
     half = lambda p, line, tag: (f'<div class="{tag}"><h3>{p["label"]}</h3><p class="loc-price">{p["monthly_text"]} <small>CAD a month<br>or {p["annual_text"]} CAD a year</small></p>'  # noqa: E731
@@ -284,14 +260,14 @@ def city(c: dict) -> None:
     plans = K.section(
         f"Two plans. {F.BOTH_PRICES_LINE}.",
         f'<div class="loc-two">{half(F.ESSENTIALS, ess + ".", "loc-e")}{half(F.SOLO, solo, "loc-s")}</div>'
-        f'<div class="loc-under"><p>Both come with a local business number and a website. No setup fee, no contract.</p>{K.price_note()}{K.place()}'
+        f'<div class="loc-under"><p>Both come with a local business number and a website. No setup fee, no contract.</p>'
         f'<p class="loc-go">{K.link(F.COMPARE_LABEL, F.PRICING_URL)}{K.link("How it starts", "how.html")}</p></div>', id="plans")
 
     local = [(q, K.esc(a), sources(c["src"], s, "span")) for q, a, s in c["faq"]]
     shared = K.qa_items(*c["shared"])
-    ask = K.questions([(q, f"{a} {s}", "") for q, a, s in local] + shared, f"Working in {head}: the short answers", tone="grey")
+    ask = K.questions([(q, f"{a} {s}", "") for q, a, s in local] + shared, f"Working in {head}: the short answers" if local else f"Short answers for {head} trades", tone="grey")
     last = K.close(f"See it on <em>a {head} job.</em>".replace("a Edmonton", "an Edmonton"),
-                   "A free 15-minute demo over Google Meet, and we'll tell you which plan fits, or if neither does.", f'{c["slug"]}-close', img=c["close"], more=K.FAQ_LINK)
+                   "A free 15-minute demo over Google Meet, and we'll show you which plan fits.", f'{c["slug"]}-close', img=c["close"], more=K.FAQ_LINK)
 
     K.write(page, f"{name} Websites & Missed-Call Text-Back for Trades | {F.BRAND}",
             f"Websites and missed-call text-back for {name} trades: NPS Essentials, {F.MONTHLY_LINE}. NPS Solo, {F.SOLO_MONTHLY_LINE}, adds estimates, visits and invoices.",
@@ -323,11 +299,11 @@ def hub() -> None:
         f"Based in Edmonton. <em>Working with trades in {F.PROVINCE_COUNT}.</em>",
         "We're based in Edmonton, Alberta. Close to home that means Sherwood Park, St. Albert, Spruce Grove, Leduc, Beaumont, Fort Saskatchewan and Red Deer. Everything happens online and by phone.",
         kind=f"Service areas · {BY}", acts=K.trial("areas-top") + K.demo("areas-top"), small=F.TRIAL_SMALL,
-        fine=f"<b>{OUR_NUMBERS}</b><br>No setup fee · No contract · No charge today", pic=area_map())
+        fine=f"<b>{OUR_NUMBERS}</b>", pic=area_map())
     top = top.replace('<section class="sub', '<section class="loc-hub sub', 1)
 
     lines = [("edmonton", "Edmonton", "Home base. Floods, deep freezes and a building boom keep the phone ringing.", "site/contractor"),
-             ("st-albert", "St. Albert", "Older houses, and a licence for every contractor.", "site/trade-plumbing"),
+             ("st-albert", "St. Albert", "A city of homeowners, in a lot of older houses.", "site/trade-plumbing"),
              ("sherwood-park", "Sherwood Park", "Homes in town, rural county properties and the industrial areas.", "site/trade-hvac"),
              ("spruce-grove", "Spruce Grove", "Spread-out work across Spruce Grove, Stony Plain and Parkland County.", "site/trade-concrete"),
              ("leduc", "Leduc", "The airport, Nisku and the corridor south of Edmonton.", "site/trade-carpentry")]
@@ -336,19 +312,17 @@ def hub() -> None:
 
     towns = K.section("Also in the service area", '<div class="loc-towns">' + "".join(
         f'<article id="{i}"><div><h3>{n}</h3><p class="loc-far">{far}</p></div><p class="loc-say">{K.esc(words)}</p>{numbers(nums, src, "loc-nums small-nums")}</article>'
-        for i, n, far, words, nums, src in TOWNS) + "</div>", tone="grey", id="in-the-service-area", lede="Three more cities we work in, without a page of their own")
+        for i, n, far, words, nums, src in TOWNS) + "</div>", tone="grey", id="in-the-service-area", lede="Three more cities we work in.")
 
-    trades = K.section("See one of your own jobs, <em>step by step.</em>", "", tone="dark", id="trades", cls="loc-trades",
-                       lede="Each step says if it's in both plans or in NPS Solo.") + K.trades_strip()
+    trades = K.section("See one of your own jobs, <em>step by step.</em>", "", tone="dark", id="trades", cls="loc-trades") + K.trades_strip()
 
     base = K.split("Based in Edmonton. Built for Canadian trades.", K.prose(
         F.POSITIONING,
-        "You need new callers to hear from you when you can't pick up, and your quotes followed up. With NPS Solo, the invoice goes while you still remember the job. None of that needs a meeting: a free 15-minute demo over Google Meet, and a short list.",
-        "It's the same two plans and the same two prices for a roofer in Red Deer, an HVAC company in Sherwood Park or a landscaper in St. Albert.") + K.link("How it starts", "how.html"),
+        "You need new callers to hear from you when you can't pick up, and your quotes followed up. With NPS Solo, the invoice goes while you still remember the job.") + K.link("How it starts", "how.html"),
         K.photo("site/trade-landscaping"), id="based")
 
-    q, a, _ = K.qa_items("where")[0]
-    last = K.close("Don't see your city?", f'{a}</p><p class="lede">Book a free demo and we\'ll tell you which plan fits, or if neither does.', "areas-close", img="contractor")
+    last = K.close("Don't see your city?", f"We work with trades in {F.PROVINCE_COUNT}, online and by phone. Book a free demo and we'll show you which plan fits.",
+                   "areas-close", img="contractor", more=K.link("Where can I use NPS?", "faq.html#where-can-i-use-nps"))
     K.write("locations", K.with_name(f"Service Areas: Edmonton-Based, {F.PROVINCE_COUNT.title()}"),
             f"Based in Edmonton. Two plans in {F.PROVINCE_COUNT}: NPS Essentials, {F.MONTHLY_LINE}, and NPS Solo, {F.SOLO['monthly_text']} CAD. Pages for five Edmonton-area cities.",
             "\n".join(["", top, cities, towns, trades, base, last, ""]), crumbs=[("Where we work", "locations")], sells=("essentials", "solo"))
@@ -357,7 +331,7 @@ def hub() -> None:
 # ================================================================ the blog
 
 OFFER = (f"NPS Essentials, {F.MONTHLY_LINE}, texts new callers back and follows up on your quotes. NPS Solo, {F.SOLO_MONTHLY_LINE}, adds estimates, "
-         "scheduling, invoicing and job profit tracking. Book a free demo and we'll tell you which one fits, or if neither does.")
+         "scheduling, invoicing and job profit tracking. Book a free demo and we'll show you which one fits.")
 MONTHS = "January February March April May June July August September October November December".split()
 
 

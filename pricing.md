@@ -27,9 +27,7 @@ $147 CAD a month or $1,470 CAD a year: two months free
 - Bring your past customers and open quotes with you
 - A website built and looked after for you
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
-
-For trades in B.C., Alberta, Saskatchewan, Manitoba, Ontario, New Brunswick, Nova Scotia and P.E.I.
+14 days free. No setup fee. Cancel any time.
 
 ## NPS Solo
 
@@ -47,26 +45,14 @@ $247 CAD a month or $2,470 CAD a year: two months free
 - Reminders for invoices still owed
 - What each job made you
 
-What a job made you uses the costs and hours you enter.
+14 days free. No setup fee. Cancel any time.
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
-
-For trades in B.C., Alberta, Saskatchewan, Manitoba, Ontario, New Brunswick, Nova Scotia and P.E.I.
-
-**Not sure which one?** In 15 minutes we'll tell you which plan fits, or if neither does.
+**Not sure which one?** In 15 minutes we'll show you which plan fits.
 
 - No setup fee
 - No per-call fees
 - No contract
 - Cancel any time
-
-Prices are in Canadian dollars. We don't charge GST or HST today. Provincial sales tax is added in B.C., Saskatchewan and Manitoba.
-
-## What you should know first
-
-- Your customers can't pay by card through NPS. They pay you by e-transfer, cash or cheque.
-- One login, for you. There are no logins for a crew.
-- Nobody answers your calls for you. Your cell rings. If you miss it, the caller can leave a voicemail, and most new callers on a mobile get a text.
 
 ## Compare plans and pricing
 
@@ -87,9 +73,9 @@ No setup fee. Pay yearly and get two months free.
 
 ## When you pay
 
-1. **Today: $0.** You save a card when you sign up. Nothing is charged.
-2. **Your office line goes live.** That's the local business number we set up for you. It rings your cell. Going live is day 1 of your 14 days. We email you that day, and again before your first charge. With Solo, it's also when you can start sending estimates and invoices.
-3. **After 14 days.** We charge the card you saved: your plan's price, every month or once a year, until you cancel. Cancel before the 14 days end and you pay nothing.
+1. **Today: $0.** Pick a plan and save a card. Nothing is charged.
+2. **Your office line goes live.** That's the local business number we set up for you. It rings your cell, and that's day 1 of your 14 free days. We email you that day, and again before your first charge.
+3. **After 14 days.** We charge the card you saved, every month or once a year, until you cancel. Cancel before the 14 days end and you pay nothing.
 
 ## Pricing questions
 
@@ -97,35 +83,35 @@ No setup fee. Pay yearly and get two months free.
 
 ### Can I keep my current number?
 
-Yes. Your current number stays with your phone company. NPS includes a dedicated local number for calls and texts. Some phone companies let you send missed calls to your new number. We'll try it with you. If yours can't, your old number keeps working as it does now.
+Yes. It stays with your phone company, just as it is. NPS adds a dedicated local number for calls and texts.
 
 ### Does someone answer my calls?
 
-No. Your business line rings your phone. If you miss a call from someone new, NPS texts their mobile back. People on your customer list, or who have called or texted before, don't get that text. You still hear about the call.
+No, you do: your business line rings your phone. When you can't pick up, NPS texts new callers back in your name, and you see who called.
 
 ### Can I keep using my current quoting software?
 
-Yes. With Essentials, mark a quote as sent in NPS to start follow-ups. They go by text, so your customer needs a mobile number. If a customer accepts by phone or elsewhere, update the quote in NPS so the follow-ups stop.
+Yes. Mark a quote as sent in NPS, and the follow-up texts go out for you. Got a yes over the phone? Mark it won and they stop.
 
 ### Can my customers pay by card through NPS?
 
-No. NPS doesn't process your customers' card payments. With Solo you can send invoices, show your customers how to pay you and record the payments you receive. They pay you by e-transfer, cash or cheque.
+No. They pay you by e-transfer, cash or cheque, straight to you, and we take nothing off your invoices. With Solo, the invoice shows them how.
 
 ### Can my employees sign in too?
 
-No. Essentials and Solo are designed for one owner. Each plan includes one login. Separate employee accounts and crew dispatch aren't included.
+No. Each plan comes with one login, and it's yours. NPS is made for the person who does the work and runs the business.
 
 ### When will I be charged?
 
-Not today. You save a card when you sign up so your line isn't cut off after the 14 days. The card details go straight to Stripe, our payment company; we never see them. We email you the day your line goes live, which is day 1, and again before the first charge. Cancel before the 14 days end and you pay nothing.
+Not today. You save a card when you sign up, and your first charge comes 14 days after your office line goes live. We email you before it does, and if you cancel before then you pay nothing.
 
 ### How long until my line is live?
 
-We can't promise a date. A new business number has to clear the phone companies' checks first. You pay nothing while you wait, and your 14 days don't start until it's live.
+You pay nothing while you wait: your 14 days don't start until your line is live. We set it up for you, and the timing depends on the phone companies, who check each new number first.
 
 ### Can I cancel?
 
-Yes, any time. There's no contract and no cancellation fee. Before your line goes live, reply to any of our emails: you won't be charged, and we remove the card you saved. After it goes live, cancel in your account under Settings, then Billing. Cancel before your 14 days end and you pay nothing. After that, your plan runs to the end of what you've paid for, then stops.
+Yes, any time, with no contract and no cancellation fee. Reply to any of our emails, or use Settings, then Billing, once your line is live. Cancel before your 14 days end and you pay nothing; after that, your plan runs to the end of what you've paid for.
 
 ### What happens to my business number if I leave?
 
@@ -133,11 +119,11 @@ It ends with your plan. The number you have now stays with your phone company th
 
 ### Can I move from one plan to the other?
 
-Yes. Start on Essentials and move up when you're ready. You see the exact amount before you say yes, and you don't get a second 14 days. Moving down happens at the end of what you've paid for.
+Yes. Start on Essentials and move up when you're ready: you see the exact amount before you say yes. Moving down happens at the end of what you've paid for.
 
 ### What about my website?
 
-Both plans include a website built and looked after for you. We build it with you after you sign up, and its inquiries come straight to your phone. Already have a website? We'll build you a new one. Your current one stays up until you've seen the new one and said yes, and you keep your web address. If you leave, you keep your web address and the words and photos you gave us. The website itself comes down when your plan ends.
+Both plans include one. We build it with you and look after it, and its inquiries come straight to your phone. Already have a website? It stays up until you've said yes to the new one, and you keep your web address.
 
 ### Where can I use NPS?
 
@@ -148,5 +134,3 @@ Both plans are for businesses in British Columbia, Alberta, Saskatchewan, Manito
 In 15 minutes over Google Meet, we'll show you both plans on a job you do often.
 
 [See both plans again](https://northernpeaksystems.ca/pricing#plans)
-
-Already a customer? You keep your current price and terms. To move to NPS Essentials or NPS Solo, reply to any of our emails.

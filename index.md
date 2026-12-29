@@ -16,82 +16,35 @@ Everything you need to win more work, manage your jobs and grow your trades busi
 
 ## From a missed call to a finished job
 
-See how NPS helps you handle a customer from their first phone call to their final invoice.
+See how NPS keeps customers in the loop while you're on the tools.
 
-*In both plans*
+Included in both plans
 
-### You're under a sink. Your phone rings.
+### Recover missed calls
 
-NPS texts them back and asks about the job. Then it sums up what they need and where, as if you'd taken the call yourself. The conversation has already started, before they try the next name on the list.
+NPS texts new callers back when you can't pick up.
 
-[See what your callers get](https://northernpeaksystems.ca/features/missed-call-text-back)
+### Follow up on quotes
 
-> Your text: Hey, it's Mike with Copperlark Plumbing. Sorry I missed your call. What can I help you with? Reply STOP to opt out.  
-> Their text: We want to add a bathroom in the basement. Can I send you a picture?  
-> Their text: 6 Regency Dr, Sherwood Park  
+NPS checks in for you, and stops when they reply.
 
-What you see in NPS
+### Ask for reviews
 
-*In NPS Solo*
+Send your Google review link while the job is still fresh.
 
-### Send a quote they can approve on their phone
+Added with NPS Solo
 
-They see the price, pick the extras and say yes. No printing, no phone tag.
+### Quote and book jobs
 
-[See how they say yes](https://northernpeaksystems.ca/features/estimates)
+Send a quote for approval, then put the job on your calendar.
 
-*In both plans*
+### Invoice on site
 
-### No reply? NPS checks in.
+Send the invoice before you start the truck.
 
-You send the quote and get back to work. NPS does the chasing, so you don't have to remember who's gone quiet. When they answer, you take it from there.
+### Track job costs
 
-[See what the follow-ups say](https://northernpeaksystems.ca/features/lead-follow-up)
-
-Ivy hasn't answered yet.
-
-> Your text: Hi Ivy, Mike from Copperlark Plumbing here. Just making sure you got the quote. Any questions I can answer?  
-> Their text: Got it, thanks. Can you still start mid-December?  
-
-She's back, so the follow-ups stop.
-
-*In NPS Solo*
-
-### Put the job on your calendar
-
-They get a reminder before you come, and one tap tells them you're on your way. That means fewer "are you still coming?" calls.
-
-[See how a visit goes](https://northernpeaksystems.ca/features/crm-and-booking)
-
-*In NPS Solo*
-
-### Send the invoice before you start the truck
-
-Spend fewer evenings on paperwork. Record a payment and see who still owes you.
-
-[See how you get paid](https://northernpeaksystems.ca/features/invoices)
-
-*In NPS Solo*
-
-### See what's left after job costs
-
-$2,006
-
-Enter your parts, other costs and hours. See what's left before tax, and which jobs are worth taking.
-
-[See what goes into it](https://northernpeaksystems.ca/features/invoices#what-it-made)
-
-*In both plans*
-
-### Make it easy to leave a Google review
-
-Tap "Job done." Your customer gets a photo of your crew with their name on it, then your Google review link. Send us the photo once and we set it up.
-
-[See what your customer gets](https://northernpeaksystems.ca/features/review-automation)
-
-> Your text: Hi Ivy, thanks for choosing Copperlark Plumbing! If you have 30 seconds, a quick Google review would really help a small local business: [your Google review link] Anything not right? Reply here and I'll fix it.  
-
-One made-up job, not a real customer. New callers get the text if they rang from a Canadian mobile and didn't hang up right away. People you already know get your voicemail, and you're told they called. The $2,006 is what's left after the costs entered for this job. It doesn't account for business expenses you haven't included.
+Compare what you billed with the job costs you recorded.
 
 ## Which plan fits the way you work?
 
@@ -126,19 +79,9 @@ Everything in Essentials, plus the tools to build a quote, book the work and sen
 
 [Explore Solo](https://northernpeaksystems.ca/solo)
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first. With Solo, going live is also when you can start sending estimates and invoices.
-
-Prices are in Canadian dollars. We don't charge GST or HST today. Provincial sales tax is added in B.C., Saskatchewan and Manitoba.
-
-For trades in B.C., Alberta, Saskatchewan, Manitoba, Ontario, New Brunswick, Nova Scotia and P.E.I.
+14 days free. No setup fee. Cancel any time.
 
 [See everything in each plan](https://northernpeaksystems.ca/pricing)
-
-### What you should know first
-
-- Your customers can't pay by card through NPS. They pay you by e-transfer, cash or cheque.
-- One login, for you. There are no logins for a crew.
-- Nobody answers your calls for you. Your cell rings. If you miss it, the caller can leave a voicemail, and most new callers on a mobile get a text.
 
 ## Your website, built and managed for you.
 
@@ -160,6 +103,6 @@ We build your site and keep it up to date. When someone asks for a quote through
 
 Bring an example of a job you do often. In 15 minutes over Google Meet (a video call, on your phone or computer), we'll show you what the customer sees and what lands on your phone.
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+14 days free. No setup fee. Cancel any time.
 
 [Questions first? Read the short answers.](https://northernpeaksystems.ca/faq)

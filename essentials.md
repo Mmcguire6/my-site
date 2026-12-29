@@ -10,9 +10,7 @@ When a new caller can't reach you, Northern Peak Systems (NPS) texts them back. 
 
 Keep writing quotes and invoices the way you do today.
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
-
-New callers get the text if they rang from a Canadian mobile and didn't hang up right away. People you already know get your voicemail, and you're told they called.
+14 days free. No setup fee. Cancel any time.
 
 ## What it does for you
 
@@ -29,24 +27,19 @@ New callers get the text if they rang from a Canadian mobile and didn't hang up 
 - **Customer and quote imports:** We bring in your list and your open quotes with you.
 - **Monthly reports:** Calls, quotes, jobs and reviews, on the 1st.
 
+Example month
+
 ## See who's waiting on you, *first thing.*
 
 Whoever is waiting on you stays at the top until you answer.
 
-## Who it's for, and who it isn't
+## Made for owners like you
 
 ### It's for you if
 
-- It's you and your truck. If you have a few trucks and one person runs the phone, NPS Essentials can still work.
+- It's you and your truck, or a few trucks and one person on the phone.
 - Your work comes in by phone call, by text and from your website.
 - You price the job, do the job and send the bill yourself.
-
-### It isn't for you if
-
-- You need a live person to answer and dispatch every emergency call around the clock. A text-back isn't a live answer, so an answering service fits better.
-- You run a crew where several people need their own login. There's one login, for you.
-- You want to bulk-text bought or scraped contact lists. We don't do that.
-- You want customers to pay by card. They pay you by e-transfer, cash or cheque.
 
 ## NPS Essentials
 
@@ -67,16 +60,12 @@ $147 CAD a month or $1,470 CAD a year: two months free
 - Bring your past customers and open quotes with you
 - A website built and looked after for you
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
-
-For trades in B.C., Alberta, Saskatchewan, Manitoba, Ontario, New Brunswick, Nova Scotia and P.E.I.
+14 days free. No setup fee. Cancel any time.
 
 - No setup fee
 - No per-call fees
 - No contract
 - Cancel any time
-
-Prices are in Canadian dollars. We don't charge GST or HST today. Provincial sales tax is added in B.C., Saskatchewan and Manitoba.
 
 [**Want to quote and invoice here too?** See NPS Solo](https://northernpeaksystems.ca/solo)
 
@@ -86,24 +75,24 @@ Prices are in Canadian dollars. We don't charge GST or HST today. Provincial sal
 
 ### Do I need a new phone number?
 
-You get a dedicated local business number for calls and texts, and you keep your existing phone number. Calls to the business number ring your own cell. When you can't pick up, new callers get a text. Put it on your website, your truck and your Google listing. If you like, we can help you forward missed calls from the number you have now, where your phone company allows it.
+You get a dedicated local business number for calls and texts, and you keep your existing phone number. The new one rings your own cell, and new callers you miss get a text. Put it on your website, your truck and your Google listing.
 
-### Does everyone who calls get a text?
+### Does someone answer my calls?
 
-New callers do, if they rang from a Canadian mobile and didn't hang up right away. People you already know get your voicemail instead, and you're told they called. Nobody can text a landline or a hidden number, so for those you get the alert and can call back.
+No, you do: your business line rings your phone. When you can't pick up, NPS texts new callers back in your name, and you see who called.
 
 ### Can I keep using my current quoting software?
 
-Yes. With Essentials, mark a quote as sent in NPS to start follow-ups. They go by text, so your customer needs a mobile number. If a customer accepts by phone or elsewhere, update the quote in NPS so the follow-ups stop.
+Yes. Mark a quote as sent in NPS, and the follow-up texts go out for you. Got a yes over the phone? Mark it won and they stop.
 
 ### How long until my line is live?
 
-We can't promise a date. A new business number has to clear the phone companies' checks first. You pay nothing while you wait, and your 14 days don't start until it's live.
+You pay nothing while you wait: your 14 days don't start until your line is live. We set it up for you, and the timing depends on the phone companies, who check each new number first.
 
 ## See it on a job like yours
 
 Bring an example of a job you do often. In 15 minutes over Google Meet (a video call, on your phone or computer), we'll show you what the customer sees, what lands on your phone and how each plan handles the work.
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+14 days free. No setup fee. Cancel any time.
 
 [Questions first? Read the short answers.](https://northernpeaksystems.ca/faq)

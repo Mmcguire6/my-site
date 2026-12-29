@@ -13,10 +13,10 @@ A new caller you miss gets a text back at any hour, and your quotes get followed
 - Tune-ups
 - Installs
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+14 days free. No setup fee. Cancel any time.
 
 - **Calls** New callers you miss get a text from you · In both plans
-- **Quotes** Up to three follow-ups, then they stop · In both plans
+- **Quotes** Your quotes get followed up for you · In both plans
 - **Invoices** Sent from the job, with who still owes you · In NPS Solo
 - **Profit** What each job left after parts and your time · In NPS Solo
 
@@ -28,14 +28,10 @@ No heat in January. They get a text from your business asking what they need, an
 
 They called. You were busy.
 
-> Your text: Hey, it's Mike with Copperlark Heating. Sorry I missed your call. What can I help you with? Reply STOP to opt out.  
+> Your text: Hey, it's Mike with Copperlark Heating. Sorry I missed your call. What can I help you with?  
 > Their text: Furnace quit overnight and the house is at 12 degrees. Can someone come today?  
 
-Example, not a real customer
-
 **10 min** If you haven't looked, we tell you again.
-
-New callers get the text if they rang from a Canadian mobile and didn't hang up right away. People you already know get your voicemail, and you're told they called.
 
 *In NPS Solo*
 
@@ -49,7 +45,7 @@ The thermostat upgrade is an extra they can tick.
 
 ## Quote gone quiet? *Your customer hears from you again.*
 
-The AC quote you sent Tuesday gets a follow-up Thursday, in your name. Three at most over 10 days, and they stop when your customer answers.
+The AC quote you sent Tuesday gets a follow-up Thursday, in your name. The follow-ups stop when your customer answers.
 
 [See what the follow-ups say](https://northernpeaksystems.ca/features/lead-follow-up)
 
@@ -74,13 +70,13 @@ Put in what the parts cost and what an hour of your time costs you, and see what
 | Your time, 12 hours at $65 | $780 |
 | Left | $1,830 |
 
-Example, not a real customer. Before tax. Your truck, insurance and rent aren't in it. Made-up prices, not going rates.
+Example job
 
 *In both plans*
 
 ## Get the Google review *without the awkward ask.*
 
-Tap "Job done" and they get a text with your Google link, later in the daytime, or the next texting day if it's late. Two reminders at most.
+Tap "Job done" and they get a text with your Google link.
 
 [See what your customer gets](https://northernpeaksystems.ca/features/review-automation)
 
@@ -119,19 +115,9 @@ Everything in Essentials, plus the tools to build a quote, book the work and sen
 
 [Explore Solo](https://northernpeaksystems.ca/solo)
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first. With Solo, going live is also when you can start sending estimates and invoices.
-
-Prices are in Canadian dollars. We don't charge GST or HST today. Provincial sales tax is added in B.C., Saskatchewan and Manitoba.
-
-For trades in B.C., Alberta, Saskatchewan, Manitoba, Ontario, New Brunswick, Nova Scotia and P.E.I.
+14 days free. No setup fee. Cancel any time.
 
 [See everything in each plan](https://northernpeaksystems.ca/pricing)
-
-### What you should know first
-
-- Your customers can't pay by card through NPS. They pay you by e-transfer, cash or cheque.
-- One login, for you. There are no logins for a crew.
-- Nobody answers your calls for you. Your cell rings. If you miss it, the caller can leave a voicemail, and most new callers on a mobile get a text.
 
 ## Questions
 
@@ -143,32 +129,28 @@ Ask yourself who writes your invoices. If you do it at night, take NPS Solo. If 
 
 ### How do my customers pay me?
 
-The way they do now: e-transfer, cash or cheque. The invoice shows them how, with a button that copies your e-transfer address. The money goes straight to you, and we take nothing off your invoices. They can't pay by card through us.
+The way they do now: e-transfer, cash or cheque, straight to you. The invoice shows them how, with a button that copies your e-transfer address. We take nothing off your invoices.
 
 ### Do I need a new phone number?
 
-You get a dedicated local business number for calls and texts, and you keep your existing phone number. Calls to the business number ring your own cell. When you can't pick up, new callers get a text. Put it on your website, your truck and your Google listing. If you like, we can help you forward missed calls from the number you have now, where your phone company allows it.
+You get a dedicated local business number for calls and texts, and you keep your existing phone number. The new one rings your own cell, and new callers you miss get a text. Put it on your website, your truck and your Google listing.
 
 ### What happens in a real emergency?
 
-A text isn't a live answer, so the caller is waiting on you. If they write that there's a flood, a burst pipe or no heat, it reaches you marked urgent, and we tell you again after 10 minutes if you haven't looked. Anyone who smells gas should call the gas utility or 911 before anything else.
-
-### Is this legal in Canada?
-
-Yes, when you use it for people who contacted you, asked you for a price or hired you. Every text we send for you names your business, and one word, STOP, ends them. The details are in [our privacy policy](https://northernpeaksystems.ca/privacy). You still need to follow your province's rules for contracts and deposits. We remind you of the main ones.
+If a caller writes back about a flood, a burst pipe or no heat, it reaches you marked urgent, and we tell you again after 10 minutes if you haven't looked.
 
 ### How long does setup take?
 
-We can't promise a date. A new business number has to clear the phone companies' checks first. You pay nothing while you wait, and your 14 days don't start until it's live. After you sign up, you fill in a short list. We set up your line, build your website with you and walk you through it.
+Your part is a short list you can do from your phone. We set up your line, build your website with you and walk you through it. Your 14 days don't start until your line is live, so you never pay for the wait.
 
 ### Does it work with my answering service?
 
-You can use both. The service takes the live calls, and a new caller it misses can still get your text. How they fit depends on how your calls are set up today, so we go through it on the demo. [See how the two compare.](https://northernpeaksystems.ca/compare/answering-service-vs-missed-call-text-back)
+You can use both. The service takes the live calls, and a new caller it misses can still get your text. [See how the two compare.](https://northernpeaksystems.ca/compare/answering-service-vs-missed-call-text-back)
 
 ## See it on *a furnace job.*
 
-A free 15-minute demo over Google Meet. We'll answer your questions and tell you straight if it fits your shop. We'll tell you which plan fits, or if neither does.
+A free 15-minute demo over Google Meet. We'll show you which plan fits.
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+14 days free. No setup fee. Cancel any time.
 
 [See all trades](https://northernpeaksystems.ca/trades/)

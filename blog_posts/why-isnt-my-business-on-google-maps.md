@@ -93,7 +93,7 @@ Ranking on Google Maps isn't luck. It's a checklist most local businesses never 
 
 ## How Northern Peak Systems helps trades get found
 
-Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan. Both plans include a website with your services and the towns you serve on it, and [one tap that asks a happy customer for a Google review](../features/review-automation.html). When Maps sends you a new caller and you can't pick up, they get [a text back](../features/missed-call-text-back.html). Here's how to [stop losing jobs from missed calls](stop-losing-jobs-to-missed-calls.html). What's in each plan is on our [pricing page](../pricing.html). Pricing and setup questions are answered in [the FAQ](../faq.html).
+Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan. Both plans include a website with your services and the towns you serve on it, and [one tap that asks a happy customer for a Google review](../features/review-automation.html). When Maps sends you a new caller and you can't pick up, they get [a text back](../features/missed-call-text-back.html). Here's how to [stop losing jobs from missed calls](stop-losing-jobs-to-missed-calls.html). See [what's in each plan](../pricing.html).
 
 ## Frequently asked questions
 

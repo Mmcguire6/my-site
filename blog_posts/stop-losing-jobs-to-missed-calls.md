@@ -28,13 +28,13 @@ You're not missing calls because you're careless. You're missing them because yo
 - **Your hands are full.** Loud site, gloves on, halfway through a repair. The time a customer calls is often the time you can't talk.
 - **Everyone calls at once.** A storm rolls through, ten roofs need looking at, and the calls stack up faster than one person can answer.
 
-That's the reality of running a trade. What matters is what happens to the call you miss. With a text-back in place, a new caller on a mobile hears from you: *"Sorry I missed your call. What can I help you with?"* Some callers who won't leave a voicemail will answer a text. That's what our [missed-call text-back](../features/missed-call-text-back.html) does, on both plans.
+That's the reality of running a trade. What matters is what happens to the call you miss. With a text-back in place, a new caller hears from you: *"Sorry I missed your call. What can I help you with?"* Some callers who won't leave a voicemail will answer a text. That's what our [missed-call text-back](../features/missed-call-text-back.html) does, on both plans.
 
 ## How can service businesses book jobs after a missed phone call?
 
 Reply within minutes and give the caller a way to book without waiting for you: a text that asks what they need, then a callback. Speed matters: a 2007 study of web leads found the odds of qualifying a lead were 21 times lower when the follow-up came at 30 minutes instead of 5 ([Lead Response Management Study, InsideSales.com and MIT, 2007](https://www.mortech.com/hs-fs/hub/25649/file-13535879-pdf/docs/mit_study.pdf)).
 
-That study is old and measured web-form leads rather than phone calls, so treat the exact number with care. Harvard Business Review's 2011 analysis points the same way: companies that responded to an online lead within an hour were nearly 7 times as likely to qualify it as companies that waited even one more hour ([Harvard Business Review, 2011](https://hbr.org/2011/03/the-short-life-of-online-sales-leads)).
+Harvard Business Review's 2011 analysis points the same way: companies that responded to an online lead within an hour were nearly 7 times as likely to qualify it as companies that waited even one more hour ([Harvard Business Review, 2011](https://hbr.org/2011/03/the-short-life-of-online-sales-leads)).
 
 Here's what booking after a missed call looks like when it's set up properly:
 
@@ -59,7 +59,7 @@ The five that work without new hires are a text-back, a 5-minute callback habit,
 
 1. **A text back.** A new caller you miss gets a reply, day or night. It works when you can't.
 2. **A 5-minute callback habit.** When you come off a job, call back the people who texted. The text holds the lead; the call closes it.
-3. **An online booking link.** Let callers pick a time on your calendar themselves, so booking doesn't wait on you. Our plans don't include online booking; you pick the time yourself.
+3. **An online booking link.** Let callers pick a time on your calendar themselves, so booking doesn't wait on you.
 4. **Follow-up on callers who go quiet.** If someone doesn't reply, a couple of friendly follow-ups keep you in the running. The same idea works for quotes; see [quote follow-ups](../features/lead-follow-up.html).
 5. **Track your missed calls.** If you don't know how many calls you miss, you can't see what they cost. A simple count by day and time shows you the size of the leak.
 
@@ -69,7 +69,7 @@ Text-back and follow-up are both in NPS Essentials and in NPS Solo (see [pricing
 
 Voicemail feels like a safety net, but it only works if the caller leaves a message and then waits for you. A homeowner with a leak can call the next contractor on the list right away.
 
-The research on waiting is blunt, though dated. In the same 2011 article, Harvard Business Review reported that companies that contacted an online lead within an hour were more than 60 times as likely to qualify it as companies that waited 24 hours or longer, and an audit of 2,241 US companies found their average response time to a web lead was 42 hours ([Harvard Business Review, 2011](https://hbr.org/2011/03/the-short-life-of-online-sales-leads)). So a missed call isn't a message waiting for you. It may be a customer already talking to someone else.
+The research on waiting is blunt. In the same 2011 article, Harvard Business Review reported that companies that contacted an online lead within an hour were more than 60 times as likely to qualify it as companies that waited 24 hours or longer, and an audit of 2,241 US companies found their average response time to a web lead was 42 hours ([Harvard Business Review, 2011](https://hbr.org/2011/03/the-short-life-of-online-sales-leads)). So a missed call isn't a message waiting for you. It may be a customer already talking to someone else.
 
 ## What is a missed call costing you?
 
@@ -81,7 +81,7 @@ Northern Peak Systems (NPS) makes field service software for Canadian tradespeop
 
 A good website brings the lead to your door (that's [half the job](contractor-website-not-getting-leads.html)). Answering the call is the other half. Do both, and the leads you work hard to earn turn into work.
 
-Setup time, contracts and the demo are covered in [the FAQ](../faq.html).
+Questions first? [Read the short answers](../faq.html).
 
 ## Frequently asked questions
 

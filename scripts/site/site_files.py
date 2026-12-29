@@ -38,7 +38,7 @@ NOTES = (
         ("solo", "NPS Solo", f"everything in Essentials plus estimates, scheduling, invoices and job profit, {F.SOLO_MONTHLY_LINE}"),
         ("how", "How it works", "pick a plan with nothing to pay today, or see a free demo first; a short list, then we set it up; your "
                                 f"{F.TRIAL_DAYS} days start when your office line goes live"),
-        ("pricing", "Pricing", f'{PER_YEAR["essentials"]}, {PER_YEAR["solo"]}, what each covers, what neither does, and the pricing questions'),
+        ("pricing", "Pricing", f'{PER_YEAR["essentials"]}, {PER_YEAR["solo"]}, what each covers, and the pricing questions'),
         ("features/missed-call-text-back", "Missed-call text-back", "what a new caller gets when you can't pick up, and who doesn't get a text"),
         ("features/lead-follow-up", "Quote follow-ups", f"{F.FOLLOWUP_SHORT}, stopping when the customer answers"),
         ("features/estimates", "Estimates and online approvals", "estimates customers open, change and approve on their phone; NPS Solo"),
@@ -87,22 +87,18 @@ def _plan(key: str) -> str:
 
 PLANS = (
     _plan("essentials"), _plan("solo"),
-    f"{F.PRICE_NOTE} On both plans: no setup fee, no per-call fees, no contract. Cancel any time, effective at the end of the period already paid for.",
+    "On both plans: no setup fee, no per-call fees, no contract. Cancel any time; the plan runs to the end of what's been paid for.",
     F.PLACE_FULL,
-    "Who gets the text: new callers on a Canadian mobile who don't hang up right away. People the business already knows get its "
-    "voicemail, and the owner is told they called.",
+    "Who gets the text: new callers on a Canadian mobile. People the business already knows get its voicemail, and the owner sees who called.",
     F.FOLLOWUP_LINE,
-    "Customers can text STOP to end all texts from the business's number, until they text START.",
     "On NPS Solo, estimates and invoices can be prepared during setup. They go out once the office line is live.",
     f"{F.TRIAL_LINE} The card is saved at sign-up; nothing is charged until {F.TRIAL_DAYS} days after the office line goes live, and we "
     "email the day the line goes live and again before the first charge.",
     f"How customers pay a business on NPS Solo: by e-transfer, cash or cheque, straight to the owner. {F.BRAND} never holds the money and takes nothing off invoices.",
-    "What a job made, in NPS Solo: billed amount, less the parts, costs and hours the owner enters. A cost the owner doesn't enter "
-    "isn't counted. Before tax. It isn't the profit of the whole business.",
+    "What a job made, in NPS Solo: billed amount before tax, less the parts, costs and hours the owner enters.",
     "Customers on older plans keep their current price and terms until they move.",
 )
-_REST = (f"Your line goes live, and that's day 1 of your {F.TRIAL_DAYS} days. No go-live date is promised: a new business number has to clear "
-         "the phone companies' checks first.")
+_REST = (f"Your line goes live, and that's day 1 of your {F.TRIAL_DAYS} days. The phone companies check every new business number first.")
 STARTS = (
     f"Pick a plan on the pricing page and save a card (nothing is charged today), or see a free {F.DEMO_MINUTES}-minute demo over Google Meet first "
     f"({F.BOOK_URL_ABSOLUTE}). Then fill in a short list. We set up your local business number and build your website with you. {_REST}"
@@ -117,9 +113,9 @@ VOID = {"br", "hr", "img", "input", "meta", "link", "source", "wbr", "col", "are
 SKIP_TAGS = {"script", "style", "svg", "noscript", "template", "form", "button", "select", "textarea", "iframe", "video", "audio",
              "canvas", "picture", "nav", "output"}
 # Drawn app pieces, example websites, buttons, calculators and the photo strip: things to look at or press, not to read.
-SKIP_CLASSES = {"btn", "vh", "bar", "phone", "app", "browser", "ws", "sub-pic", "sub-bg", "hero-app", "tr", "callbar", "math", "mc-calc",
+SKIP_CLASSES = {"btn", "vh", "bar", "phone", "app", "browser", "ws", "sub-pic", "sub-bg", "hero-app", "tr", "trialbar", "math", "mc-calc",
                 "kind", "loc-map", "bill", "trd-panel", "trd-ok", "toast", "fu-toast"}
-CAPTION = re.compile(r"(?:Examples? (?:from|of)|Example, not|Sample |A drawing |What an urgent one)")  # under a picture that isn't in the copy
+CAPTION = re.compile(r"(?:Examples? (?:from|of)|Example (?:job|website)$|Sample |A drawing |What an urgent one)")  # under a picture that isn't in the copy
 HEADINGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
 BLOCKS = HEADINGS | {"p", "blockquote", "summary", "dt", "dd", "figcaption"}
 BREAKS = {"div", "section", "article", "aside", "header", "footer", "main", "dl", "details", "figure"}

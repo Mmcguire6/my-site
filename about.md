@@ -8,7 +8,7 @@ Northern Peak Systems · https://northernpeaksystems.ca/about · Plain-text copy
 
 Northern Peak Systems (NPS) is field service software for Canadian trades, built for the person who does the work and runs the business. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan. Based in Edmonton, Alberta.
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+14 days free. No setup fee. Cancel any time.
 
 ## You did the work. *The money slips away between the call and the cheque.*
 
@@ -51,11 +51,7 @@ NPS Essentials texts new callers back and follows up on your quotes. NPS Solo ad
 
 ## Why we built *Northern Peak Systems.*
 
-We build for the owner whose office is the truck and the phone in their pocket. Plumbers first.
-
-"If it isn't a fit, we'll tell you."
-
-Northern Peak Systems
+We build for the owner whose office is the truck and the phone in their pocket.
 
 ## What we believe
 
@@ -73,20 +69,12 @@ Paperwork should fit in the minute before you drive off.
 
 Busy and doing well aren't the same thing.
 
-### We say what it doesn't do.
-
-No card payments, one login, nobody answering your calls for you. It's printed beside the price.
-
 ### Leaving should be easy.
 
 No contract. Your web address, your words, your photos and your customer list go with you.
 
-## See if it fits. *If it doesn't, we'll say so.*
+## See it on *a job like yours.*
 
-Book a free demo and we'll tell you straight if it fits your business.
+Book a free demo and we'll show you which plan fits.
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
-
-- No obligation
-- No setup fee
-- No contract
+14 days free. No setup fee. Cancel any time.

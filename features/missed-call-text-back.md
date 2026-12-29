@@ -12,7 +12,7 @@ You're under a sink and somebody new calls. The text asks what they need, in you
 - Their answer on your phone
 - You keep the number you have
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+14 days free. No setup fee. Cancel any time.
 
 In both plans from Northern Peak Systems (NPS)
 
@@ -21,7 +21,7 @@ In both plans from Northern Peak Systems (NPS)
 When a new caller can't reach you, they get a text from your business asking what they need. Their answer comes to your phone, so you know what the job is before you call back. It works from a local business number that rings the cell you already carry.
 
 1. **You can't pick up.** They hear a voicemail greeting in your business's name.
-2. **They get a text.** If they're new and on a Canadian mobile, it asks what they need.
+2. **They get a text.** It's in your name, and it asks what they need.
 3. **They tell you.** What they need, where, and how urgent, in their own words. They can send a photo too.
 4. **You call back ready.** You already know what the job is.
 
@@ -33,21 +33,9 @@ You miss the call…
 
 …they hear from you anyway.
 
-## Who gets the text, *and who doesn't*
-
-|  | What they get | What you get |
-|---|---|---|
-| Somebody new, on a Canadian mobile | **Your voicemail greeting, then a text** | Told at once, and their answer when it comes |
-| A customer you already have | Your voicemail greeting | Told they called |
-| Your supplier or your family, once you've marked them | Your voicemail greeting, and no "sorry I missed you" text | Told they called |
-| A landline or a hidden number | Your voicemail greeting. Nobody can text those. | Told they called, with the number if there is one |
-| A U.S. number, or somebody who hangs up in the first few seconds | No text | Told they called |
-
 ## The flood *stands out*
 
 Somebody with a flood, a burst pipe or no heat gets the same text. Their answer reaches you marked urgent, and we tell you again after 10 minutes if you haven't looked.
-
-It isn't a live answer. If somebody smells gas, they should call the gas utility or 911 first.
 
 ## You hear about *every call you miss.*
 
@@ -61,7 +49,7 @@ Voicemails, texts and hidden numbers too. Whoever is waiting on you stays at the
 
 You're not the only one under a sink.
 
-[Invoca, 2024](https://invoca.com/blog/how-much-missed-sales-calls-cost-home-services-businesses), US data.
+[Invoca, 2024](https://invoca.com/blog/how-much-missed-sales-calls-cost-home-services-businesses)
 
 ## What changes *for you*
 
@@ -77,7 +65,7 @@ You're not the only one under a sink.
 
 ### What does the text message say?
 
-It says who you are and asks what they need. For example: "Hey, it's Mike with Copperlark Plumbing. Sorry I missed your call. What can I help you with?" The first one also tells them how to stop.
+It says who you are and asks what they need. For example: "Hey, it's Mike with Copperlark Plumbing. Sorry I missed your call. What can I help you with?"
 
 ### Can I change what it says?
 
@@ -93,20 +81,16 @@ The first one goes for you. After that it's you, from your phone or a computer.
 
 ### Does everyone who calls get a text?
 
-New callers do, if they rang from a Canadian mobile and didn't hang up right away. People you already know get your voicemail instead, and you're told they called. Nobody can text a landline or a hidden number, so for those you get the alert and can call back.
+New callers on a mobile do. People you already know get your voicemail instead. Either way, your phone tells you they called.
 
 ### What happens in a real emergency?
 
-A text isn't a live answer, so the caller is waiting on you. If they write that there's a flood, a burst pipe or no heat, it reaches you marked urgent, and we tell you again after 10 minutes if you haven't looked. Anyone who smells gas should call the gas utility or 911 before anything else.
-
-### What happens when a customer texts STOP?
-
-They get no more texts from your number, not even ones you type, unless they text START. Visit and invoice reminders stop too. You can still call them, or email an estimate or invoice yourself.
+If a caller writes back about a flood, a burst pipe or no heat, it reaches you marked urgent, and we tell you again after 10 minutes if you haven't looked.
 
 ## See what your callers *would get.*
 
 Book a free demo and we'll show you on the screen. It's in both plans: NPS Essentials is $147 CAD a month, NPS Solo is $247 CAD a month.
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+14 days free. No setup fee. Cancel any time.
 
 [Questions first? Read the short answers.](https://northernpeaksystems.ca/faq)

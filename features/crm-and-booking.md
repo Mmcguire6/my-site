@@ -12,7 +12,7 @@ Book the visit and your customer gets a reminder before you come. The photos, th
 - One page for each job
 - One calendar, yours
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+14 days free. No setup fee. Cancel any time.
 
 In NPS Solo, from Northern Peak Systems (NPS)
 
@@ -23,8 +23,6 @@ In NPS Solo, from Northern Peak Systems (NPS)
 Your customer hears from you before you come, and again when you're on the way.
 
 ### A reminder before you come.
-
-When the visit is later in the day, they get another about two hours before. By text, or by email when there's no mobile number.
 
 > Your text: Hi Ivy, reminder from Copperlark Plumbing: we're coming Tue Dec 15 between 9 and 10 at 6 Regency Dr, Sherwood Park, AB. Reply C to confirm, or text us if anything has changed.  
 
@@ -65,8 +63,6 @@ See your day, your week or your month, and get a warning before you book two vis
 - **Your customers come with you:** We bring in your list and your open quotes with you.
 - **Your list is yours:** Download it any time.
 
-It's one calendar for one person. Your customers can't book themselves in, and there are no logins for a crew.
-
 ## Questions
 
 [More on the questions page](https://northernpeaksystems.ca/faq)
@@ -77,35 +73,27 @@ Your schedule and your jobs are in NPS Solo. Every customer's calls, texts and p
 
 ### Can customers book online?
 
-No. They call, text or use the form on your website, and you pick the time.
+They ask by phone, by text or through your website, and you pick the time.
 
 ### What if my customer has no cell phone?
 
-The reminder goes by email instead. With no mobile and no email, you'll want to call them.
-
-### Can I have more than one person on the schedule?
-
-No. It's one calendar and one login, for you.
+The reminder goes by email instead.
 
 ### When do the visit reminders go?
 
-Usually the day before. When the visit is later in the day, another goes about two hours before. They go Monday to Saturday, 9 to 8, not on holidays. For a visit early in the morning that can mean the evening before last, or Saturday evening for a Monday.
-
-### What happens when a customer texts STOP?
-
-They get no more texts from your number, not even ones you type, unless they text START. Visit and invoice reminders stop too. You can still call them, or email an estimate or invoice yourself.
+Usually the day before, and again about two hours ahead when the visit is later in the day. They go at decent hours: Monday to Saturday, 9 to 8, never on a holiday.
 
 ### Is my information safe?
 
-Your customer list is yours. We never sell it or share it with our other customers. Your messages, customer details, estimates and invoices are stored in Canada (Montréal). Some providers we use, such as our phone and email providers, are in the United States. We delete your account's information 90 days after your plan ends, apart from records we must keep. The details are in [our privacy policy](https://northernpeaksystems.ca/privacy).
+Your customer list is yours. We never sell it or share it with our other customers, and our database is in Canada (Montréal). More in [our privacy policy](https://northernpeaksystems.ca/privacy).
 
 ### Do I need a new phone number?
 
-You get a dedicated local business number for calls and texts, and you keep your existing phone number. Calls to the business number ring your own cell. When you can't pick up, new callers get a text. Put it on your website, your truck and your Google listing. If you like, we can help you forward missed calls from the number you have now, where your phone company allows it.
+You get a dedicated local business number for calls and texts, and you keep your existing phone number. The new one rings your own cell, and new callers you miss get a text. Put it on your website, your truck and your Google listing.
 
 ### How long does setup take?
 
-We can't promise a date. A new business number has to clear the phone companies' checks first. You pay nothing while you wait, and your 14 days don't start until it's live. After you sign up, you fill in a short list. We set up your line, build your website with you and walk you through it.
+Your part is a short list you can do from your phone. We set up your line, build your website with you and walk you through it. Your 14 days don't start until your line is live, so you never pay for the wait.
 
 ### What kind of support do I get?
 
@@ -115,6 +103,6 @@ Reply to any of our emails and our team answers as soon as we can. It's the same
 
 Book a free demo and see a job go from a yes to a finished invoice. NPS Solo is $247 CAD a month. NPS Essentials, for missed calls, quotes, reviews and your website, is $147 CAD a month.
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+14 days free. No setup fee. Cancel any time.
 
 [Questions first? Read the short answers.](https://northernpeaksystems.ca/faq)

@@ -12,7 +12,7 @@ The job is done and the numbers are already there. Look it over and tap Send. Yo
 - The money goes straight to you
 - We take nothing off your invoices
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+14 days free. No setup fee. Cancel any time.
 
 In NPS Solo, from Northern Peak Systems (NPS)
 
@@ -27,7 +27,7 @@ In NPS Solo, from Northern Peak Systems (NPS)
 
 Your e-transfer address, with a button to copy it. Who to make the cheque to. Or cash, in person.
 
-They pay you the way they do now, and the money goes straight to you. They can't pay by card through us.
+They pay you the way they do now, and the money goes straight to you.
 
 ## See who still owes you
 
@@ -37,19 +37,15 @@ When the money lands, tap "Got paid", for all of it or part of it.
 
 A receipt is one more tap.
 
-Examples, not real customers.
-
 ## The reminder goes out, *so you don't have to make that call*
 
-Nobody likes that call. Turn reminders on and your customer gets a polite one, in your name. Three at most.
+Nobody likes that call. Turn reminders on and your customer gets a polite one, in your name.
 
-They stop when you mark it paid. If your customer writes back, they stop until you start them again.
+They stop when you mark it paid, or when your customer writes back.
 
 What the first one says
 
 > Your text: Hi Ivy, Copperlark Plumbing here. A friendly reminder that invoice INV-0023 is due today, with $3,410.00 left to pay. You can see it and how to pay here: [link to the invoice]  
-
-Example, not a real customer
 
 1. **Day 0** The day it's due
 2. **Day 3** 3 days after
@@ -68,22 +64,22 @@ Put in what the parts cost and what an hour of your time costs you. You see what
 | Your time, 14 hours at $65 | $910 |
 | Left | $2,006 |
 
-Example, not a real customer. Before tax. Your truck, insurance and rent aren't in it.
+Example job
 
 ### Job by job, or the whole month
 
 See which kind of work is worth your while.
 
-- **It tells you what's missing:** It uses the costs and hours you put in. If a part has no cost or your hours are missing, it says so and leaves that job out of the total. A permit or another fee isn't asked for: put in what you paid for it.
+- **It tells you what's missing:** If a part has no cost or your hours are missing, it tells you, so you can fill it in.
 - **Only you see it:** It's never on anything your customer gets.
 
 ## Two files for your bookkeeper
 
 One for what you billed, one for what came in. Download them and send them on. No shoebox.
 
-## If something goes wrong
+## Easy to fix
 
-Wrong amount? Fix it, and your customer's old link opens the right one. The wrong one stays on your record.
+Wrong amount? Fix it, and your customer's old link opens the right one.
 
 ## Questions
 
@@ -91,19 +87,15 @@ Wrong amount? Fix it, and your customer's old link opens the right one. The wron
 
 ### How do my customers pay me?
 
-The way they do now: e-transfer, cash or cheque. The invoice shows them how, with a button that copies your e-transfer address. The money goes straight to you, and we take nothing off your invoices. They can't pay by card through us.
-
-### Do you tell me when an e-transfer lands?
-
-No, your bank does that. When you see it, tap "Got paid" and it's off the list.
+The way they do now: e-transfer, cash or cheque, straight to you. The invoice shows them how, with a button that copies your e-transfer address. We take nothing off your invoices.
 
 ### Do the reminders go by themselves?
 
-Only once you turn them on, and never more than three for an invoice.
+Yes, once you turn them on. They stop when you mark it paid.
 
 ### What if I finish at nine at night?
 
-The email goes right away. Texts go Monday to Saturday, 9 to 8, not on holidays, and we don't send two texts asking for something on the same day. Before you send, the screen shows when the text will go.
+The email goes right away. The text waits for a decent hour: Monday to Saturday, 9 to 8, and never on a holiday.
 
 ### Can I take part of the money now?
 
@@ -111,19 +103,15 @@ Yes. Record what they gave you, and the reminders ask only for what's left.
 
 ### Can I give a receipt?
 
-Yes, in one tap, for all of it or part of it. It goes when you say so, not by itself.
+Yes, in one tap, for all of it or part of it.
 
 ### Does it add tax to my invoices?
 
-With NPS Solo, yes. You enter your GST/HST number and your rates once, and the tax is added up on every invoice. Check your rates with your accountant.
+Yes, with NPS Solo. Enter your GST/HST number and your rates once, and the tax is added up on every invoice.
 
 ### Can I use NPS Solo while you set up my line?
 
-You can add your price list and get estimates and invoices ready. They go out once your office line is live.
-
-### What happens when a customer texts STOP?
-
-They get no more texts from your number, not even ones you type, unless they text START. Visit and invoice reminders stop too. You can still call them, or email an estimate or invoice yourself.
+You can add your price list and get estimates and invoices ready while we work. They go out once your office line is live.
 
 ### I do my invoices somewhere else. Do I need this?
 
@@ -133,6 +121,6 @@ No. If you're happy with that, take NPS Essentials and keep what you use.
 
 On a free 15-minute demo we make one like it, up to what it left you. NPS Solo is $247 CAD a month.
 
-No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+14 days free. No setup fee. Cancel any time.
 
 [Questions first? Read the short answers.](https://northernpeaksystems.ca/faq)

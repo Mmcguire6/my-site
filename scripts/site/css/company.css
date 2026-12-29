@@ -22,9 +22,9 @@
 .how-try{background:var(--grey);border-radius:14px;padding:clamp(18px,2.2vw,28px)}
 @media (min-width:900px){.how-steps > li{grid-template-columns:52px 1fr minmax(0,480px);gap:0 clamp(24px,3vw,40px);padding-bottom:clamp(48px,5vw,72px)}.how-f{grid-column:3;margin-top:0}}
 .how-demo{display:grid;gap:26px;margin:clamp(26px,3vw,44px) 0 30px}.how-demo li{border-top:3px solid var(--gold);padding-top:18px}.how-demo p{margin-top:8px;color:#d3d6dc}
-@media (min-width:860px){.how-demo{grid-template-columns:repeat(3,1fr);gap:40px}}
+@media (min-width:860px){.how-demo{grid-template-columns:1fr 1fr;gap:40px}}
 .how-one{display:grid;gap:16px;margin-top:clamp(24px,3vw,40px)}.how-both{background:#fff;border-radius:14px;padding:clamp(20px,2.6vw,36px)}.how-both{display:flex;flex-direction:column;align-items:flex-start}.how-both .also{margin-top:22px;flex:1;align-content:space-between;width:100%}.how-both .also h3{font-size:18px}
-.how-solo{gap:24px}.how-solo figure{overflow:hidden}.how-solo figure img{width:100%;border-radius:12px;aspect-ratio:750/546;object-fit:cover;object-position:0 0}.how-solo figcaption{margin-top:12px;color:#b4babb}
+.how-solo{gap:24px}.how-solo figure{overflow:hidden}.how-solo figure img{width:100%;border-radius:12px;aspect-ratio:750/546;object-fit:cover;object-position:0 0}
 @media (min-width:960px){.how-one{grid-template-columns:1.75fr 1fr}}
 .how-none{margin:clamp(24px,3vw,40px) 0 14px}.how-none li{display:grid;gap:6px;padding:20px 0;border-top:1.5px solid var(--line-2)}.how-none li:last-child{border-bottom:1.5px solid var(--line-2)}
 .how-none h3{font:700 clamp(32px,3.6vw,52px)/1 var(--display);text-transform:uppercase;letter-spacing:0}.how-none p{color:var(--ink-2);max-width:56ch}
@@ -49,13 +49,10 @@
 @media (min-width:900px){.ab-get{grid-template-columns:1fr 1fr}}
 .ab-five{display:grid;gap:0;margin:clamp(24px,3vw,44px) 0 12px}.ab-five li{position:relative;display:flex;align-items:center;gap:16px;min-height:76px}.ab-five i{flex:none;width:52px;height:52px;border-radius:50%;background:var(--gold);display:grid;place-items:center;font:700 26px/1 var(--display);position:relative;z-index:1}.ab-five li:not(:last-child)::before{content:"";position:absolute;left:25px;top:50%;height:100%;width:2px;background:var(--line-2)}
 @media (min-width:900px){.ab-five{grid-template-columns:repeat(5,1fr);gap:24px}.ab-five li{display:block}.ab-five h3{margin-top:18px;font-size:19px}.ab-five li:not(:last-child)::before{left:26px;right:-50px;top:25px;height:2px;width:auto}}
-.ab-quote{margin:26px 0 0;border-top:1.5px solid #3b4345;padding-top:22px}.ab-quote p{font:700 clamp(28px,2.8vw,40px)/1.05 var(--display);text-transform:uppercase;color:var(--gold-hi)}.ab-quote footer{margin-top:10px;font-size:15px;color:#d3d6dc}
 .ab-tiles .t > h3:first-child{margin-top:0}.ab-tiles .pic{min-height:210px}.ab-tiles .pic::before{display:none}.ab-c figure img{width:100%;border-radius:12px}.ab-c figcaption{margin-top:10px;color:#3d2f0c}
-@media (min-width:960px){.ab-a{grid-column:span 4}.ab-p1{grid-column:span 4}.ab-b{grid-column:span 4}.ab-c{grid-column:span 7;grid-row:span 2}.ab-d{grid-column:span 5}.ab-e{grid-column:span 5}.ab-p2{display:none}.ab-c{display:grid;grid-template-columns:1fr 1.25fr;align-items:center;gap:32px}.ab-c figure{margin:0}}
-@media (min-width:600px) and (max-width:959px){.ab-tiles{grid-template-columns:1fr 1fr}.ab-b,.ab-c,.ab-e{grid-column:1/-1}.ab-c{display:grid;grid-template-columns:1fr 1.25fr;align-items:center;gap:24px}.ab-c figure{margin:0}.ab-e{order:9}}
+@media (min-width:960px){.ab-a{grid-column:span 4}.ab-p1{grid-column:span 4}.ab-b{grid-column:span 4}.ab-c{grid-column:span 7;grid-row:span 2}.ab-e{grid-column:span 5}.ab-p2{grid-column:span 5}.ab-c{display:grid;grid-template-columns:1fr 1.25fr;align-items:center;gap:32px}.ab-c figure{margin:0}}
+@media (min-width:600px) and (max-width:959px){.ab-tiles{grid-template-columns:1fr 1fr}.ab-b,.ab-c{grid-column:1/-1}.ab-c{display:grid;grid-template-columns:1fr 1.25fr;align-items:center;gap:24px}.ab-c figure{margin:0}}
 @media (min-width:600px) and (max-width:959px){.how-solo{display:grid;grid-template-columns:1fr 1.1fr;align-items:center}}
-
-.ab-ticks{margin-top:18px;justify-content:flex-start}.ab-ticks svg{color:var(--ink)}
 
 /* contact: the form stands in the dark top */
 .con-top{padding:clamp(22px,2.4vw,34px) 0 clamp(36px,5vw,76px)}.con-top .crumbs{margin-bottom:clamp(18px,2.2vw,30px)}.con-in{display:grid;gap:30px}
@@ -72,9 +69,6 @@
 #cf-to{overflow-wrap:anywhere}
 @media (min-width:600px){.con-two{grid-template-columns:1fr 1fr}.con-got .acts{grid-template-columns:1fr 1fr}}
 @media (min-width:960px){.con-in{grid-template-columns:1fr minmax(0,560px);gap:clamp(40px,6vw,96px)}.con-txt{padding-top:clamp(10px,2.6vw,40px)}.con-txt .ticks{display:grid;gap:12px;font-size:17px;margin-top:28px}.con-txt .ticks svg{width:20px;height:20px}.con-txt > img{display:block;width:100%;border-radius:14px;margin-top:44px}.con-top h1{font-size:clamp(42px,5vw,74px)}}
-.con-ways{display:grid;gap:16px;margin-top:clamp(22px,2.6vw,34px)}.con-ways a{display:grid;align-content:start;justify-items:start;padding:clamp(22px,2.8vw,40px);border-radius:14px;background:#fff;text-decoration:none;min-width:0}.con-ways svg{width:30px;height:30px;color:var(--gold-ink)}.con-ways span{margin-top:18px;font-weight:600;color:var(--ink-2)}.con-ways b{font:700 clamp(38px,4.4vw,62px)/1 var(--display);margin-top:6px}.con-ways a + a b{font-size:clamp(25px,2.7vw,38px);line-height:1.12;margin-top:10px;overflow-wrap:anywhere}.con-ways small{margin-top:12px;font-size:14px;color:#d3d6dc;max-width:38ch}
-.con-ways .ink{background:var(--ink);color:#fff}.con-ways .ink span{color:#d3d6dc}.con-ways .ink svg{color:var(--gold-hi)}.con-ways a:hover b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px;text-decoration-color:var(--gold)}
-@media (min-width:860px){.con-ways{grid-template-columns:1fr 1fr}}
 
 /* booking: Google's calendar on a white card that rises into the dark top */
 .bk-top .sub-in{padding-bottom:clamp(120px,12vw,170px)}.bk-top h1{max-width:none}@media (min-width:700px){.bk-top h1 em{display:block}}

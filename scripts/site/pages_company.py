@@ -33,11 +33,11 @@ def top(cls, *a, **k):
 # ---------------------------------------------------------------- how it starts
 
 _DEMO = '<a href="book.html">Book a free 15-minute demo</a> over Google Meet'
-_FIRST = (("Pick a plan, $0 today.", "Choose NPS Essentials or NPS Solo. You confirm your email, create your password and save a card. "
+_FIRST = (("Pick a plan, $0 today.", "Choose NPS Essentials or NPS Solo and save a card. "
            f"Nothing is charged. Want to see it first? {_DEMO} (a video call, on your phone or computer).")
           if F.SIGNUP_OPEN else
-          ("See it first.", f"{_DEMO}. If it's a fit, we send you a sign-up link. You confirm your email, create your password and save "
-           "a card. Nothing is charged."))
+          ("See it first.", f"{_DEMO}. If it's a fit, we send you a sign-up link. You pick a plan and save a card. "
+           "Nothing is charged."))
 STEPS = [
     _FIRST,
     ("Tell us about the business.", "A short list, from your phone: your details, your hours, your services and your Google listing. "
@@ -45,9 +45,9 @@ STEPS = [
     ("We set it up with you.", "You say yes to your local business number. We set up the texts your customers get and build your website, "
      "then walk you through it and make your changes."),
     ("Your office line goes live.", "That's the local business number we set up for you. It rings your cell. Going live is day 1 of your 14 "
-     "days. We email you that day, and again before your first charge. Cancel before the 14 days end and you pay nothing."),
-    ("Try it with a friend's phone.", "Once your line is live, ask someone who has never called the new number to ring it, and don't pick "
-     "up. You'll see the text they get and their reply on your phone."),
+     "free days."),
+    ("Try it with a friend's phone.", "Once your line is live, have a friend ring it and don't pick up. "
+     "You'll see the text they get and their reply on your phone."),
 ]
 
 
@@ -58,12 +58,12 @@ def how():
         f'<a class="how-pick2" href="solo.html"><b>{s["label"]}</b><span>{F.SOLO_MONTHLY_LINE}</span></a></div>',
         f'<div class="how-list"><ul>{K.ul(["Your details", "Your hours", "Your services", "Your Google listing", "Your logo and photos"])}</ul>'
         f'<div>{K.SOLO}<p><b>On Solo, bring these too</b></p><ul>{K.ul(["Your price list", "Your GST number", "The email or mobile your customers send <span class='nb'>e-transfers</span> to"])}</ul>'
-        '<p class="small">You can get estimates and invoices ready while we set you up. They go out once your office line is live.</p></div></div>',
+        '<p class="small">Get your first estimates ready while we set you up.</p></div></div>',
         f'<figure class="how-site">{MINI_SITE}<figcaption class="small">{E["label_business"]}</figcaption></figure>',
         f'<div class="how-days" aria-hidden="true"><p><b>Day 1</b> of your 14 days</p><ul>{"<li></li>" * 14}</ul></div>',
         '<div class="how-try">' + K.bubbles([
-            ("me", f"Hey, it's Mike with {E['plumbing']}. Sorry I missed your call. What can I help you with? Reply STOP to opt out."),
-            ("them", "We want to add a bathroom in the basement. Can I send you a picture?")], E["label"]) + "</div>",
+            ("me", f"Hey, it's Mike with {E['plumbing']}. Sorry I missed your call. What can I help you with?"),
+            ("them", "We want to add a bathroom in the basement. Can I send you a picture?")]) + "</div>",
     ]
     rows = "".join(f'<li><i aria-hidden="true">{n}</i><div class="how-t"><h3>{a}</h3><p>{b}</p></div><div class="how-f">{f}</div></li>'
                    for n, ((a, b), f) in enumerate(zip(STEPS, figures), 1))
@@ -72,39 +72,36 @@ def how():
 
     demo = K.section("What happens <em>on the free demo?</em>", '<ul class="how-demo">' + "".join(f"<li><h3>{a}</h3><p>{b}</p></li>" for a, b in [
         ("See one job, step by step.", "A free 15-minute demo over Google Meet, from the first call to what the job left you."),
-        ("Ask us anything.", "We tell you which plan fits, or if neither does. No pressure."),
-        ("Nothing locks you in.", "No setup fee, no contract, and nothing charged until 14 days after your office line goes live."),
+        ("Ask us anything.", "We show you which plan fits."),
     ]) + f'</ul><div class="acts">{K.demo("how-demo", always=True)}</div>', tone="dark", id="demo")
 
     day_one = K.section("What do I have <em>on day one?</em>", '<div class="how-one"><div class="how-both">' + K.IN + K.also([
-        ("New callers hear from you anyway", "One text, in your name, when you can't pick up."),
+        ("New callers hear from you anyway", "A text in your name when you can't pick up."),
         ("The follow-ups go out for you", "Up to three texts in your name over 10 days, and they stop when your customer answers."),
-        ("One tap when the job's done", "Your customer gets your Google link, later in the daytime."),
+        ("One tap when the job's done", "Your customer gets your Google link."),
         ("Calls, texts and website messages in one list", "On your phone or computer."),
         ("A local number that rings your cell", "You keep the number you have."),
-        ("A website built for you", "We build it, keep it running and make reasonable changes."),
+        ("A website built for you", "We build it, keep it running and make your changes."),
         ("Our team is there after setup", "Reply to any of our emails."),
     ]) + "</div>" + K.tile("Estimates and invoices from your phone", "They say yes on theirs, and you see who still owes you.", tag=K.SOLO, tone="ink", cls="how-solo",
-                           fig=K.shot("feat-owed", "Who still owes, in the app: Bev Lindqvist $844.20, 8 days late, and Marcus Bell $299.25, due today, each with a Got paid button")
-                           + f'<figcaption class="small">{E["label"]}</figcaption>') + "</div>",
+                           fig=K.shot("feat-owed", "Who still owes, in the app: Bev Lindqvist $844.20, 8 days late, and Marcus Bell $299.25, due today, each with a Got paid button")) + "</div>",
                         tone="grey", id="day-one", lede=f"NPS Essentials is {F.MONTHLY_LINE}. NPS Solo is {F.SOLO_MONTHLY_LINE}.")
 
     plain = K.section("Two plans. <em>No surprises.</em>", '<ul class="how-none">' + "".join(f"<li><h3>{a}</h3><p>{b}</p></li>" for a, b in [
         ("No setup fee.", f"NPS Essentials is {F.MONTHLY_LINE}. NPS Solo is {F.SOLO_MONTHLY_LINE}."),
         ("No contract.", "Cancel any time. Stay because it works."),
-        ("No charge today.", "Your 14 days start when your office line goes live. We handle the setup with you."),
         ("One team.", "The people who set you up are the people who answer your emails."),
-    ]) + f"</ul>{COMPARE}{K.price_note()}", id="price")
+    ]) + f"</ul>{COMPARE}", id="price")
 
     main = "\n".join(["", top("how-top", "You fill in a short list. <em>We do the setup.</em>",
-                              "Pick a plan, with nothing to pay today, or book a free demo first. We set up your line and build your website with you.",
+                              "Pick a plan, or book a free demo first. We set up your line and build your website with you.",
                               kind=f"How it starts with {NAME}", acts=K.trial("how-top") + K.demo("how-top"), small=F.TRIAL_SMALL,
                               pic=K.photo("site/trade-concrete")),
                       steps, day_one, demo, plain,
                       K.close("Questions first? <em>Ask us.</em>", "Book a free demo, or read the short answers.", "how-close", img="trade-landscaping",
                               more=K.FAQ_SHORT), ""])
     K.write("how", "How It Works: Pick a Plan, Setup, 14 Days Free",
-            "Pick a plan with nothing to pay today, or see a free 15-minute demo first. We set up your line and build your website. Your 14 days start when your office line goes live.",
+            "Pick a plan, or see a free 15-minute demo first. You fill in a short list. We set up your line and build your website with you.",
             main, ld=[K.ld_steps("How Northern Peak Systems gets your business live", STEPS)], sells=("essentials", "solo"), crumbs=[("How it starts", "how")])
 
 
@@ -122,23 +119,22 @@ def topics():
     e, s = F.ESSENTIALS, F.SOLO
     q = lambda key: _shared(key)[0]  # noqa: E731
     where = q("where")
-    demo_end = "If you want it, you pick a plan on our website." if F.SIGNUP_OPEN else "If you want it, we send you a sign-up link."
     plans = [
         q("which_plan"),
         _q("What does Northern Peak Systems actually do?",
-           "Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. When a new caller can't reach you, "
-           "they get a text from your business. Your quotes get followed up, happy customers get asked for a Google review, and we build and look after your "
-           "website. With NPS Solo your customers also approve estimates online, you book the visits, send the invoices, and see who still owes you."),
+           "Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. New callers you miss get a text "
+           "back, your quotes get followed up, happy customers get asked for a Google review, and we build and look after your website. With NPS Solo you also "
+           "send estimates they approve online, book the visits, send the invoices, and see who still owes you."),
         _q("How much does it cost?",
            f"NPS Essentials is {F.MONTHLY_LINE}, or {F.ANNUAL_LINE}. NPS Solo is {F.SOLO_MONTHLY_LINE}, or {F.SOLO_ANNUAL_LINE}. Yearly gives you two months "
-           f'free on either. No setup fee, no contract. {F.PRICE_NOTE} <a href="{F.PRICING_URL}">{F.COMPARE_LABEL}</a>.'),
+           f'free on either. No setup fee, no contract. <a href="{F.PRICING_URL}">{F.COMPARE_LABEL}</a>.'),
         _q("What do I get with NPS Essentials?",
            "New callers you miss get a text back, quotes get followed up, happy customers get asked for a Google review, and website inquiries come straight to "
            "your phone. You also get a monthly report, a dedicated local business number, every customer conversation in one inbox, help bringing your past "
            'customers and open quotes with you, and a website built and looked after for you. <a href="essentials.html">Explore Essentials</a>.'),
         _q("What does NPS Solo add?",
-           "Estimates your customers approve online. Your schedule, with your customer told before each visit. Every job from first call to paid. Invoices, "
-           "deposits and receipts, and a record of who has paid. Reminders for invoices still owed. And what each job made you. "
+           "Your customers approve estimates online and hear from you before each visit. You send the invoices, see who still owes you, and know what each job "
+           "made you. "
            '<a href="solo.html">Explore Solo</a>.'),
         q("move_plan"),
         *_shared("charged", charged="when-charged"),
@@ -146,32 +142,28 @@ def topics():
            "No. There's no setup fee and nothing to pay for building your website. You pay the plan's price, monthly or yearly, starting 14 days after your "
            "office line goes live."),
         q("yearly"),
-        _q("Are there long-term contracts?", "No. Pay monthly or yearly, and cancel any time. Your plan runs to the end of what you've paid for, then stops."),
-        q("sales_tax"),
         (where[0], "We're based in Edmonton, Alberta. " + where[1], where[2]),
     ]
     calls = [
         _q("What is missed-call text-back?",
            "It's a text that goes from your business to a new caller you couldn't answer, asking what they need. It goes at any hour, and their answer comes to "
-           "your phone, so you know what the job is before you call back. They also hear a voicemail greeting in your business's name. "
+           "your phone, so you know what the job is before you call back. "
            '<a href="features/missed-call-text-back.html">How the text-back works</a>.'),
         q("everyone_text"),
         _q("Will my family and suppliers get that text?", 'No, once you\'ve marked them. Add them to your list, or tap "Not a customer" once.'),
         q("emergency"),
         _q("Does somebody answer my calls for me?",
-           "No. Your phone rings, and you answer when you can. If you need a live person on every call, an answering service fits better, and we say so on our "
-           '<a href="compare/answering-service-vs-missed-call-text-back.html">comparison page</a>.'),
+           "No, you do. Your phone rings, and when you can't pick up, new callers get a text from your business. Want a live person on every call? "
+           '<a href="compare/answering-service-vs-missed-call-text-back.html">See how the two compare</a>.'),
         _q("Will you pester my customers?",
-           "No. A quote gets three follow-ups at most, and a review request gets two reminders at most. With NPS Solo they also hear about their visits, and get "
-           "up to three reminders for an unpaid invoice if you turn those on. Quote follow-ups, review requests and invoice reminders never go at night, on "
-           "Sundays or on holidays. One STOP ends them, unless they text START."),
-        q("stop"),
+           "No. A quote gets three follow-ups at most, and they stop as soon as your customer answers. A review request gets two reminders at most. "
+           "None of them go at night, on Sundays or on holidays."),
         q("new_number"),
         *_shared("number_exit_faq", number_exit_faq="number-if-i-leave"),
     ]
     paid = [
         q("how_paid"),
-        _q("Can they pay by card?", "Not through us. They pay you by e-transfer, cash or cheque."),
+        _q("Can they pay by card?", "No. They pay you by e-transfer, cash or cheque, straight to you."),
         q("deposit"), q("who_paid"), q("unpaid"), q("when_invoice"), q("reminder_when"), q("invoice_tax"), q("job_made"),
         _q("What do I give my bookkeeper?", "Two files you download: what you billed and what came in."),
         _q("I made a mistake on an invoice. Can I fix it?",
@@ -180,32 +172,28 @@ def topics():
     ]
     site = [
         _q("Do you do SEO?",
-           "Every website we build says what you do, where you work and how to reach you, so people and Google can tell. We don't promise where you'll show up: "
-           "nobody honest can. For the map, your Google listing matters most. Here's "
+           "Every website we build says what you do, where you work and how to reach you, so people and Google can tell. "
+           "For the map, your Google listing matters most. Here's "
            '<a href="blog/why-isnt-my-business-on-google-maps.html">why a business doesn\'t show up on Google Maps</a>.'),
         q("website"),
         _q("Do I own my website?",
-           "Your web address and everything you give us (logo, photos, words) are yours. The website's design and hosting come with your plan, which is how there's "
-           "no setup fee. If you leave, you keep your web address and your content, and the website itself comes down when your plan ends."),
+           "Your web address, logo, photos and words are yours, and they stay yours if you leave. The design and hosting come with your plan, which is how "
+           "there's no setup fee, so the website itself comes down when your plan ends."),
     ]
     start = [
         _q("What happens on the demo?",
-           "It's free, and takes 15 minutes over Google Meet. We take a job like yours from the first call to what it left you, answer your questions, and tell "
-           f'you which plan fits, or if neither does. {demo_end} <a href="book.html">{F.DEMO_LABEL}</a>.'),
+           "It's free, and takes 15 minutes over Google Meet. We take a job like yours from the first call to what it left you, and show you "
+           f'which plan fits. <a href="book.html">{F.DEMO_LABEL}</a>.'),
         _q("Is the demo really free?", "Yes. It costs nothing, and you don't have to buy anything."),
         q("get_started"), q("sign_up_online"), q("setup"), q("solo_setup"),
         _q("Do I have to install anything?", "No. It opens on your phone or computer, and we show you how to put it on your phone's first screen."),
         _q("Can my helper have a login?", "No. Each account has one login, and it's yours."),
     ]
     leave = [
-        q("support"), q("safe"), q("legal"),
-        _q("What if I want to cancel?",
-           "Cancel any time; there's no contract and no cancellation fee. Before your line goes live, reply to any of our emails: you won't be charged, and we "
-           "remove the card you saved. After it goes live, cancel in your account under Settings, then Billing. Your plan runs to the end of the period you've "
-           "paid for, then stops. You keep your web address and the words and photos you gave us, and you can download your customer list.", "cancel"),
+        q("support"), q("safe"),
+        *_shared("cancel", cancel="cancel"),
         _q("What happens to my invoices if I leave?",
-           "With NPS Solo, you can download a list of your invoices and payments for 90 days after your plan ends. Save a copy of any invoice you want to keep "
-           "before then."),
+           "You can download a list of your invoices and payments for 90 days after your plan ends."),
         _q("Already a customer?",
            f'You keep your current price and terms. To move to {e["label"]} or {s["label"]}, reply to any of our emails.'),
     ]
@@ -274,21 +262,18 @@ def about():
         K.tile("You should know what a job made you.", "Busy and doing well aren't the same thing.", tag=K.SOLO, tone="gold", cls="ab-c",
                fig=K.shot("app-profit", "One job's sums in the app: invoiced $4,200.00 before tax, parts $1,070.00, bought for this job $214.00, your time $910.00, left $2,006.00")
                + f'<figcaption class="small">{E["label"]}</figcaption>'),
-        K.tile("We say what it doesn't do.", "No card payments, one login, nobody answering your calls for you. It's printed beside the price.", cls="ab-d"),
         pic("electrical", "ab-p2"),
         K.tile("Leaving should be easy.", "No contract. Your web address, your words, your photos and your customer list go with you.", cls="ab-e"),
     ]) + "</div>", tone="grey", id="what-we-believe")
 
     why = K.split("Why we built <em>Northern Peak Systems.</em>",
-                  "<p class='lede'>We build for the owner whose office is the truck and the phone in their pocket. Plumbers first.</p>"
-                  '<blockquote class="ab-quote"><p>"If it isn\'t a fit, we\'ll tell you."</p><footer>Northern Peak Systems</footer></blockquote>',
+                  "<p class='lede'>We build for the owner whose office is the truck and the phone in their pocket.</p>",
                   K.photo("site/trade-plumbing", "Gloved hands tightening a copper pipe with a red wrench"), tone="dark", id="why", cls="ab-why")
 
     main = "\n".join(["", top("ab-top", "You didn't start a trade <em>to do paperwork at night.</em>", f"{F.POSITIONING} {F.BASED_LINE}",
                               kind="About us", acts=K.trial("about-top") + K.demo("about-top"), small=F.TRIAL_SMALL, photo="site/electrician", pos="50% 34%"),
                       think, get, starts, why, believe,
-                      K.close("See if it fits. <em>If it doesn't, we'll say so.</em>", "Book a free demo and we'll tell you straight if it fits your business.",
-                              "about-close", img="hero-van-m", more=K.ticks(["No obligation", "No setup fee", "No contract"]).replace("ticks", "ticks ab-ticks")), ""])
+                      K.close("See it on <em>a job like yours.</em>", "Book a free demo and we'll show you which plan fits.", "about-close", img="hero-van-m"), ""])
     page = {"@type": "AboutPage", "@id": K.SITE + "about", "url": K.SITE + "about", "name": "About Northern Peak Systems",
             "isPartOf": {"@id": K.SITE + "#org"}, "about": {"@id": K.SITE + "#org"}}
     K.write("about", "About Northern Peak Systems, Edmonton",
@@ -328,25 +313,19 @@ def contact():
 <p class="vh" id="cf-say" role="status"></p></div>'''
     head = (f'<section class="sub con-top"><div class="wrap"><!--crumbs--><div class="con-in"><div class="con-txt"><p class="kind">Contact us at {NAME}</p>'
             "<h1>Tell us <em>what's eating your evenings.</em></h1>"
-            "<p class=\"lede\">Calls you can't answer, quotes that go quiet, invoices you haven't sent. Tell us how you do it now, and we'll tell you straight if we can help.</p>"
-            f'{K.ticks(["No obligation", "A free 15-minute demo if you want one", "Our team answers as soon as we can"])}<img src="img/site/trade-carpentry.webp" alt="A carpenter nailing a frame together" loading="lazy"></div>{form}</div></div></section>')
+            "<p class=\"lede\">Calls you can't answer, quotes that go quiet, invoices you haven't sent. Tell us how you do it now, and we'll show you what NPS can take off your plate.</p>"
+            f'{K.ticks(["A free 15-minute demo if you want one", "Our team answers"])}<img src="img/site/trade-carpentry.webp" alt="A carpenter nailing a frame together" loading="lazy"></div>{form}</div></div></section>')
 
     after = K.section("What happens next", K.steps([
         ("We write back.", "Our team reads your note and answers by email, with a question or two if we need them."),
-        ("You see one job, step by step.", "A free 15-minute demo over Google Meet, if you want it."),
-        ("You pick a plan, or you don't.", f"{F.BOTH_PRICES_LINE}, no setup fee. {F.TRIAL_LINE}"),
+        ("You see one job, step by step.", "A free 15-minute demo over Google Meet."),
+        ("You pick a plan.", f"{F.BOTH_PRICES_LINE}, with {F.TRIAL_DAYS} days free."),
     ]))
-    phone = K.ic('<path d="M22 16.900v3a2 2 0 0 1-2.200 2 19.800 19.800 0 0 1-8.600-3.100 19.500 19.500 0 0 1-6-6A19.800 19.800 0 0 1 2.100 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1.900.400 1.800.700 2.700a2 2 0 0 1-.500 2.100L8 9.800a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.400c.900.300 1.800.600 2.700.700a2 2 0 0 1 1.700 2z"/>', 1.8)
-    mail = K.ic('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.500 6.500 12 13l8.500-6.500"/>', 1.8)
-    ways = K.section("Rather call or email?", f'<div class="con-ways"><a class="ink" href="{F.PHONE_HREF}">{phone}<span>Phone</span><b>{F.PHONE}</b><small>A computer voice may answer and take a message. The call may be recorded.</small></a>'
-                     f'<a href="mailto:{F.EMAIL}">{mail}<span>Email</span><b>{F.EMAIL.replace("@", "<wbr>@")}</b></a></div>', tone="grey", lede="Either one works.", id="call-or-email")
-
-    main = "\n".join(["", head, after, ways,
-                      K.close("Ready to see it? <em>Book a free demo.</em>", "We'll take a job like yours from the first call to the end.", "contact-close", img="trade-painting",
-                              acts=K.demo("contact-close", "ink", always=True), small=COMPARE), ""])
+    main = "\n".join(["", head, after,
+                      K.close("You do the work. <em>Let NPS do the chasing.</em>", "", "contact-close", img="trade-painting", acts=K.trial("contact-close", look="ink")), ""])
     page = {"@type": "ContactPage", "@id": K.SITE + "contact", "url": K.SITE + "contact", "name": "Contact Northern Peak Systems", "about": {"@id": K.SITE + "#org"}}
     K.write("contact", "Contact Northern Peak Systems",
-            "Tell us what's eating your evenings: calls, quotes, invoices, or all three. Our team writes back and tells you straight if we can help.",
+            "Tell us what's eating your evenings: calls, quotes, invoices, or all three. Our team writes back and shows you what we can take off your plate.",
             main, ld=[ORG, page], crumbs=[("Contact", "contact")], scripts=CONTACT_JS)
 
 
@@ -398,17 +377,17 @@ CALENDAR_PAGE = "https://calendar.app.google/g9QhCJ7utWMFAknr7"
 def book():
     main = f'''
 <section class="sub bk-top"><div class="wrap sub-in"><div class="sub-txt"><!--crumbs--><h1>Book a free demo. <em>15 minutes, on a job like yours.</em></h1>
-<p class="lede">Pick a time. Think of a job you did last month, and we'll take one like it from the first call to what it left you. Then we'll tell you which plan fits, or if neither does.</p>
-{K.ticks(["15 minutes over Google Meet", "No pressure, no obligation", f"You leave with a price: {F.BOTH_PRICES_LINE}"])}</div></div></section>
+<p class="lede">Pick a time. Think of a job you did last month, and we'll take one like it from the first call to what it left you. Then we'll show you which plan fits.</p>
+{K.ticks(["15 minutes over Google Meet", f"You leave with a price: {F.BOTH_PRICES_LINE}"])}</div></div></section>
 <section class="bk" aria-label="Pick a time"><div class="wrap"><div class="bk-card">
 <p class="bk-alt">Calendar not loading? <a href="{CALENDAR_PAGE}" target="_blank" rel="noopener">Open the booking page directly</a>, or <a href="contact.html">send a message instead</a>.</p>
 <div class="bk-frame"><iframe src="{CALENDAR}" title="Pick a time for a free demo with Northern Peak Systems"></iframe></div>
 </div><p class="bk-more">{K.FAQ_LINK}</p></div></section>
-{K.callbar()}
+{K.trialbar("book-band", "Ready to start? You don't need a demo first.")}
 '''
     page = {"@type": "WebPage", "@id": K.SITE + "book", "url": K.SITE + "book", "name": "Book a free demo", "description": F.DEMO_LINE, "about": {"@id": K.SITE + "#org"}}
     K.write("book", K.with_name("Book a Free 15-Minute Demo"),
-            "Pick a time. In 15 minutes over Google Meet we take a job like yours from the first call to what it left you, and tell you which plan fits.",
+            "Pick a time. In 15 minutes over Google Meet we take a job like yours from the first call to what it left you, and show you which plan fits.",
             main, ld=[ORG, page], crumbs=[("Book a free demo", "book")])
 
 
