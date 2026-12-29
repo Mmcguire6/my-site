@@ -1,97 +1,152 @@
-# One plan. $147 a month.
+# How do you handle quotes *and invoices today?*
 
-> NPS Essentials is $147 a month, or $1,470 a year (two months free). No setup fee, no contract, no GST. No charge today: your 14 days start when your office line goes live.
+> NPS Essentials, $147 CAD a month: calls, quotes, reviews and a website. NPS Solo, $247 CAD: plus estimates, visits and invoices. No setup fee, no contract.
 
-Northern Peak Systems · https://northernpeaksystems.ca/pricing · Markdown copy of the page · Updated 2026-12-27
+Northern Peak Systems · https://northernpeaksystems.ca/pricing · Plain-text copy of the page · Updated 2026-12-29
 
 ---
-NPS Essentials texts back your missed calls, follows up your quotes, asks happy customers for reviews and comes with a website built and looked after for you. No setup fee, no contract, and nothing to pay until your office line has been live for 14 days.
 
-### NPS Essentials
+Northern Peak Systems (NPS) has two plans. If you like your current system, NPS Essentials does the following up for you. If you'd rather do the quoting, scheduling and invoicing in the same place, choose NPS Solo. Both plans include a website we build and manage.
 
-**$147** /month
+## NPS Essentials
 
-or $1,470 a year: two months free
+You already have a way to quote and invoice.
 
-Everything included, for one flat price. In Canadian dollars, with no GST added.
+$147 CAD a month or $1,470 CAD a year: two months free
 
-**No charge today.** Your 14 days start when your office line goes live.
+### What's included
 
-No setup fee · No per-call fees · No contract · Cancel any time
-
-What’s included
-
-- Missed calls get a text back
+- New callers you miss get a text back
 - Quotes get followed up
 - Happy customers get asked for a Google review
 - Website inquiries come straight to your phone
 - A monthly report on your calls, quotes and reviews
 - A dedicated local business number for calls and texts
 - Every customer conversation in one inbox
-- This month’s numbers whenever you want them
+- This month's numbers whenever you want them
 - Bring your past customers and open quotes with you
 - A website built and looked after for you
-1. **Today: $0** You save a card when you sign up. Nothing is charged.
-2. **Your line goes live** That’s day 1 of your 14 days. We email you that day, and again before your first charge.
-3. **After 14 days** $147 a month, or $1,470 a year if you chose yearly, on the card you saved.
 
-Questions first? [Book a free demo](https://northernpeaksystems.ca/book) and we’ll tell you straight whether it fits, or see [everything it does →](https://northernpeaksystems.ca/#features)
+No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
 
-## From a free demo to your first texted-back call
+For trades in B.C., Alberta, Saskatchewan, Manitoba, Ontario, New Brunswick, Nova Scotia and P.E.I.
 
-We do the setup with you. You don’t pay anything until your office line has been live for 14 days.
+## NPS Solo
 
-1. **Book a free demo** A free 15-minute demo over Google Meet. We show you how it works for your business and answer your questions.
-2. **Sign up, $0 today** If it’s a fit, we send you a sign-up link. You create your password and save a card. Nothing is charged.
-3. **We set you up** You fill in a short setup list. We set up your dedicated local business number and build your website with you.
-4. **Go live, then 14 days** Your 14 days start when your office line goes live. Cancel before they end and you pay nothing.
+You want to quote, book and invoice from your phone.
 
-Prefer to talk first? [Book a free demo](https://northernpeaksystems.ca/book) and we’ll tell you straight whether it fits.
+$247 CAD a month or $2,470 CAD a year: two months free
+
+### What's included
+
+- **Everything in NPS Essentials**
+- Estimates your customers approve online
+- Your schedule, with your customer told before each visit
+- Every job from first call to paid
+- Invoices, deposits and receipts, and a record of who has paid
+- Reminders for invoices still owed
+- What each job made you
+
+What a job made you uses the costs and hours you enter.
+
+No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+
+For trades in B.C., Alberta, Saskatchewan, Manitoba, Ontario, New Brunswick, Nova Scotia and P.E.I.
+
+**Not sure which one?** In 15 minutes we'll tell you which plan fits, or if neither does.
+
+- No setup fee
+- No per-call fees
+- No contract
+- Cancel any time
+
+Prices are in Canadian dollars. We don't charge GST or HST today. Provincial sales tax is added in B.C., Saskatchewan and Manitoba.
+
+## What you should know first
+
+- Your customers can't pay by card through NPS. They pay you by e-transfer, cash or cheque.
+- One login, for you. There are no logins for a crew.
+- Nobody answers your calls for you. Your cell rings. If you miss it, the caller can leave a voicemail, and most new callers on a mobile get a text.
+
+## Compare plans and pricing
+
+|  | NPS Essentials | NPS Solo |
+|---|---|---|
+| Monthly | **$147 CAD** | **$247 CAD** |
+| Yearly | **$1,470 CAD** | **$2,470 CAD** |
+| Best fit | You already have a way to quote and invoice. | You want to quote, book and invoice from your phone. |
+| In both plans |  |  |
+| Website, local business number (your office line) and inbox | Included | Included |
+| Missed-call texts for new callers, quote follow-ups and review requests | Included | Included |
+| In NPS Solo |  |  |
+| Estimates | Track quotes you send elsewhere | Build it, send it, get a yes online |
+| Schedule and job records | Keep your own calendar | Visits, reminders, notes and photos |
+| Invoices and job costs | Keep what you use now | Send invoices, record payments and track job profit |
+
+No setup fee. Pay yearly and get two months free.
+
+## When you pay
+
+1. **Today: $0.** You save a card when you sign up. Nothing is charged.
+2. **Your office line goes live.** That's the local business number we set up for you. It rings your cell. Going live is day 1 of your 14 days. We email you that day, and again before your first charge. With Solo, it's also when you can start sending estimates and invoices.
+3. **After 14 days.** We charge the card you saved: your plan's price, every month or once a year, until you cancel. Cancel before the 14 days end and you pay nothing.
 
 ## Pricing questions
 
-More in [the full FAQ](https://northernpeaksystems.ca/faq).
+[More on the questions page](https://northernpeaksystems.ca/faq)
 
-**When am I charged?**
+### Can I keep my current number?
 
-Not when you sign up. You save a card, and nothing is charged until 14 days after your office line goes live. Then NPS Essentials is $147 a month, or $1,470 a year if you chose yearly, on the card you saved. We email you the day your line goes live, and again before your first charge.
+Yes. Your current number stays with your phone company. NPS includes a dedicated local number for calls and texts. Some phone companies let you send missed calls to your new number. We'll try it with you. If yours can't, your old number keeps working as it does now.
 
-**Why do you need my card when I sign up?**
+### Does someone answer my calls?
 
-So nothing interrupts your office line when your 14 days end. Saving a card charges nothing. It’s saved securely with Stripe, our payment processor: your card details go straight to Stripe, and we never see or store them.
+No. Your business line rings your phone. If you miss a call from someone new, NPS texts their mobile back. People on your customer list, or who have called or texted before, don't get that text. You still hear about the call.
 
-**Can I cancel?**
+### Can I keep using my current quoting software?
 
-Yes, any time. There’s no contract and no cancellation fee. Before your line goes live, reply to any of our emails: you won’t be charged, and we remove the card you saved. After it goes live, cancel in your account under Settings, then Billing. Your plan runs to the end of the period you’ve paid for, then stops.
+Yes. With Essentials, mark a quote as sent in NPS to start follow-ups. They go by text, so your customer needs a mobile number. If a customer accepts by phone or elsewhere, update the quote in NPS so the follow-ups stop.
 
-**What if I don’t want to keep going after the 14 days?**
+### Can my customers pay by card through NPS?
 
-Cancel before your 14 days end and you pay nothing: open Settings, then Billing, or reply to any of our emails. If you’re happy, you don’t need to do anything to keep going.
+No. NPS doesn't process your customers' card payments. With Solo you can send invoices, show your customers how to pay you and record the payments you receive. They pay you by e-transfer, cash or cheque.
 
-**Monthly or yearly?**
+### Can my employees sign in too?
 
-Monthly is $147 a month, month to month. Yearly is $1,470 paid once for the year: ten months’ price for twelve, so two months free. Both include everything in NPS Essentials and both start with the same 14 days. Either one can be cancelled any time and runs to the end of the period you’ve paid for; unused months on a yearly plan aren’t refunded. If we ever charge you by mistake, or twice, we refund it in full.
+No. Essentials and Solo are designed for one owner. Each plan includes one login. Separate employee accounts and crew dispatch aren't included.
 
-**What happens to my business number if I leave?**
+### When will I be charged?
 
-Your business number comes with your NPS Essentials subscription, and your existing phone number stays with your current provider the whole time. Section 9 of our [Terms of Service](https://northernpeaksystems.ca/terms#number) explains how the business number works when a subscription ends.
+Not today. You save a card when you sign up so your line isn't cut off after the 14 days. The card details go straight to Stripe, our payment company; we never see them. We email you the day your line goes live, which is day 1, and again before the first charge. Cancel before the 14 days end and you pay nothing.
 
-**Do you charge GST?**
+### How long until my line is live?
 
-No. Northern Peak Systems isn’t registered for GST, so the price you see is the full price, in Canadian dollars. If we register, we’ll give you 30 days’ notice before tax is added.
+We can't promise a date. A new business number has to clear the phone companies' checks first. You pay nothing while you wait, and your 14 days don't start until it's live.
 
-**Is there a setup fee, or per-call fees?**
+### Can I cancel?
 
-No. No setup fee, no per-call fees and no surprise invoices: one flat price. We’d rather keep you for years at a fair rate than nickel-and-dime you for being busy.
+Yes, any time. There's no contract and no cancellation fee. Before your line goes live, reply to any of our emails: you won't be charged, and we remove the card you saved. After it goes live, cancel in your account under Settings, then Billing. Cancel before your 14 days end and you pay nothing. After that, your plan runs to the end of what you've paid for, then stops.
 
-**What about my website?**
+### What happens to my business number if I leave?
 
-NPS Essentials includes [a website built and looked after for you](https://northernpeaksystems.ca/features/website). We build it with you after you sign up, and its inquiries come straight to your phone. Already have a website? We’ll build you a new one as part of NPS Essentials. Your current one stays up until you’ve seen the new one and said yes, and you keep your web address. If you leave, you keep your domain and the content you gave us; the website itself comes down when your plan ends.
+It ends with your plan. The number you have now stays with your phone company the whole time.
 
-**Already a customer?**
+### Can I move from one plan to the other?
 
-If you’re on an older plan, nothing changes: you keep your current price and terms. When you’d like to move to NPS Essentials, reply to any of our emails or [book a free demo](https://northernpeaksystems.ca/book).
+Yes. Start on Essentials and move up when you're ready. You see the exact amount before you say yes, and you don't get a second 14 days. Moving down happens at the end of what you've paid for.
 
-## One plan, $147 a month, no contract.
+### What about my website?
 
-Book a free demo and we’ll show you how it works for your business. No charge today. Your 14 days start when your office line goes live.
+Both plans include a website built and looked after for you. We build it with you after you sign up, and its inquiries come straight to your phone. Already have a website? We'll build you a new one. Your current one stays up until you've seen the new one and said yes, and you keep your web address. If you leave, you keep your web address and the words and photos you gave us. The website itself comes down when your plan ends.
+
+### Where can I use NPS?
+
+Both plans are for businesses in British Columbia, Alberta, Saskatchewan, Manitoba, Ontario, New Brunswick, Nova Scotia and Prince Edward Island. Somewhere else? [Leave your email](https://northernpeaksystems.ca/contact) and we'll write to you if we open there.
+
+## See it on a job like yours.
+
+In 15 minutes over Google Meet, we'll show you both plans on a job you do often.
+
+[See both plans again](https://northernpeaksystems.ca/pricing#plans)
+
+Already a customer? You keep your current price and terms. To move to NPS Essentials or NPS Solo, reply to any of our emails.

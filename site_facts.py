@@ -109,7 +109,7 @@ PLANS = {
 SOLD_PLANS = tuple(PLANS)  # ("essentials", "solo"); Team exists in the app and is never named or priced in public
 ESSENTIALS, SOLO = PLANS["essentials"], PLANS["solo"]
 
-# Short names for the older generators (gen_md.py and the sitemap still import this file).
+# Short names.
 PLAN_KEY, PLAN_LABEL, PLAN_LINES = "essentials", ESSENTIALS["label"], ESSENTIALS["lines"]
 SOLO_LABEL = SOLO["label"]
 MONTHLY_PRICE, ANNUAL_PRICE = ESSENTIALS["monthly"], ESSENTIALS["annual"]

@@ -9,6 +9,7 @@ python -B scripts/site/build.py --out D:/tmp/try --where five --signup-closed   
 python -I -B scripts/check_site_facts.py --app-src D:/np-wt/solo-join/packages/core/src features/x.html
 python -I -B scripts/test_check_site_facts.py
 cd D:/np-wt/setup/website/shots && MSYS_NO_PATHCONV=1 node check-pages.mjs http://localhost:5500 /features/x
+cd D:/np-wt/setup/website/shots && node check-site.mjs              every page, every address, the menus and the forms
 ```
 
 Needs Python 3.12 or newer. Nothing is published. The build ends with `LOOK` lines: small mistakes to fix. A link to
@@ -21,7 +22,15 @@ a page another group hasn't written yet is fine until the end.
 | `pages_<group>.py`, `css/<group>.css` | One group's pages and their own look |
 | `css/base.css plans.css kit.css foot.css` | Shared look. All css is joined into `css/site.css`: never edit that file |
 | `clicks.html`, `counters.html` | Click counter and visit counters, put on every page by `write()` |
+| `site_files.py` | Runs at the end of every build: `sitemap.xml`, the `.md` copies, `llms.txt`, and the made part of `netlify.toml` (one address per page, headers, where the old sign-up links go) |
 | `make_picture.py` | An app picture (`D:/np-wt/setup/website/shots/app`) into `img/site/*.webp` |
+
+## A new page
+
+Write it in a `pages_*.py`, build, and it is in the sitemap and has one address by itself. For a plain-text copy, add it to `MD_PAGES`
+in `kit.py` and to `NOTES` in `site_files.py`. A page that goes away needs a redirect written by hand in `netlify.toml`, above the made
+part, straight to its new place. Never write a rule for `/work/*`: another site lives there. A new script in the site's root needs its
+own 404 rule; put scripts in `scripts/` instead.
 
 ## Groups
 
@@ -46,7 +55,7 @@ a page another group hasn't written yet is fine until the end.
 9. Texts in bubbles are copied from `shots/app/words.md` or the copy files.
 10. Old anchors stay: `faq.html#...`, `terms.html#number` and the rest named in the plans. Give them with `id=`.
 11. Look at your pages at 375, 430, 768, 1440 and 1920. Commit by exact path, `css/site.css` last: build once more right before.
-12. Don't run the old `gen_*.py` in the site root: they write the old pages over yours. `blog_posts/quote-follow-up-for-contractors.md` is a draft with numbers that have no source: don't build it.
+12. The old `gen_*.py` are in `scripts/retired/`: don't run them. `blog_posts/quote-follow-up-for-contractors.md` is a draft with numbers that have no source: don't build it.
 
 ## A page
 

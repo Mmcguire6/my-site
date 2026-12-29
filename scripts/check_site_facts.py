@@ -289,6 +289,7 @@ ENTITY = re.compile(r"&(?:#\d+|#x[0-9a-fA-F]+|[A-Za-z][A-Za-z0-9]*);")
 SCRIPT = re.compile(r"<script\b([^>]*)>(.*?)</script>", re.S | re.I)
 HIDDEN = re.compile(r"<style\b.*?</style>|<!--.*?-->|<svg\b.*?</svg>", re.S | re.I)
 TAG = re.compile(r"<[^>]+>")
+MD_LINK = re.compile(r"(?<=\])\(([^)\s]+)\)")
 HREF = re.compile(r'\shref\s*=\s*"([^"]*)"', re.I)
 LEGACY = re.compile(r"<!--\s*legacy-plans:start\s*-->.*?<!--\s*legacy-plans:end\s*-->", re.S)
 
@@ -311,6 +312,9 @@ class Page:
         legacy = [(m.start(), m.end()) for m in LEGACY.finditer(self.src)]
         if self.is_html:
             masked = self._mask_html(masked)
+        else:  # the address behind a link isn't read, and its dots don't end a sentence
+            self.hrefs = [(m.start(1), m.group(1)) for m in MD_LINK.finditer(masked)]
+            masked = MD_LINK.sub(lambda m: _blank(m.group()), masked)
         for a, b in legacy:  # the legacy clause is not checked
             masked = masked[:a] + _blank(masked[a:b]) + masked[b:]
             self.hrefs = [(o, h) for o, h in self.hrefs if not a <= o < b]

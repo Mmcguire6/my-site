@@ -1,90 +1,176 @@
-# Miss the call. *Keep the job.*
+# From the dead outlet *to the paid invoice.*
 
-> Miss the call, keep the job. NPS Essentials texts back the calls you miss and follows up on the quotes you send, so customers wait for you instead of calling the next electrician. $147 a month, no contract.
+> New callers you miss get a text back: NPS Essentials, $147 CAD a month. With NPS Solo, $247 CAD a month, they approve the panel upgrade on their phone.
 
-Northern Peak Systems · https://northernpeaksystems.ca/trades/electrical · Markdown copy of the page · Updated 2026-12-22
+Northern Peak Systems · https://northernpeaksystems.ca/trades/electrical · Plain-text copy of the page · Updated 2026-12-29
 
 ---
-NPS Essentials texts back the calls you miss and follows up on the quotes you send, so customers wait for you instead of calling the next electrician.
 
-- **Capture** Every missed call texted back in seconds
-- **Convert** Up to three follow-ups on every quote
-- **Retain** Every finished job asks for a Google review
-- **Attract** A website built and looked after for you
-
-Built for electrical work like yours
+New callers you miss get a text back, and your quotes get followed up. With NPS Solo they approve the price on their phone, you send the invoice from the job, and you see what it left you.
 
 - Panel upgrades
 - EV chargers
 - Service calls
-- Renovations
 
-One flat monthly price. No setup fee.
+No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
 
-## Every missed call gets an answer.
+- **Calls** New callers you miss get a text from you · In both plans
+- **Quotes** Up to three follow-ups, then they stop · In both plans
+- **Invoices** Sent from the job, with who still owes you · In NPS Solo
+- **Profit** What each job left after parts and your time · In NPS Solo
 
-A homeowner with half the house dark doesn’t leave a voicemail. They call the next electrician. With NPS Essentials they hear from you in seconds, so they wait for your call instead.
+*In both plans*
 
-## Forgotten quotes turn into paid work.
+## They call. You're busy. *They still hear from you.*
 
-The panel upgrade quote you sent Tuesday doesn’t go quiet. The customer gets up to three friendly check-ins over 10 days, and they stop as soon as they answer.
+Your hands are in a panel and somebody new calls. They get a text from your business asking what they need, and you read it when it's safe to.
 
-## Your Google reviews keep climbing.
+They called. You were busy.
 
-Every finished job asks for a review. Panels, EV chargers, service calls. You don’t have to remember, and the next homeowner searching Google sees an electrician people trust.
+> Your text: Hey, it's Mike with Copperlark Electric. Sorry I missed your call. What can I help you with? Reply STOP to opt out.  
+> Their text: Half the kitchen outlets are dead since last night. Not an emergency, but can someone come today?  
 
-## Finish the job, go home.
+Example, not a real customer
 
-No callbacks from the truck. No quotes to chase at the kitchen table. Every call, text and quote is in one place when you want it, and handled when you don’t.
+**1 text** asking what they need. Their answer waits on your phone.
 
-## $147 a month. One panel upgrade pays for months of it.
+New callers get the text if they rang from a Canadian mobile and didn't hang up right away. People you already know get your voicemail, and you're told they called.
 
-No per-call fees. No setup fee. No contract. One flat price for everything in NPS Essentials, in Canadian dollars, with no GST added.
+*In NPS Solo*
 
-- Missed calls get a text back
-- Quotes get followed up
-- Happy customers get asked for a Google review
-- A dedicated local business number for calls and texts
-- A website built and looked after for you
+## Price the panel before you leave. *They say yes on their phone.*
 
-Prefer yearly? **$1,470 a year**, two months free. [See pricing →](https://northernpeaksystems.ca/pricing#plans)
+The EV charger is an extra they can tick.
 
-NPS Essentials
+[See how they say yes](https://northernpeaksystems.ca/features/estimates)
 
-**$147** /month
+*In both plans*
 
-Missed calls texted back, quotes followed up, review requests, website inquiries to your phone, and a website built and looked after for you.
+## Quote gone quiet? *Your customer hears from you again.*
 
-**No charge today.** Your 14 days start when your office line goes live.
+The panel quote you sent Tuesday gets a follow-up Thursday, in your name. Three at most over 10 days, and they stop when your customer answers.
 
-In CAD, no GST added · No setup fee · No contract
+[See what the follow-ups say](https://northernpeaksystems.ca/features/lead-follow-up)
 
-## Straight answers.
+Thursday. No answer yet.
 
-More in [our FAQ](https://northernpeaksystems.ca/faq).
+> Your text: Hi Ivy, Mike from Copperlark Electric here. Just making sure you got the quote. Any questions I can answer?  
 
-**Do I need a new phone number?**
+Ivy answers, and the follow-ups stop.
 
-You get a dedicated local business number for calls and texts, and you keep your existing phone number. Calls to the business number ring straight through to you, and it texts people back when you miss a call. Put it on your website, your trucks and your Google listing. If you like, we can help you forward missed calls from your existing number to your business number, so those callers get a text back too.
+*In NPS Solo*
 
-**What happens when it’s a real emergency?**
+## Busy is one thing. *Know what you made.*
 
-A text-back isn’t a live answer, so the caller is waiting on you. The text can ask whether it’s an emergency, and their reply comes straight to your phone so you can call them back first. Anyone who sees sparking, smells burning or has a downed line should stay clear and call the utility or 911 before anything else.
+Put in what the parts cost and what an hour of your time costs you, and see what the job left.
 
-**Is this legal in Canada?**
+[See what goes into it](https://northernpeaksystems.ca/features/invoices#what-it-made)
 
-Yes. Every text names your business and stops the moment the customer asks, and texts only go to people who have called or hired you; the details are in our [privacy policy](https://northernpeaksystems.ca/privacy).
+| Billed, before tax | $3,400 |
+|---|---|
+| Parts | $1,280 |
+| Bought for this job, with the permit | $90 |
+| Your time, 11 hours at $70 | $770 |
+| Left | $1,260 |
 
-**How long does setup take?**
+Example, not a real customer. Before tax. Your truck, insurance and rent aren't in it. Made-up prices, not going rates.
 
-After you sign up, you fill in a short setup list, then we set up your line and build your website with you and walk you through it. Your 14 days start when your office line goes live. You never pay for setup time.
+*In both plans*
 
-**Does it work with my answering service?**
+## Get the Google review *without the awkward ask.*
 
-Yes, plenty of electricians run both: the service takes the live calls and the text-back catches the ones it misses. Here’s how the two compare: [answering service vs missed-call text-back](https://northernpeaksystems.ca/compare/answering-service-vs-missed-call-text-back).
+Tap "Job done" and they get a text with your Google link, later in the daytime, or the next texting day if it's late. Two reminders at most.
 
-## See it text you back on your own phone.
+[See what your customer gets](https://northernpeaksystems.ca/features/review-automation)
 
-A free 15-minute demo over Google Meet. We’ll answer your questions and tell you straight if it fits your shop.
+> Your text: Hi Ivy, thanks for choosing Copperlark Electric! If you have 30 seconds, a quick Google review would really help a small local business: your Google review link Anything not right? Reply here and I'll fix it.  
 
-No charge today We handle the setup 14 days from go-live
+She opened your link.
+
+## Two plans. *$147 or $247 CAD a month.*
+
+### NPS Essentials
+
+Take follow-ups off your plate
+
+$147 CAD a month or $1,470 a year
+
+Keep writing quotes and invoices the way you do today. Mark a quote as sent and NPS checks in with your customer by text.
+
+- A website, built and looked after for you
+- A local business number (your office line) and one inbox
+- Missed-call texts for new callers
+- Quote follow-ups
+- Google review requests
+
+[Explore Essentials](https://northernpeaksystems.ca/essentials)
+
+### NPS Solo
+
+Run the job from your phone
+
+$247 CAD a month or $2,470 a year
+
+Start with everything in Essentials. Build the estimate, get it approved, book the visit and send the invoice.
+
+- **Everything in Essentials**
+- Estimates your customer approves online
+- Visits, reminders, notes and photos
+- Invoices and payment tracking
+- What each job made you
+
+[Explore Solo](https://northernpeaksystems.ca/solo)
+
+No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first. With Solo, going live is also when you can start sending estimates and invoices.
+
+Prices are in Canadian dollars. We don't charge GST or HST today. Provincial sales tax is added in B.C., Saskatchewan and Manitoba.
+
+For trades in B.C., Alberta, Saskatchewan, Manitoba, Ontario, New Brunswick, Nova Scotia and P.E.I.
+
+[See everything in each plan](https://northernpeaksystems.ca/pricing)
+
+### What you should know first
+
+- Your customers can't pay by card through NPS. They pay you by e-transfer, cash or cheque.
+- One login, for you. There are no logins for a crew.
+- Nobody answers your calls for you. Your cell rings. If you miss it, the caller can leave a voicemail, and most new callers on a mobile get a text.
+
+## Questions
+
+[More on the questions page](https://northernpeaksystems.ca/faq)
+
+### Which plan do I need?
+
+Ask yourself who writes your invoices. If you do it at night, take NPS Solo. If you're happy with how you do estimates and invoices now, take NPS Essentials and keep what you use.
+
+### How do my customers pay me?
+
+The way they do now: e-transfer, cash or cheque. The invoice shows them how, with a button that copies your e-transfer address. The money goes straight to you, and we take nothing off your invoices. They can't pay by card through us.
+
+### Do I need a new phone number?
+
+You get a dedicated local business number for calls and texts, and you keep your existing phone number. Calls to the business number ring your own cell. When you can't pick up, new callers get a text. Put it on your website, your truck and your Google listing. If you like, we can help you forward missed calls from the number you have now, where your phone company allows it.
+
+### What happens in a real emergency?
+
+A text isn't a live answer, so the caller is waiting on you. If they write that there's a flood, a burst pipe or no heat, it reaches you marked urgent, and we tell you again after 10 minutes if you haven't looked. Anyone who sees sparking, smells burning or has a downed line should stay clear and call the utility or 911 before anything else.
+
+### Is this legal in Canada?
+
+Yes, when you use it for people who contacted you, asked you for a price or hired you. Every text we send for you names your business, and one word, STOP, ends them. The details are in [our privacy policy](https://northernpeaksystems.ca/privacy). You still need to follow your province's rules for contracts and deposits. We remind you of the main ones.
+
+### How long does setup take?
+
+We can't promise a date. A new business number has to clear the phone companies' checks first. You pay nothing while you wait, and your 14 days don't start until it's live. After you sign up, you fill in a short list. We set up your line, build your website with you and walk you through it.
+
+### Does it work with my answering service?
+
+You can use both. The service takes the live calls, and a new caller it misses can still get your text. How they fit depends on how your calls are set up today, so we go through it on the demo. [See how the two compare.](https://northernpeaksystems.ca/compare/answering-service-vs-missed-call-text-back)
+
+## See it on *a panel job.*
+
+A free 15-minute demo over Google Meet. We'll answer your questions and tell you straight if it fits your shop. We'll tell you which plan fits, or if neither does.
+
+No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+
+[See all trades](https://northernpeaksystems.ca/trades/)

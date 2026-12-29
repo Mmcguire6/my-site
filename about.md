@@ -1,70 +1,92 @@
-# Every missed call texted back. *Every estimate followed up.*
+# You didn't start a trade *to do paperwork at night.*
 
-> Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies.
+> We're based in Edmonton. We built the office side of a small trade so it fits on the phone you already carry.
 
-Northern Peak Systems · https://northernpeaksystems.ca/about · Markdown copy of the page · Updated 2026-12-22
+Northern Peak Systems · https://northernpeaksystems.ca/about · Plain-text copy of the page · Updated 2026-12-29
 
 ---
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies. It comes with a dedicated local business number, review requests and a website built and looked after for you, all in one place. Based in Edmonton, Alberta, working with trades across Canada.
 
-## Businesses don’t have a website problem. *They have a missed-call problem.*
+Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan. Based in Edmonton, Alberta.
 
-Most businesses juggle a website, a phone full of texts, a pile of quotes and a review profile — and none of it works together.
+No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
 
-[NPS Essentials](https://northernpeaksystems.ca/platform) puts your calls, texts, quotes and review requests in one place, so your business runs smoother, captures more, and grows stronger.
+## You did the work. *The money slips away between the call and the cheque.*
 
-**Missed Call Recovery** [A missed call never becomes a lost customer.](https://northernpeaksystems.ca/features/missed-call-text-back)
+- The call you couldn't pick up.
+- The quote that went quiet.
+- The hour you forgot to bill.
+- The invoice you meant to send on Sunday.
 
-**Estimate Follow-Up** [Every estimate gets up to three follow-ups](https://northernpeaksystems.ca/features/lead-follow-up) over 10 days.
+So we built two plans.
 
-**Websites & SEO** A website built and looked after for you, and visitors become leads that land on your phone.
+NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking.
 
-**Lead Management** Every call, text and inquiry in one inbox, and every quote tracked at a glance.
+[Compare plans](https://northernpeaksystems.ca/pricing#plans)
 
-**Reputation Management** More reviews from happy customers, automatically.
+## What you get
 
-**Business Number** A dedicated local business number for calls and texts, while you keep your existing phone number.
+### In both plans
 
-## Our process, *step by step.*
+- [**Missed-call text-back** New callers you miss get a text asking what they need.](https://northernpeaksystems.ca/features/missed-call-text-back)
+- [**Quote follow-ups** Up to three texts over 10 days. They stop when your customer answers.](https://northernpeaksystems.ca/features/lead-follow-up)
+- [**Google review requests** Tap "Job done" and your customer gets your Google link.](https://northernpeaksystems.ca/features/review-automation)
+- [**Managed website** We build it and look after it.](https://northernpeaksystems.ca/features/website)
 
-1 **Book a free demo** A free 15-minute demo over Google Meet where we answer your questions and tell you straight if it fits. If it does, you sign up and save a card; [nothing is charged today](https://northernpeaksystems.ca/pricing).
+### In NPS Solo
 
-2 **Set up** Tell us about your business in a short setup list, and send us your logo and photos for your website.
+- [**Estimates and online approvals** Your customer reads the price and says yes on their phone.](https://northernpeaksystems.ca/features/estimates)
+- [**Scheduling and visit reminders** Book the visit. They get a reminder the evening before.](https://northernpeaksystems.ca/features/crm-and-booking)
+- [**Invoices and payment tracking** Send the invoice. See who still owes you.](https://northernpeaksystems.ca/features/invoices)
+- [**Job profit** What you billed, less your costs and your time.](https://northernpeaksystems.ca/features/invoices#what-it-made)
 
-3 **Build** We set up your dedicated local business number, the text-back, follow-ups and review requests, and build your website with you.
+## Five steps, *and we do the hard ones.*
 
-4 **Review** We walk you through it and make your changes before anything goes live.
+1. **Pick a plan, $0 today.**
+2. **Tell us about the business.**
+3. **We set it up with you.**
+4. **Your office line goes live.**
+5. **Try it with a friend's phone.**
 
-5 **Launch** Your 14 days start when your office line goes live. We keep supporting and improving it every month.
-
-**Websites should generate revenue.** A good-looking website isn’t enough. It should bring in leads and new business.
-
-**Your time belongs on the job.** Quote follow-ups and review requests should happen on their own, so you can focus on the work that pays.
-
-**Getting found should be simple.** Your services and your service area on every page of your website — built in from launch, not bolted on.
-
-**Everything should work together.** When your website, phone, and follow-up work together, fewer customers slip through the cracks.
-
-**Simple scales better.** We start simple, build carefully, and scale as your business grows.
+[How it starts, step by step](https://northernpeaksystems.ca/how)
 
 ## Why we built *Northern Peak Systems.*
 
-We started Northern Peak Systems because we saw too many home service businesses wasting time and money on disconnected tools that never worked together.
+We build for the owner whose office is the truck and the phone in their pocket. Plumbers first.
 
-Our mission is simple: help home service businesses answer every lead, book more jobs, save time, and grow with confidence.
-
-“
-
-> We treat every business like our own. Your growth is our priority.
+"If it isn't a fit, we'll tell you."
 
 Northern Peak Systems
 
-Our promise
+## What we believe
 
-## Let’s turn more of your calls *into booked jobs.*
+### Your phone should do the reminding.
 
-Book a free demo and we’ll tell you straight if it fits your business.
+The quote, the review, the unpaid invoice. You have enough to remember.
+
+### Your time belongs on the job.
+
+Paperwork should fit in the minute before you drive off.
+
+*In NPS Solo*
+
+### You should know what a job made you.
+
+Busy and doing well aren't the same thing.
+
+### We say what it doesn't do.
+
+No card payments, one login, nobody answering your calls for you. It's printed beside the price.
+
+### Leaving should be easy.
+
+No contract. Your web address, your words, your photos and your customer list go with you.
+
+## See if it fits. *If it doesn't, we'll say so.*
+
+Book a free demo and we'll tell you straight if it fits your business.
+
+No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
 
 - No obligation
-- No setup fees
-- No long-term contracts
+- No setup fee
+- No contract

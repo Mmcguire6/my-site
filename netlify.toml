@@ -11,24 +11,6 @@
   to = "/.netlify/functions/contact"
   status = 200
 
-# The old $97 / $297 self-serve checkout is retired (2026-12-22, see docs/checkout-setup.md).
-# /api/checkout and the /start/* package links now land on the free demo page instead of
-# opening a live Stripe Checkout session; force: no GET or HEAD (crawler, link preview,
-# old sales link) reaches netlify/functions/checkout.js, which stays as dead code.
-# When the public NPS Essentials sign-up opens, /start/* points at
-# https://my.northernpeaksystems.ca/start?plan=essentials instead.
-[[redirects]]
-  from = "/api/checkout"
-  to = "/book"
-  status = 302
-  force = true
-
-[[redirects]]
-  from = "/start/*"
-  to = "/book"
-  status = 302
-  force = true
-
 # Kept: the existing past-due $297 subscription and the GoHighLevel hand-off still use the
 # webhook, and it ignores other products' prices on the same Stripe account.
 [[redirects]]
@@ -87,99 +69,6 @@
   status = 404
   force = true
 
-# Root Python generators and maintenance scripts. Netlify redirects can't match by file
-# extension, so each file is listed: add a rule here when you add a new root .py file.
-[[redirects]]
-  from = "/gen_blog.py"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/gen_features.py"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/gen_locations.py"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/gen_md.py"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/gen_trades.py"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/gen_plumbing.py"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/gen_feature_pages.py"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/feature_blocks.py"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/gen_website.py"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/website_carousel.py"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/gen_compare.py"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/rebuild_nav.py"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/reskin_tokens.py"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/sync_nav.py"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/update_main_nav.py"
-  to = "/404.html"
-  status = 404
-  force = true
-
-# shared plan and price facts the generators read (added before the file exists)
 [[redirects]]
   from = "/site_facts.py"
   to = "/404.html"
@@ -187,7 +76,32 @@
   force = true
 
 
-# --- 301s for moved/retired pages (generated) ---
+[[redirects]]
+  from = "/_seoaudit.py"
+  to = "/404.html"
+  status = 404
+  force = true
+
+# settings of the editor and of the checking tools
+[[redirects]]
+  from = "/.htmlvalidate.json"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.gitignore"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.vscode/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+# --- 301s for moved/retired pages ---
 # Local SEO is part of Websites & SEO now (force: the old file may still exist); everything else was deleted.
 [[redirects]]
   from = "/features/local-seo"
@@ -766,32 +680,32 @@
 # the old personal-portfolio pages (removed 2026-12-01): home + two project pages
 [[redirects]]
   from = "/portfolio"
-  to = "/work"
+  to = "/about"
   status = 301
 
 [[redirects]]
   from = "/portfolio.html"
-  to = "/work"
+  to = "/about"
   status = 301
 
 [[redirects]]
   from = "/closecombat"
-  to = "/work"
+  to = "/about"
   status = 301
 
 [[redirects]]
   from = "/closecombat.html"
-  to = "/work"
+  to = "/about"
   status = 301
 
 [[redirects]]
   from = "/datafuse"
-  to = "/work"
+  to = "/about"
   status = 301
 
 [[redirects]]
   from = "/datafuse.html"
-  to = "/work"
+  to = "/about"
   status = 301
 
 [[redirects]]
@@ -814,17 +728,162 @@
   to = "/compare/answering-service-vs-missed-call-text-back"
   status = 301
 
-# --- .html -> clean URL (SEO Task 4, 2026-12-01) ---
-# One URL per page: the .html form 301s to the clean form Netlify serves. force: the files exist.
-# Netlify forwards query strings on 301s, so /pricing.html?checkout=cancelled lands on
-# /pricing?checkout=cancelled. Not redirected: client.html, welcome.html, 404.html.
-# gen_locations.py treats these as URL cleanups, not retirements, and keeps the pages in the sitemap.
+# The platform page became the two plan pages, and the Work page came down (December 29, 2026). force: platform.html and
+# work.html are still in the folder. NEVER write a rule for /work/*: another site lives in that folder.
 [[redirects]]
-  from = "/index.html"
-  to = "/"
+  from = "/platform"
+  to = "/essentials"
   status = 301
   force = true
 
+[[redirects]]
+  from = "/platform.html"
+  to = "/essentials"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/platform.md"
+  to = "/essentials.md"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/work"
+  to = "/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/work.html"
+  to = "/about"
+  status = 301
+  force = true
+
+# Three old example pages that are gone; each by its full name.
+[[redirects]]
+  from = "/work/fwsllp"
+  to = "/about"
+  status = 301
+
+[[redirects]]
+  from = "/work/kjicpa"
+  to = "/about"
+  status = 301
+
+[[redirects]]
+  from = "/work/sockettlaw-squarespace"
+  to = "/about"
+  status = 301
+
+# Articles that were taken down: each leads to the page that answers the same question now.
+[[redirects]]
+  from = "/blog/bad-reviews-costing-you-jobs"
+  to = "/features/review-automation"
+  status = 301
+
+[[redirects]]
+  from = "/blog/bad-reviews-costing-you-jobs.html"
+  to = "/features/review-automation"
+  status = 301
+
+[[redirects]]
+  from = "/blog/do-i-need-a-website-if-i-have-google-business-profile"
+  to = "/features/website"
+  status = 301
+
+[[redirects]]
+  from = "/blog/do-i-need-a-website-if-i-have-google-business-profile.html"
+  to = "/features/website"
+  status = 301
+
+[[redirects]]
+  from = "/blog/do-i-need-a-website-if-i-have-instagram"
+  to = "/features/website"
+  status = 301
+
+[[redirects]]
+  from = "/blog/do-i-need-a-website-if-i-have-instagram.html"
+  to = "/features/website"
+  status = 301
+
+[[redirects]]
+  from = "/blog/local-services-ads-vs-website"
+  to = "/features/website"
+  status = 301
+
+[[redirects]]
+  from = "/blog/local-services-ads-vs-website.html"
+  to = "/features/website"
+  status = 301
+
+[[redirects]]
+  from = "/blog/online-booking-for-small-business"
+  to = "/blog/online-booking-small-business-alberta"
+  status = 301
+
+[[redirects]]
+  from = "/blog/online-booking-for-small-business.html"
+  to = "/blog/online-booking-small-business-alberta"
+  status = 301
+
+[[redirects]]
+  from = "/blog/repeat-customers-for-plumbers"
+  to = "/features/marketing-campaigns"
+  status = 301
+
+[[redirects]]
+  from = "/blog/repeat-customers-for-plumbers.html"
+  to = "/features/marketing-campaigns"
+  status = 301
+
+[[redirects]]
+  from = "/blog/speed-to-lead-for-contractors"
+  to = "/features/missed-call-text-back"
+  status = 301
+
+[[redirects]]
+  from = "/blog/speed-to-lead-for-contractors.html"
+  to = "/features/missed-call-text-back"
+  status = 301
+
+[[redirects]]
+  from = "/blog/stock-photos-vs-real-photos-website"
+  to = "/features/website"
+  status = 301
+
+[[redirects]]
+  from = "/blog/stock-photos-vs-real-photos-website.html"
+  to = "/features/website"
+  status = 301
+
+[[redirects]]
+  from = "/blog/why-isnt-my-business-showing-up-in-ai-search"
+  to = "/blog/why-isnt-my-business-on-google-maps"
+  status = 301
+
+[[redirects]]
+  from = "/blog/why-isnt-my-business-showing-up-in-ai-search.html"
+  to = "/blog/why-isnt-my-business-on-google-maps"
+  status = 301
+
+# --- made by scripts/site/site_files.py: change that file, not this part ---
+# The old checkout and package links. They follow SIGNUP_OPEN in site_facts.py: the plans when sign-up is open, the free
+# demo when it isn't. force: nothing reaches netlify/functions/checkout.js, which stays as dead code.
+[[redirects]]
+  from = "/api/checkout"
+  to = "/pricing#plans"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/start/*"
+  to = "/pricing#plans"
+  status = 302
+  force = true
+
+# One address per page: the .html form leads to the clean one. force: the files exist. The question part of an address is
+# kept. Not here: client.html, welcome.html and 404.html.
 [[redirects]]
   from = "/about.html"
   to = "/about"
@@ -832,140 +891,14 @@
   force = true
 
 [[redirects]]
-  from = "/book.html"
-  to = "/book"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/contact.html"
-  to = "/contact"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/faq.html"
-  to = "/faq"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/how.html"
-  to = "/how"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/locations.html"
-  to = "/locations"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/platform.html"
-  to = "/platform"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/pricing.html"
-  to = "/pricing"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/privacy.html"
-  to = "/privacy"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/terms.html"
-  to = "/terms"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/work.html"
-  to = "/work"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/features/website.html"
-  to = "/features/website"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/features/missed-call-text-back.html"
-  to = "/features/missed-call-text-back"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/features/review-automation.html"
-  to = "/features/review-automation"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/features/lead-follow-up.html"
-  to = "/features/lead-follow-up"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/features/marketing-campaigns.html"
-  to = "/features/marketing-campaigns"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/features/crm-and-booking.html"
-  to = "/features/crm-and-booking"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/locations/edmonton.html"
-  to = "/locations/edmonton"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/locations/st-albert.html"
-  to = "/locations/st-albert"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/locations/sherwood-park.html"
-  to = "/locations/sherwood-park"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/locations/leduc.html"
-  to = "/locations/leduc"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/locations/spruce-grove.html"
-  to = "/locations/spruce-grove"
+  from = "/blog/contractor-website-not-getting-leads.html"
+  to = "/blog/contractor-website-not-getting-leads"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/index.html"
   to = "/blog/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/blog/contractor-website-not-getting-leads.html"
-  to = "/blog/contractor-website-not-getting-leads"
   status = 301
   force = true
 
@@ -1000,20 +933,8 @@
   force = true
 
 [[redirects]]
-  from = "/trades/index.html"
-  to = "/trades/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/trades/hvac.html"
-  to = "/trades/hvac"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/trades/plumbing.html"
-  to = "/trades/plumbing"
+  from = "/book.html"
+  to = "/book"
   status = 301
   force = true
 
@@ -1024,13 +945,168 @@
   force = true
 
 [[redirects]]
+  from = "/contact.html"
+  to = "/contact"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/essentials.html"
+  to = "/essentials"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/faq.html"
+  to = "/faq"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/crm-and-booking.html"
+  to = "/features/crm-and-booking"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/estimates.html"
+  to = "/features/estimates"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/invoices.html"
+  to = "/features/invoices"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/lead-follow-up.html"
+  to = "/features/lead-follow-up"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/marketing-campaigns.html"
+  to = "/features/marketing-campaigns"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/missed-call-text-back.html"
+  to = "/features/missed-call-text-back"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/review-automation.html"
+  to = "/features/review-automation"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/website.html"
+  to = "/features/website"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/how.html"
+  to = "/how"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations.html"
+  to = "/locations"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/edmonton.html"
+  to = "/locations/edmonton"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/leduc.html"
+  to = "/locations/leduc"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/sherwood-park.html"
+  to = "/locations/sherwood-park"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/spruce-grove.html"
+  to = "/locations/spruce-grove"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locations/st-albert.html"
+  to = "/locations/st-albert"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pricing.html"
+  to = "/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/privacy.html"
+  to = "/privacy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/solo.html"
+  to = "/solo"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terms.html"
+  to = "/terms"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/trades/electrical.html"
   to = "/trades/electrical"
   status = 301
   force = true
 
-# --- AI-readable files (generated by gen_md.py; edit gen_md.py, not this block) ---
-# llms.txt is indexable plain text; the .md copies are noindex so they never compete with the HTML pages.
+[[redirects]]
+  from = "/trades/hvac.html"
+  to = "/trades/hvac"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/trades/index.html"
+  to = "/trades/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/trades/plumbing.html"
+  to = "/trades/plumbing"
+  status = 301
+  force = true
+
+# llms.txt can be found; the plain-text copies can't, so they never compete with the pages.
 [[headers]]
   for = "/llms.txt"
   [headers.values]
@@ -1043,7 +1119,19 @@
     X-Robots-Tag = "noindex"
 
 [[headers]]
-  for = "/platform.md"
+  for = "/pricing.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/essentials.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/solo.md"
   [headers.values]
     Content-Type = "text/markdown; charset=utf-8"
     X-Robots-Tag = "noindex"
@@ -1055,55 +1143,7 @@
     X-Robots-Tag = "noindex"
 
 [[headers]]
-  for = "/pricing.md"
-  [headers.values]
-    Content-Type = "text/markdown; charset=utf-8"
-    X-Robots-Tag = "noindex"
-
-[[headers]]
-  for = "/features/missed-call-text-back.md"
-  [headers.values]
-    Content-Type = "text/markdown; charset=utf-8"
-    X-Robots-Tag = "noindex"
-
-[[headers]]
-  for = "/features/lead-follow-up.md"
-  [headers.values]
-    Content-Type = "text/markdown; charset=utf-8"
-    X-Robots-Tag = "noindex"
-
-[[headers]]
-  for = "/trades/hvac.md"
-  [headers.values]
-    Content-Type = "text/markdown; charset=utf-8"
-    X-Robots-Tag = "noindex"
-
-[[headers]]
-  for = "/trades/plumbing.md"
-  [headers.values]
-    Content-Type = "text/markdown; charset=utf-8"
-    X-Robots-Tag = "noindex"
-
-[[headers]]
-  for = "/trades/electrical.md"
-  [headers.values]
-    Content-Type = "text/markdown; charset=utf-8"
-    X-Robots-Tag = "noindex"
-
-[[headers]]
-  for = "/compare/answering-service-vs-missed-call-text-back.md"
-  [headers.values]
-    Content-Type = "text/markdown; charset=utf-8"
-    X-Robots-Tag = "noindex"
-
-[[headers]]
   for = "/faq.md"
-  [headers.values]
-    Content-Type = "text/markdown; charset=utf-8"
-    X-Robots-Tag = "noindex"
-
-[[headers]]
-  for = "/locations.md"
   [headers.values]
     Content-Type = "text/markdown; charset=utf-8"
     X-Robots-Tag = "noindex"
@@ -1121,6 +1161,66 @@
     X-Robots-Tag = "noindex"
 
 [[headers]]
+  for = "/locations.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/features/missed-call-text-back.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/features/lead-follow-up.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/features/estimates.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/features/crm-and-booking.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/features/invoices.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/trades/plumbing.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/trades/hvac.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/trades/electrical.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/compare/answering-service-vs-missed-call-text-back.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
   for = "/blog/stop-losing-jobs-to-missed-calls.md"
   [headers.values]
     Content-Type = "text/markdown; charset=utf-8"
@@ -1132,4 +1232,4 @@
     Content-Type = "text/markdown; charset=utf-8"
     X-Robots-Tag = "noindex"
 
-# --- end AI-readable files ---
+# --- end of the part made by scripts/site/site_files.py ---

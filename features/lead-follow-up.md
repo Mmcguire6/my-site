@@ -1,62 +1,97 @@
-# You did the estimate. Don’t lose the job.
+# You did the estimate. *Don't let it go quiet.*
 
-> NPS Essentials follows up on outstanding estimates automatically, with up to three friendly check-ins that stop when the customer replies. Win more of the jobs you quote.
+> You send the quote. Your customer gets a friendly text in your name 2, 5 and 10 days later. It stops when they answer. In both plans, from $147 CAD a month.
 
-Northern Peak Systems · https://northernpeaksystems.ca/features/lead-follow-up · Markdown copy of the page · Updated 2026-12-22
+Northern Peak Systems · https://northernpeaksystems.ca/features/lead-follow-up · Plain-text copy of the page · Updated 2026-12-29
 
 ---
-NPS Essentials automatically follows up with outstanding estimates, so you don’t have to chase leads or leave money on the table.
 
-- Automatic follow-ups
-- Messages written with you
-- Turn more estimates into paying jobs
+You drove there, you priced it, and then nothing. Your customer gets a friendly text in your name, up to three times over 10 days.
 
-## How many estimates are sitting unanswered?
+- Three follow-ups at most
+- In words that sound like you
+- They stop when your customer answers
 
-You spend hours preparing quotes. But once they’re sent, it’s easy to lose track of who responded, who needs a reminder, and which jobs are still up for grabs.
+No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
 
-- **$42,500** Outstanding Estimates Example data for demonstration purposes
-- **8** Customers Awaiting Follow-Up Example data for demonstration purposes
-- **3** Quotes Over 7 Days Old Example data for demonstration purposes
+In both plans from Northern Peak Systems (NPS)
+
+## How many quotes are sitting out there right now?
+
+You meant to call them Thursday. Then Thursday happened.
+
+- **$13,432.75** still out there
+- **4** customers thinking it over
+- **2** of them already followed up
 
 ## The follow-up happens. Even when you forget.
 
-[NPS Essentials](https://northernpeaksystems.ca/platform) sends up to three friendly check-ins, 2, 5 and 10 days after you send the quote, keeps track of customer responses, and stops automatically when they reply.
+Send the quote the way you do now, by email, on paper, from any app. Then tell us who the quote is for, the job and the amount. The follow-ups go around 10 in the morning, 2, 5 and 10 days later.
 
-## Know exactly where every estimate stands.
+1. Day **2**
 
-See which estimates have been sent, who needs a follow-up, and which jobs are ready to be booked.
+> Your text: Hi Ivy, Mike from Copperlark Plumbing here. Just making sure you got the quote. Any questions I can answer?  
 
-## Every estimate followed up, without you having to remember.
+2. Day **5**
 
-- **Stop chasing quotes manually.** Check-ins go out on their own, 2, 5 and 10 days after you send a quote.
-- **Keep every opportunity organized.** Track outstanding estimates and customer responses in one place.
-- **Stay in control.** Pause a quote’s follow-ups, or move the next one, whenever you like.
+> Your text: Hi Ivy, Copperlark Plumbing here, following up on your quote. Happy to adjust anything or find a time that works for you.  
 
-## Got questions? We’ve got answers.
+3. Day **10**
 
-Everything you need to know about estimate follow-up and how it works with NPS Essentials. For everything else, see [the FAQ](https://northernpeaksystems.ca/faq).
+> Your text: Hi Ivy, last check-in on your quote from Copperlark Plumbing. If you went another way, no worries. Just reply if you'd still like to get it booked.  
 
-**How does the estimate follow-up work?**
+Example, not a real customer
 
-When you send a quote and mark it as sent in the app, its follow-ups start. Friendly check-ins go out 2, 5 and 10 days later, and they stop as soon as the customer replies.
+## See every open quote, *and what they add up to*
 
-**Can I customize the messages?**
+One list, one total. Tap won or lost, and the follow-ups stop.
 
-Yes. We write the messages with you during setup so they sound like your business, and we can change them whenever you like.
+## Three follow-ups at most, *then they stop*
 
-**What if the customer replies?**
+- **They go out for you.** In your name, 2, 5 and 10 days after you send the quote.
+- **Nobody gets pestered.** Never at night, on Sundays or on holidays.
+- **You can hold one back.** Pause a quote's follow-ups, or move the next one.
 
-Their reply lands in [the same inbox as your missed-call texts](https://northernpeaksystems.ca/features/missed-call-text-back), you get an alert on your phone, and the follow-ups stop for that estimate — so nobody gets a reminder after they’ve already answered.
+*In NPS Solo*
 
-**Does it work with my current estimating software?**
+## Write the quote here too
 
-Keep quoting the way you do now. When you send a quote, mark it as sent in the app and the follow-ups start from there; open quotes from before come over with you when you start. Tell us what software you use on the demo and we’ll tell you straight how it fits.
+On Solo you price the job on your phone, send it, and your customer says yes on theirs. An estimate you send from here is already in the follow-ups, so there's nothing to add by hand.
 
-**Will it send too many messages?**
+[See how they say yes](https://northernpeaksystems.ca/features/estimates)
 
-No. Each quote gets three friendly check-ins at most, and they stop as soon as the customer replies.
+## Questions
 
-## You’ve already done the hard part. Let us handle the follow‑up.
+[More on the questions page](https://northernpeaksystems.ca/faq)
 
-Book a free demo and we’ll answer your questions about closing more of the estimates you send. Estimate follow-up is [included in NPS Essentials at $147 a month](https://northernpeaksystems.ca/pricing).
+### How does the estimate follow-up work?
+
+You send the quote the way you do now, then tell us who it's for, the job and the amount. Friendly texts go in your name 2, 5 and 10 days later, and they stop as soon as your customer answers.
+
+### Can I change the words?
+
+Yes. Tell us how you'd say it, and we change them for you.
+
+### What if the customer replies?
+
+You're told on your phone, and the follow-ups stop for that quote. Nobody gets a reminder after they've answered.
+
+### I already have something I quote with. Is that a problem?
+
+No. Keep quoting the way you do now. When a quote goes out, tell us who it's for, the job and the amount, and the follow-ups go from there. On NPS Solo you write the quote on your phone, they approve it online, and there's nothing to add: it's already followed up.
+
+### Will it send too many messages?
+
+No. Three follow-ups at most for each quote, and they stop when your customer answers.
+
+### What if I only have an email for them?
+
+The follow-ups go by text, so they need a mobile number. Without one, the quote stays on your list so you can call.
+
+## You did the hard part. *The follow-up goes out for you.*
+
+It's in both plans. NPS Essentials is $147 CAD a month. NPS Solo is $247 CAD a month. Book a free demo and we'll show you.
+
+No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+
+[Questions first? Read the short answers.](https://northernpeaksystems.ca/faq)

@@ -2,9 +2,10 @@
 
 > Business not showing on Google Maps, or did it disappear? The common causes, from verification to suspensions and your address, and how to fix each one.
 
-Northern Peak Systems · https://northernpeaksystems.ca/blog/why-isnt-my-business-on-google-maps · Markdown copy of the post · Published July 16, 2026 · Updated December 22, 2026 · 10 min read
+Northern Peak Systems · https://northernpeaksystems.ca/blog/why-isnt-my-business-on-google-maps · Plain-text copy of the guide · Published <time datetime="2026-07-16">July 16, 2026</time> · Updated <time datetime="2026-12-29">December 29, 2026</time>
 
 ---
+
 When someone in your town searches "roofer near me" or "furnace repair Edmonton," Google shows a map with a few businesses pinned on it. That map pack is often the first thing a homeowner sees, and the businesses in it are the first ones they call.
 
 So if you're not on Google Maps, you're nearly invisible to the customers closest to you. Here's why it happens, and how to fix it.
@@ -60,7 +61,7 @@ A profile with just a name and phone number looks abandoned next to one with pho
 
 ### 5. Get reviews steadily, not in bursts
 
-Google says more reviews and positive ratings can help your local ranking ([Google, checked Dec 2026](https://support.google.com/business/answer/7091)), and reviews are what homeowners judge you on. In BrightLocal's 2026 Local Consumer Review Survey, **68% of consumers said they'll only use a business with four or more stars**, up from 55% in 2025 ([BrightLocal, 2026](https://www.brightlocal.com/research/local-consumer-review-survey/)). Build a habit of asking every happy customer, and make it one tap: a short link you text them when the job's done. Steady and recent beats a big pile of old. See [Reputation Management](https://northernpeaksystems.ca/features/review-automation).
+Google says more reviews and positive ratings can help your local ranking ([Google, checked Dec 2026](https://support.google.com/business/answer/7091)), and reviews are what homeowners judge you on. In BrightLocal's 2026 Local Consumer Review Survey, **68% of consumers said they'll only use a business with four or more stars**, up from 55% in 2025 ([BrightLocal, 2026](https://www.brightlocal.com/research/local-consumer-review-survey/)). Build a habit of asking every happy customer, and make it one tap: a short link you text them when the job's done. Steady and recent beats a big pile of old. See [Google review requests](https://northernpeaksystems.ca/features/review-automation).
 
 ### 6. Back your listing with a website that has real local pages
 
@@ -82,9 +83,9 @@ In order of impact:
 
 Ranking on Google Maps isn't luck. It's a checklist most local businesses never finish. Finish it, and you give yourself a real shot at being one of the few businesses the whole town sees first.
 
-## How Northern Peak Systems helps trades across Canada get found
+## How Northern Peak Systems helps trades get found
 
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades. [NPS Essentials](https://northernpeaksystems.ca/platform) includes a website built and looked after for you, with your services and the towns you serve on its pages to back up your listing, and [Reputation Management](https://northernpeaksystems.ca/features/review-automation) sends those review requests for you after every job. Getting found only pays off if you answer, so when Maps sends you a call you can't take, the caller gets [a text back in seconds](https://northernpeaksystems.ca/features/missed-call-text-back). Here's how to [stop losing jobs from missed calls](https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls), and what's in the plan on our [pricing page](https://northernpeaksystems.ca/pricing). Pricing and setup questions are answered in [the FAQ](https://northernpeaksystems.ca/faq).
+Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan. Both plans include a website with your services and the towns you serve on it, and [one tap that asks a happy customer for a Google review](https://northernpeaksystems.ca/features/review-automation). When Maps sends you a new caller and you can't pick up, they get [a text back](https://northernpeaksystems.ca/features/missed-call-text-back). Here's how to [stop losing jobs from missed calls](https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls). What's in each plan is on our [pricing page](https://northernpeaksystems.ca/pricing). Pricing and setup questions are answered in [the FAQ](https://northernpeaksystems.ca/faq).
 
 ## Frequently asked questions
 

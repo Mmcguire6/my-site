@@ -1,93 +1,83 @@
-# How we set you up, *step by step.*
+# You fill in a short list. *We do the setup.*
 
-> Book a free demo, sign up with nothing to pay today, and we set up your line and build your website with you: missed-call text-back, quote follow-up and review requests. Your 14 days start when your office line goes live.
+> Pick a plan with nothing to pay today, or see a free 15-minute demo first. We set up your line and build your website. Your 14 days start when your office line goes live.
 
-Northern Peak Systems · https://northernpeaksystems.ca/how · Markdown copy of the page · Updated 2026-12-22
+Northern Peak Systems · https://northernpeaksystems.ca/how · Plain-text copy of the page · Updated 2026-12-29
 
 ---
-No long sales process and no complicated onboarding. Book a free demo, sign up with nothing to pay today, and we set up your line, build your website with you, get you live, and keep it sharp.
 
-## What happens on *the call?*
+Pick a plan, with nothing to pay today, or book a free demo first. We set up your line and build your website with you.
 
-01
+No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
 
-**See how it works**
+## Five steps *to your line going live.*
 
-A free 15-minute demo over Google Meet: how it [texts back missed calls](https://northernpeaksystems.ca/features/missed-call-text-back), [follows up on estimates](https://northernpeaksystems.ca/features/lead-follow-up) and asks for reviews, with your questions answered as we go.
+You do the short list. We do the rest with you.
 
-02
+1. **Pick a plan, $0 today.** Choose NPS Essentials or NPS Solo. You confirm your email, create your password and save a card. Nothing is charged. Want to see it first? [Book a free 15-minute demo](https://northernpeaksystems.ca/book) over Google Meet (a video call, on your phone or computer). [**NPS Essentials** $147 CAD a month](https://northernpeaksystems.ca/essentials) [**NPS Solo** $247 CAD a month](https://northernpeaksystems.ca/solo)
+2. **Tell us about the business.** A short list, from your phone: your details, your hours, your services and your Google listing. For your website, send us your logo and photos.
+  - Your details
+  - Your hours
+  - Your services
+  - Your Google listing
+  - Your logo and photos
 
-**Get straight answers**
+· In NPS Solo **On Solo, bring these too**
 
-Ask us anything. We answer your questions and tell you straight if it fits your business — no pressure, no awkward sales pitch.
+  - Your price list
+  - Your GST number
+  - The email or mobile your customers send e-transfers to
 
-03
+You can get estimates and invoices ready while we set you up. They go out once your office line is live.
 
-**No lock-in**
+3. **We set it up with you.** You say yes to your local business number. We set up the texts your customers get and build your website, then walk you through it and make your changes. Example, not a real business
+4. **Your office line goes live.** That's the local business number we set up for you. It rings your cell. Going live is day 1 of your 14 days. We email you that day, and again before your first charge. Cancel before the 14 days end and you pay nothing.
+5. **Try it with a friend's phone.** Once your line is live, ask someone who has never called the new number to ring it, and don't pick up. You'll see the text they get and their reply on your phone.
 
-Ready to go? We send you a sign-up link and you save a card: nothing is charged until 14 days after your office line goes live. Then [one flat price](https://northernpeaksystems.ca/pricing), monthly or yearly — no setup fee, no contract, cancel any time.
+> Your text: Hey, it's Mike with Copperlark Plumbing. Sorry I missed your call. What can I help you with? Reply STOP to opt out.  
+> Their text: We want to add a bathroom in the basement. Can I send you a picture? Example, not a real customer  
 
-## Five steps from a free demo *to booked jobs.*
+## What do I have *on day one?*
 
-Every setup follows the same simple path — from the demo to your office line going live.
+NPS Essentials is $147 CAD a month. NPS Solo is $247 CAD a month.
 
-1
+*In both plans*
 
-### Book a free demo
+- **New callers hear from you anyway:** One text, in your name, when you can't pick up.
+- **The follow-ups go out for you:** Up to three texts in your name over 10 days, and they stop when your customer answers.
+- **One tap when the job's done:** Your customer gets your Google link, later in the daytime.
+- **Calls, texts and website messages in one list:** On your phone or computer.
+- **A local number that rings your cell:** You keep the number you have.
+- **A website built for you:** We build it, keep it running and make reasonable changes.
+- **Our team is there after setup:** Reply to any of our emails.
 
-A free 15-minute demo over Google Meet. We show you how it works for your business, answer your questions and tell you straight if it fits. No runaround and no jargon.
+*In NPS Solo*
 
-2
+### Estimates and invoices from your phone
 
-### Sign up, $0 today
+They say yes on theirs, and you see who still owes you.
 
-If it’s a fit, we send you a sign-up link. You confirm your email, create your password and save a card. Nothing is charged.
+## What happens *on the free demo?*
 
-3
+- **See one job, step by step.** A free 15-minute demo over Google Meet, from the first call to what the job left you.
+- **Ask us anything.** We tell you which plan fits, or if neither does. No pressure.
+- **Nothing locks you in.** No setup fee, no contract, and nothing charged until 14 days after your office line goes live.
 
-### Set up
+## Two plans. *No surprises.*
 
-You fill in a short setup list: your details, your hours, your services and your Google listing. For your website, send us your logo and photos. We never ask for passwords.
-
-4
-
-### We set you up
-
-We set up your dedicated local business number and the texts that go out when you miss a call or send a quote, and we build your website with you. Then we walk you through it and make your changes. We handle the tech, so you never have to.
-
-5
-
-### Go live, then 14 days
-
-Your office line goes live, so no lead slips through the cracks. Your 14 days start when your office line goes live. We email you that day, and again before your first charge, and if you cancel before the 14 days end you pay nothing. And launch is the starting line, not the finish — with ongoing support, we keep tuning what’s working and fixing what isn’t as your business grows.
-
-## What do I get with *NPS Essentials?*
-
-[NPS Essentials](https://northernpeaksystems.ca/platform) includes all of it for one flat $147 a month (or $1,470 a year), and every piece works together.
-
-**Missed-call text-back** Every call you miss gets a text back in seconds, so the caller waits for you instead of calling the next name.
-
-**Estimate follow-up** Every quote you send gets up to three friendly check-ins over 10 days, and they stop as soon as the customer replies.
-
-**Review requests** After every finished job, the customer gets a text with your Google review link.
-
-**One inbox** Every call, text and website inquiry in one inbox, on your phone or computer.
-
-**Your business number** A dedicated local business number for calls and texts, while you keep your existing phone number.
-
-**Your website** A website built and looked after for you, with its inquiries straight to your phone.
-
-**Hosting & security** Hosting, SSL, backups and updates, all handled.
-
-**Ongoing support** Changes to your website when you ask, and a real person to call when you need one.
-
-## One flat plan. *No surprises.*
-
-- **No setup fee.** NPS Essentials is one flat $147 a month for everything, or $1,470 a year. No GST added.
-- **No contracts.** Cancel any time — stay because it works, not because you’re locked in.
+- **No setup fee.** NPS Essentials is $147 CAD a month. NPS Solo is $247 CAD a month.
+- **No contract.** Cancel any time. Stay because it works.
 - **No charge today.** Your 14 days start when your office line goes live. We handle the setup with you.
-- **Direct support.** You work directly with the team building it — no call centres, no runaround.
+- **One team.** The people who set you up are the people who answer your emails.
 
-## Questions first? *Let’s talk.*
+[Compare plans](https://northernpeaksystems.ca/pricing#plans)
 
-Book a free demo and we’ll answer your questions and tell you straight if it fits your business. [The FAQ](https://northernpeaksystems.ca/faq) covers the most common ones.
+Prices are in Canadian dollars. We don't charge GST or HST today. Provincial sales tax is added in B.C., Saskatchewan and Manitoba.
+
+## Questions first? *Ask us.*
+
+Book a free demo, or read the short answers.
+
+No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+
+[Questions first? Read the short answers.](https://northernpeaksystems.ca/faq)

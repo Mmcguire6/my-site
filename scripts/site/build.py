@@ -4,6 +4,8 @@
     python scripts/site/build.py                     every page and the stylesheet
     python scripts/site/build.py features-a          one group of pages (and the stylesheet)
     python scripts/site/build.py css                 the stylesheet only
+                                                     (each of these also makes sitemap.xml, the .md copies and llms.txt:
+                                                     see site_files.py)
     python scripts/site/build.py --list              the groups
 
     python scripts/site/build.py --out D:/tmp/try --where five --signup-closed
@@ -68,6 +70,13 @@ def main() -> int:
             traceback.print_exc()
             failed.append(g)
     K.build_css()
+    if not a.out or not a.groups:  # sitemap, plain-text copies, llms.txt and the made part of netlify.toml
+        print("site files")
+        try:
+            importlib.import_module("site_files").build()
+        except Exception:
+            traceback.print_exc()
+            failed.append("site files")
     K.check_links()
     print(f"stylesheet joined ({', '.join(K.CSS_FIRST + K.CSS_GROUPS + K.CSS_LAST)})")
     for w in K.WARNINGS:

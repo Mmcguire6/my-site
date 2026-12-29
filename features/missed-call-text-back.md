@@ -1,63 +1,112 @@
-# Missed a call? The caller gets a text back in seconds.
+# Can't pick up? *New callers get a text back from you.*
 
-> Can’t answer? NPS Essentials texts every missed caller back within seconds, starts the conversation and keeps the inquiry organized, so no job slips away.
+> Can't pick up? New callers get a text from your business asking what they need, and their answer comes to your phone. In both plans, from $147 CAD a month.
 
-Northern Peak Systems · https://northernpeaksystems.ca/features/missed-call-text-back · Markdown copy of the page · Updated 2026-12-22
+Northern Peak Systems · https://northernpeaksystems.ca/features/missed-call-text-back · Plain-text copy of the page · Updated 2026-12-29
 
 ---
-When you can’t answer, NPS Essentials instantly texts the caller, starts a conversation, and keeps their inquiry organized — so you never lose a potential job.
 
-- Instant text-back
-- Real conversations
-- Jobs get booked
+You're under a sink and somebody new calls. The text asks what they need, in your business's name. You read the answer when your hands are clean.
+
+- A text in your name
+- Their answer on your phone
+- You keep the number you have
+
+No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+
+In both plans from Northern Peak Systems (NPS)
 
 ## How does missed-call text-back work?
 
-When you can’t pick up, the caller gets a text back automatically and the conversation lands in your inbox, so you can reply or book them when you’re free. [NPS Essentials](https://northernpeaksystems.ca/platform) handles the follow-up for you in seconds.
+When a new caller can't reach you, they get a text from your business asking what they need. Their answer comes to your phone, so you know what the job is before you call back. It works from a local business number that rings the cell you already carry.
 
-1. **1. Missed call** A potential customer calls your business and you can’t answer.
-2. **2. Automatic text** We instantly send a personalized text to the caller.
-3. **3. Conversation** The customer replies and the conversation lands in your inbox, ready for you to pick up.
-4. **4. Job gets booked** You (or your team) respond, [provide a quote](https://northernpeaksystems.ca/features/lead-follow-up), and turn the inquiry into a paying job.
+1. **You can't pick up.** They hear a voicemail greeting in your business's name.
+2. **They get a text.** If they're new and on a Canadian mobile, it asks what they need.
+3. **They tell you.** What they need, where, and how urgent, in their own words. They can send a photo too.
+4. **You call back ready.** You already know what the job is.
 
-## Every missed call shows up in your inbox.
+You miss the call…
 
-Text responses, call details, and customer information are automatically added to your dashboard in NPS Essentials — so nothing slips through the cracks.
+> Your text: Hey, it's Mike with Copperlark Plumbing. Sorry I missed your call. What can I help you with?  
+> Their text: No hot water since this morning. 14 Birch Crescent. Can someone come today?  
+> Your text: I can be there at 3. Does that work?  
 
-- See every missed call and text conversation
-- Keep customer details organized
-- Respond from your phone or computer
+…they hear from you anyway.
 
-## Every minute you wait, the lead gets colder.
+## Who gets the text, *and who doesn't*
 
-When someone reaches out, the clock starts. [The research on lead response](https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls) is clear: the faster you get back to them, the better your odds of a real conversation — and of winning the work.
+|  | What they get | What you get |
+|---|---|---|
+| Somebody new, on a Canadian mobile | **Your voicemail greeting, then a text** | Told at once, and their answer when it comes |
+| A customer you already have | Your voicemail greeting | Told they called |
+| Your supplier or your family, once you've marked them | Your voicemail greeting, and no "sorry I missed you" text | Told they called |
+| A landline or a hidden number | Your voicemail greeting. Nobody can text those. | Told they called, with the number if there is one |
+| A U.S. number, or somebody who hangs up in the first few seconds | No text | Told they called |
 
-## Every missed caller gets a reply, even when you’re on a job.
+## The flood *stands out*
 
-- **Faster Response Times** Customers get an instant reply, even when you’re on the job.
-- **More Booked Jobs** Start conversations that turn into real revenue.
-- **Save Time** No more checking voicemails or manually following up.
+Somebody with a flood, a burst pipe or no heat gets the same text. Their answer reaches you marked urgent, and we tell you again after 10 minutes if you haven't looked.
 
-## Got questions? We’ve got answers.
+It isn't a live answer. If somebody smells gas, they should call the gas utility or 911 first.
 
-Pricing, contracts and setup time are covered in [the FAQ](https://northernpeaksystems.ca/faq). Weighing it against an answering service? [Read the comparison](https://northernpeaksystems.ca/compare/answering-service-vs-missed-call-text-back).
+## You hear about *every call you miss.*
 
-**What does the text message say?**
+Voicemails, texts and hidden numbers too. Whoever is waiting on you stays at the top of your list until you answer.
 
-Whatever fits your business. A typical one reads: “Hi! Thanks for calling [your business] — sorry we missed you. How can we help?” We write it with you during setup so it sounds like you, not a robot.
+- Play the voicemail on your phone
+- Text back from your phone or computer
+- Calls, texts and photos with one customer, together
 
-**Can I customize the message?**
+## of calls to home services businesses go unanswered
 
-Yes. We write it with you during the build so it sounds like your business, and we can change the wording whenever you like.
+You're not the only one under a sink.
 
-**What if the customer replies?**
+[Invoca, 2024](https://invoca.com/blog/how-much-missed-sales-calls-cost-home-services-businesses), US data.
 
-Their reply lands in your inbox in NPS Essentials and you get an alert on your phone, so you can pick up the conversation right away. The call, the texts and their details stay together on the customer’s record.
+## What changes *for you*
 
-**Do I need to answer the texts myself?**
+- **New callers hear from you anyway.** Even at 2 a.m.
+- **You call back ready.** You know what they need and where.
+- **You're not checking all day.** Your phone tells you when somebody needs you.
 
-The first text goes out automatically, within seconds of the missed call. After that, you or anyone on your team can reply from the app on your phone or from a computer — whoever is free.
+[Read: how to stop losing jobs to missed calls](https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls) [Answering service vs text-back](https://northernpeaksystems.ca/compare/answering-service-vs-missed-call-text-back)
 
-## Stop losing jobs. Book a free demo.
+## Questions
 
-Book a free demo and we’ll answer your questions about how NPS Essentials fits your business.
+[More on the questions page](https://northernpeaksystems.ca/faq)
+
+### What does the text message say?
+
+It says who you are and asks what they need. For example: "Hey, it's Mike with Copperlark Plumbing. Sorry I missed your call. What can I help you with?" The first one also tells them how to stop.
+
+### Can I change what it says?
+
+Yes. Tell us how you talk, and we change the words for you.
+
+### What if the customer replies?
+
+It comes to your phone, and you text back or call. The call, the texts and any photos stay together.
+
+### Do I need to answer the texts myself?
+
+The first one goes for you. After that it's you, from your phone or a computer.
+
+### Does everyone who calls get a text?
+
+New callers do, if they rang from a Canadian mobile and didn't hang up right away. People you already know get your voicemail instead, and you're told they called. Nobody can text a landline or a hidden number, so for those you get the alert and can call back.
+
+### What happens in a real emergency?
+
+A text isn't a live answer, so the caller is waiting on you. If they write that there's a flood, a burst pipe or no heat, it reaches you marked urgent, and we tell you again after 10 minutes if you haven't looked. Anyone who smells gas should call the gas utility or 911 before anything else.
+
+### What happens when a customer texts STOP?
+
+They get no more texts from your number, not even ones you type, unless they text START. Visit and invoice reminders stop too. You can still call them, or email an estimate or invoice yourself.
+
+## See what your callers *would get.*
+
+Book a free demo and we'll show you on the screen. It's in both plans: NPS Essentials is $147 CAD a month, NPS Solo is $247 CAD a month.
+
+No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+
+[Questions first? Read the short answers.](https://northernpeaksystems.ca/faq)

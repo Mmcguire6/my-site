@@ -1,49 +1,35 @@
-# Let’s get you *more booked jobs.*
+# Tell us *what's eating your evenings.*
 
-> Tell us about your business and goals. We
+> Tell us what's eating your evenings: calls, quotes, invoices, or all three. Our team writes back and tells you straight if we can help.
 
-Northern Peak Systems · https://northernpeaksystems.ca/contact · Markdown copy of the page · Updated 2026-12-22
+Northern Peak Systems · https://northernpeaksystems.ca/contact · Plain-text copy of the page · Updated 2026-12-29
 
 ---
-Tell us about your business and what you’re looking to achieve. We’ll look at your website, how calls reach you and your goals, and come back with recommendations and a clear plan.
+
+Calls you can't answer, quotes that go quiet, invoices you haven't sent. Tell us how you do it now, and we'll tell you straight if we can help.
 
 - No obligation
-- A free demo
-- Clear recommendations and next steps
-- Usually responds within one business day
+- A free 15-minute demo if you want one
+- Our team answers as soon as we can
 
-## Send a *note.*
+## Send a note.
 
-Anything you can share helps — what you do, what you’re working on, and what you’re hoping to achieve.
+Your trade, and what you'd like off your plate. A line or two is plenty.
 
-## From note to *your line going live.*
+## What happens next
 
-Here’s what happens after you reach out — no mystery, no waiting in the dark.
+1. **We write back.** Our team reads your note and answers by email, with a question or two if we need them.
+2. **You see one job, step by step.** A free 15-minute demo over Google Meet, if you want it.
+3. **You pick a plan, or you don't.** $147 or $247 CAD a month, no setup fee. No charge today. Your 14 days start when your office line goes live.
 
-1
+## Rather call or email?
 
-**A direct *reply.***
+Either one works.
 
-Within one business day, you’ll get a personal email back — no auto-replies. We’ll ask a few quick questions to learn more about your goals.
+[Phone **(587) 200-5649** A computer voice may answer and take a message. The call may be recorded.](tel:+15872005649) [Email **matt@northernpeaksystems.ca**](mailto:matt@northernpeaksystems.ca)
 
-2
+## Ready to see it? *Book a free demo.*
 
-**A real *conversation.***
+We'll take a job like yours from the first call to the end.
 
-A free 15-minute demo over Google Meet. We answer your questions and tell you straight if it fits your business.
-
-3
-
-**Sign up, set up, *go live.***
-
-Ready to go? We send you a sign-up link: you save a card, and nothing is charged today. You fill in a short setup list, and we set up your line and build your website with you. Your 14 days start when your office line goes live. One flat price, no setup fee.
-
-## Find us *elsewhere.*
-
-Prefer a different way to connect? Reach out anytime — every message gets a personal reply.
-
-[Phone **(587) 200-5649**](tel:+15872005649) [Email **matt@northernpeaksystems.ca**](mailto:matt@northernpeaksystems.ca) [LinkedIn **linkedin.com/in/matthew-mcguire**](https://www.linkedin.com/in/matthew-mcguire-44666b389)
-
-## Ready to book your free demo?
-
-Book a free demo and we’ll answer your questions and tell you straight if it fits your business.
+[Compare plans](https://northernpeaksystems.ca/pricing#plans)

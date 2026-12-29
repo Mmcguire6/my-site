@@ -1,164 +1,162 @@
-# Every missed call texted back. Every lead *followed up.*
+# Run your business *from the jobsite.*
 
-> Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies.
+> Manage missed calls and quote follow-ups with NPS Essentials. Choose NPS Solo for estimates, scheduling and invoicing. Both plans include a managed website.
 
-Northern Peak Systems · https://northernpeaksystems.ca · Markdown copy of the page · Updated 2026-12-27
+Northern Peak Systems · https://northernpeaksystems.ca · Plain-text copy of the page · Updated 2026-12-29
 
 ---
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies.
 
-- **Capture** Every missed call texted back in seconds
-- **Convert** Up to three follow-ups on every estimate
-- **Retain** Every finished job followed by a review request
-- **Attract** A fast website so nearby customers find you
+Catch missed calls and follow up on quotes with **NPS Essentials**. Add estimates, scheduling and invoicing with **NPS Solo**.
 
-Built for trades like yours
+- 14-day free trial
+- No setup fee
+- Cancel anytime
 
-- Plumbing
-- HVAC
-- Electrical
-- Roofing
-- Landscaping
+Your 14 days start when your office line goes live. Then $147 or $247 CAD a month.
 
-One flat price. No setup fee.
+## One bathroom job, step by step
 
-## What happens when I miss a call?
+*In both plans*
 
-[The caller gets a text back in seconds.](https://northernpeaksystems.ca/features/missed-call-text-back) Whether you’re on a jobsite or finished for the day, NPS Essentials starts the conversation and keeps their inquiry organized. Here’s [how trades stop losing jobs to missed calls](https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls).
+### A new customer calls while you're working
 
-- **Instant Missed-Call Recovery** Customers receive a text when you can’t answer.
-- **Turn Inquiries Into Conversations** Start a real conversation within seconds.
-- **Every Reply Comes to You** Their reply lands in your inbox and alerts your phone, so you can call back first.
+You can't pick up. NPS texts the caller back and asks what they need.
 
-## Every estimate gets up to three follow‑ups over 10 days.
+[See what your callers get](https://northernpeaksystems.ca/features/missed-call-text-back)
 
-Turn more outstanding estimates into paying jobs with [friendly follow-ups](https://northernpeaksystems.ca/features/lead-follow-up) that keep your business top of mind.
+> Your text: Hey, it's Mike with Copperlark Plumbing. Sorry I missed your call. What can I help you with? Reply STOP to opt out.  
+> Their text: We want to add a bathroom in the basement. Can I send you a picture?  
 
-- **Follow-Ups That Go Out for You** Up to three friendly check-ins, 2, 5 and 10 days after the quote.
-- **More Estimates Turned Into Jobs** Recover opportunities that would otherwise go cold.
-- **Track Every Estimate** See exactly where each quote stands, in one list.
+*In NPS Solo*
 
-## Your website’s inquiries land in the same inbox as your calls and texts.
+### Give them a quote they can approve on their phone
 
-A fast website built for your trade, with every form and call in one inbox.
+[See how they say yes](https://northernpeaksystems.ca/features/estimates)
 
-- **Built for Home Service Businesses** Designed to convert visitors into real inquiries.
-- **Optimized for Local Search** Built to help you get found by customers in your area.
-- **Straight to Your Inbox** Every form, call and text goes straight into your [NPS Essentials](https://northernpeaksystems.ca/platform) inbox.
+*In both plans*
 
-## Every inquiry, call and quote in one list.
+### Follow up while the quote is still fresh
 
-Every inquiry, conversation and estimate organized in one place — so you always know where your next opportunity stands.
+Not everyone answers right away. NPS checks in by text up to three times, on days 2, 5 and 10. When your customer texts back, the follow-ups stop and you take over.
 
-- **All Leads in One Inbox** Calls, texts and website inquiries.
-- **Track Every Lead** See who’s new, who has a quote and who’s booked.
-- **Bring Your Customers With You** Your past customers and open quotes come with you.
-- **Complete Customer History** See past jobs, estimates and all communication.
+[See what the follow-ups say](https://northernpeaksystems.ca/features/lead-follow-up)
 
-## After every job, the customer gets a text asking for a Google review.
+Day 2. Ivy hasn't answered yet.
 
-Turn finished projects into five-star reviews with a review request after every job and two friendly reminders — so more happy customers find and choose your business.
+> Your text: Hi Ivy, Mike from Copperlark Plumbing here. Just making sure you got the quote. Any questions I can answer?  
 
-- **A Request After Every Job** Mark the job done and the customer gets a friendly text with your Google link.
-- **Easy One-Tap Review** A direct link makes leaving a review simple.
-- **More Visibility & Trust** Showcase real customer reviews and help more local customers find you.
+*In NPS Solo*
 
-## Built for plumbers, HVAC, electricians, roofers and other trades.
+### Put the approved work on your schedule
 
-From independent contractors to growing service companies, NPS Essentials keeps your leads, customer conversations, quotes and follow-ups in one place.
+When you're heading over, tap "On my way" to let them know.
 
-- **Built for Home Services** Purpose-built for contractors and service businesses.
-- **Across Canada** Working with trades across Canada.
-- **Made for 1–5 truck businesses.** Designed for owner-operated companies and growing crews.
-- **Roofers** More leads. More estimates. More roofs.
-- [**Electricians**](https://northernpeaksystems.ca/trades/electrical) Fill your schedule with high‑quality jobs.
-- [**Plumbers**](https://northernpeaksystems.ca/trades/plumbing) Turn more inquiries into booked service calls.
-- **Carpenters & Builders** Keep a steady pipeline of new projects.
-- [**HVAC**](https://northernpeaksystems.ca/trades/hvac) Get more installs, maintenance and service calls.
-- **Landscaping** Bring in more seasonal and recurring work.
-- **Concrete** More quote requests for patios, driveways and more.
-- **Handyman Services** A simple way to get more local jobs.
-- Painting
-- Pest Control
-- Fencing
-- Pressure Washing
-- Tree Services
-- Windows & Doors
-- And Many More
+[See how a visit goes](https://northernpeaksystems.ca/features/crm-and-booking)
 
-**Don’t see your trade?** NPS Essentials works for a wide range of home-service businesses.
+*In NPS Solo*
 
-## Five steps from a free demo to your first texted-back call.
+### Send the invoice before you start the truck
 
-Book a free demo first. We do the setup and launch it with you, and you pay nothing until your office line has been live for 14 days.
+Record a deposit or payment you've received and see the balance.
 
-1. **Book a Free Demo** A free 15-minute demo over Google Meet. We answer your questions and show you how it works for your business.
-2. **Sign Up, $0 Today** If it’s a fit, we send you a sign-up link. You create your password and save a card. Nothing is charged.
-3. **Set Up & Build** You fill in a short setup list. We set up your dedicated local business number and build your website, then walk you through it and make your changes.
-4. **Go Live** Your 14 days start when your office line goes live. We email you that day, and again before your first charge.
-5. **Grow & Scale** A monthly report shows your calls, quotes and reviews, and we help you turn more leads into booked jobs — so you can focus on doing the work you love.
+[See how you get paid](https://northernpeaksystems.ca/features/invoices)
 
-Ask us anything on a free demo before you commit.
+*In NPS Solo*
 
-## We’ve got answers.
+### See what the job earned after costs
 
-Check out [our FAQ](https://northernpeaksystems.ca/faq) for answers to the most common questions.
+$2,006
 
-**What do I actually get for $147?**
+Enter your parts, other costs and hours, and see what's left before tax.
 
-Missed calls texted back, quotes followed up, Google review requests, website inquiries straight to your phone, a dedicated local business number, a monthly report, and a website built and looked after for you. That’s NPS Essentials: $147 a month, or $1,470 a year. No setup fee, no contract, cancel any time. [See pricing](https://northernpeaksystems.ca/pricing).
+[See what goes into it](https://northernpeaksystems.ca/features/invoices#what-it-made)
 
-**When am I charged?**
+*In both plans*
 
-Not when you sign up. You save a card, and nothing is charged until 14 days after your office line goes live. We email you the day your line goes live, and again before your first charge.
+### Ask for the Google review without the awkward part
 
-**Do I have to sign a contract?**
+Tap "Job done" and NPS texts your customer your Google review link.
 
-No. Pay monthly or yearly, cancel any time (your plan runs to the end of the period you’ve paid for), and you keep your domain and your customer list.
+[See what your customer gets](https://northernpeaksystems.ca/features/review-automation)
 
-**What happens to my current phone number and website?**
+> Your text: Hi Ivy, thanks for choosing Copperlark Plumbing! If you have 30 seconds, a quick Google review would really help a small local business: your Google review link Anything not right? Reply here and I'll fix it.  
 
-You get a dedicated local business number for calls and texts, and you keep your existing phone number. If you like, we can help you forward missed calls from your existing number to your business number, so those callers get a text back too. Already have a website? We’ll build you a new one as part of NPS Essentials. Your current one stays up until you’ve seen the new one and said yes, and you keep your web address.
+One made-up job, not a real customer. New callers get the text if they rang from a Canadian mobile and didn't hang up right away. People you already know get your voicemail, and you're told they called. The $2,006 is what's left after the costs entered for this job. It doesn't account for business expenses you haven't included.
 
-**How long does setup take?**
+## Two plans. Two prices. That's all of it.
 
-After you sign up, you fill in a short setup list, then we set up your line and build your website with you and walk you through it. Your 14 days start when your office line goes live. You never pay for setup time.
+- **$0** charged today, and no setup fee
+- **14 days** free, from the day your office line goes live
+- **0** contracts. Cancel any time
 
-**When will I see results?**
+## Which plan fits the way you work?
 
-From the day your line goes live, every missed call gets a text back within seconds and every lead gets followed up. How many turn into customers depends on your volume and your market — and we’ll be honest about that instead of promising the moon.
+### NPS Essentials
 
-## Everything you need. One simple price.
+Take follow-ups off your plate
 
-No per-call fees, no surprise invoices, no long-term contract — just one flat price for everything in NPS Essentials.
+$147 CAD a month or $1,470 a year
 
-- No per-call fees
-- No setup fees
-- Local business number included
-- Cancel any time
+Keep writing quotes and invoices the way you do today. Mark a quote as sent and NPS checks in with your customer by text.
 
-Prefer yearly? **$1,470 a year**, two months free. [See pricing →](https://northernpeaksystems.ca/pricing#plans)
+- A website, built and looked after for you
+- A local business number (your office line) and one inbox
+- Missed-call texts for new callers
+- Quote follow-ups
+- Google review requests
 
-NPS Essentials
+[Explore Essentials](https://northernpeaksystems.ca/essentials)
 
-**$147** /month
+### NPS Solo
 
-Missed calls texted back, quotes followed up, review requests, website inquiries to your phone, and a website built and looked after for you.
+Run the job from your phone
 
-**No charge today.** Your 14 days start when your office line goes live.
+$247 CAD a month or $2,470 a year
 
-In CAD, no GST added · No setup fee · No contract
+Start with everything in Essentials. Build the estimate, get it approved, book the visit and send the invoice.
 
-## Ready to stop losing jobs to missed calls?
+- **Everything in Essentials**
+- Estimates your customer approves online
+- Visits, reminders, notes and photos
+- Invoices and payment tracking
+- What each job made you
 
-We’ll build your website and set up the text-backs, quote follow-ups and review requests that help more homeowners find you and choose you.
+[Explore Solo](https://northernpeaksystems.ca/solo)
 
-**Websites & SEO** Get found and turn visitors into calls.
+No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first. With Solo, going live is also when you can start sending estimates and invoices.
 
-**Follow-Up** Missed calls and estimates followed up.
+Prices are in Canadian dollars. We don't charge GST or HST today. Provincial sales tax is added in B.C., Saskatchewan and Manitoba.
 
-**Reputation Management** More 5-star Google reviews.
+For trades in B.C., Alberta, Saskatchewan, Manitoba, Ontario, New Brunswick, Nova Scotia and P.E.I.
 
-**Lead Management** Every lead in one place.
+[See everything in each plan](https://northernpeaksystems.ca/pricing)
 
-No charge today We handle the setup 14 days from go-live
+### What you should know first
+
+- Your customers can't pay by card through NPS. They pay you by e-transfer, cash or cheque.
+- One login, for you. There are no logins for a crew.
+- Nobody answers your calls for you. Your cell rings. If you miss it, the caller can leave a voicemail, and most new callers on a mobile get a text.
+
+*In both plans*
+
+## A website you don't have to look after
+
+We build your website, keep it running and send new inquiries straight to your phone. Already have a site? It stays up until you've seen the new one and approved the switch.
+
+[See example websites](https://northernpeaksystems.ca/features/website)
+
+## We'll set it up with you
+
+1. **Show us how you work.** Once you've picked a plan, tell us where your calls go, how you quote and what you never get around to.
+2. **Bring your customers and open quotes.** We bring them in with you, set up your local business number and start on your website.
+3. **Try it with a friend's phone.** Once your line is live, ask someone who has never called the new number to ring it, and don't pick up. You'll see the text they get and their reply on your phone.
+
+[How it starts, step by step](https://northernpeaksystems.ca/how)
+
+## See it on a job like yours
+
+Bring an example of a job you do often. In 15 minutes over Google Meet (a video call, on your phone or computer), we'll show you what the customer sees and what lands on your phone.
+
+No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
+
+[Questions first? Read the short answers.](https://northernpeaksystems.ca/faq)
