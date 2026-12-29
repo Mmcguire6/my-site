@@ -72,8 +72,8 @@ p{text-wrap:pretty}
 .mega-in{display:grid;gap:40px;padding:34px 0 38px}
 .mega-plans{grid-template-columns:1fr 1fr minmax(280px,.8fr)}
 .mega-list{grid-template-columns:minmax(260px,.8fr) 2fr}
-.mega-h{font:700 22px/1.15 var(--display);letter-spacing:0}
 .mega p{color:var(--ink-2);font-size:15px;margin-top:8px}
+.mega .mega-h{font:700 26px/1.02 var(--display);letter-spacing:0;text-transform:uppercase;text-wrap:balance;color:var(--ink);margin:0}
 .mega ul{margin-top:12px}
 .mega-list ul{display:grid;grid-template-columns:1fr 1fr;gap:2px 24px;margin:0}
 .mega li a{display:block;padding:9px 12px;margin:0 -12px;border-radius:10px;text-decoration:none}
@@ -110,7 +110,8 @@ p{text-wrap:pretty}
 .mega :focus-visible{outline-color:var(--ink)}
 .mnav .small{color:var(--mist)}
 @media (max-width:460px){.brand-logo{height:32px}.nav-inner{gap:8px}.nav .nav-start{padding:8px 12px;font-size:14px;min-height:44px}.burger{width:44px;flex:none;margin-right:-10px}}
-@media (max-width:374px){.brand-logo{height:27px}.nav .nav-start{padding:8px 10px;font-size:13px}.hero .acts .btn{font-size:14px!important;padding:12px 4px!important}}
+@media (max-width:399px){.brand-logo{height:7.4vw}}
+@media (max-width:374px){.nav .nav-start{padding:8px 10px;font-size:13px}.hero .acts .btn{font-size:14px!important;padding:12px 4px!important}}
 @media (max-width:339px){.nav .nav-start{display:none}.burger{margin-left:auto!important}}
 @media (min-width:1120px) and (max-width:1330px){.nav-inner{gap:12px}.nav-links > a,.dd > button{padding:8px 9px!important;font-size:15px!important}.nav-cta .plain{padding:10px 7px;font-size:15px}.brand-logo{height:38px}}
 /* ---- The app's own pieces ---- */
@@ -171,8 +172,9 @@ p{text-wrap:pretty}
 .hero .acts{margin-top:24px}
 .ticks{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:20px;font-size:15px}
 .ticks li{display:flex;align-items:center;gap:8px}.ticks svg{width:16px;height:16px;color:var(--gold-hi)}
-.hero .small{margin-top:10px;color:#b4babb}
+.hero .small{margin-top:10px;color:#b4babb;max-width:52ch}.hero .small b{display:block;margin-top:4px;color:#fff}
 .hero-app figure{position:relative}
+.hero:not(.duo) .kind{display:block;line-height:1.5}.hero:not(.duo) .kind span{display:block}.hero:not(.duo) .kind i{position:absolute;clip-path:inset(50%)}.hero:not(.duo) .leaf{display:inline-block;margin-right:9px;vertical-align:-4px}
 .phone{transform:rotate(-4deg);border:7px solid #0c0e10;outline:1.5px solid #6d7274;border-radius:36px;overflow:hidden;background:#f7f5f1;box-shadow:0 30px 50px -16px rgba(0,0,0,.75)}
 .phone img{width:100%}
 .bar{position:relative;display:flex;align-items:center;justify-content:space-between;height:31px;padding:5px 16px 0 20px;color:var(--ink);font-size:11px;line-height:1}
@@ -186,7 +188,7 @@ p{text-wrap:pretty}
   .hero-txt{position:relative;z-index:1;padding:32px var(--gut) 0;text-align:center}
   .kind,.ticks{justify-content:center}.ticks{gap:6px 14px;font-size:14px}.ticks li{gap:6px}
   .hero h1{font-size:min(12.1vw,92px)}
-  .hero .lede{margin-inline:auto}.hero .acts{justify-content:center}.hero .small{margin-inline:auto;max-width:40ch}
+  .hero .lede{margin-inline:auto}.hero .acts{justify-content:center}.hero .small{margin-inline:auto;max-width:52ch}
   .hero-bg{position:absolute;z-index:-1;left:0;right:0;bottom:0;height:var(--band)}
   .hero-bg img{object-position:68% 0}
   .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0a0f11 0,rgba(10,15,17,0) 22%,rgba(10,15,17,0) 78%,rgba(10,15,17,.7) 100%)}
@@ -195,6 +197,7 @@ p{text-wrap:pretty}
   .hero-app figure{width:clamp(168px,45vw,262px)}
 }
 @media (max-width:599px){
+  .hero:not(.duo) .hero-txt{padding-top:18px}.hero:not(.duo) .kind{font-size:12px;line-height:1.45;letter-spacing:.045em}.hero .small b{font-size:12.5px;letter-spacing:-.01em}.hero:not(.duo) .leaf{width:15px;height:15px;margin-right:6px;vertical-align:-2px}.hero:not(.duo) h1{margin-top:10px}.hero:not(.duo) .lede{margin-top:12px;font-size:16.5px;line-height:1.5}.hero:not(.duo) .acts{margin-top:18px}.hero:not(.duo) .ticks{margin-top:14px}.hero:not(.duo) .small{font-size:13.5px;line-height:1.42}
   .hero .acts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hero .acts .btn{padding:12px 8px;font-size:16px}
   .toast{left:12%;gap:9px;padding:9px 13px 9px 9px;font-size:13px}.toast b{font-size:14.5px}.toast span{width:34px;height:34px}.toast svg{width:19px;height:19px}
   .phone{border-width:5px;border-radius:29px}.bar{height:25px;padding:4px 12px 0 15px;font-size:9.5px}.bar i{height:13px;top:7px}.bar svg{width:31px;height:8px}
@@ -263,9 +266,7 @@ p{text-wrap:pretty}
   .tile.a::before{background:linear-gradient(100deg,rgba(14,15,19,.9) 0,rgba(14,15,19,.62) 48%,rgba(14,15,19,.05) 100%)}
 }
 /* ---- Home: the numbers ---- */
-.nums{position:relative;isolation:isolate;overflow:hidden;color:#fff;padding:clamp(52px,6vw,88px) 0}
-.nums > img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
-.nums::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(17,18,22,.78)}
+.nums{background:var(--night);color:#fff;padding:clamp(52px,6vw,88px) 0}
 .nums ul{display:grid;gap:12px;margin-top:clamp(22px,3vw,40px)}
 .nums li{background:var(--gold);color:var(--ink);border-radius:14px;padding:20px 24px 22px}
 .nums strong{display:block;font:700 clamp(46px,5vw,72px)/1 var(--display);letter-spacing:0}
@@ -294,7 +295,7 @@ p{text-wrap:pretty}
 .know svg{width:20px;height:20px;margin-top:3px}
 @media (min-width:960px){.under{grid-template-columns:1fr 1.1fr;gap:48px;margin-top:36px}}
 .callbar{background:var(--gold)}
-.callbar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 40px;padding-top:20px;padding-bottom:20px;font-size:20px}
+.callbar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 40px;padding-top:20px;padding-bottom:20px;font-size:20px}.callbar .small{color:#3d2f0c;margin-top:2px}
 /* ---- Home: the website ---- */
 .site-grid{display:grid;gap:36px;align-items:center}
 .site-grid .lede{margin-top:20px;color:var(--ink-2)}

@@ -2,7 +2,7 @@
 
 > Business not showing on Google Maps, or did it disappear? The common causes, from verification to suspensions and your address, and how to fix each one.
 
-Northern Peak Systems · https://northernpeaksystems.ca/blog/why-isnt-my-business-on-google-maps · Plain-text copy of the guide · Published <time datetime="2026-07-16">July 16, 2026</time> · Updated <time datetime="2026-12-29">December 29, 2026</time>
+Northern Peak Systems · https://northernpeaksystems.ca/blog/why-isnt-my-business-on-google-maps · Plain-text copy of the guide · Published July 16, 2026 · Updated December 29, 2026
 
 ---
 

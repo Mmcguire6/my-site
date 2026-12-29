@@ -8,7 +8,7 @@
                                                      see site_files.py)
     python scripts/site/build.py --list              the groups
 
-    python scripts/site/build.py --out D:/tmp/try --where five --signup-closed
+    python scripts/site/build.py --out D:/tmp/try --where five --signup-closed --evening
                                                      the same pages with the other settings, into another folder
 
 Nothing is published. Several groups can be built at the same time.
@@ -33,15 +33,16 @@ def main() -> int:
     ap.add_argument("--out", type=Path, help="write into this folder instead of the site")
     ap.add_argument("--where", choices=("eight", "five"), help="try SOLD_WHERE (needs --out)")
     ap.add_argument("--signup-closed", action="store_true", help="try SIGNUP_OPEN = False (needs --out)")
+    ap.add_argument("--evening", action="store_true", help="try EVENING_REMINDER = True (needs --out)")
     a = ap.parse_args()
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     if a.list:
         print("\n".join(GROUPS))
         return 0
-    if (a.where or a.signup_closed) and not a.out:
-        ap.error("--where and --signup-closed only work with --out. For the real site, change site_facts.py.")
-    if not a.out and (os.environ.get("NPS_TRY_SOLD_WHERE") or os.environ.get("NPS_TRY_SIGNUP") or os.environ.get("NPS_SITE_OUT")):
+    if (a.where or a.signup_closed or a.evening) and not a.out:
+        ap.error("--where, --signup-closed and --evening only work with --out. For the real site, change site_facts.py.")
+    if not a.out and (os.environ.get("NPS_TRY_SOLD_WHERE") or os.environ.get("NPS_TRY_SIGNUP") or os.environ.get("NPS_TRY_EVENING") or os.environ.get("NPS_SITE_OUT")):
         ap.error("NPS_TRY_... is set in this window: clear it, the real site is built from site_facts.py alone.")
     if a.out:
         os.environ["NPS_SITE_OUT"] = str(a.out.resolve())
@@ -49,6 +50,8 @@ def main() -> int:
             os.environ["NPS_TRY_SOLD_WHERE"] = a.where
         if a.signup_closed:
             os.environ["NPS_TRY_SIGNUP"] = "closed"
+        if a.evening:
+            os.environ["NPS_TRY_EVENING"] = "on"
     unknown = [g for g in a.groups if g not in GROUPS + ("css",)]
     if unknown:
         ap.error(f"no such group: {', '.join(unknown)}. There are: {', '.join(GROUPS)}, css")

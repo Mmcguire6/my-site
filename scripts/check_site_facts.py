@@ -112,9 +112,6 @@ SKIP_DIRS = {"work", "campground", "blog_posts", "docs", "seo", "scripts", "netl
 
 # Sentences a person reviewed and kept: (page glob, rule, phrase regex). Keep this list short.
 REVIEWED = [
-    # The owner's own homepage top: his shorter small line under the button, and no "(NPS)" in the picture he approved.
-    ("index.html", "trial-button", r"without the small line in its section: .*Built for Canadian trades"),
-    ("index.html", "nps-explained", r"."),
     # Advice to contractors about their OWN guarantee, not an NPS promise.
     ("blog/contractor-website-not-getting-leads.*", "guarantee", r"any guarantee right on the page"),
     # Warning about agencies that promise rankings, quoting Google.
@@ -137,6 +134,7 @@ class AppCatalog:
         self.annual_note: str | None = None
         self.cancel_line: str | None = None
         self.followup_days: tuple[int, ...] | None = None
+        self.reminder_hours: int | None = None
         self.number_choices: tuple[str, ...] = ()
         self.porting_statuses: tuple[str, ...] = ()
         self.provinces: tuple[str, ...] | None = None
@@ -183,6 +181,10 @@ class AppCatalog:
         if window.is_file():
             if fo := re.search(r"FOLLOWUP_OFFSETS_DAYS\s*=\s*\[([\d,\s]+)\]", window.read_text(encoding="utf-8")):
                 cat.followup_days = tuple(int(x) for x in re.findall(r"\d+", fo.group(1)))
+        visits = src / "appointments.ts"
+        if visits.is_file():
+            if rh := re.search(r"REMINDER_DAY_BEFORE_HOURS\s*=\s*(\d+)", visits.read_text(encoding="utf-8")):
+                cat.reminder_hours = int(rh.group(1))
         for ts in sorted(src.glob("*.ts")):
             found = re.search(r"\b(?:OPEN|SOLD)_PROVINCES\b[^=\n]*=\s*(?:new Set\()?\[([^\]]*)\]", ts.read_text(encoding="utf-8"))
             if found:
@@ -263,6 +265,12 @@ def check_app(cat: AppCatalog) -> tuple[list[str], list[str]]:
     if cat.followup_days is not None and cat.followup_days != F.FOLLOWUP_DAYS:
         fails.append(f"quote follow-up days: app {list(cat.followup_days)} (send-window.ts FOLLOWUP_OFFSETS_DAYS), "
                      f"site {list(F.FOLLOWUP_DAYS)}: the site's '{F.FOLLOWUP_SHORT}' no longer matches the app")
+    if cat.reminder_hours is not None and F.EVENING_REMINDER:  # still counted in hours: 24 before the visit, not the evening before
+        fails.append(f"the site says the visit reminder goes the evening before; the app sends it {cat.reminder_hours} hours before "
+                     "(appointments.ts REMINDER_DAY_BEFORE_HOURS): set EVENING_REMINDER to False in site_facts.py")
+    elif cat.reminder_hours is None and (cat.src / "appointments.ts").is_file() and not F.EVENING_REMINDER:
+        notes.append("the app no longer counts the visit reminder in hours (appointments.ts): if it goes the evening before now, "
+                     "set EVENING_REMINDER to True in site_facts.py and build the site again")
     if "move" in cat.number_choices:
         notes.append("app setup list still offers 'Move my number over to Northern Peak' (signup.ts NUMBER_CHOICES "
                      "'move'); Matt's number decision (2026-12-22) removes it: every customer gets a dedicated new "
@@ -674,7 +682,7 @@ CAD = re.compile(r"\bCAD\b|\bCA\$|\bCanadian dollars\b")
 WRONG_PLACES = [F.place_line(v) for v in F.SOLD_WHERE_VALUES if v != F.SOLD_WHERE]
 WRONG_COUNT = re.compile(r"\b(?:%s)\s+provinces\b" % "|".join(v for v in F.SOLD_WHERE_VALUES if v != F.SOLD_WHERE), re.I)
 OLD_BUTTONS = ("get started", "see the two plans", "sign up, $0", "book a demo")
-EXAMPLE_NAMES = re.compile(r"\b(?:Anchor Plumbing|Ridgeline|Flow Right|Northstar|Bright Line|Summit Yard)\b")
+EXAMPLE_NAMES = re.compile(r"\b(?:Anchor Plumbing|Ridgeline|Flow Right|Northstar|Bright Line|Summit Yard|Priya)\b|\bSam with\b")  # the owner in every example is Mike
 FAKE_NUMBER = re.compile(r"\b555[-. ]?(\d{4})\b")
 OWN_PHONE = re.compile(r"\bon your own phone\b", re.I)
 TRY_WORDS = re.compile(r"\b(?:try|test|call)(?:s|ed|ing|ies|ied)?\b", re.I)

@@ -33,8 +33,8 @@ def pricing():
 <li><h3>Your office line goes live.</h3><p>That's the local business number we set up for you. It rings your cell. Going live is day 1 of your 14 days. We email you that day, and again before your first charge. With Solo, it's also when you can start sending estimates and invoices.</p></li>
 <li><h3>After 14 days.</h3><p>We charge the card you saved: your plan's price, every month or once a year, until you cancel. Cancel before the 14 days end and you pay nothing.</p></li></ol></div></section>
 {K.questions(Q, "Pricing questions", "grey")}
-{K.close("See it on a job like yours.", "In 15 minutes over Google Meet, we'll show you both plans on a job you do often.", "pricing-close", alt="An electrician working on a panel",
-         acts=K.demo("pricing-close", "ink", always=True), small=K.link("See both plans again", "#plans"),
+{K.close("See it on a job like yours.", "In 15 minutes over Google Meet, we'll show you both plans on a job you do often.", "pricing-close", alt="A tradesman beside his van, smiling at his phone",
+         img="hero-van-m", acts=K.demo("pricing-close", "ink", always=True), small=K.link("See both plans again", "#plans"),
          more='<p class="small">Already a customer? You keep your current price and terms. To move to NPS Essentials or NPS Solo, reply to any of our emails.</p>')}
 '''
     K.write("pricing", "Pricing: $147 or $247 CAD a Month | Northern Peak Systems",
@@ -47,12 +47,12 @@ def pricing():
 def hero(plan, photo, pos, h1, lede, extra, fine, picture):
     p = F.PLANS[plan]
     kind = f'{p["label"]} · {p["monthly_line"]}' if plan == "essentials" else f'{p["label"]}, from Northern Peak Systems (NPS) · {p["monthly_line"]}'
-    return f'''<section class="hero duo"><div class="hero-bg"><img src="img/site/{photo}.webp" alt="" style="object-position:{pos}" fetchpriority="high"></div><div class="hero-in"><div class="hero-txt"><p class="kind">{kind}</p><h1>{h1}</h1>{lede}<div class="acts">{K.trial(plan + "-hero", plan)}{K.demo(plan + "-hero")}</div>{K.small_print(extra)}<p class="small fineprint">{fine}</p></div><div class="hero-app"><figure>{picture}<figcaption>{K.EXAMPLE_LABEL}</figcaption></figure></div></div></section>'''
+    return f'''<section class="hero duo"><div class="hero-bg"><img src="img/site/{photo}.webp" alt="" style="object-position:{pos}" fetchpriority="high"></div><div class="hero-in"><div class="hero-txt"><p class="kind">{kind}</p><h1>{h1}</h1>{lede}<div class="acts">{K.trial(plan + "-hero", plan)}{K.demo(plan + "-hero")}</div>{K.small_print(extra)}<p class="small fineprint">{fine}</p></div><div class="hero-app" style="--ph:url(/img/site/{photo}.webp);--pp:{pos}"><figure>{picture}<figcaption>{K.EXAMPLE_LABEL}</figcaption></figure></div></div></section>'''
 
 
 def last(plan):
     return K.close("See it on a job like yours", "Bring an example of a job you do often. In 15 minutes over Google Meet (a video call, on your phone or computer), we'll show you what the customer sees, what lands on your phone and how each plan handles the work.",
-                   plan + "-close", plan=plan, img="contractor" if plan == "essentials" else "electrician", more=K.FAQ_LINK)
+                   plan + "-close", plan=plan, img="hero-van-m" if plan == "essentials" else "electrician", more=K.FAQ_LINK)
 
 
 MINI_SITE = f'''<div class="browser"><div class="browser-bar"><i>copperlark.example</i></div><div class="cl"><div class="cl-nav"><b>{E["plumbing"]}</b><span>{E["phone"]}</span></div><div class="cl-hero"><div><strong>Plumbing done right in Sherwood Park.</strong><span>Ask Mike about a job</span></div><img src="img/site/trade-plumbing.webp" alt="" loading="lazy"></div></div></div>'''
@@ -109,7 +109,7 @@ def solo():
       "Going live is also when you can start sending estimates and invoices.", "Your customers pay you by e-transfer, cash or cheque. They can't pay by card through NPS.",
       K.phone("app-send-invoice", "Invoice INV-0023 for Ivy Chen in the NPS app: $4,410.00, with $3,410.00 still to pay and a Send invoice button"))}
 <section class="sec grey" aria-labelledby="h-does"><div class="wrap"><h2 id="h-does">What NPS Solo adds</h2>
-{K.feats([(K.shot("feat-estimate", "What the customer sees at the end of an estimate: Approve version 1 for $4,410.00, Ask for changes, or Decline"), *K.SFEAT[0], "How they say yes"),
+{K.feats([(K.shot("feat-approve", "The end of an estimate on the customer's phone: $4,410.00 in total, with a button to approve it, one to ask for changes and one to decline"), *K.SFEAT[0], "How they say yes"),
           (K.shot("feat-schedule", "The week in the app: Nadia Karim on Monday, Ivy Chen on Tuesday, confirmed"), *K.SFEAT[1], "How a visit goes"),
           (K.shot("feat-owed", "Who still owes: three customers, the oldest first, each with a Got paid button"), *K.SFEAT[2], "How you get paid"),
           (K.shot("feat-profit", "The Job profit card: invoiced $4,200 before tax, parts $1,070, bought for it $214, your time $910, left $2,006"), *K.SFEAT[3], "What goes into it")])}

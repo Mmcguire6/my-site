@@ -99,10 +99,10 @@ def how():
     main = "\n".join(["", top("how-top", "You fill in a short list. <em>We do the setup.</em>",
                               "Pick a plan, with nothing to pay today, or book a free demo first. We set up your line and build your website with you.",
                               kind=f"How it starts with {NAME}", acts=K.trial("how-top") + K.demo("how-top"), small=F.TRIAL_SMALL,
-                              photo="site/contractor", pos="50% 40%"),
+                              pic=K.photo("site/trade-concrete")),
                       steps, day_one, demo, plain,
-                      K.close("Questions first? <em>Ask us.</em>", "Book a free demo, or read the short answers.", "how-close", img="hvac",
-                              alt="A technician reading the gauges on a furnace", more=K.FAQ_LINK), ""])
+                      K.close("Questions first? <em>Ask us.</em>", "Book a free demo, or read the short answers.", "how-close", img="trade-landscaping",
+                              more=K.FAQ_SHORT), ""])
     K.write("how", "How It Works: Pick a Plan, Setup, 14 Days Free",
             "Pick a plan with nothing to pay today, or see a free 15-minute demo first. We set up your line and build your website. Your 14 days start when your office line goes live.",
             main, ld=[K.ld_steps("How Northern Peak Systems gets your business live", STEPS)], sells=("essentials", "solo"), crumbs=[("How it starts", "how")])
@@ -231,7 +231,7 @@ def faq():
         "", top("faq-top", "Straight answers, <em>before you spend a dollar.</em>",
                 'If yours isn\'t here, <a href="contact.html">ask us</a>. Our team answers.', kind=f"Questions about {NAME}", photo="site/hvac", pos="50% 50%"),
         f'<div class="faq"><div class="wrap faq-in"><nav class="faq-nav" aria-label="Topics"><p>Pick a topic, or read straight through.</p><ul>{jump}</ul></nav><div>{"".join(parts)}</div></div></div>',
-        K.close("Didn't find it? <em>Ask us.</em>", "Send a message, or book a free demo. It costs nothing.", "faq-close", img="contractor",
+        K.close("Didn't find it? <em>Ask us.</em>", "Send a message, or book a free demo. It costs nothing.", "faq-close", img="trade-roofing",
                 acts=f'<a class="btn btn-ink" href="contact.html">Contact us</a>{K.demo("faq-close", always=True)}', small=COMPARE), ""])
     K.write("faq", K.with_name("FAQ: Plans, Prices, Calls and Invoices"),
             "Which plan you need, when you're charged, who gets a text, how your customers pay you, and what happens if you leave. Short answers.",
@@ -288,7 +288,7 @@ def about():
                               kind="About us", acts=K.trial("about-top") + K.demo("about-top"), small=F.TRIAL_SMALL, photo="site/electrician", pos="50% 34%"),
                       think, get, starts, why, believe,
                       K.close("See if it fits. <em>If it doesn't, we'll say so.</em>", "Book a free demo and we'll tell you straight if it fits your business.",
-                              "about-close", img="contractor", more=K.ticks(["No obligation", "No setup fee", "No contract"]).replace("ticks", "ticks ab-ticks")), ""])
+                              "about-close", img="hero-van-m", more=K.ticks(["No obligation", "No setup fee", "No contract"]).replace("ticks", "ticks ab-ticks")), ""])
     page = {"@type": "AboutPage", "@id": K.SITE + "about", "url": K.SITE + "about", "name": "About Northern Peak Systems",
             "isPartOf": {"@id": K.SITE + "#org"}, "about": {"@id": K.SITE + "#org"}}
     K.write("about", "About Northern Peak Systems, Edmonton",
@@ -342,7 +342,7 @@ def contact():
                      f'<a href="mailto:{F.EMAIL}">{mail}<span>Email</span><b>{F.EMAIL.replace("@", "<wbr>@")}</b></a></div>', tone="grey", lede="Either one works.", id="call-or-email")
 
     main = "\n".join(["", head, after, ways,
-                      K.close("Ready to see it? <em>Book a free demo.</em>", "We'll take a job like yours from the first call to the end.", "contact-close",
+                      K.close("Ready to see it? <em>Book a free demo.</em>", "We'll take a job like yours from the first call to the end.", "contact-close", img="trade-painting",
                               acts=K.demo("contact-close", "ink", always=True), small=COMPARE), ""])
     page = {"@type": "ContactPage", "@id": K.SITE + "contact", "url": K.SITE + "contact", "name": "Contact Northern Peak Systems", "about": {"@id": K.SITE + "#org"}}
     K.write("contact", "Contact Northern Peak Systems",
@@ -419,7 +419,7 @@ def lost():
 <section class="sub nf"><div class="wrap nf-in"><div><p class="nf-n" aria-hidden="true">404</p><h1>Lost in <em>the woods.</em></h1>
 <p class="lede">That page isn't here. It may have moved. Let's get you back on the path.</p>
 <div class="acts"><a class="btn btn-gold" href="/">Back to home</a>{K.demo("404", always=True)}</div>
-<ul class="nf-l">{"".join(f'<li><a href="{u}">{n}</a></li>' for n, u in ((F.COMPARE_LABEL, F.PRICING_URL), ("Pricing", "pricing.html"), ("Questions", "faq.html"), ("Contact us", "contact.html")))}</ul></div>
+<ul class="nf-l">{"".join(f'<li><a href="{u}">{n}</a></li>' for n, u in ((F.COMPARE_LABEL, F.PRICING_URL), ("How it starts", "how.html"), ("Questions", "faq.html"), ("Contact us", "contact.html")))}</ul></div>
 <img src="img/site/trade-landscaping.webp" alt="A landscaper in ear protection trimming a tall hedge" width="552" height="345"></div></section>
 '''
     K.write("404", K.with_name("404 · Page Not Found"), f"That page isn't here. {F.FOOTER_LINE}", main, robots="noindex", any_depth=True)

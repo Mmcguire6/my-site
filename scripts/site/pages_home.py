@@ -39,12 +39,12 @@ def build():
     main = f'''
 <section class="hero"><picture class="hero-bg"><source media="(max-width:959px)" srcset="img/site/hero-van-m.webp" width="1223" height="793"><img src="img/site/hero-van.webp" alt="A tradesman beside his open van at the end of the day, smiling at his phone" width="1983" height="793" fetchpriority="high"></picture>
 <div class="hero-in"><div class="hero-txt">
-<p class="kind">{K.LEAF}Built for Canadian trades</p>
+<p class="kind">{K.LEAF}Northern Peak Systems (NPS)<i> · </i><span>Field service software for Canadian trades</span></p>
 <h1>Run your business <em>from the jobsite.</em></h1>
 <p class="lede">Catch missed calls and follow up on quotes with <b>NPS&nbsp;Essentials</b>. Add estimates, scheduling and invoicing with <b>NPS&nbsp;Solo</b>.</p>
 <div class="acts">{K.trial("home-hero")}<a class="btn btn-line" href="#pricing">Compare plans</a></div>
-<ul class="ticks"><li>{K.MARK}14-day free trial</li><li>{K.MARK}No setup fee</li><li>{K.MARK}Cancel anytime</li></ul>
-<p class="small">{F.HERO_SMALL}</p>
+<ul class="ticks"><li>{K.MARK}14-day free trial</li><li>{K.MARK}No setup fee</li><li>{K.MARK}Cancel any time</li></ul>
+{K.small_print(f'<b><span class="nb">Essentials {F.MONTHLY_LINE}</span> · <span class="nb">Solo {F.SOLO_MONTHLY_LINE}</span></b>')}
 </div>
 <div class="hero-app"><figure>{INBOX}
 <div class="toast"><span>{K.OKAY}</span><p><b>Estimate approved</b>{E["customer"]} · {money("total")}</p></div><figcaption>Sample inbox</figcaption></figure></div></div></section>
@@ -63,11 +63,12 @@ def build():
 <div class="app-row"><span class="q">GST 5%</span><span id="est-gst">{GST_WITHOUT}</span></div><div class="est-total"><span>Total</span><output id="est-total" for="valve">{money("total_without_valve")}</output></div>
 <div class="est-yes"><span class="app-btn g">{K.CHECK}<span class="nb">Approve version 1 · <span id="est-ok">{money("total_without_valve")}</span></span></span></div></div></figure><div class="t end"><a class="link" href="features/estimates.html">See how they say yes</a></div></article>
 <article class="tile c white" id="estimate-follow-up"><div class="t">{K.IN}<h3>Follow up while the quote is still fresh</h3><p>Not everyone answers right away. NPS checks in by text up to three times, on days 2, 5 and 10. When your customer texts back, the follow-ups stop and you take over.</p><a class="link" href="features/lead-follow-up.html">See what the follow-ups say</a></div>
+{K.days(F.FOLLOWUP_DAYS)}
 <figure class="thread"><p class="when">Day 2. Ivy hasn't answered yet.</p><p class="msg me">Hi Ivy, Mike from Copperlark Plumbing here. Just making sure you got the quote. Any questions I can answer?</p></figure></article>
 <article class="tile d pic" id="lead-management"><img class="bg" src="img/site/hvac.webp" alt="" loading="lazy" width="960" height="640" style="object-position:40% 50%"><div class="t">{K.SOLO}<h3>Put the approved work on your schedule</h3><p>When you're heading over, tap "On my way" to let them know.</p><a class="link" href="features/crm-and-booking.html">See how a visit goes</a></div>
 <figure><img class="scr" src="img/site/app-on-my-way.webp" alt="The On my way screen: 20 minutes is picked, and the text to Ivy is ready to send" loading="lazy"></figure></article>
 <article class="tile e white" id="invoices"><div class="t">{K.SOLO}<h3>Send the invoice before you start the truck</h3><p>Record a deposit or payment you've received and see the balance.</p><a class="link" href="features/invoices.html">See how you get paid</a></div>
-<figure><img class="scr" src="img/site/app-invoice.webp" alt="Invoice INV-0023 for Ivy Chen: $3,410.00 of $4,410.00 still to pay, with a Send invoice button" loading="lazy"></figure></article>
+<figure><img class="scr" src="img/site/home-invoice.webp" alt="Invoice INV-0023 for Ivy Chen: $3,410.00 of $4,410.00 still to pay, due December 31, with a Send invoice button" loading="lazy"></figure></article>
 <article class="tile f ink" id="profit"><div class="t">{K.SOLO}<h3>See what the job earned after costs</h3><p class="big">{F.dollars(E["left_after_costs"] // 100)}</p><p>Enter your parts, other costs and hours, and see what's left before tax.</p><a class="link" href="features/invoices.html#what-it-made">See what goes into it</a></div>
 <figure><img class="scr" src="img/site/app-profit.webp" alt="Job profit in the app: invoiced $4,200.00 before tax, parts $1,070.00, bought for this job $214.00, your time $910.00, left $2,006.00" loading="lazy"></figure></article>
 <article class="tile g white" id="reputation"><div class="t">{K.IN}<h3>Ask for the Google review without the awkward part</h3><p>Tap "Job done" and NPS texts your customer your Google review link.</p><a class="link" href="features/review-automation.html">See what your customer gets</a></div>
@@ -76,7 +77,7 @@ def build():
 <p class="small fine">One made-up job, not a real customer. {F.CALLERS_NOTE} The {F.dollars(E["left_after_costs"] // 100)} is what's left after the costs entered for this job. It doesn't account for business expenses you haven't included.</p>
 </div></section>
 
-<section class="nums" aria-labelledby="h-num"><img src="img/trades/roofers.webp" alt="" loading="lazy" width="480" height="600"><div class="wrap"><h2 id="h-num">Two plans. Two prices. That's all of it.</h2>
+<section class="nums" aria-labelledby="h-num"><div class="wrap"><h2 id="h-num">Two plans. Two prices.</h2>
 <ul><li><strong>$0</strong><span>charged today, and no setup fee</span></li><li><strong>{F.TRIAL_DAYS} days</strong><span>free, from the day your office line goes live</span></li><li><strong>0</strong><span>contracts. Cancel any time</span></li></ul></div></section>
 
 <section class="sec" id="pricing" aria-labelledby="h-fit"><div class="wrap">

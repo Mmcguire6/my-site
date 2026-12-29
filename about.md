@@ -35,7 +35,7 @@ NPS Essentials texts new callers back and follows up on your quotes. NPS Solo ad
 ### In NPS Solo
 
 - [**Estimates and online approvals** Your customer reads the price and says yes on their phone.](https://northernpeaksystems.ca/features/estimates)
-- [**Scheduling and visit reminders** Book the visit. They get a reminder the evening before.](https://northernpeaksystems.ca/features/crm-and-booking)
+- [**Scheduling and visit reminders** Book the visit. They get a reminder before you come.](https://northernpeaksystems.ca/features/crm-and-booking)
 - [**Invoices and payment tracking** Send the invoice. See who still owes you.](https://northernpeaksystems.ca/features/invoices)
 - [**Job profit** What you billed, less your costs and your time.](https://northernpeaksystems.ca/features/invoices#what-it-made)
 

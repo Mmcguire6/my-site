@@ -28,11 +28,9 @@
 @media (min-width:800px){.fu-days{grid-template-columns:repeat(3,1fr);gap:clamp(20px,2.6vw,36px)}}@media (min-width:640px){.fu-nums{grid-template-columns:2fr 1fr 1fr;border-bottom:2px solid var(--ink)}.fu-nums li{border:0;padding:26px 20px 26px 0}.fu-nums li + li{border-left:2px solid var(--ink);padding-left:clamp(18px,2.4vw,34px)}}
 @media (min-width:900px){.fu-out{grid-template-columns:1.5fr 1fr;gap:60px;align-items:end}.fu-toast{margin-right:-22px}}
 
-.sub-pic:has(.rv-top){width:100%;max-width:520px}.rv-top{position:relative;padding:36px 0 0 20%}.rv-top > img{position:absolute;left:0;top:0;width:78%;height:62%;object-fit:cover;object-position:30% 50%;border-radius:14px}.rv-top .phone{width:clamp(212px,58%,290px);margin:0 auto}
-.rv-tiles .thread{margin-top:auto}.rv-text .msg.me{max-width:none;font-size:17px;line-height:1.5;padding:16px 20px}.rv-37{display:flex;align-items:baseline;gap:22px;font-weight:600}.rv-37 b{font:700 clamp(96px,10vw,150px)/.8 var(--display);color:var(--gold)}.rv-two figure{margin-top:auto}
+.rv-tiles .thread{margin-top:auto}.rv-text .msg.me{max-width:none;font-size:17px;line-height:1.5;padding:16px 20px}.rv-37 b{font-size:clamp(84px,10vw,150px);line-height:.8;color:var(--gold)}.rv-37 span + span{border-color:#4b5456}.rv-two figure{margin-top:auto}
 .rv-past .wrap{display:grid;gap:14px}.rv-past h2{font-size:clamp(44px,6vw,88px)}.rv-past .link{margin-top:8px}
-@media (min-width:960px){.rv-done{grid-column:span 5}.rv-text{grid-column:span 7}.rv-two{grid-column:span 5}.rv-same{grid-column:span 7}.rv-same .t{max-width:34em}.rv-same .scr{max-width:440px}.rv-past .wrap{grid-template-columns:1.4fr 1fr;gap:60px;align-items:end}}
-@media (max-width:959px){.sub-pic:has(.rv-top){max-width:400px}}
+@media (min-width:960px){.rv-done{grid-column:span 5}.rv-text{grid-column:span 7}.rv-text .msg.me{font-size:20px;padding:22px 26px}.rv-two{grid-column:span 5}.rv-same{grid-column:span 7}.rv-same .t{max-width:34em}.rv-same .scr{max-width:440px}.rv-past .wrap{grid-template-columns:1.4fr 1fr;gap:60px;align-items:end}}
 
 /* the example websites */
 .ws{container-type:inline-size;background:#fff;color:#16211f;--c:#0e3b3a;--b:#b4552d;font:400 15px/1.45 var(--sans);text-align:left}.ws-hvac{--c:#7d2016;--b:#7d2016}.ws-electrical{--c:#1d3fae;--b:#1d3fae}

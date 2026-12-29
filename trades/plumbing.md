@@ -83,7 +83,7 @@ Tap "Job done" and they get a text with your Google link, later in the daytime, 
 
 [See what your customer gets](https://northernpeaksystems.ca/features/review-automation)
 
-> Your text: Hi Ivy, thanks for choosing Copperlark Plumbing! If you have 30 seconds, a quick Google review would really help a small local business: your Google review link Anything not right? Reply here and I'll fix it.  
+> Your text: Hi Ivy, thanks for choosing Copperlark Plumbing! If you have 30 seconds, a quick Google review would really help a small local business: [your Google review link] Anything not right? Reply here and I'll fix it.  
 
 She opened your link.
 
@@ -93,7 +93,7 @@ She opened your link.
 
 Take follow-ups off your plate
 
-$147 CAD a month or $1,470 a year
+$147 CAD a month or $1,470 CAD a year
 
 Keep writing quotes and invoices the way you do today. Mark a quote as sent and NPS checks in with your customer by text.
 
@@ -109,7 +109,7 @@ Keep writing quotes and invoices the way you do today. Mark a quote as sent and 
 
 Run the job from your phone
 
-$247 CAD a month or $2,470 a year
+$247 CAD a month or $2,470 CAD a year
 
 Start with everything in Essentials. Build the estimate, get it approved, book the visit and send the invoice.
 

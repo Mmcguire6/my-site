@@ -54,7 +54,7 @@ CITIES = [
     {
         "slug": "edmonton", "name": "Edmonton",
         "intro": "Edmonton is home: we're based here. It's a city with a lot of older houses, and its weather sends homeowners to the phone in waves. A new caller you can't pick up for gets a text from you, and with NPS Solo you can price the job and send the invoice from the driveway.",
-        "photo": "hvac", "pos": "46% 50%", "close": "contractor", "trade": "electrical", "tone": "dark",
+        "photo": "hvac", "pos": "46% 50%", "close": "trade-roofing", "trade": "electrical", "tone": "dark",
         "pic": lambda: K.shot("locations-urgent", "A missed call in the app. Needs: our basement is flooding. Where: 42 Birch Ave, Sherwood Park. Urgent: yes, call them now. Buttons: Call back, Text back", "loc-shot"),
         "h": "Floods, deep freezes and a building boom. <em>The phone rings through all of it.</em>",
         "lede": "Edmonton is a big, growing city with a lot of older houses, and its weather sends homeowners to the phone in waves. Here's what that looks like for the trades who work here.",
@@ -115,7 +115,7 @@ CITIES = [
     {
         "slug": "sherwood-park", "name": "Sherwood Park",
         "intro": "Sherwood Park work runs from homes in town to acreages out in Strathcona County and the industrial areas. The phone rings while you're driving between them. Quotes get followed up without you, and with NPS Solo your customer is told before you make the drive.",
-        "photo": "contractor", "pos": "70% 50%", "close": "electrician", "trade": "hvac", "tone": "dark",
+        "photo": "", "pos": "", "close": "electrician", "trade": "hvac", "tone": "dark",
         "pic": lambda: K.shot("app-on-my-way", "On my way, with 20 min picked, and the text that goes out: Hi Ivy, Mike from Copperlark Plumbing is on the way, about 20 minutes out. See you shortly.", "loc-shot"),
         "h": "No business licence, a lot of older houses, <em>and a county that keeps growing.</em>",
         "lede": "Sherwood Park isn't a town or a city: it's the urban part of Strathcona County, and the Province treats it as equivalent to a city. It started as a planned hamlet in the 1950s, and it's still growing.",
@@ -147,7 +147,7 @@ CITIES = [
     {
         "slug": "spruce-grove", "name": "Spruce Grove",
         "intro": "Spruce Grove, Stony Plain and Parkland County are a lot of driving, and a lot of new houses. You can't write to people from behind the wheel. A new caller hears from your business anyway, and with NPS Solo the last customer has the invoice before you pull out.",
-        "photo": "hvac", "pos": "46% 50%", "close": "contractor", "trade": "plumbing", "tone": "gold",
+        "photo": "trade-concrete", "pos": "", "close": "hero-van-m", "trade": "plumbing", "tone": "gold",
         "pic": lambda: K.phone("app-send-invoice", "Mike's invoice INV-0023 for Ivy Chen on his phone, $3,410.00 of $4,410.00 left to pay, with a Send invoice button"),
         "h": "One licence for two towns, <em>and a city still building fast.</em>",
         "lede": "Spruce Grove sits about 11 kilometres west of Edmonton, next to Stony Plain and rural Parkland County. Its homes are young, its permit counts keep climbing, and 2026 brought historic rainfall.",
@@ -178,7 +178,7 @@ CITIES = [
     {
         "slug": "leduc", "name": "Leduc",
         "intro": "Leduc trades work a busy stretch south of Edmonton: the airport, Nisku and nearby Beaumont. 2025 was the city's biggest building year yet. When everybody calls at once, new callers get a text back, and with NPS Solo you can see which finished jobs still have to be billed.",
-        "photo": "contractor", "pos": "70% 50%", "close": "electrician", "trade": "electrical", "tone": "dark",
+        "photo": "trade-roofing", "pos": "", "close": "trade-landscaping", "trade": "electrical", "tone": "dark",
         "pic": lambda: K.phone("locations-owed", "The Invoices screen: $6,602.00 owed, $844.20 of it late, and a list of who owes you, oldest first"),
         "h": "A record building year <em>next door to the airport.</em>",
         "lede": "Leduc sits next door to Edmonton International Airport along Highway 2, about 15 minutes south of Edmonton, and 2025 was its biggest building year yet.",
@@ -239,22 +239,29 @@ def numbers(L, src: dict, cls: str = "loc-nums") -> str:
     return f'<ul class="{cls}">' + "".join(f"<li><b>{n}</b><p>{K.esc(w)}</p>{sources(src, s)}</li>" for n, w, s in L) + "</ul>"
 
 
-# The missed call beside each trade's photo: who answers for the business, and what the new caller writes.
-CALLS = {"plumbing": ("Mike", "No hot water since this morning. Not an emergency, but can someone come today?"),
-         "hvac": ("Sam", "Furnace quit overnight and the house is at 12 degrees. Can someone come today?"),
-         "electrical": ("Priya", "Half the kitchen outlets are dead since last night. Not an emergency, but can someone come today?")}
+# The missed call beside each trade's photo: what the new caller writes. The owner in every example is Mike (site_facts).
+CALLS = {"plumbing": "No hot water since this morning. Not an emergency, but can someone come today?",
+         "hvac": "Furnace quit overnight and the house is at 12 degrees. Can someone come today?",
+         "electrical": "Half the kitchen outlets are dead since last night. Not an emergency, but can someone come today?"}
+
+
+def city_picture(c: dict) -> dict:
+    """The top's picture: a trade photo is a card behind the phone, a large photo fills the right half, "" is none."""
+    if c["photo"].startswith("trade-"):
+        return {"pic": K.pair("site/" + c["photo"], c["pic"](), "100% 50%")}
+    return {"pic": c["pic"](), **({"photo": "site/" + c["photo"], "pos": c["pos"]} if c["photo"] else {})}
 
 
 def city(c: dict) -> None:
     name, page = c["name"], f'locations/{c["slug"]}'
     head = name.replace(". ", ".&nbsp;")  # "St. Albert" stays on one line in a headline
     top = K.page_top(
-        f"Missed-call text-back, invoices and websites <em>for {head} trades.</em>", K.esc(c["intro"]),
+        f"<span class='nb'>Missed-call</span> <span class='nb'>text-back,</span> invoices and websites <em>for {head} trades.</em>", K.esc(c["intro"]),
         kind=f"{name}, Alberta · Now taking new customers", acts=K.trial(f'{c["slug"]}-top') + K.demo(f'{c["slug"]}-top'),
-        small=F.TRIAL_SMALL, fine=f"<b>{OUR_NUMBERS}</b><br>Two plans from {BY}", photo="site/" + c["photo"], pos=c["pos"], pic=c["pic"](), label=E["label"])
+        small=F.TRIAL_SMALL, fine=f"<b>{OUR_NUMBERS}</b><br>Two plans from {BY}", **city_picture(c), label=E["label"])
     top = top.replace('<section class="sub', '<section id="top" class="loc-top sub', 1)
 
-    who, asks = CALLS[c["trade"]]
+    who, asks = E["owner"], CALLS[c["trade"]]
     calls = f'''<section class="sec" aria-labelledby="h-calls"><div class="wrap">
 <div class="split"><div class="split-txt"><h2 id="h-calls">Miss a call in {head}? <em>New callers get a text back.</em></h2><p class="lede">When you can't pick up, a new caller gets a text from your business asking what they need, and their answer comes to your phone. You get a local business number that rings the cell you already carry, and you keep the number you have.</p>{K.link("How missed-call text-back works", "features/missed-call-text-back.html")}</div>
 <div class="split-pic">{K.photo("site/trade-" + c["trade"], over=K.bubbles([("me", f"Hey, it's {who} with {E[c['trade']]}. Sorry I missed your call. What can I help you with? Reply STOP to opt out."), ("them", asks)], E["label"]))}</div></div>
@@ -341,7 +348,7 @@ def hub() -> None:
         K.photo("site/trade-landscaping"), id="based")
 
     q, a, _ = K.qa_items("where")[0]
-    last = K.close("Don't see your city?", f'{a}</p><p class="lede">Book a free demo and we\'ll tell you which plan fits, or if neither does.', "areas-close", img="hvac")
+    last = K.close("Don't see your city?", f'{a}</p><p class="lede">Book a free demo and we\'ll tell you which plan fits, or if neither does.', "areas-close", img="contractor")
     K.write("locations", K.with_name(f"Service Areas: Edmonton-Based, {F.PROVINCE_COUNT.title()}"),
             f"Based in Edmonton. Two plans in {F.PROVINCE_COUNT}: NPS Essentials, {F.MONTHLY_LINE}, and NPS Solo, {F.SOLO['monthly_text']} CAD. Pages for five Edmonton-area cities.",
             "\n".join(["", top, cities, towns, trades, base, last, ""]), crumbs=[("Where we work", "locations")], sells=("essentials", "solo"))
@@ -461,7 +468,7 @@ def write_post(p: dict, others: list) -> None:
     ask = K.questions(p["faq"], "Frequently asked questions", tone="grey") if p["faq"] else ""
     more = K.section("More guides", K.cards([(o.get("image", ""), K.esc(o["title"]), _reading(o), f'blog/{o["slug"]}.html', "Read it") for o in others], "blog-more"), id="more") if others else ""
     last = K.close(p.get("cta_title") or "See it on <em>a job like yours</em>",
-                   (f'{K.esc(p["cta_lead"])}</p><p class="blog-offer">' if p.get("cta_lead") else "") + OFFER, p["slug"] + "-close", img="hvac" if p.get("image") != "site/hvac" else "contractor",
+                   (f'{K.esc(p["cta_lead"])}</p><p class="blog-offer">' if p.get("cta_lead") else "") + OFFER, p["slug"] + "-close", img="hvac" if p.get("image") != "site/hvac" else "electrician",
                    more=(f'<p class="small">{K.esc(p["cta_small"])}</p>' if p.get("cta_small") else "") + K.link("All guides", "blog/"))
     post = {"@type": "BlogPosting", "@id": url + "#post", "headline": p["title"], "description": p["description"], "url": url,
             "datePublished": p["date"], "dateModified": p["modified"], "author": {"@type": "Organization", "name": F.BRAND, "url": K.SITE},
@@ -476,7 +483,7 @@ def write_post(p: dict, others: list) -> None:
 def blog_index(posts: list) -> None:
     desc = "Plain guides for owners who still do the work: missed calls, quotes that go quiet, Google Maps and websites."
     top = K.page_top("Short reads, <em>for the lunch break.</em>", "Missed calls, quotes that go quiet, Google Maps and websites. Written for the owner who still does the work.",
-                     kind="Guides", photo="site/contractor", pos="60% 50%").replace('<section class="sub', '<section class="blog-head sub', 1)
+                     kind=f"Guides · {BY}", photo="site/contractor", pos="60% 50%").replace('<section class="sub', '<section class="blog-head sub', 1)
 
     def info(p):
         return " · ".join(x for x in (day(p["date"]), _reading(p)) if x)
@@ -489,7 +496,7 @@ def blog_index(posts: list) -> None:
     listed = f'<section class="sec grey" aria-label="Guides"><div class="wrap">{big}<ul class="blog-list">{rows}</ul></div></section>'
     also = K.section("Plain answers, no sales talk.", '<ul class="names blog-also">' + "".join(
         f'<li><h3><a href="{u}">{n}</a></h3><p>{w}</p></li>' for n, w, u in K.GUIDES_MENU if u != "blog/") + "</ul>", id="also")
-    last = K.close("Off your lunch break? <em>See it on a job like yours.</em>", OFFER, "guides-close", img="hvac")
+    last = K.close("Off your lunch break? <em>See it on a job like yours.</em>", OFFER, "guides-close", img="electrician")
     blog = {"@type": "Blog", "@id": K.SITE + "blog/#blog", "url": K.SITE + "blog/", "name": f"{F.BRAND} Blog", "description": desc,
             "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "url": f'{K.SITE}blog/{p["slug"]}', "datePublished": p["date"]} for p in posts]}
     K.write("blog/index", K.with_name("Guides for Trades: Calls, Quotes and Websites"), desc, "\n".join(["", top, listed, also, last, ""]), ld=[blog], crumbs=[("Guides", "blog/")])

@@ -8,6 +8,7 @@ the owner's answers and the approved copy of December 29, 2026.
 Two settings change the whole site at once:
 
     SOLD_WHERE   "eight" (default) or "five". Five until B.C., Saskatchewan and Manitoba are switched on in the app.
+    EVENING_REMINDER  False until the app sends the visit reminder the evening before (today it's 24 hours before).
     SIGNUP_OPEN  True or False. False: every gold button becomes "Book a free demo" and no page links to sign-up.
 
     python -I site_facts.py                    print the facts and run the self-test
@@ -19,12 +20,16 @@ from __future__ import annotations
 
 import os
 
-# ---------------------------------------------------------------- the two settings
+# ---------------------------------------------------------------- the settings
 
-# The two environment names below are only for trying the other values into a separate folder
-# (scripts/site/build.py --out DIR --where five --signup-closed). build.py refuses them for the real site.
+# The environment names below are only for trying the other values into a separate folder
+# (scripts/site/build.py --out DIR --where five --signup-closed --evening). build.py refuses them for the real site.
 SOLD_WHERE = os.environ.get("NPS_TRY_SOLD_WHERE") or "eight"
 SIGNUP_OPEN = (os.environ.get("NPS_TRY_SIGNUP") or "open") == "open"
+# The visit reminder. The approved words say "the evening before". The app still sends it 24 hours before (appointments.ts,
+# REMINDER_DAY_BEFORE_HOURS), so until that is changed the site uses the softer words from 10-final-copy.md part 7. Turn this
+# to True and build again when the app does it; the check script compares the two.
+EVENING_REMINDER = os.environ.get("NPS_TRY_EVENING") == "on"
 # QuickBooks lines are off until it is approved and proven with a real account. When it goes on, the Privacy page names
 # Intuit in the same change, and one more line is needed: "It isn't connected yet for businesses outside Alberta".
 BOOKS_ON = False
@@ -182,6 +187,13 @@ CALLERS_NOTE = (  # small print wherever the text-back is shown
     "know get your voicemail, and you're told they called."
 )
 
+# ---------------------------------------------------------------- the visit reminder (the words follow EVENING_REMINDER)
+
+REMINDER_MENU = "Book the visit. They get a reminder " + ("the evening before." if EVENING_REMINDER else "before you come.")
+REMINDER_HEAD = "A reminder the evening before." if EVENING_REMINDER else "A reminder before you come."
+REMINDER_LINE = "Your customer gets a reminder " + ("the evening before." if EVENING_REMINDER else "before you come, usually the day before.")
+REMINDER_WHEN = "The evening before" if EVENING_REMINDER else "The day before"
+
 # ---------------------------------------------------------------- the trial and the buttons
 
 TRIAL_DAYS = 14  # app: billing.ts TRIAL_DAYS
@@ -190,8 +202,6 @@ TRIAL_SMALL = (  # under every gold button
     f"{TRIAL_LINE} You save a card at sign-up, and it's charged when the {TRIAL_DAYS} days end unless you cancel first."
 )
 TOP_STRIP = f"{TRIAL_DAYS} days free once your office line is live, then {BOTH_PRICES_LINE}."
-# The top of the homepage only: the shorter small line that came with the owner's own hero (2026-12-29).
-HERO_SMALL = f"Your {TRIAL_DAYS} days start when your office line goes live. Then {BOTH_PRICES_LINE}."
 CANCEL_LINE = (  # app: cardStepSummary (OPEN_DECISIONS 42)
     "To cancel before you're charged: before go-live, reply to any of our emails; after go-live, use Settings, then Billing."
 )
@@ -311,7 +321,7 @@ ANSWERS = {
     "when_invoice": ("When does my customer get the invoice?", "The email goes right away. Texts go Monday to Saturday, 9 to 8, not on holidays, and we don't send two texts asking for something on the same day. Before you send, the screen shows when the text will go."),
     "job_made": ("How do you work out what a job made me?", "What you billed, less the parts, anything you bought for that job, and your hours at the rate you set. It's before tax, and your truck, insurance and rent aren't in it. It uses the costs and hours you put in. If a part has no cost or your hours are missing, it says so. Nobody sees it but you."),
     "no_account": ("Do my customers need an account?", "No. Your estimate or invoice opens from a link in a text or an email."),
-    "reminder_when": ("When do the reminders go?", "The evening before the visit. When the visit is later in the day, another goes about two hours before. Texts don't go on Sundays or holidays, so for a Monday visit it goes on Saturday evening. If you book an early visit the night before, there may be no time for a reminder."),
+    "reminder_when": ("When do the visit reminders go?", "The evening before the visit. When the visit is later in the day, another goes about two hours before. Texts don't go on Sundays or holidays, so for a Monday visit it goes on Saturday evening. If you book an early visit the night before, there may be no time for a reminder." if EVENING_REMINDER else "Usually the day before. When the visit is later in the day, another goes about two hours before. They go Monday to Saturday, 9 to 8, not on holidays. For a visit early in the morning that can mean the evening before last, or Saturday evening for a Monday."),
     # signing up: the words follow SIGNUP_OPEN
     "get_started": ("How do I get started?", "Pick a plan on the pricing page and save a card (nothing is charged today), then fill in a short list. Our team takes it from there. Rather see it first? Book a free demo." if SIGNUP_OPEN else "Sign-up starts with a free demo. If it's a fit, we send you a sign-up link."),
     "sign_up_online": ("Can I sign up online?", "Yes. Pick a plan on the pricing page and save a card. Nothing is charged today. Or book a free demo first." if SIGNUP_OPEN else "Sign-up starts with a free demo. If it's a fit, we send you a sign-up link."),
@@ -387,8 +397,9 @@ RETIRED_PAGES = ("work.html", "platform.html")  # still in the folder, not on th
 def shared_lines() -> list[str]:
     """Every customer-facing line of this file, for the self-test and the check script."""
     out = [PLAN_LINE, POSITIONING, PRICE_LINE, YEARLY_LINE, FOOTER_LINE, PRICE_NOTE, PLACE_LINE, PLACE_FULL,
-           PLACE_ELSEWHERE, TRIAL_LINE, TRIAL_SMALL, TOP_STRIP, HERO_SMALL, CANCEL_LINE, DEMO_LINE, FOLLOWUP_LINE,
-           NUMBER_LINE, NUMBER_EXIT_ANSWER, NUMBER_EXIT_MORE, CALLERS_NOTE, SOLO_LINES_NOTE, KNOW_FIRST_SOLO]
+           PLACE_ELSEWHERE, TRIAL_LINE, TRIAL_SMALL, TOP_STRIP, CANCEL_LINE, DEMO_LINE, FOLLOWUP_LINE,
+           NUMBER_LINE, NUMBER_EXIT_ANSWER, NUMBER_EXIT_MORE, CALLERS_NOTE, SOLO_LINES_NOTE, KNOW_FIRST_SOLO,
+           REMINDER_MENU, REMINDER_HEAD, REMINDER_LINE]
     out += list(KNOW_FIRST) + list(POINTS)
     for p in PLANS.values():
         out += [p["fit"], p["summary"], *p["lines"]]
@@ -456,6 +467,7 @@ if __name__ == "__main__":
             print(f"  - {line}")
     print(f"Sold in: {SOLD_WHERE} provinces ({', '.join(OPEN_PROVINCES)})")
     print(f"Sign-up: {'open' if SIGNUP_OPEN else 'closed'}   QuickBooks lines: {'on' if BOOKS_ON else 'off'}")
+    print(f"Visit reminder: {'the evening before' if EVENING_REMINDER else 'usually the day before'}")
     print(f"Trial: {TRIAL_SMALL}")
     print(f"Prices: {PRICE_NOTE}")
     issues = self_test()

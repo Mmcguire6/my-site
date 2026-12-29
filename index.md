@@ -10,9 +10,9 @@ Catch missed calls and follow up on quotes with **NPS Essentials**. Add estimate
 
 - 14-day free trial
 - No setup fee
-- Cancel anytime
+- Cancel any time
 
-Your 14 days start when your office line goes live. Then $147 or $247 CAD a month.
+No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first. **Essentials $147 CAD a month · Solo $247 CAD a month**
 
 ## One bathroom job, step by step
 
@@ -79,11 +79,11 @@ Tap "Job done" and NPS texts your customer your Google review link.
 
 [See what your customer gets](https://northernpeaksystems.ca/features/review-automation)
 
-> Your text: Hi Ivy, thanks for choosing Copperlark Plumbing! If you have 30 seconds, a quick Google review would really help a small local business: your Google review link Anything not right? Reply here and I'll fix it.  
+> Your text: Hi Ivy, thanks for choosing Copperlark Plumbing! If you have 30 seconds, a quick Google review would really help a small local business: [your Google review link] Anything not right? Reply here and I'll fix it.  
 
 One made-up job, not a real customer. New callers get the text if they rang from a Canadian mobile and didn't hang up right away. People you already know get your voicemail, and you're told they called. The $2,006 is what's left after the costs entered for this job. It doesn't account for business expenses you haven't included.
 
-## Two plans. Two prices. That's all of it.
+## Two plans. Two prices.
 
 - **$0** charged today, and no setup fee
 - **14 days** free, from the day your office line goes live
@@ -95,7 +95,7 @@ One made-up job, not a real customer. New callers get the text if they rang from
 
 Take follow-ups off your plate
 
-$147 CAD a month or $1,470 a year
+$147 CAD a month or $1,470 CAD a year
 
 Keep writing quotes and invoices the way you do today. Mark a quote as sent and NPS checks in with your customer by text.
 
@@ -111,7 +111,7 @@ Keep writing quotes and invoices the way you do today. Mark a quote as sent and 
 
 Run the job from your phone
 
-$247 CAD a month or $2,470 a year
+$247 CAD a month or $2,470 CAD a year
 
 Start with everything in Essentials. Build the estimate, get it approved, book the visit and send the invoice.
 

@@ -74,12 +74,12 @@ def crm():
         "They know you're coming. <em>You know what's next.</em>",
         "Book the visit and your customer gets a reminder before you come. The photos, the hours and the gate code are on your phone when you get there.",
         kind="Scheduling and jobs", plan="solo", points=["Told before each visit", "One page for each job", "One calendar, yours"],
-        acts=K.trial("schedule-top") + K.demo("schedule-top"), small=F.TRIAL_SMALL, photo="site/electrician", pos="50% 34%",
-        pic=K.phone("crm-week", "Mike's week in the app: a faucet replacement on Monday and Ivy Chen's bathroom rough-in on Tuesday, confirmed"), label=LABEL)
+        acts=K.trial("schedule-top") + K.demo("schedule-top"), small=F.TRIAL_SMALL,
+        pic=K.pair("site/trade-painting", K.phone("crm-week", "Mike's week in the app: a faucet replacement on Monday and Ivy Chen's bathroom rough-in on Tuesday, confirmed")), label=LABEL)
 
     told = K.section("Nobody waits at home <em>wondering where you are.</em>", '<div class="tiles crm-told">' + "".join([
-        with_photo(K.tile("A reminder the evening before.", "When the visit is later in the day, they get another about two hours before. By text, or by email when there's no mobile number.",
-                          fig=K.bubbles([("me", reminder(E["plumbing"]))]), tone="pic", cls="crm-t-eve"), "contractor", "70% 40%"),
+        with_photo(K.tile(F.REMINDER_HEAD, "When the visit is later in the day, they get another about two hours before. By text, or by email when there's no mobile number.",
+                          fig=K.bubbles([("me", reminder(E["plumbing"]))]), tone="pic", cls="crm-t-eve"), "electrician", "50% 38%"),
         K.tile("Tell them you're on the way in a couple of taps.", "Pick 10, 20, 30 or 45 minutes, and they get a text.", tone="gold", cls="crm-t-way",
                fig=K.shot("app-on-my-way", "The On my way screen with 20 minutes picked, the text Ivy will get, and a button to send it", "scr")),
         K.tile('"Between 9 and 10."', "They see the window. Your real plan stays with you.", cls="crm-t-window",
@@ -149,8 +149,8 @@ def invoices():
         "The job is done and the numbers are already there. Look it over and tap Send. Your customer sees what they owe and how to pay you.",
         kind="Invoices, deposits and receipts", plan="solo",
         points=["<span>By e-transfer, cash or cheque</span>", "The money goes straight to you", "We take nothing off your invoices"],
-        acts=K.trial("invoices-top") + K.demo("invoices-top"), small=F.TRIAL_SMALL, photo="site/contractor", pos="78% 50%",
-        pic=K.phone("invoices-hers", f"The invoice on the customer's phone: {left} left to pay, how to send the e-transfer, and the cheque and cash choices"), label=LABEL)
+        acts=K.trial("invoices-top") + K.demo("invoices-top"), small=F.TRIAL_SMALL,
+        pic=K.shot("home-invoice", f"Invoice INV-0023 for Ivy Chen in the app: {left} of {F.cents(E['total'])} still to pay, due December 31, with a Send invoice button"), label=LABEL)
 
     writes = K.split("The bill writes itself <em>from the job</em>",
                      K.names([("What you quoted, plus what you added", "The work you did on site is already on it."),
@@ -258,7 +258,7 @@ def compare():
          ("Does missed-call text-back work for emergency calls?", "It isn't a live answer, so the caller is waiting on you. If they write that there's a flood or no heat, it reaches you marked urgent, and we tell you again after 10 minutes if you haven't looked. Anyone who smells gas should call the gas utility or 911 before anything else.", ""),
          ("What does the text-back message say?", f'It says who you are and asks what they need: "{hello}" We change the words for you if you\'d say it another way.', "")]
 
-    top = K.page_top("Answering service vs <em><span class=\"nb\">missed-call</span> text-back</em>",
+    top = K.page_top("Answering service vs <em><span class=\"nb\">missed-call</span> <span class=\"nb\">text-back</span></em>",
                      "A fair comparison for small trades businesses: what the caller experiences, who can book the job, after-hours and emergency calls, the cost model, and who owns the conversation. Including when the answering service is the better choice.",
                      kind="Compare", plan="both", points=["Written for owners who answer their own phone", "Says when the answering service wins", "No vendor names, no made-up prices"],
                      acts=K.trial("compare-top") + K.demo("compare-top"), small=F.TRIAL_SMALL,
@@ -308,7 +308,7 @@ def compare():
         F.POSITIONING, f"Missed-call text-back is in both plans. NPS Essentials is {F.MONTHLY_LINE} and NPS Solo is {F.SOLO_MONTHLY_LINE}, with no contract and no setup fee. {F.BASED_LINE} The demo is free: 15 minutes over Google Meet.")
         + f'<p class="vs-go">{K.link(F.COMPARE_LABEL, F.PRICING_URL)}{K.link("See what your callers get", "features/missed-call-text-back.html")}</p>', K.photo("site/trade-plumbing"), id="northern-peak", cls="vs-we")
     last = K.close("See it <em>on a job like yours</em>", "Bring an example of a job you do often. In 15 minutes over Google Meet (a video call, on your phone or computer), we'll show you what the customer sees, what lands on your phone and how each plan handles the work.",
-                   "compare-close", img="contractor", more=K.FAQ_LINK)
+                   "compare-close", img="hvac", more=K.FAQ_LINK)
     K.write(page, K.with_name("Answering Service vs Missed-Call Text-Back for Trades"),
             "A fair comparison for small trades businesses: what the caller experiences, cost model, after-hours and emergency calls, who owns the conversation, and when an answering service is the better choice.",
             "\n".join(["", top, answer, how, side, service, ours, both, we, K.questions(Q, "Questions about the two options", tone="grey"), last, ""]),
@@ -324,8 +324,8 @@ def trades():
                      "You price it, you do it, you send the bill. Pick your trade and see one of your own jobs, from the first call to what it left you. Each step says which plan it's in.",
                      kind="Trades we work with, from Northern Peak Systems (NPS)",
                      points=["New callers you miss get a text back", "Estimates and invoices from your phone, in NPS Solo", "Two plans, $147 and $247 CAD a month, no contract"],
-                     acts=K.trial("trades-top") + K.demo("trades-top"), small=F.TRIAL_SMALL, photo="site/hvac", pos="60% 50%",
-                     pic=K.phone("app-inbox", "Mike's inbox in the app, with new callers and customers in one list"), label=LABEL)
+                     acts=K.trial("trades-top") + K.demo("trades-top"), small=F.TRIAL_SMALL,
+                     pic=K.pair("site/trade-roofing", K.phone("app-inbox", "Mike's inbox in the app, with new callers and customers in one list"), "100% 50%"), label=LABEL)
 
     def big(img, name, line, tag, to, go, cls):
         return (f'<li class="card {cls}"><img src="img/site/trade-{img}.webp" alt="" loading="lazy"><div>{tag}<h3>{name}</h3><p>{line}</p>'
@@ -338,20 +338,20 @@ def trades():
     ]) + "</ul>", id="trades", lede="A water heater, a furnace and a panel, each followed to the end.")
 
     def other(i, img, name, line, tag, to, go):
-        pic = f'<img src="img/site/trade-{img}.webp" alt="" loading="lazy">' if img else ""
-        return f'<li class="card{"" if img else " trd-nopic"}" id="{i}">{pic}<div>{tag}<h3>{name}</h3><p>{line}</p><a class="link" href="{to}">{go}</a></div></li>'
+        pic = f'<img src="img/site/{img}.webp" alt="" loading="lazy">'
+        return f'<li class="card trd-{i}" id="{i}">{pic}<div>{tag}<h3>{name}</h3><p>{line}</p><a class="link" href="{to}">{go}</a></div></li>'
 
     others = K.section("Don't see yours? <em>Your day likely looks the same.</em>", '<ul class="cards trd-others">' + "".join([
-        other("roofing", "roofing", "Roofers", "The quote you left Tuesday gets a follow-up Thursday.", K.IN, "features/lead-follow-up.html", "What the follow-ups say"),
-        other("carpentry", "carpentry", "Carpenters and builders", "Extras on the bill, not in your head.", K.SOLO, "features/invoices.html", "How the bill is made"),
-        other("landscaping", "landscaping", "Landscaping", "Customers know which morning you're coming.", K.SOLO, "features/crm-and-booking.html", "How a visit goes"),
-        other("concrete", "concrete", "Concrete", "Know what the pour left you.", K.SOLO, "features/invoices.html#what-it-made", "What a job made you"),
-        other("painting", "painting", "Painting", "Your customer reads the price and says yes on their phone.", K.SOLO, "features/estimates.html", "How they say yes"),
-        other("handyman", "", "Handyman", "Small jobs get invoiced too.", K.SOLO, "features/invoices.html", "How you get paid"),
+        other("roofing", "trade-roofing", "Roofers", "The quote you left Tuesday gets a follow-up Thursday.", K.IN, "features/lead-follow-up.html", "What the follow-ups say"),
+        other("carpentry", "trade-carpentry", "Carpenters and builders", "Extras on the bill, not in your head.", K.SOLO, "features/invoices.html", "How the bill is made"),
+        other("landscaping", "trade-landscaping", "Landscaping", "Customers know which morning you're coming.", K.SOLO, "features/crm-and-booking.html", "How a visit goes"),
+        other("concrete", "trade-concrete", "Concrete", "Know what the pour left you.", K.SOLO, "features/invoices.html#what-it-made", "What a job made you"),
+        other("painting", "trade-painting", "Painting", "Your customer reads the price and says yes on their phone.", K.SOLO, "features/estimates.html", "How they say yes"),
+        other("handyman", "feat-owed", "Handyman", "Small jobs get invoiced too.", K.SOLO, "features/invoices.html", "How you get paid"),
     ]) + '</ul><div class="trd-more"><ul class="points">' + "".join(f"<li>{n}</li>" for n in ("Pest control", "Fencing", "Pressure washing", "Tree services", "Windows and doors"))
         + '</ul><p>If your customers call you and you send the bill, it works for you too.</p></div>', tone="grey", id="other-trades",
         lede="It doesn't matter what's on the truck. If you miss calls while you work, and do the quotes yourself, NPS Essentials works the same way. If the invoices are yours to do too, that's NPS Solo.")
-    last = K.close("Pick a job from your trade. <em>We'll show you both plans on it.</em>", f"{BOTH_PRICES} No setup fee, no contract.", "trades-close", img="contractor", more=K.FAQ_LINK)
+    last = K.close("Pick a job from your trade. <em>We'll show you both plans on it.</em>", f"{BOTH_PRICES} No setup fee, no contract.", "trades-close", img="hero-van-m", more=K.FAQ_LINK)
     K.write("trades/index", K.with_name("Trades We Work With"),
             f"For plumbers, HVAC, electricians and other trades. NPS Essentials, {F.MONTHLY_LINE}: calls, quotes, a website. NPS Solo, {F.SOLO['monthly_text']} CAD: plus estimates, visits, invoices.",
             "\n".join(["", top, three, K.callbar(), others, last, ""]), sells=("essentials", "solo"), crumbs=here)
@@ -446,8 +446,8 @@ def trade(t: dict):
                                 ("when", f"{IVY} answers, and the follow-ups stop.")], LABEL), tone="dark", id="quotes", tag=K.IN, flip=True, cls="trd-quiet")
 
     visit = panel("trd-visit", "visit", K.SOLO, "They know you're coming. <em>You know what's next.</em>",
-                  "Your customer gets a reminder the evening before. When the visit is later in the day, they get another about two hours before. A couple of taps tell them you're on the way.",
-                  K.bubbles([("when", "The evening before"), ("me", reminder(biz)), ("when", "That morning"), ("me", on_the_way(biz))], LABEL) + K.link("See how a visit goes", "features/crm-and-booking.html"))
+                  F.REMINDER_LINE + " When the visit is later in the day, they get another about two hours before. A couple of taps tell them you're on the way.",
+                  K.bubbles([("when", F.REMINDER_WHEN), ("me", reminder(biz)), ("when", "That morning"), ("me", on_the_way(biz))], LABEL) + K.link("See how a visit goes", "features/crm-and-booking.html"))
     bill = panel("trd-inv", "go-home", K.SOLO, "Send the invoice <em>before you start the truck.</em>",
                  "Look it over and tap Send. They see what they owe and how to pay you, by e-transfer, cash or cheque.",
                  f'<figure>{K.shot("app-invoice", "An invoice in the app for Ivy Chen: $3,410.00 of $4,410.00 left, due December 31, with a Send invoice button")}<figcaption class="small">{LABEL}</figcaption></figure>'

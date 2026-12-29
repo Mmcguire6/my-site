@@ -161,7 +161,7 @@ NEW = {
         [page(PRICES), page(f"<p>Open in {F.PROVINCE_COUNT}.</p>"), page(ld())]),
     "example-names": (
         [page(f"<p>{w}</p>") for w in ("Anchor Plumbing", "Ridgeline Plumbing &amp; Heating", "Flow Right", "Northstar Heating", "Bright Line Electric",
-         "Summit Yard", "Call (780) 555-2119", "Call (780) 555-0200")],
+         "Summit Yard", "Priya with Copperlark Electric", "it's Sam with Copperlark Heating", "Call (780) 555-2119", "Call (780) 555-0200")],
         [page("<p>Copperlark Plumbing, (780) 555-0140, (780) 555-0199</p>")]),
     "nps-explained": (
         ["<html><body><main><section><h1>NPS Solo</h1></section><section>Northern Peak Systems</section></main></body></html>"],
@@ -238,12 +238,17 @@ def app(**change):
         cat.plans[key] = {"label": p["label"], "monthly": p["monthly"] * 100, "annual": p["annual"] * 100, "sellable": True,
                           "lines": list(F.APP_PLAN_LINES if key == "essentials" else F.SOLO_LINES), **change.get(key, {})}
     cat.essentials_features, cat.provinces = [], change.get("provinces", F.OPEN_PROVINCE_CODES)
+    cat.reminder_hours = change.get("reminder", 24)
     return chk.check_app(cat)[0]
 
 
 app_ok = not app() and all(app(**c) for c in (
     {"solo": {"monthly": 24800}}, {"solo": {"sellable": False}}, {"solo": {"lines": ["Something else"]}},
     {"essentials": {"annual": 147100}}, {"provinces": ("AB", "ON")}))
+# "The evening before" may only be on the site when the app no longer counts 24 hours back.
+F.EVENING_REMINDER = True
+app_ok = app_ok and bool(app()) and not app(reminder=None)
+F.EVENING_REMINDER = False
 
 # Pages that are retired but still in the folder are skipped.
 skip_ok = not {p.relative_to(SITE).as_posix() for p in chk.built_pages()} & set(F.RETIRED_PAGES)

@@ -169,7 +169,7 @@ class _Text(HTMLParser):
                 words = " ".join("".join(self.buf[start:]).split())
                 del self.buf[start:]
                 if words:
-                    a, z = {"a": ("[", f"]({address(href, self.page)})") if href else ("", ""), "b": ("**", "**"), "em": ("*", "*")}[kind]
+                    a, z = {"a": ("[", f"]({address(href, self.page)})") if href else ("", ""), "b": ("**", "**"), "em": ("*", "*"), "u": ("[", "]")}[kind]
                     self.buf.append(f" {a}{words}{z} ")
                 return
 
@@ -192,7 +192,7 @@ class _Text(HTMLParser):
                 self.row = []
             elif tag in ("td", "th"):
                 self.buf = []
-            elif tag in ("a", "b", "strong", "em"):
+            elif tag in ("a", "b", "strong", "em", "u"):
                 self._open("b" if tag == "strong" else tag, a.get("href"))
         elif tag in ("ul", "ol"):
             self.flush()
@@ -218,7 +218,7 @@ class _Text(HTMLParser):
             self.wrap = "**"
         elif tag in BLOCKS or tag in BREAKS:
             self.flush()
-        elif tag in ("a", "b", "strong", "em"):
+        elif tag in ("a", "b", "strong", "em", "u"):  # u: a link inside an example text, "[your Google review link]"
             self._open("b" if tag == "strong" else tag, a.get("href"))
         elif "in" in cls and self.in_li:  # the plan tag at the end of a row
             self.buf.append(" · ")
@@ -239,7 +239,7 @@ class _Text(HTMLParser):
             return
         if skip:
             return
-        if tag in ("a", "b", "strong", "em"):
+        if tag in ("a", "b", "strong", "em", "u"):
             self._close("b" if tag == "strong" else tag)
         elif self.table is not None:
             if tag in ("td", "th"):
@@ -304,11 +304,12 @@ def _post(slug: str) -> tuple[dict, str]:
 
 def guide_text(page: str) -> str:
     from pages_local_blog import day
+    plain_day = lambda d: K.plain(day(d))  # noqa: E731  the page's own date, without its <time> tag
     p, body = _post(page.split("/")[1])
     body = re.sub(r"\]\(([^)\s]+)\)", lambda m: f"]({address(m.group(1), page)})", re.sub(r"</?em>", "*", body))
-    line = f"{F.BRAND} · {SITE}/{page} · Plain-text copy of the guide · Published {day(p['date'])}"
+    line = f"{F.BRAND} · {SITE}/{page} · Plain-text copy of the guide · Published {plain_day(p['date'])}"
     if p.get("modified", p["date"]) != p["date"]:
-        line += f" · Updated {day(p['modified'])}"
+        line += f" · Updated {plain_day(p['modified'])}"
     return f"# {re.sub(r'<[^>]+>', '', p['title'])}\n\n> {p['description']}\n\n{line}\n\n---\n\n{body}\n"
 
 

@@ -47,7 +47,7 @@ They stop when you mark it paid. If your customer writes back, they stop until y
 
 What the first one says
 
-> Your text: Hi Ivy, Copperlark Plumbing here. A friendly reminder that invoice INV-0023 is due today, with $3,410.00 left to pay. You can see it and how to pay here: link to the invoice  
+> Your text: Hi Ivy, Copperlark Plumbing here. A friendly reminder that invoice INV-0023 is due today, with $3,410.00 left to pay. You can see it and how to pay here: [link to the invoice]  
 
 Example, not a real customer
 

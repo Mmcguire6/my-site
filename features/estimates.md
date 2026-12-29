@@ -20,7 +20,7 @@ In NPS Solo, from Northern Peak Systems (NPS)
 
 You price it standing there, while you still remember the job. They get a link, by text or email, and it opens on their phone with your name on it.
 
-> Your text: Hi Ivy, it's Mike at Copperlark Plumbing. Here's your estimate EST-0031 for Basement bathroom rough-in: $3,732.75. View and approve it here: link to the estimate  
+> Your text: Hi Ivy, it's Mike at Copperlark Plumbing. Here's your estimate EST-0031 for Basement bathroom rough-in: $3,732.75. View and approve it here: [link to the estimate]  
 
 Example, not a real customer
 

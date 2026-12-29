@@ -33,7 +33,7 @@ def build():
 
     sees = K.section("What your customer sees", '<div class="tiles est-tiles">' + "".join([
         K.tile("A clear price, from you", "Your name, your lines, the total and the tax.", cls="est-t-doc",
-               fig=K.shot("est-clear", f"The estimate from {E['plumbing']}: rough-in $3,180.00, plumbing permit $375.00, GST $177.75, total {before}", "scr")),
+               fig=K.shot("est-lines", f"The estimate from {E['plumbing']}: rough-in $3,180.00, plumbing permit $375.00, an optional backwater valve, GST $177.75, total {before}", "scr")),
         K.tile("The extras, if they want them", "They tick what they'd like and watch the total change.", tone="gold", cls="est-t-extras",
                fig='<div class="est-pair">' + K.shot("est-without", f"The backwater valve, $645.00, not ticked: the total is {before}", "scr") + K.shot("est-with", f"The backwater valve ticked: the total is {after}", "scr") + "</div>"),
         K.tile("One button to say yes", "They type their name and tap Approve.", tone="ink", cls="est-t-yes",
@@ -49,18 +49,18 @@ def build():
         f'<ul class="est-ways">{"".join(f"<li>{K.CHECK}{w}</li>" for w in ("E-transfer", "Cheque", "Cash"))}</ul>', tone="dark", cls="est-deposit")
 
     twice = K.section("Nothing typed twice", K.pic_steps([
-        (K.shot("est-yes", "Ivy Chen in the app after she says yes: $4,410, needs a date, with a Schedule button"), "Their yes becomes the job.", ""),
+        (K.shot("est-job", "The job in the app: Basement bathroom rough-in, JOB-0025, Ivy Chen, $4,410.00"), "Their yes becomes the job.", ""),
         (K.shot("app-invoice", "Invoice INV-0023 for Ivy Chen, with a Send invoice button"), "The job becomes the invoice.", "")]),
         lede="What you priced is what you bill, plus anything you added on site.")
 
     quiet = K.split(
         "If they go quiet",
         f'<p class="lede">Your customer gets a friendly text in your name, 2, 5 and 10 days after, and it stops when they answer. An estimate sent from here is already in the follow-ups: nothing to add.</p>{K.link("Quote follow-ups", "features/lead-follow-up.html")}',
-        '<p class="est-days" aria-hidden="true"><b>2</b><b>5</b><b>10</b> days</p>' + K.bubbles([("when", "Day 2. Ivy hasn't answered yet."), ("me", f'Hi Ivy, Mike from {E["plumbing"]} here. Just making sure you got the quote. Any questions I can answer?')], E["label"]),
+        '' + K.days(F.FOLLOWUP_DAYS, "est-days") + K.bubbles([("when", "Day 2. Ivy hasn't answered yet."), ("me", f'Hi Ivy, Mike from {E["plumbing"]} here. Just making sure you got the quote. Any questions I can answer?')], E["label"]),
         tone="grey", cls="est-quiet")
 
     last = K.close("Think of the last job you priced. <em>We'll do it here.</em>",
-                   f"Bring it to a free 15-minute demo and see what your customer would have seen. NPS Solo is {F.SOLO_MONTHLY_LINE}.", "estimates-close", img="contractor", more=K.FAQ_LINK)
+                   f"Bring it to a free 15-minute demo and see what your customer would have seen. NPS Solo is {F.SOLO_MONTHLY_LINE}.", "estimates-close", img="trade-carpentry", more=K.FAQ_LINK)
 
     K.write(PAGE, K.with_name("Online Estimates for Plumbers & Trades"),
             f"Price the job on your phone before you leave. Your customer opens it, adds the extras they want and says yes. In NPS Solo, {F.SOLO_MONTHLY_LINE}.",

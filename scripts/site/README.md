@@ -5,7 +5,7 @@ export PYTHONIOENCODING=utf-8
 python -B scripts/site/build.py                 every page and css/site.css
 python -B scripts/site/build.py features-a      one group and the stylesheet
 python -B scripts/site/build.py --list          the groups
-python -B scripts/site/build.py --out D:/tmp/try --where five --signup-closed    a trial copy with other settings
+python -B scripts/site/build.py --out D:/tmp/try --where five --signup-closed --evening    a trial copy with other settings
 python -I -B scripts/check_site_facts.py --app-src D:/np-wt/solo-join/packages/core/src features/x.html
 python -I -B scripts/test_check_site_facts.py
 cd D:/np-wt/setup/website/shots && MSYS_NO_PATHCONV=1 node check-pages.mjs http://localhost:5500 /features/x
@@ -17,7 +17,7 @@ a page another group hasn't written yet is fine until the end.
 
 | File | What |
 | --- | --- |
-| `site_facts.py` (site root) | Every price, plan line, place, button name and shared answer. `SOLD_WHERE` and `SIGNUP_OPEN` change the whole site: set, build all, check |
+| `site_facts.py` (site root) | Every price, plan line, place, button name and shared answer. `SOLD_WHERE` and `SIGNUP_OPEN` change the whole site: set, build all, check. `EVENING_REMINDER`: leave it `False` until the app itself sends the reminder the evening before; the checker compares it with the app |
 | `kit.py` | The shared pieces, and `write()` |
 | `pages_<group>.py`, `css/<group>.css` | One group's pages and their own look |
 | `css/base.css plans.css kit.css foot.css` | Shared look. All css is joined into `css/site.css`: never edit that file |
@@ -83,6 +83,8 @@ Also: `robots="noindex"`, `kind="article"`, `any_depth=True` (404), `scripts="<s
 | Dark page top | `K.page_top("White. <em>Gold.</em>", "One or two lines.", kind="Small line above", plan="both", points=["a", "b"], acts=K.trial("how-top") + K.demo("how-top"), small=F.TRIAL_SMALL, photo="site/hvac", pic=K.phone("est-phone", "what it shows"), label=E["label"])`. Leave out `photo` and `pic` for a short one |
 | Section | `K.section("Heading", body, tone="grey", id="x", lede="...")`. Tones: white, `grey`, `gold`, `dark` |
 | Words beside a picture | `K.split("Heading", K.prose("One.", "Two."), K.photo("site/trade-hvac"), flip=True)` |
+| Photo with a phone over its corner | `pic=K.pair("site/trade-roofing", K.phone("est-phone", "..."))`; a third value moves the photo, such as `"100% 50%"` |
+| "Day 2, 5, 10" in large figures | `K.days([2, 5, 10])` |
 | App picture | `K.shot("app-invoice", "what it shows")`, on a phone `K.phone("est-phone", "...")` |
 | Text messages | `K.bubbles([("when", "Day 2"), ("them", "Hi"), ("me", "Hello")], E["label"])`. On a photo: `K.photo("site/x", over=K.bubbles(...))` |
 | Buttons | `K.both("how-mid")` both with the small line; `K.trial(place)`, `K.demo(place)`; straight to sign-up: `K.trial(place, "solo")`. `place` is the name in the click counter |
@@ -95,9 +97,9 @@ Also: `robots="noindex"`, `kind="article"`, `any_depth=True` (404), `scripts="<s
 | Questions | `K.questions(Q)`; only the list: `K.qa(Q)`. Shared answers: the keys of `F.ANSWERS` |
 | Prices | `K.plans_section("edmonton-plans")`: both short cards, tax, place and "know first" |
 | Local | `K.facts([(name, words, source name, source address)])`, `K.cities("Edmonton")`, `K.trades_strip()` |
-| Call bar | `K.callbar()` |
+| Call bar | `K.callbar()`: says that a computer voice may answer |
 | Plan tags | `K.IN`, `K.SOLO` as `tag=` on a section or tile |
 | Article, legal page | `K.article("Headline", html_with_h2, kind="Guide", meta=("Updated December 22, 2026",), lede="...")`. Headings get ids and a contents list |
-| Last section | `K.close("Heading", "Line.", "how-close", img="contractor", more=K.FAQ_LINK)`; `acts=K.demo(place, "ink", always=True), small="..."` where only the demo fits |
+| Last section | `K.close("Heading", "Line.", "how-close", img="contractor", more=K.FAQ_LINK)`. A `trade-*` photo shows as a card, `hero-van-m` fills its half. Don't use the photo of the page's own top; `acts=K.demo(place, "ink", always=True), small="..."` where only the demo fits |
 
 Any other address in the app or a phone number: `F.APP_LOGIN_URL`, `F.PHONE`, `F.PHONE_HREF`, `F.EMAIL`.

@@ -56,8 +56,8 @@ def missed_calls() -> None:
         "Can't pick up? <em>New callers get a text back from you.</em>",
         "You're under a sink and somebody new calls. The text asks what they need, in your business's name. You read the answer when your hands are clean.",
         kind="Missed-call text-back", points=["A text in your name", "Their answer on your phone", "You keep the number you have"],
-        photo="site/contractor", pos="58% 50%", label=E["label"],
-        pic=K.phone("missed-call-phone", f"The app after a missed call: the text {SHOP} sent, and the new caller's answer asking about a basement bathroom"),
+        label=E["label"],
+        pic=K.pair("site/trade-electrical", K.phone("missed-call-phone", f"The app after a missed call: the text {SHOP} sent, and the new caller's answer asking about a basement bathroom")),
         **top_acts("missed-top"))
 
     how = K.split(
@@ -120,10 +120,10 @@ def missed_calls() -> None:
                  ("You call back ready.", "You know what they need and where."),
                  ("You're not checking all day.", "Your phone tells you when somebody needs you.")])
         + f'<p class="fa-links">{K.link("Read: how to stop losing jobs to missed calls", "blog/stop-losing-jobs-to-missed-calls.html")}{K.link("Answering service vs text-back", "compare/answering-service-vs-missed-call-text-back.html")}</p>',
-        K.photo("site/trade-electrical", pos="30% 50%"), cls="fa-tall")
+        K.photo("site/trade-carpentry", pos="70% 50%"), cls="fa-tall")
 
     last = K.close("See what your callers <em>would get.</em>", f"Book a free demo and we'll show you on the screen. It's in both plans: {F.PLAN_LABEL} is {F.MONTHLY_LINE}, {F.SOLO_LABEL} is {F.SOLO_MONTHLY_LINE}.",
-                   "missed-close", img="electrician", more=K.FAQ_LINK)
+                   "missed-close", img="hvac", more=K.FAQ_LINK)
 
     K.write(page, K.with_name("Missed Call Text-Back for Contractors"),
             f"Can't pick up? New callers get a text from your business asking what they need, and their answer comes to your phone. {FROM}",
@@ -155,8 +155,8 @@ def follow_up() -> None:
         "You did the estimate. <em>Don't let it go quiet.</em>",
         "You drove there, you priced it, and then nothing. Your customer gets a friendly text in your name, up to three times over 10 days.",
         kind="Estimate follow-up", points=["<span>Three follow-ups at most</span>", "In words that sound like you", "They stop when your customer answers"],
-        photo="site/hvac", pos="46% 50%", label=E["label"],
-        pic=K.phone("lead-follow-up-phone", f"The app two days after the quote: the follow-up text to {E['customer']}, their answer, and {OWNER}'s reply"),
+        label=E["label"],
+        pic=K.shot("lead-follow-up-texts", f"The app two days after the quote: the follow-up text to {E['customer']}, their answer, and {OWNER}'s reply"),
         **top_acts("follow-top"))
 
     sent = sum(q[3] for q in OPEN_QUOTES)
@@ -196,7 +196,7 @@ def follow_up() -> None:
         tag=K.SOLO, tone="grey", cls="fu-solo")
 
     last = K.close('You did the hard part. <em>The <span class="nb">follow-up</span> goes out for you.</em>', f"It's in both plans. {BOTH} Book a free demo and we'll show you.",
-                   "follow-close", img="contractor", more=K.FAQ_LINK)
+                   "follow-close", img="electrician", more=K.FAQ_LINK)
 
     K.write(page, K.with_name("Estimate Follow-Up for Contractors"),
             f"You send the quote. Your customer gets a friendly text in your name 2, 5 and 10 days later. It stops when they answer. {FROM}",
@@ -221,8 +221,7 @@ def reviews() -> None:
         "Get the Google review <em>without the awkward ask.</em>",
         "You did good work and they said so at the door. Tap \"Job done\", and later that day, or the next texting day if it's late, they get a text with your Google link.",
         kind="Google review requests", points=["One tap from you", "One tap for them", "Two reminders at most"], label=E["label"],
-        pic='<div class="rv-top"><img src="img/site/trade-landscaping.webp" alt="" width="552" height="345">'
-            + K.phone("review-phone", f"The app after the job: job done, and the text to {E['customer']} asking for a Google review") + "</div>",
+        pic=K.pair("site/trade-landscaping", K.phone("review-phone", f"The app after the job: job done, and the text to {E['customer']} asking for a Google review")),
         **top_acts("review-top"))
 
     why = K.split(
@@ -236,7 +235,7 @@ def reviews() -> None:
     how = K.section("How it goes", '<div class="tiles rv-tiles">' + "".join([
         K.tile("You finish.", 'Tap "Job done".', tone="gold", cls="rv-done", fig=K.shot("review-done", "The Job done button in the app, above the message box", "scr")),
         K.tile("They get a text,", "about an hour later, or the next texting day if it's late.", cls="rv-text white", fig=f'<figure class="thread"><p class="msg me">{ask}</p></figure>'),
-        K.tile("Two reminders at most.", "After 3 and 7 days, unless they've opened the link.", tone="ink", cls="rv-two", fig='<p class="rv-37" aria-hidden="true"><b>3</b><b>7</b> days</p>'),
+        K.tile("Two reminders at most.", "After 3 and 7 days, unless they've opened the link.", tone="ink", cls="rv-two", fig=K.days((3, 7), "rv-37")),
         K.tile("Everybody gets the same text.", "We don't hide unhappy customers, and Google doesn't allow it. If something isn't right, they can write back to you.", cls="rv-same",
                fig=K.shot("review-opened", f"{E['customer']} in the list of requests, marked Link opened", "scr")),
     ]) + f'</div><p class="small fine">{E["label"]}.</p>', lede="One tap from you. We do the rest.", id="how-it-works", tone="grey")
@@ -247,7 +246,7 @@ def reviews() -> None:
 
     last = K.close("Give the next customer <em>something good to read.</em>",
                    f"One tap when the job's done, and your customer has your Google link. It's in both plans: {F.PLAN_LABEL} is {F.MONTHLY_LINE}, {F.SOLO_LABEL} is {F.SOLO_MONTHLY_LINE}.",
-                   "review-close", img="hvac", more=K.FAQ_LINK)
+                   "review-close", img="trade-concrete", more=K.FAQ_LINK)
 
     K.write(page, K.with_name("Google Review Requests for Contractors"),
             f"Finish the job, tap once, and your customer gets a friendly text with your Google link. Two reminders at most. {FROM}",
@@ -333,7 +332,7 @@ def website() -> None:
     ]) + f'</div><p class="web-price"><b>Your website comes with both plans.</b> {BOTH} No setup fee for the website on either.</p>{K.link(F.COMPARE_LABEL, F.PRICING_URL)}', tag=K.IN, id="included", tone="grey", cls="web-in")
 
     last = K.close("Tell us about the business. <em>We'll build the website.</em>", f"Book a free demo and see a few examples for your trade. It's in both plans, from {F.MONTHLY_LINE}.",
-                   "website-close", img="contractor", more=K.FAQ_LINK)
+                   "website-close", img="hero-van-m", more=K.FAQ_LINK)
 
     K.write(page, K.with_name("Websites for Trades, Built and Looked After"),
             f"We build your website and look after it. It says what you do, where, and how to reach you, and inquiries come to your phone. {FROM}",

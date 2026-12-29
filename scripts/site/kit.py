@@ -126,7 +126,7 @@ FEAT = [("Missed-call text-back", "New callers you miss get a text asking what t
         ("Google review requests", 'Tap "Job done" and your customer gets your Google link.', "features/review-automation.html"),
         ("Managed website", "We build it and look after it.", "features/website.html")]
 SFEAT = [("Estimates and online approvals", "Your customer reads the price and says yes on their phone.", "features/estimates.html"),
-         ("Scheduling and visit reminders", "Book the visit. They get a reminder the evening before.", "features/crm-and-booking.html"),
+         ("Scheduling and visit reminders", F.REMINDER_MENU, "features/crm-and-booking.html"),
          ("Invoices and payment tracking", "Send the invoice. See who still owes you.", "features/invoices.html"),
          ("Job profit", "What you billed, less your costs and your time.", "features/invoices.html#what-it-made")]
 TRADES_MENU = [("Plumbing", "From the burst pipe to the paid invoice, with NPS Solo.", "trades/plumbing.html"),
@@ -161,7 +161,7 @@ def _panel(name: str, inner: str) -> str:
 
 
 def _list_panel(head: str, text: str, L) -> str:
-    return (f'<div class="mega-in mega-list"><div><p class="mega-h" style="color:inherit;margin:0">{head}</p><p>{text}</p></div>'
+    return (f'<div class="mega-in mega-list"><div><p class="mega-h">{head}</p><p>{text}</p></div>'
             f'<ul>{_items(L)}</ul></div>')
 
 
@@ -219,7 +219,7 @@ FOOT = f'''<footer class="foot"><div class="wrap">
 <nav aria-label="Company"><h2>Company</h2><ul>{_links([("About us", "about.html"), ("How it starts", "how.html"), ("Pricing", "pricing.html"), ("Guides", "blog/"), ("Contact", "contact.html")])}</ul></nav>
 <nav aria-label="Help"><h2>Help</h2><ul>{_links([("Questions", "faq.html"), ("Where we work", "locations.html")])}<li><a href="{F.PHONE_HREF}"><span class="nb">Call {F.PHONE}</span></a></li>{_links([("Email us", "mailto:" + F.EMAIL), ("Sign in", F.APP_LOGIN_URL), (F.DEMO_LABEL, F.BOOK_PAGE)])}</ul></nav>
 </div>
-<div class="foot-end"><span>&copy; <span id="yr">2026</span> Northern Peak Systems. {F.BASED_LINE}</span><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://www.linkedin.com/in/matthew-mcguire-44666b389" target="_blank" rel="noopener">LinkedIn</a></div></div>
+<div class="foot-end"><span>&copy; <span id="yr">2026</span> Northern Peak Systems. {F.BASED_LINE}</span><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div>
 </div>
 {CLICKS}
 </footer>'''
@@ -252,6 +252,17 @@ def photo(img: str, alt: str = "", over: str = "", pos: str = "50% 50%") -> str:
     """A photo card, with something on top of it when given (bubbles, an app piece). The owner's trade pictures are 552
     wide: use them here, never across the whole page."""
     return f'<div class="photo{" over" if over else ""}"><img src="img/{img}.webp" alt="{attr(alt)}" loading="lazy" style="object-position:{pos}">{over}</div>'
+
+
+def pair(img: str, screen: str, pos: str = "30% 50%") -> str:
+    """A photo card with a phone standing in front of it: page_top(pic=K.pair("site/trade-plumbing", K.phone(...))). For the
+    owner's trade pictures, which are too small to fill a page top. pos: keep the face left of the phone."""
+    return f'<div class="pair"><img src="img/{img}.webp" alt="" width="552" height="345" style="object-position:{pos}">{screen}</div>'
+
+
+def days(L, cls: str = "") -> str:
+    """Large day numbers, ruled off from one another: Day 2 | Day 5 | Day 10. The words beside it say the same."""
+    return f'<p class="days{" " + cls if cls else ""}" aria-hidden="true">' + "".join(f"<span>Day <b>{d}</b></span>" for d in L) + "</p>"
 
 
 # ---------------------------------------------------------------- lists
@@ -350,10 +361,12 @@ def page_top(h1: str, lede: str, *, kind: str = "", plan: str = "", points=(), a
     """The dark top of an ordinary page, smaller than the homepage's. The breadcrumb goes in by itself (write(crumbs=...)).
 
     plan: "solo" or "both" prints the plan line, which also explains the letters NPS.
-    pic:  phone(...) or shot(...) on the right; label is the line under it.
-    photo: a picture behind the right half, e.g. "site/hvac" (960 wide or more)."""
+    pic:  phone(...), pair(...) or shot(...) on the right; label is the line under it.
+    photo: a picture behind the right half, e.g. "site/hvac" (960 wide or more). On a phone it stands behind the app's phone.
+    On a phone the picture comes straight after the buttons and their small line; the points and the plan line follow it."""
     who = {"": "", "solo": "In NPS Solo, from Northern Peak Systems (NPS)", "both": "In both plans from Northern Peak Systems (NPS)"}[plan]
-    fig = f'<figure class="sub-pic">{pic}{f"<figcaption>{label}</figcaption>" if label else ""}</figure>' if pic else ""
+    band = f' band" style="--ph:url(/img/{photo}.webp);--pp:{pos}' if photo and 'class="phone' in pic else ""
+    fig = f'<figure class="sub-pic{band}">{pic}{f"<figcaption>{label}</figcaption>" if label else ""}</figure>' if pic else ""
     bg = f'<div class="sub-bg"><img src="img/{photo}.webp" alt="" style="object-position:{pos}" fetchpriority="high"></div>' if photo else ""
     return (f'<section class="sub{" with-pic" if pic else ""}{" with-photo" if photo else ""}">{bg}<div class="wrap sub-in"><div class="sub-txt"><!--crumbs-->'
             f'{f"<p class={chr(34)}kind{chr(34)}>{kind}</p>" if kind else ""}<h1>{h1}</h1><p class="lede">{lede}</p>'
@@ -363,19 +376,24 @@ def page_top(h1: str, lede: str, *, kind: str = "", plan: str = "", points=(), a
 
 
 def close(head: str, lede: str, loc: str, *, img: str = "electrician", alt: str = "", plan: str = "", acts: str = "", small: str = "", more: str = "", id: str = "") -> str:
-    """The gold last section with a photo. Every page ends on it. Both buttons and the small line unless acts is given."""
-    size = {"electrician": (960, 1443), "contractor": (960, 640), "hvac": (960, 640)}.get(img, (552, 345))
+    """The gold last section with a photo. Every page ends on it. Both buttons and the small line unless acts is given.
+    img: electrician, contractor, hvac or hero-van-m fill their half; a trade-... picture stands in it as a card.
+    Don't end a page on the photo it opened with."""
+    size = {"electrician": (960, 1443), "contractor": (960, 640), "hvac": (960, 640), "hero-van-m": (1223, 793)}.get(img, (552, 345))
+    look = {"hero-van-m": "van"}.get(img, "card" if img.startswith("trade-") else "")
+    look = f' class="{look}"' if look else ""
     acts = acts or trial(loc, plan, "ink") + demo(loc)
     small = (small if small.startswith("<") else f'<p class="small">{small}</p>') if small else small_print()
     return (f'<section class="close"{f" id={chr(34)}{id}{chr(34)}" if id else ""} aria-labelledby="h-close"><div class="close-txt"><div><h2 id="h-close">{head}</h2><p class="lede">{lede}</p>'
-            f'<div class="acts">{acts}</div>{small}{more}</div></div><img src="img/site/{img}.webp" alt="{attr(alt)}" loading="lazy" width="{size[0]}" height="{size[1]}"></section>')
+            f'<div class="acts">{acts}</div>{small}{more}</div></div><img{look} src="img/site/{img}.webp" alt="{attr(alt)}" loading="lazy" width="{size[0]}" height="{size[1]}"></section>')
 
 
 FAQ_LINK = '<a class="link" href="faq.html">Questions first? Read the short answers.</a>'
+FAQ_SHORT = '<a class="link" href="faq.html">Read the short answers</a>'  # where the heading already says "Questions first?"
 
 
 def callbar() -> str:
-    return (f'<section class="callbar"><div class="wrap"><p>Rather talk it through? <b>Call our team.</b></p>'
+    return (f'<section class="callbar"><div class="wrap"><div><p><b>Rather call?</b></p><p class="small">A computer voice may answer and take a message. The call may be recorded.</p></div>'
             f'<a class="btn btn-ink" href="{F.PHONE_HREF}">{F.PHONE}</a></div></section>')
 
 
@@ -412,8 +430,8 @@ def short_cards(loc: str) -> str:
     """Both plans, short: the pair on the homepage. For trade and city pages too; put under_cards() below them."""
     e, s = F.ESSENTIALS, F.SOLO
     return f'''<div class="plans">
-<article class="plan"><header><h3>{e["label"]}</h3><p>Take follow-ups off your plate</p></header><div><p class="plan-price">{e["monthly_text"]} <small>CAD a month<br>or {e["annual_text"]} a year</small></p><p>Keep writing quotes and invoices the way you do today. Mark a quote as sent and NPS checks in with your customer by text.</p><ul>{ul(["A website, built and looked after for you", "A local business number (your office line) and one inbox", "Missed-call texts for new callers", "Quote follow-ups", "Google review requests"])}</ul>{trial(loc)}<a class="link" href="essentials.html">Explore Essentials</a></div></article>
-<article class="plan solo"><header><h3>{s["label"]}</h3><p>Run the job from your phone</p></header><div><p class="plan-price">{s["monthly_text"]} <small>CAD a month<br>or {s["annual_text"]} a year</small></p><p>Start with everything in Essentials. Build the estimate, get it approved, book the visit and send the invoice.</p><ul>{ul(["<b>Everything in Essentials</b>", "Estimates your customer approves online", "Visits, reminders, notes and photos", "Invoices and payment tracking", "What each job made you"])}</ul>{trial(loc)}<a class="link" href="solo.html">Explore Solo</a></div></article>
+<article class="plan"><header><h3>{e["label"]}</h3><p>Take follow-ups off your plate</p></header><div><p class="plan-price">{e["monthly_text"]} <small>CAD a month<br>or {e["annual_text"]} CAD a year</small></p><p>Keep writing quotes and invoices the way you do today. Mark a quote as sent and NPS checks in with your customer by text.</p><ul>{ul(["A website, built and looked after for you", "A local business number (your office line) and one inbox", "Missed-call texts for new callers", "Quote follow-ups", "Google review requests"])}</ul>{trial(loc)}<a class="link" href="essentials.html">Explore Essentials</a></div></article>
+<article class="plan solo"><header><h3>{s["label"]}</h3><p>Run the job from your phone</p></header><div><p class="plan-price">{s["monthly_text"]} <small>CAD a month<br>or {s["annual_text"]} CAD a year</small></p><p>Start with everything in Essentials. Build the estimate, get it approved, book the visit and send the invoice.</p><ul>{ul(["<b>Everything in Essentials</b>", "Estimates your customer approves online", "Visits, reminders, notes and photos", "Invoices and payment tracking", "What each job made you"])}</ul>{trial(loc)}<a class="link" href="solo.html">Explore Solo</a></div></article>
 </div>'''
 
 

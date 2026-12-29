@@ -80,4 +80,4 @@ Book a free demo, or read the short answers.
 
 No charge today. Your 14 days start when your office line goes live. You save a card at sign-up, and it's charged when the 14 days end unless you cancel first.
 
-[Questions first? Read the short answers.](https://northernpeaksystems.ca/faq)
+[Read the short answers](https://northernpeaksystems.ca/faq)

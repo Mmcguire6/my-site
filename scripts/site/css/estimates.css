@@ -1,8 +1,8 @@
 /* ---- Estimates ---- */
 .est-tiles .scr{background:#fff}.est-t-yes .scr{padding-bottom:9px}.est-t-other .scr{padding-top:10px}
 .est-pair{display:grid;gap:14px}.est-pair img{border:0}
-.est-ways{display:grid}.est-ways li{display:flex;align-items:center;justify-content:space-between;padding:clamp(14px,1.6vw,22px) 0;border-top:1.5px solid #3b4345;font:700 clamp(38px,4.6vw,66px)/1 var(--display);text-transform:uppercase}.est-ways li:last-child{border-bottom:1.5px solid #3b4345}.est-ways svg{width:32px;height:32px;color:var(--gold)}
+.est-ways{display:grid}.est-ways li{display:flex;align-items:center;gap:clamp(16px,2vw,28px);padding:clamp(14px,1.6vw,22px) 0;border-top:1.5px solid #3b4345;font:700 clamp(38px,4.6vw,66px)/1 var(--display);text-transform:uppercase}.est-ways li:last-child{border-bottom:1.5px solid #3b4345}.est-ways svg{width:32px;height:32px;color:var(--gold)}
 .est-quiet .split-pic{background:#fff;border-radius:14px;padding:clamp(20px,3vw,40px)}.est-quiet .msg:not(.me){background:var(--grey)}
-.est-days{display:flex;align-items:baseline;gap:clamp(20px,3.4vw,46px);margin-bottom:26px;padding-bottom:20px;border-bottom:1.5px solid var(--line-2);font-weight:600}.est-days b{font:700 clamp(64px,7vw,104px)/.9 var(--display);color:#868c95}.est-days b:first-child{color:var(--ink)}
+.est-days{margin-bottom:26px;padding-bottom:20px;border-bottom:1.5px solid var(--line-2)}.est-days b{font-size:clamp(46px,14vw,56px)}@media (min-width:640px){.est-days b{font-size:clamp(56px,6vw,92px)}}.est-days span + span{color:#6b7079;border-color:var(--line-2)}
 @media (min-width:560px){.est-pair{grid-template-columns:1fr 1fr}}
-@media (min-width:960px){.est-tiles{grid-template-columns:repeat(14,1fr)}.est-t-doc{grid-column:span 6;grid-row:span 2}.est-t-extras{grid-column:span 8}.est-t-yes,.est-t-other{grid-column:span 4}}
+@media (min-width:960px){.est-tiles{grid-template-columns:repeat(20,1fr)}.est-t-doc{grid-column:span 7;grid-row:span 2}.est-t-extras{grid-column:span 13}.est-t-yes{grid-column:span 7}.est-t-other{grid-column:span 6}}

@@ -22,7 +22,7 @@ In NPS Solo, from Northern Peak Systems (NPS)
 
 Your customer hears from you before you come, and again when you're on the way.
 
-### A reminder the evening before.
+### A reminder before you come.
 
 When the visit is later in the day, they get another about two hours before. By text, or by email when there's no mobile number.
 
@@ -87,9 +87,9 @@ The reminder goes by email instead. With no mobile and no email, you'll want to 
 
 No. It's one calendar and one login, for you.
 
-### When do the reminders go?
+### When do the visit reminders go?
 
-The evening before the visit. When the visit is later in the day, another goes about two hours before. Texts don't go on Sundays or holidays, so for a Monday visit it goes on Saturday evening. If you book an early visit the night before, there may be no time for a reminder.
+Usually the day before. When the visit is later in the day, another goes about two hours before. They go Monday to Saturday, 9 to 8, not on holidays. For a visit early in the morning that can mean the evening before last, or Saturday evening for a Monday.
 
 ### What happens when a customer texts STOP?
 

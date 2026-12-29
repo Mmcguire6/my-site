@@ -15,7 +15,7 @@ Your customers pay you by e-transfer, cash or cheque. They can't pay by card thr
 ## What NPS Solo adds
 
 - **Estimates and online approvals:** Your customer reads the price and says yes on their phone. [How they say yes](https://northernpeaksystems.ca/features/estimates)
-- **Scheduling and visit reminders:** Book the visit. They get a reminder the evening before. [How a visit goes](https://northernpeaksystems.ca/features/crm-and-booking)
+- **Scheduling and visit reminders:** Book the visit. They get a reminder before you come. [How a visit goes](https://northernpeaksystems.ca/features/crm-and-booking)
 - **Invoices and payment tracking:** Send the invoice. See who still owes you. [How you get paid](https://northernpeaksystems.ca/features/invoices)
 - **Job profit:** What you billed, less your costs and your time. [What goes into it](https://northernpeaksystems.ca/features/invoices#what-it-made)
 

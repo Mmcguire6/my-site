@@ -2,7 +2,7 @@
 
 > Missing calls while you're on a job or after hours? How trades can book jobs after a missed call, catch after-hours leads and recover calls without hiring.
 
-Northern Peak Systems · https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls · Plain-text copy of the guide · Published <time datetime="2026-07-02">July 2, 2026</time> · Updated <time datetime="2026-12-29">December 29, 2026</time>
+Northern Peak Systems · https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls · Plain-text copy of the guide · Published July 2, 2026 · Updated December 29, 2026
 
 ---
 
