@@ -19,8 +19,10 @@ Creative Commons / CC0 photos sourced via Openverse (Flickr + StockSnap), croppe
 
 ## New homepage photos (img/site)
 
-- `painter.webp`: Guy Man by Michal Jarmoluk, CC0, https://stocksnap.io/photo/guy-man-Q67DPDQSC1
 - `electrician.webp`: Electrician Electricity by Michal Jarmoluk, CC0, https://stocksnap.io/photo/electrician-electricity-5OFPE51CY7
 - `contractor.webp`: Construction Worker by Leeroy, CC0, https://stocksnap.io/photo/construction-worker-6B70C91911
 - `hvac.webp`: 379th ECES HVAC technicians combat rising temperatures (8502255), U.S. Air Force photo by Airman 1st Class Derrick Bole, public domain, https://commons.wikimedia.org/wiki/File:379th_ECES_HVAC_technicians_combat_rising_temperatures_(8502255).jpg
 - `app-missed-call.webp`: our own app, made-up customer
+- `hero-van.webp`, `hero-van-m.webp`: picture supplied by the owner, 2026-12-29
+- `app-inbox.webp`: our own app, made-up customers
+- Font: Barlow Condensed (Jeremy Tribby), SIL Open Font License 1.1, Google Fonts

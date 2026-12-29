@@ -42,6 +42,14 @@
     window.matchMedia("(min-width:1120px)").addEventListener("change", function (e) { if (e.matches && m.classList.contains("open")) toggle(false, true); });
   }
 
+  // The trades strip: the arrows move it by one screenful; it can always be swiped or tabbed through.
+  var strip = $(".tr ul"), go = $$("[data-go]");
+  if (strip && go.length) {
+    var ends = function () { go[0].disabled = strip.scrollLeft < 8; go[1].disabled = strip.scrollLeft > strip.scrollWidth - strip.clientWidth - 8; };
+    go.forEach(function (g) { g.addEventListener("click", function () { strip.scrollBy({ left: +g.getAttribute("data-go") * strip.clientWidth * 0.8, behavior: window.matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" }); }); });
+    strip.addEventListener("scroll", ends, { passive: true }); window.addEventListener("resize", ends); ends();
+  }
+
   // The example estimate. Whole cents, 5% GST on every line.
   var valve = $("#valve");
   if (valve) {
