@@ -34,7 +34,7 @@ def pricing():
 <li><h3>After 14 days.</h3><p>We charge the card you saved, every month or once a year, until you cancel. Cancel before the 14 days end and you pay nothing.</p></li></ol></div></section>
 {K.questions(Q, "Pricing questions", "grey")}
 {K.close("See it on a job like yours.", "In 15 minutes over Google Meet, we'll show you both plans on a job you do often.", "pricing-close", alt="A tradesman beside his van, smiling at his phone",
-         img="hero-van-m", acts=K.demo("pricing-close", "ink", always=True), small=K.link("See both plans again", "#plans"))}
+         img="hero-van-m", more=K.link("See both plans again", "#plans"))}
 '''
     K.write("pricing", "Pricing: $147 or $247 CAD a Month | Northern Peak Systems",
             "NPS Essentials, $147 CAD a month: calls, quotes, reviews and a website. NPS Solo, $247 CAD: plus estimates, visits and invoices. No setup fee, no contract.",

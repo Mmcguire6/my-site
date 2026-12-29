@@ -133,4 +133,6 @@ Both plans are for businesses in British Columbia, Alberta, Saskatchewan, Manito
 
 In 15 minutes over Google Meet, we'll show you both plans on a job you do often.
 
+14 days free. No setup fee. Cancel any time.
+
 [See both plans again](https://northernpeaksystems.ca/pricing#plans)
