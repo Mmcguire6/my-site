@@ -4,9 +4,9 @@ One row per shipped change. A change ships when it's pushed to `main`, and Netli
 After each ship, run URL Inspection, then Request indexing in Search Console for the URLs listed.
 
 Positioning sentence (use verbatim everywhere; `site_facts.POSITIONING`):
-> Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies.
+> Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan.
 
-(Reworded 2026-12-22 so it says what the app does; Matt to approve. Until then it read "... follows up on every lead and estimate until the customer replies.")
+(New on 2026-12-29 with the second plan. The one before it was reworded 2026-12-22 so it says what the app does; Matt to approve. Until then it read "... follows up on every lead and estimate until the customer replies.")
 
 ## 2026-12-01: Task 1, positioning, plain headings, Canada-only
 
@@ -337,3 +337,19 @@ After the push: URL Inspection and Request indexing for /, /pricing, /terms, /pr
 | Date | Page | Change | Why | Result |
 |---|---|---|---|---|
 | 2026-12-26 | every page (header, phone menu, footer), /client.html, site_facts.py, scripts/check_site_facts.py | "Client Login" to the old GoHighLevel login is now "Sign in" to https://my.northernpeaksystems.ca/login. The check fails if a page links to the old login again. | Matt: nobody uses the old login. | |
+
+## 2026-12-29: the new website, both plans (branch `new-website`, NOT PUBLISHED; the dates become the day it ships)
+
+Before the push, save Search Console's last 28 days for every page. Compare after 14 and 28 days. If a page drops, put its old title back first.
+
+| Date | URL | What changed | Why | Target query |
+|---|---|---|---|---|
+| 2026-12-29 | every page | New look, menu and footer. Two plans, NPS Essentials ($147 CAD) and NPS Solo ($247 CAD), sold in eight provinces. Gold button "Start your free trial". New positioning sentence. Hidden data: one entry for each plan, no opening hours, area served is the list of provinces. | The owner's answers of December 28 and 29 | - |
+| 2026-12-29 | / | Title "Field Service Software for Canadian Trades". One job in seven steps, plans, comparison, calculator. The question list left the page. | Both plans. Watch the searches for "missed-call text-back": if they drop after 28 days, use the title kept in the final copy, part 8 | field service software canada |
+| 2026-12-29 | /essentials, /solo | New: one page for each plan. | /platform described one plan | - |
+| 2026-12-29 | /features/estimates, /features/invoices | New pages. | NPS Solo | online estimates for plumbers; invoicing for plumbers |
+| 2026-12-29 | /pricing, /how, /faq, /about, /contact, /book, /features/*, /trades/*, /compare/*, /locations/*, /blog/* | Rewritten for both plans. Titles marked "keep" in the copy, all six article titles, their addresses and their publish dates are unchanged. | Both plans | as before |
+| 2026-12-29 | /platform, /work | Come down. /platform leads to /essentials, /work to /about. /portfolio, /closecombat and /datafuse lead straight to /about. Nine old articles and three old example pages that opened a 404 now lead to the page that answers the same question. | One step for every old address | - |
+| 2026-12-29 | sitemap.xml, llms.txt, *.md | Made by scripts/site/site_files.py in every build. 35 pages. Plain-text copies added for both plan pages, estimates, scheduling and invoices; platform.md is gone. | Same words everywhere | - |
+
+After the push: inspect and request indexing for /, /pricing, /essentials, /solo, /features/missed-call-text-back, /features/estimates, /features/invoices and the three trade pages.

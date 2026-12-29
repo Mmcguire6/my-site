@@ -8,8 +8,10 @@ Standing rules the loop depends on:
 
 - Refresh before writing anything new. A page already in positions 4–20 beats a new page every time.
 - Every new H2 that answers a question gets its answer in the first two sentences, with one concrete fact.
-- The positioning sentence is fixed: "Northern Peak Systems is a missed-call text-back and lead follow-up system for
-  Canadian trades: it texts back every missed call and follows up on every lead and estimate until the customer replies."
+- The positioning sentence is fixed (`site_facts.POSITIONING`): "Northern Peak Systems (NPS) makes field service software for
+  Canadian tradespeople who run their own businesses. NPS Essentials texts new callers back and follows up on your quotes.
+  NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan."
+- Two plans are sold: NPS Essentials, $147 CAD a month, and NPS Solo, $247 CAD a month. Every page that sells names both.
 - Sales call wording: "free demo", over Google Meet. No walkthrough-video line.
 
 ---
@@ -34,7 +36,7 @@ shows for it, answered in the first two sentences with one concrete fact. Don't 
 ```
 
 Any page in positions 4–20 on a comparison query: refresh it, or note it as a candidate for a comparison page
-(pattern: `gen_compare.py`, see [/compare/answering-service-vs-missed-call-text-back](https://northernpeaksystems.ca/compare/answering-service-vs-missed-call-text-back)).
+(pattern: `compare()` in `scripts/site/pages_features_b.py`, see [/compare/answering-service-vs-missed-call-text-back](https://northernpeaksystems.ca/compare/answering-service-vs-missed-call-text-back)).
 
 **Pages in positions 4–20 overall.** Rewrite the title and H1 using the queries the page already gets. Refresh before
 writing anything new.
@@ -58,8 +60,8 @@ The agent shows this table first, and makes no edits until it is approved:
 | source page | anchor text | target | target's current position |
 |---|---|---|---|
 
-One link per target per page. Text links in body copy, not buttons. Regenerate from the source (blog_posts/*.md,
-gen_trades.py, gen_locations.py, gen_compare.py) rather than editing generated HTML.
+One link per target per page. Text links in body copy, not buttons. Change the source (blog_posts/*.md or
+scripts/site/pages_*.py) and build (`python -B scripts/site/build.py`), never the built HTML.
 
 ---
 
@@ -155,7 +157,7 @@ Log what shipped in [CHANGELOG.md](CHANGELOG.md): date, URL, what changed, why, 
 
 ## 6. Open TODOs (carry forward weekly until closed)
 
-- [ ] Sourced Canadian answering-service price range (`gen_compare.py`, cost FAQ). The compare page describes the
+- [ ] Sourced Canadian answering-service price range (`scripts/site/pages_features_b.py`, cost question). The compare page describes the
       pricing model with no dollar figures until a source that isn't a vendor estimate exists.
 - [ ] Emergency priority alert: confirm whether an "Is this an emergency?" reply triggers any alert beyond the normal
       reply alert. Update the compare page (emergency row and FAQ) if it gets built.
