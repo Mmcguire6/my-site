@@ -728,23 +728,41 @@
   to = "/compare/answering-service-vs-missed-call-text-back"
   status = 301
 
-# The platform page became the two plan pages, and the Work page came down (December 29, 2026). force: platform.html and
-# work.html are still in the folder. NEVER write a rule for /work/*: another site lives in that folder.
+# NPS Essentials is gone (three plans since December 29, 2026): it and the older platform page lead to the prices. The Work page
+# came down the same day. force: old files may still be in the folder. NEVER write a rule for /work/*: another site lives in that folder.
+[[redirects]]
+  from = "/essentials"
+  to = "/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/essentials.html"
+  to = "/pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/essentials.md"
+  to = "/pricing"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/platform"
-  to = "/essentials"
+  to = "/pricing"
   status = 301
   force = true
 
 [[redirects]]
   from = "/platform.html"
-  to = "/essentials"
+  to = "/pricing"
   status = 301
   force = true
 
 [[redirects]]
   from = "/platform.md"
-  to = "/essentials.md"
+  to = "/pricing"
   status = 301
   force = true
 
@@ -952,12 +970,6 @@
   force = true
 
 [[redirects]]
-  from = "/essentials.html"
-  to = "/essentials"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/faq.html"
   to = "/faq"
   status = 301
@@ -1132,13 +1144,19 @@
     X-Robots-Tag = "noindex"
 
 [[headers]]
-  for = "/essentials.md"
+  for = "/lite.md"
   [headers.values]
     Content-Type = "text/markdown; charset=utf-8"
     X-Robots-Tag = "noindex"
 
 [[headers]]
   for = "/solo.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/complete.md"
   [headers.values]
     Content-Type = "text/markdown; charset=utf-8"
     X-Robots-Tag = "noindex"
@@ -1174,13 +1192,7 @@
     X-Robots-Tag = "noindex"
 
 [[headers]]
-  for = "/features/missed-call-text-back.md"
-  [headers.values]
-    Content-Type = "text/markdown; charset=utf-8"
-    X-Robots-Tag = "noindex"
-
-[[headers]]
-  for = "/features/lead-follow-up.md"
+  for = "/features/index.md"
   [headers.values]
     Content-Type = "text/markdown; charset=utf-8"
     X-Robots-Tag = "noindex"
@@ -1199,6 +1211,24 @@
 
 [[headers]]
   for = "/features/invoices.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/features/lead-follow-up.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/features/missed-call-text-back.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/features/job-profit.md"
   [headers.values]
     Content-Type = "text/markdown; charset=utf-8"
     X-Robots-Tag = "noindex"

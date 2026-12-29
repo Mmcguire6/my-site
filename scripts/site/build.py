@@ -8,7 +8,7 @@
                                                      see site_files.py)
     python scripts/site/build.py --list              the groups
 
-    python scripts/site/build.py --out D:/tmp/try --where five --signup-closed --evening
+    python scripts/site/build.py --out D:/tmp/try --where alberta --signup-closed --day-before
                                                      the same pages with the other settings, into another folder
 
 Nothing is published. Several groups can be built at the same time.
@@ -24,6 +24,7 @@ sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 GROUPS = ("home", "walkthrough", "plans", "estimates", "features-a", "features-b", "website", "company", "local-blog")
+GROUPS += tuple(g for f in sorted(HERE.glob("pages_*.py")) if (g := f.stem[6:].replace("_", "-")) not in GROUPS)  # a new pages_x.py joins by itself
 
 
 def main() -> int:
@@ -31,17 +32,17 @@ def main() -> int:
     ap.add_argument("groups", nargs="*", help="groups to build; none means all")
     ap.add_argument("--list", action="store_true", help="show the groups")
     ap.add_argument("--out", type=Path, help="write into this folder instead of the site")
-    ap.add_argument("--where", choices=("eight", "five"), help="try SOLD_WHERE (needs --out)")
+    ap.add_argument("--where", choices=("eight", "five", "alberta"), help="try SOLD_WHERE (needs --out)")
     ap.add_argument("--signup-closed", action="store_true", help="try SIGNUP_OPEN = False (needs --out)")
-    ap.add_argument("--evening", action="store_true", help="try EVENING_REMINDER = True (needs --out)")
+    ap.add_argument("--day-before", action="store_true", help="try EVENING_REMINDER = False (needs --out)")
     a = ap.parse_args()
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     if a.list:
         print("\n".join(GROUPS))
         return 0
-    if (a.where or a.signup_closed or a.evening) and not a.out:
-        ap.error("--where, --signup-closed and --evening only work with --out. For the real site, change site_facts.py.")
+    if (a.where or a.signup_closed or a.day_before) and not a.out:
+        ap.error("--where, --signup-closed and --day-before only work with --out. For the real site, change site_facts.py.")
     if not a.out and (os.environ.get("NPS_TRY_SOLD_WHERE") or os.environ.get("NPS_TRY_SIGNUP") or os.environ.get("NPS_TRY_EVENING") or os.environ.get("NPS_SITE_OUT")):
         ap.error("NPS_TRY_... is set in this window: clear it, the real site is built from site_facts.py alone.")
     if a.out:
@@ -50,8 +51,8 @@ def main() -> int:
             os.environ["NPS_TRY_SOLD_WHERE"] = a.where
         if a.signup_closed:
             os.environ["NPS_TRY_SIGNUP"] = "closed"
-        if a.evening:
-            os.environ["NPS_TRY_EVENING"] = "on"
+        if a.day_before:
+            os.environ["NPS_TRY_EVENING"] = "off"
     unknown = [g for g in a.groups if g not in GROUPS + ("css",)]
     if unknown:
         ap.error(f"no such group: {', '.join(unknown)}. There are: {', '.join(GROUPS)}, css")

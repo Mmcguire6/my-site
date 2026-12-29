@@ -28,36 +28,38 @@ SITE = F.SITE_URL
 START = "# --- made by scripts/site/site_files.py: change that file, not this part ---"
 END = "# --- end of the part made by scripts/site/site_files.py ---"
 GUIDES = ("blog/stop-losing-jobs-to-missed-calls", "blog/why-isnt-my-business-on-google-maps")
-PER_YEAR = {p: f'{F.PLANS[p]["label"]} {F.PLANS[p]["monthly_line"]} or {F.PLANS[p]["annual_line"]}' for p in F.SOLD_PLANS}
+PER_YEAR = ", ".join(f'{p["label"]} {p["monthly_line"]} or {p["annual_line"]}' for p in F.PLANS.values())
 
 # Page, name and one line for llms.txt. Every page in kit.MD_PAGES has to be here.
 NOTES = (
     ("Pages", (
-        ("index", "Home", "the two plans on one job, from a missed call to what the job left, with a calculator"),
-        ("essentials", "NPS Essentials", f"missed-call texts, quote follow-ups, review requests and a website, {F.MONTHLY_LINE}"),
-        ("solo", "NPS Solo", f"everything in Essentials plus estimates, scheduling, invoices and job profit, {F.SOLO_MONTHLY_LINE}"),
-        ("how", "How it works", "pick a plan with nothing to pay today, or see a free demo first; a short list, then we set it up; your "
-                                f"{F.TRIAL_DAYS} days start when your office line goes live"),
-        ("pricing", "Pricing", f'{PER_YEAR["essentials"]}, {PER_YEAR["solo"]}, what each covers, and the pricing questions'),
-        ("features/missed-call-text-back", "Missed-call text-back", "what a new caller gets when you can't pick up, and who doesn't get a text"),
-        ("features/lead-follow-up", "Quote follow-ups", f"{F.FOLLOWUP_SHORT}, stopping when the customer answers"),
-        ("features/estimates", "Estimates and online approvals", "estimates customers open, change and approve on their phone; NPS Solo"),
-        ("features/crm-and-booking", "Scheduling and visit reminders", "the owner's schedule and jobs, with reminders to the customer; NPS Solo; not online booking"),
-        ("features/invoices", "Invoices and payment tracking", "invoices, deposits, receipts, reminders and what each job made; paid by e-transfer, cash or cheque; NPS Solo"),
+        ("index", "Home", "the three plans on one job, from a missed call to what the job left, with a calculator"),
+        ("pricing", "Pricing", f"{PER_YEAR}, what each covers, and the pricing questions"),
+        ("lite", "NPS Lite", f"the whole job by email: estimates, schedule, invoices, follow-ups and review requests, {F.LITE['monthly_line']}"),
+        ("solo", "NPS Solo", f"everything in Lite plus a business number, missed-call texts, one inbox, texting and job profit, {F.SOLO['monthly_line']}"),
+        ("complete", "NPS Complete", f"everything in Solo plus a website we build and look after, {F.COMPLETE['monthly_line']}"),
+        ("features/index", "Everything NPS does", "the whole list in the order of a job: win the work, do the work, get paid, grow; with the plan for each"),
+        ("how", "How it starts", f"pick a plan with no card, or see a free demo first; the {F.TRIAL_DAYS} days start at sign-up"),
+        ("features/estimates", "Estimates and online approvals", "estimates customers open, change and approve on their phone; every plan"),
+        ("features/crm-and-booking", "Scheduling and visit reminders", "the owner's schedule and jobs, with reminders to the customer; every plan; not online booking"),
+        ("features/invoices", "Invoices and payment tracking", "invoices, deposits, receipts and reminders; paid by e-transfer, cash or cheque; every plan"),
+        ("features/lead-follow-up", "Quote follow-ups", f"one by email on NPS Lite; {F.FOLLOWUP_SHORT} from NPS Solo, stopping when the customer answers"),
+        ("features/missed-call-text-back", "Missed-call text-back", "what a new caller gets when you can't pick up, and who doesn't get a text; from NPS Solo"),
+        ("features/job-profit", "Job profit", "what was billed, less parts, costs and hours, for each job; from NPS Solo"),
         ("faq", "Questions", "plans, calls and texts, getting paid, your website, starting and leaving"),
-        ("locations", "Service areas", f"based in Edmonton, with pages for Edmonton, St. Albert, Sherwood Park, Spruce Grove and Leduc; both plans in {F.PROVINCE_COUNT}"),
+        ("locations", "Service areas", f"based in Edmonton, with pages for Edmonton, St. Albert, Sherwood Park, Spruce Grove and Leduc; all three plans in {F.PROVINCE_COUNT}"),
         ("about", "About", "who we are and where"),
         ("contact", "Contact", "ask a question or book a free demo"),
     )),
     ("Trades", (
-        ("trades/plumbing", "For plumbers", "one job for that trade, from the first call to the invoice, and both plans"),
-        ("trades/hvac", "For HVAC companies", "one job for that trade, from the first call to the invoice, and both plans"),
-        ("trades/electrical", "For electricians", "one job for that trade, from the first call to the invoice, and both plans"),
+        ("trades/plumbing", "For plumbers", "one job for that trade, from the first call to the invoice, and the three plans"),
+        ("trades/hvac", "For HVAC companies", "one job for that trade, from the first call to the invoice, and the three plans"),
+        ("trades/electrical", "For electricians", "one job for that trade, from the first call to the invoice, and the three plans"),
     )),
     ("Compare", (
         ("compare/answering-service-vs-missed-call-text-back", "Answering service vs missed-call text-back",
          "which is better for a small trades business, how each works, a side-by-side table, when the answering service is the better "
-         "choice, using both, and both plans; answering-service pricing is described as a model with no dollar figures"),
+         "choice, using both, and the three plans; answering-service pricing is described as a model with no dollar figures"),
     )),
     ("Guides", (
         (GUIDES[0], "How to stop losing jobs to missed calls", "booking jobs after a missed call, catching after-hours leads, recovering missed calls without hiring"),
@@ -66,10 +68,11 @@ NOTES = (
 )
 
 WHO_FOR = (
-    "Trades owners who price the job, do the job and send the bill themselves. You and your truck. If you have a few trucks and one "
-    "person runs the phone, NPS Essentials can still work. NPS Solo's schedule is for one person.",
+    "Trades owners who price the job, do the job and send the bill themselves. You and your truck. The schedule is for one "
+    "person.",
     "Plumbers first, and HVAC, electricians, roofers, landscapers and other trades.",
-    "Owners whose work comes in by phone call, by text and from their website.",
+    "NPS Lite: owners who want to quote, book and get paid from their phone. NPS Solo: owners who miss calls while they work. NPS Complete: "
+    "owners who want their website handled too.",
 )
 NOT_FOR = (
     "Businesses that need a live person to answer every call around the clock. A text isn't a live answer, so an answering service fits better.",
@@ -86,25 +89,23 @@ def _plan(key: str) -> str:
 
 
 PLANS = (
-    _plan("essentials"), _plan("solo"),
-    "On both plans: no setup fee, no per-call fees, no contract. Cancel any time; the plan runs to the end of what's been paid for.",
+    *(_plan(k) for k in F.SOLD_PLANS),
+    "On every plan: no setup fee, no per-call fees, no contract. Cancel any time; the plan runs to the end of what's been paid for.",
     F.PLACE_FULL,
-    "Who gets the text: new callers on a Canadian mobile. People the business already knows get its voicemail, and the owner sees who called.",
-    F.FOLLOWUP_LINE,
-    "On NPS Solo, estimates and invoices can be prepared during setup. They go out once the office line is live.",
-    f"{F.TRIAL_LINE} The card is saved at sign-up; nothing is charged until {F.TRIAL_DAYS} days after the office line goes live, and we "
-    "email the day the line goes live and again before the first charge.",
-    f"How customers pay a business on NPS Solo: by e-transfer, cash or cheque, straight to the owner. {F.BRAND} never holds the money and takes nothing off invoices.",
-    "What a job made, in NPS Solo: billed amount before tax, less the parts, costs and hours the owner enters.",
+    "On NPS Lite everything NPS sends reaches the customer by email, and their replies go to the owner's own email. The website we build is in NPS Complete only.",
+    "Who gets the text, from NPS Solo: new callers on a Canadian mobile. People the business already knows get its voicemail, and the owner sees who called.",
+    f"{F.FOLLOWUP_LITE} {F.FOLLOWUP_LINE}",
+    f"{F.TRIAL_SMALL} {F.TRIAL_START} {F.TRIAL_CARD} {F.TRIAL_NUMBER} {F.TRIAL_EMAIL}",
+    f"No card by the end of the free days: {F.TRIAL_NO_CARD[0].lower()}{F.TRIAL_NO_CARD[1:]}",
+    f"How customers pay the business, on every plan: by e-transfer, cash or cheque, straight to the owner. {F.BRAND} never holds the money and takes nothing off invoices.",
+    "What a job made, from NPS Solo: billed amount before tax, less the parts, costs and hours the owner enters.",
     "Customers on older plans keep their current price and terms until they move.",
 )
-_REST = (f"Your line goes live, and that's day 1 of your {F.TRIAL_DAYS} days. The phone companies check every new business number first.")
+_REST = f"{F.FIRST_EMAILS} With NPS Solo we get the business number working with you, and with NPS Complete our team sets it all up with you. {F.WEBSITE_START}"
 STARTS = (
-    f"Pick a plan on the pricing page and save a card (nothing is charged today), or see a free {F.DEMO_MINUTES}-minute demo over Google Meet first "
-    f"({F.BOOK_URL_ABSOLUTE}). Then fill in a short list. We set up your local business number and build your website with you. {_REST}"
+    f"Pick a plan on the pricing page and sign up, no card needed, or see a free {F.DEMO_MINUTES}-minute demo over Google Meet first ({F.BOOK_URL_ABSOLUTE}). {_REST}"
     if F.SIGNUP_OPEN else
-    f"Start with a free {F.DEMO_MINUTES}-minute demo over Google Meet ({F.BOOK_URL_ABSOLUTE}). If it's a fit, we send you a sign-up link: pick a plan and "
-    f"save a card (nothing is charged today), then fill in a short list. We set up your local business number and build your website with you. {_REST}")
+    f"Start with a free {F.DEMO_MINUTES}-minute demo over Google Meet ({F.BOOK_URL_ABSOLUTE}). If it's a fit, we send you a sign-up link. {_REST}")
 
 
 # ---------------------------------------------------------------- a page as plain text
@@ -287,9 +288,9 @@ def page_text(page: str, days: dict) -> str:
         if b.startswith("> "):
             out += "  "  # each message on its own line
     out = "\n".join(line if line.startswith("> ") else line.rstrip() for line in out.split("\n"))
-    url = "/" if page == "index" else "/" + page
+    url = "/" + re.sub(r"(^|/)index$", r"\1", page)
     day = f" · Updated {days[url]}" if url in days else ""
-    return f"# {h1}\n\n> {desc}\n\n{F.BRAND} · {SITE}{'' if page == 'index' else url} · Plain-text copy of the page{day}\n\n---{out.rstrip()}\n"
+    return f"# {h1}\n\n> {desc}\n\n{F.BRAND} · {SITE}{url if url != '/' else ''} · Plain-text copy of the page{day}\n\n---{out.rstrip()}\n"
 
 
 def _post(slug: str) -> tuple[dict, str]:
@@ -299,8 +300,9 @@ def _post(slug: str) -> tuple[dict, str]:
 
 
 def guide_text(page: str) -> str:
-    from pages_local_blog import day
-    plain_day = lambda d: K.plain(day(d))  # noqa: E731  the page's own date, without its <time> tag
+    def plain_day(iso: str) -> str:  # "December 22, 2026", as on the page
+        d = date.fromisoformat(iso)
+        return f"{d:%B} {d.day}, {d.year}"
     p, body = _post(page.split("/")[1])
     body = re.sub(r"\]\(([^)\s]+)\)", lambda m: f"]({address(m.group(1), page)})", re.sub(r"</?em>", "*", body))
     line = f"{F.BRAND} · {SITE}/{page} · Plain-text copy of the guide · Published {plain_day(p['date'])}"
@@ -317,17 +319,17 @@ def llms() -> str:
     for head, rows in NOTES:
         parts.append(f"## {head}")
         if head == "Pages":
-            parts.append("Each link is a plain-text copy of the page; the page itself is the same address without .md (the homepage is /).")
+            parts.append("Each link is a plain-text copy of the page; the page itself is the same address without .md (the homepage is /, and features/index.md is /features/).")
         parts.append(dots(f"[{name}]({SITE}/{page}.md): {line}" for page, name, line in rows))
     return "\n\n".join(parts) + "\n"
 
 
 # ---------------------------------------------------------------- the sitemap
 
-ORDER = ("index", "essentials", "solo", "pricing", "how", "faq", "about", "contact", "book", "locations", "features/missed-call-text-back",
-         "features/lead-follow-up", "features/review-automation", "features/website", "features/estimates", "features/crm-and-booking",
-         "features/invoices", "features/marketing-campaigns", "trades/index")
-PRIORITY = {"/": 1.0, "/pricing": 0.9, "/essentials": 0.85, "/solo": 0.85, "/locations": 0.85, "/about": 0.8, "/contact": 0.8, "/book": 0.8, "/blog/": 0.8,
+ORDER = ("index", "pricing", "lite", "solo", "complete", "features/index", "how-it-works", "how", "faq", "about", "contact", "book", "locations", "features/estimates",
+         "features/crm-and-booking", "features/invoices", "features/lead-follow-up", "features/review-automation", "features/missed-call-text-back",
+         "features/job-profit", "features/website", "features/marketing-campaigns", "trades/index")
+PRIORITY = {"/": 1.0, "/pricing": 0.9, "/lite": 0.85, "/solo": 0.85, "/complete": 0.85, "/features/": 0.85, "/locations": 0.85, "/about": 0.8, "/contact": 0.8, "/book": 0.8, "/blog/": 0.8,
             "/how": 0.75, "/faq": 0.7, "/features/crm-and-booking": 0.7, "/features/marketing-campaigns": 0.7}
 FOLDERS = (("", 0.7), ("features/", 0.75), ("trades/", 0.75), ("compare/", 0.75), ("locations/", 0.6), ("blog/", 0.7))
 DAYS = K.ROOT / "docs" / "sitemap-lastmod.json"
@@ -419,6 +421,9 @@ def build() -> None:
     all_pages = pages()
     days = sitemap(all_pages)
     for p in listed:
+        if p not in GUIDES and not (K.OUT / f"{p}.html").is_file():  # a group hasn't written it yet
+            K._warn(p, "named in kit.MD_PAGES, and the page isn't built yet: no plain-text copy")
+            continue
         put(K.OUT / f"{p}.md", guide_text(p) if p in GUIDES else page_text(p, days))
     put(K.OUT / "llms.txt", llms())
     if K.OUT == K.ROOT:

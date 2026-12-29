@@ -1,11 +1,13 @@
 # -*- coding: utf-8 -*-
 """Rule tests for check_site_facts.py: every rule fails on the retired wording and passes the approved wording.
 First the rules of 2026-12-22 (the business number, reminders off public pricing, the 15-minute Google Meet demo,
-follow-ups as the app sends them), then the rules of 2026-12-29 (two plans, CAD, tax, where it's sold, the buttons).
+follow-ups as the app sends them), then the rules of 2026-12-29 (CAD, tax, where it's sold, the buttons) and those for the three plans.
 
     python -I scripts/test_check_site_facts.py        exit 1 when a rule misses old wording or flags approved wording
 """
+import contextlib
 import importlib.util
+import io
 import sys
 import tempfile
 from pathlib import Path
@@ -44,11 +46,11 @@ BAD = {
                          "We follow up forever."],
 }
 GOOD = [
-    "Get a dedicated local business number for calls and texts, while keeping your existing phone number.",
+    "With NPS Solo: get a dedicated local business number for calls and texts, while keeping your existing phone number.",
     "You keep the number customers already call.",
     "Any existing phone number you have remains with your current provider.",
     "Access to your Northern Peak Systems (NPS) business number ends when your subscription ends, subject to applicable law and carrier requirements.",
-    "Every quote gets up to three follow-ups over 10 days, and they stop as soon as the customer replies.",
+    "With NPS Solo, every quote gets up to three follow-ups over 10 days, and they stop as soon as the customer replies.",
     "A free 15-minute demo over Google Meet.",
     "If we register, you get 30 days' notice before tax is added.",
     "Your inbox stays readable for 30 days.",
@@ -64,7 +66,7 @@ GOOD = [
 def findings(text: str, rel: str = "test.html"):
     with tempfile.TemporaryDirectory() as d:
         p = Path(d) / "t.html"
-        p.write_text(f"<html><body><main><p>{text}</p></main></body></html>", encoding="utf-8")
+        p.write_text(f"<html><body><main><h1>Northern Peak Systems (NPS)</h1><p>{text}</p></main></body></html>", encoding="utf-8")
         out = []
         chk.check_page(chk.Page(p, rel), set(chk.F.RETIRED_PRICES), out)
         return {r for _, _, r, _ in out}
@@ -103,16 +105,16 @@ for name, (src, should_fail) in s9_cases.items():
         print(f"SECTION 9 [{name}] expected {'a failure' if should_fail else 'no failure'}, got {chk.terms_section9_problems(src)}")
 
 # ---------------------------------------------------------------- the rules of 2026-12-29
-E_URL, S_URL = F.APP_SIGNUP_URL["essentials"], F.APP_SIGNUP_URL["solo"]
+L_URL, S_URL, C_URL = (F.APP_SIGNUP_URL[k] for k in ("lite", "solo", "complete"))
 SMALL, TRIAL = F.TRIAL_SMALL, F.TRIAL_LINE
 OTHER_PLACE = next(F.place_line(v) for v in F.SOLD_WHERE_VALUES if v != F.SOLD_WHERE)
-BOTH = f"<footer>Northern Peak Systems. NPS Essentials, {F.MONTHLY_LINE}. NPS Solo, {F.SOLO_MONTHLY_LINE}.</footer>"
+ALL = f"<footer>Northern Peak Systems. {F.NAMES_PRICES_LINE}</footer>"
 GO = f'<a class="btn" href="{F.PRICING_URL}">{F.TRIAL_LABEL}</a>'
-CARD = f'<article class="plan"><h3>NPS Essentials</h3><p>$147 <small>CAD a month</small></p><a class="btn" href="{E_URL}">{F.TRIAL_LABEL}</a><p>{SMALL}</p></article>'
-CARD2 = CARD.replace("NPS Essentials", "NPS Solo").replace("$147", "$247").replace(E_URL, S_URL)
+CARD, CARD2, CARD3 = (f'<article class="plan"><h3>{p["label"]}</h3><p>{p["monthly_text"]} <small>CAD a month</small></p><a class="btn" href="{F.APP_SIGNUP_URL[k]}">{F.TRIAL_LABEL}</a><p>{SMALL}</p></article>'
+                      for k, p in F.PLANS.items())
 
 
-def page(main, head="", after=BOTH, before=""):
+def page(main, head="", after=ALL, before=""):
     return f"<html><head>{head}</head><body>{before}<main><section><h1>Northern Peak Systems (NPS)</h1></section>{main}</main>{after}</body></html>"
 
 
@@ -122,14 +124,15 @@ def ld(**entry):
     return f'<script type="application/ld+json">{chk.json.dumps({**base, **entry})}</script>'
 
 
-PRICES = f"<section>{CARD}{CARD2}</section>"
+PRICES = f"<section>{CARD}{CARD2}{CARD3}</section>"
 # rule: ([pages it must catch], [pages it must let through]); a page is html, or (html, its name)
 NEW = {
     "trial-button": (
         [page(f"<section>{GO.replace(F.PRICING_URL, 'book.html')}<p>{SMALL}</p></section>"),
-         page(f"<section>{GO.replace(F.PRICING_URL, E_URL + 'x')}<p>{SMALL}</p></section>"),
-         (page(f"<section>{GO}<p>{SMALL}</p></section>"), "essentials.html"),
-         (page(f'<section><a href="{E_URL}">{F.TRIAL_LABEL}</a><p>{SMALL}</p></section>'), "solo.html")],
+         page(f"<section>{GO.replace(F.PRICING_URL, L_URL + 'x')}<p>{SMALL}</p></section>"),
+         (page(f"<section>{GO}<p>{SMALL}</p></section>"), "lite.html"),
+         (page(f'<section><a href="{L_URL}">{F.TRIAL_LABEL}</a><p>{SMALL}</p></section>'), "solo.html"),
+         (page(f'<section><a href="{S_URL}">{F.TRIAL_LABEL}</a><p>{SMALL}</p></section>'), "complete.html")],
         [page(f"<section>{GO}<p>{SMALL}</p></section>"), page(f"<section>{GO}</section>"), page(PRICES),
          (page(f"<section>{GO.replace('pricing.html', '../pricing.html')}<p>{SMALL}</p></section>"), "features/x.html"),
          (page(f'<section><a href="{S_URL}&amp;interval=annual">{F.TRIAL_LABEL}</a><p>{SMALL}</p></section>'), "solo.html"),
@@ -138,16 +141,16 @@ NEW = {
         [page(f'<a class="btn" href="book.html">{w}</a>') for w in ("Get Started", "See the two plans", "Sign up, $0 today", "Book a Demo")],
         [page('<a class="btn" href="book.html">Book a free demo</a><a href="faq.html">How do I get started?</a>')]),
     "retired-lines": (
-        [page(f"<p>{w}</p>") for w in ("Catch the next job.", "Get paid for the last one.", "Essentials helps you land the work.",
+        [page(f"<p>{w}</p>") for w in ("Catch the next job.", "Get paid for the last one.", "NPS helps you land the work.",
          "For Alberta businesses for now.", "NPS isn&rsquo;t for Quebec yet.", "One plan, one price.", "For trades across Canada.",
          "Sold anywhere in Canada.", "In every province.", "For Atlantic Canada.", "You get the message and call back.", "TODO: words")],
-        [page("<p>Two plans, no contract. Pick one plan and change later. For Canadian trades.</p>")]),
+        [page("<p>Three plans, no contract. Pick one plan and change later. For Canadian trades.</p>")]),
     "price-cad": (
-        [page("<p>NPS Solo is $247 a month.</p>"), page("<ul><li>$147</li><li>CAD</li></ul>"),
+        [page("<p>NPS Solo is $147 a month.</p>"), page("<p>From $69.</p>"), page("<ul><li>$147</li><li>CAD</li></ul>"),
          page("", head='<meta name="description" content="From $147 a month.">'), page(ld(description="$2,470 a year.")),
-         ("NPS Essentials: $147 a month\n", "llms.txt")],
+         ("NPS Solo: $147 a month\n", "llms.txt")],
         [page("<p>$147 or $247 CAD a month.</p>"), page("<p><b>$247</b> <small>CAD a month or $2,470 a year</small></p>"),
-         page("<p>The fee is CA$147 a month.</p>"), page("<p>A $340 job.</p>"), ("NPS Essentials: $147 CAD a month\n", "llms.txt")]),
+         page("<p>The fee is CA$147 a month.</p>"), page("<p>A $340 job.</p>"), ("NPS Solo: $147 CAD a month\n", "llms.txt")]),
     "price-tax": (
         [page("<p>No GST added.</p>"), page("<p>The price you see is the full price.</p>")],
         [page(PRICES)]),
@@ -179,31 +182,69 @@ NEW = {
         + [page(ld(description="No contract. Provincial sales tax is added in B.C."))]
         + [(page(PRICES), "pricing.html")],
         [page("<p>14 days free. No setup fee. Cancel any time.</p>"), page("<p>We show you which plan fits. The tax is added up for you.</p>"), (page("<p>The call may be recorded.</p>"), "privacy.html"),
-         (page(PRICES + "<p>After 14 days, we charge the card you saved.</p>"), "pricing.html")]),
+         (page(PRICES + f"<p>{F.TRIAL_EMAIL}</p>"), "pricing.html")]),
     "voice": (
         [page(f"<p>{w}</p>") for w in ("A seamless switch.", "Streamline your day.", "All-in-one software.", "Powerful tools.")],
         [page("<p>It works from your phone.</p>")]),
-    "both-plans": (
-        [page(PRICES, after="").replace(CARD2, ""), page(f"<section>{GO}<p>{SMALL}</p></section>", after="")],
+    "all-plans": (
+        [page(PRICES, after="").replace(CARD2, ""), page(PRICES, after="").replace(CARD3, ""), page(f"<section>{GO}<p>{SMALL}</p></section>", after="")],
         [page(PRICES), page("<p>A page that sells nothing.</p>", after="")]),
     "missed-call": ([page("<p>Every missed call gets a text.</p>")], [page("<p>New callers you miss get a text.</p>")]),
     "zapier": ([page("<p>Works with Zapier.</p>")], [page("<p>Nothing to connect.</p>")]),
     "books": ([page("<p>Works with QuickBooks.</p>")], [(page("<p>Export it to QuickBooks.</p>"), "blog/x.html")]),
     "check-in": ([page("<p>Three friendly check-ins.</p>")], [page('<p class="msg me">Just a quick check-in, Ivy.</p>'), page("<p>NPS checks in with them.</p>")]),
     "solo-named": (
-        [page("<p>Your price book, on site.</p>"), page("<p>NPS Solo</p>", head='<meta name="description" content="Your customer approves it online.">')],
-        [page("<p>Your price book, in NPS Solo.</p>"), page("<p>NPS Solo</p>", head='<meta name="description" content="In NPS Solo your customer approves it online.">')]),
+        [page("<p>See your job profit.</p>"), page("<p>Missed calls get a text.</p>"),
+         page("<p>NPS Solo</p>", head='<meta name="description" content="A business number for your trade.">')],
+        [page("<p>Your job profit, in NPS Solo.</p>"), page("<p>Your price list, approved online.</p>"),
+         page("<p>NPS Solo</p>", head='<meta name="description" content="With NPS Solo you get a business number.">')]),
     "offer-mix": (
-        [page(ld(offers=F.ld_offers("solo", "solo") + F.ld_offers("essentials", "essentials"))),
-         page(ld(name="NPS Essentials", description="Estimates and invoices.", offers=F.ld_offers("essentials", "essentials")))],
-        [page(ld()), page(ld(name="NPS Essentials", description="Missed-call texts.", offers=F.ld_offers("essentials", "essentials")))]),
-    "signup-closed": ([page('<a href="https://my.northernpeaksystems.ca/start?plan=team">x</a>')], [page(f'<a href="{E_URL}">x</a><a href="{S_URL}&amp;interval=annual">x</a>')]),
+        [page(ld(offers=F.ld_offers("solo", "solo") + F.ld_offers("lite", "lite"))),
+         page(ld(name="NPS Lite", description="Invoices and missed-call texts.", offers=F.ld_offers("lite", "lite"))),
+         page(ld(name="NPS Lite", description="Invoices and a website.", offers=F.ld_offers("lite", "lite"))),
+         page(ld(description="A business number, and a website built and looked after for you."))],
+        [page(ld(name=p["label"], description=p["summary"], offers=F.ld_offers(k, k))) for k, p in F.PLANS.items()]),
+    "plan-price": (
+        [page("<p>NPS Solo, $247 CAD a month.</p>"), page("<p>Essentials is gone: Lite is $147 CAD a month.</p>"), page("<p>$69 CAD a month for NPS Solo.</p>"),
+         page("<p>NPS Complete costs $1,470 CAD a year.</p>"), page(f"<section>{CARD2.replace('$147', '$247')}</section>")],
+        [page(PRICES), page(f"<p>{F.NAMES_PRICES_LINE} {F.YEARLY_LINE}</p>"), page("<p>Lite, Solo and Complete: $69, $147 or $247 CAD a month.</p>"),
+         page("<p>With NPS Solo, Ivy pays a $1,000 deposit.</p>"), page("<ul><li>Everything in NPS Solo</li><li>$247 CAD a month</li></ul>"), page("<p>Everything in Solo plus a website, $247 CAD a month.</p>")]),
+    "two-plans": (
+        [page(f"<p>{w}</p>") for w in ("In both plans.", "Our two plans.", "With either plan.", "Both NPS plans have it.")],
+        [page("<p>In every plan. Three plans. All three plans.</p>")]),
+    "website-plan": (
+        [page(f"<p>{w}</p>") for w in ("Every plan comes with a website.", "A website we build and manage is included in every plan.", "We build your website with any plan.",
+         "NPS Solo gives you a number and a website.", "With NPS Lite, we build your website.", "NPS Solo: calls, quotes and a managed website.")]
+        + [page('<section><span class="in">In every plan</span><h2>A managed website</h2></section>')],
+        [page(f"<p>{w}</p>") for w in ("NPS Complete includes a website we build and look after.", "Everything in Solo, plus a website our team builds and looks after.",
+         "With NPS Solo, requests from the website you already have come to your inbox.", "Keep the website you have, on any plan.")]
+        + [page('<section><span class="in in-complete">In NPS Complete</span><h2>A managed website</h2></section>')]),
+    "lite-claim": (
+        [page(f"<p>{w}</p>") for w in ("NPS Lite texts back the callers you miss, so missed calls turn into work.", "NPS Lite has a business number.", "See job profit in NPS Lite.",
+         "With NPS Lite, invoices go by text.")]
+        + [(page("<section><p>Your voicemail, written down.</p></section>"), "lite.html"),
+           page('<ul><li><span class="in">In every plan</span><h3>Job profit</h3></li></ul>')],
+        [page("<p>NPS Lite has no business number.</p>"), page("<p>NPS Lite sends invoices by email. NPS Solo adds a business number.</p>"),
+         (page("<section><p>Miss calls while you work?</p><p>NPS Solo has a business number.</p></section>"), "lite.html"),
+         page('<ul><li><span class="in">In every plan</span><h3>Invoices</h3></li><li><span class="in in-solo">From NPS Solo</span><h3>Job profit</h3></li></ul>')]),
+    "reply-stop": (
+        [page("<p>With NPS Lite, the follow-up stops when they reply.</p>"), page("<section><p>NPS checks in for you, and stops when they reply.</p></section>"),
+         (page("<section><p>It stops as soon as they text back.</p></section>"), "lite.html")],
+        [page("<section><p>From NPS Solo</p><p>NPS checks in for you, and stops when they reply.</p></section>"),
+         page("<p>It stops when your customer answers the estimate online, or you tap They answered.</p>"), page(f"<p>{F.ANSWERS['follow_stop'][1]}</p>")]),
+    "trial": (
+        [page(f"<p>{w}</p>") for w in ("Pick a plan and save a card.", "We charge the card you saved.", "Your saved card.", "Your 14 days start when your office line goes live.",
+         "Your 14 free days start when your number works.", "Nothing to pay until your line is live.", "A 30-day trial.")],
+        [page(f"<p>{F.TRIAL_LINE} {F.TRIAL_CARD} {F.TRIAL_NUMBER} {F.TRIAL_EMAIL} {F.TRIAL_NO_CARD} {F.FIRST_EMAILS}</p>"), page("<p>Set up your office line.</p>")]),
+    "signup-closed": ([page('<a href="https://my.northernpeaksystems.ca/start?plan=team">x</a>'),
+                       page('<a href="https://my.northernpeaksystems.ca/start?plan=essentials">x</a>'), page('<a href="https://my.northernpeaksystems.ca/start?plan=solo">x</a>')], [page(f'<a href="{L_URL}">x</a><a href="{S_URL}&amp;interval=annual">x</a>')]),
     "retired-price": ([page("<p>$297 a month</p>"), page("<p>$97</p>")], [page(PRICES)]),
     "period-price": ([page("<p>$199 CAD a month</p>"), page("<p>$247 CAD a year</p>")],
                      [page("<p>$2,470 CAD a year</p>"), page("<table><tr><th>Monthly</th><td>$247 CAD</td></tr><tr><th>Yearly</th><td>$1,470 CAD</td></tr></table>")]),
     "offer-price": ([page(ld(offers=[{"@type": "Offer", "price": "297", "priceCurrency": "CAD"}]))], [page(ld())]),
-    "script-price": ([page("<script>var price = 297;</script>")], [page("<script>var price = {essentials: 147, solo: 247, year: 2470};</script>")]),
-    "plan-name": ([page("<p>NPS Team</p>"), page("<p>The Peak System</p>")], [page("<p>NPS Solo and NPS Essentials</p>")]),
+    "script-price": ([page("<script>var price = 297;</script>")], [page("<script>var price = {nps_lite: 69, nps_solo: 147, nps_complete: 247, year: 2470};</script>")]),
+    "plan-name": ([page("<p>NPS Team</p>"), page("<p>The Peak System</p>"), page("<p>NPS Essentials</p>"), page("<p>Everything in Essentials.</p>"), (page("<p>NPS Essentials is a service for businesses.</p>"), "terms.html")],
+                  [page("<p>NPS Lite, NPS Solo and NPS Complete</p>"), (page(paras), "terms.html")]),
 }
 
 
@@ -236,27 +277,45 @@ new_ok = new_ok and closed
 if not closed:
     print("MISSED sign-up closed")
 
-# The app comparison: a price, a plan that isn't on sale and a different list of provinces each fail.
+# The app comparison. What waits for the app's three plans is told apart from what is wrong today: (failures, waiting, notes).
 def app(**change):
     cat = chk.AppCatalog(Path("."))
     for key, p in F.PLANS.items():
-        cat.plans[key] = {"label": p["label"], "monthly": p["monthly"] * 100, "annual": p["annual"] * 100, "sellable": True,
-                          "lines": list(F.APP_PLAN_LINES if key == "essentials" else F.SOLO_LINES), **change.get(key, {})}
-    cat.essentials_features, cat.provinces = [], change.get("provinces", F.OPEN_PROVINCE_CODES)
-    cat.reminder_hours = change.get("reminder", 24)
-    return chk.check_app(cat)[0]
+        cat.plans[p["code"]] = {"label": p["label"], "monthly": p["monthly"] * 100, "annual": p["annual"] * 100, "sellable": True,
+                                "lines": list(p["lines"]), **change.get(key, {})}
+    cat.plans.update(change.get("more", {}))
+    for gone in change.get("without", ()):
+        del cat.plans[gone]
+    cat.provinces, cat.reminder_hours = change.get("provinces", F.OPEN_PROVINCE_CODES), change.get("reminder")
+    cat.followup_days, cat.trial_days, cat.reassurance = change.get("days", F.FOLLOWUP_DAYS), F.TRIAL_DAYS, change.get("line")
+    return chk.check_app(cat)[:2]
 
 
-app_ok = not app() and all(app(**c) for c in (
-    {"solo": {"monthly": 24800}}, {"solo": {"sellable": False}}, {"solo": {"lines": ["Something else"]}},
-    {"essentials": {"annual": 147100}}, {"provinces": ("AB", "ON")}))
+app_ok = app() == ([], []) and all(not app(**c)[0] and app(**c)[1] for c in (
+    {"solo": {"monthly": 24700}}, {"lite": {"sellable": False}}, {"complete": {"lines": ["Something else"]}}, {"solo": {"annual": 147100}},
+    {"without": ("nps_lite",)}, {"more": {"essentials": {"label": "NPS Essentials", "sellable": True}}}, {"provinces": ("AB", "ON")},
+    {"line": "No charge today. Your 14 days start when your office line goes live."}))
+app_ok = app_ok and bool(app(days=(1, 2, 3))[0])
 # "The evening before" may only be on the site when the app no longer counts 24 hours back.
 F.EVENING_REMINDER = True
-app_ok = app_ok and bool(app()) and not app(reminder=None)
+app_ok = app_ok and bool(app(reminder=24)[0]) and not app()[0]
 F.EVENING_REMINDER = False
+app_ok = app_ok and not app(reminder=24)[0]
+F.EVENING_REMINDER = True
+
+# The app of today still has two plans: a NOTE while we work, a failure with --release (and so is an app that isn't there).
+with tempfile.TemporaryDirectory() as d:
+    src, one = Path(d) / "app", Path(d) / "site"
+    src.mkdir(), one.mkdir()
+    (src / "entitlements.ts").write_text('export const PLAN_CATALOG = {\n  essentials: {\n    label: "NPS Essentials",\n    monthlyCents: 14700,\n    sellable: true,\n  },\n};\n', encoding="utf-8")
+    (one / "x.html").write_text(page("<p>Nothing for sale.</p>"), encoding="utf-8")
+    run = lambda *a: chk.main(["--root", str(one), *a])  # noqa: E731
+    with contextlib.redirect_stdout(io.StringIO()) as said:
+        release_ok = run("--app-src", str(src)) == 0 and run("--app-src", str(src), "--release") == 1 and run("--app-src", d) == 0 and run("--app-src", d, "--release") == 1
+    release_ok = release_ok and "NOTE app catalogue, before the site goes up: no 'nps_lite' plan yet" in said.getvalue()
 
 # Pages that are retired but still in the folder are skipped.
 skip_ok = not {p.relative_to(SITE).as_posix() for p in chk.built_pages()} & set(F.RETIRED_PAGES)
 print("bad wording caught:", bad_ok, "| good wording passes:", good_ok, "| section 9 exact:", s9_ok,
-      "| new rules:", new_ok, "| app comparison:", app_ok, "| retired pages skipped:", skip_ok)
-raise SystemExit(0 if all((bad_ok, good_ok, s9_ok, new_ok, app_ok, skip_ok)) else 1)
+      "| new rules:", new_ok, "| app comparison:", app_ok, "| release:", release_ok, "| retired pages skipped:", skip_ok)
+raise SystemExit(0 if all((bad_ok, good_ok, s9_ok, new_ok, app_ok, release_ok, skip_ok)) else 1)

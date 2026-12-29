@@ -9,6 +9,7 @@
 .foot-end{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;align-items:center;margin-top:40px;padding-top:18px;border-top:1px solid var(--night-line);color:var(--mist);font-size:14px}
 .foot-end a{display:inline-flex;align-items:center;min-height:44px;margin-left:18px}
 .foot-end div a:first-child{margin-left:0}
+.foot-grid > div nav + nav{margin-top:26px}
 @media (min-width:1000px){.foot-grid{grid-template-columns:1.35fr repeat(4,1fr)}.foot-brand{grid-column:auto}}
 
 

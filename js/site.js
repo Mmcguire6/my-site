@@ -50,7 +50,7 @@
     strip.addEventListener("scroll", ends, { passive: true }); window.addEventListener("resize", ends); ends();
   }
 
-  // Monthly or yearly: changes both cards and both sign-up links. Without scripts the cards show both prices.
+  // Monthly or yearly: changes every plan card and every sign-up link. Without scripts the cards show both prices.
   var bill = $("#bill");
   if (bill) {
     var pick = function (iv) {
@@ -67,6 +67,13 @@
     $$("[data-iv]", bill).forEach(function (b) { b.addEventListener("click", function () { pick(b.getAttribute("data-iv")); }); });
     bill.hidden = false; if (/[?&]interval=(annual|yearly)\b/.test(location.search)) pick("annual");
   }
+
+  // Everything in a plan: side by side on a computer, the three lists open and close together, so they can be compared.
+  var lists = $$(".plans.three .inc-all"), wide = window.matchMedia("(min-width:960px)");
+  lists.forEach(function (l) { l.addEventListener("toggle", function () { if (wide.matches) lists.forEach(function (x) { if (x.open !== l.open) x.open = l.open; }); }); });
+
+  // "What a job made" has a page of its own now. A # never reaches the server, so the old address is sent on from here.
+  if (/\/features\/invoices(\.html)?$/.test(location.pathname) && location.hash === "#what-it-made") location.replace("job-profit");
 
   // A link to one question (faq#number-if-i-leave) opens that question.
   var openSpot = function () {

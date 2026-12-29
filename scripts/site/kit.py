@@ -27,10 +27,10 @@ WARNINGS: list[str] = []
 
 # Pages with a plain-text copy beside them (written by site_files.py); only these get the hidden link to it.
 MD_PAGES = (
-    "index", "pricing", "essentials", "solo", "how", "faq", "about", "contact", "locations", "features/missed-call-text-back",
-    "features/lead-follow-up", "features/estimates", "features/crm-and-booking", "features/invoices", "trades/plumbing", "trades/hvac",
-    "trades/electrical", "compare/answering-service-vs-missed-call-text-back", "blog/stop-losing-jobs-to-missed-calls",
-    "blog/why-isnt-my-business-on-google-maps",
+    "index", "pricing", "lite", "solo", "complete", "how", "faq", "about", "contact", "locations", "features/index", "features/estimates",
+    "features/crm-and-booking", "features/invoices", "features/lead-follow-up", "features/missed-call-text-back", "features/job-profit",
+    "trades/plumbing", "trades/hvac", "trades/electrical", "compare/answering-service-vs-missed-call-text-back",
+    "blog/stop-losing-jobs-to-missed-calls", "blog/why-isnt-my-business-on-google-maps",
 )
 
 # ---------------------------------------------------------------- icons
@@ -57,8 +57,10 @@ LEAF = ('<svg class="leaf" viewBox="0 0 24 24" fill="currentColor" aria-hidden="
         '4.500l1 5.400-3-2.800-.7 1.900-3.200-.500 1.200 3.200L1.200 12.600l5 4.300-.6 1.900 5.700-.8-.2 4.400h1.800l-.2-4.400 '
         '5.700.8-.6-1.900 5-4.300-1.500-.9 1.200-3.200-3.200.500-.7-1.900-3 2.800 1-5.400-2.500 1.200z"/></svg>')
 
-IN = '<span class="in">In both plans</span>'  # the plan tags: on a step, a feature or a comparison, nowhere else
-SOLO = '<span class="in in-solo">In NPS Solo</span>'
+# The plan tags: on a step, a feature or a tile, nowhere else. The first plan that has the thing.
+EVERY = '<span class="in">In every plan</span>'
+FROM_SOLO = '<span class="in in-solo">From NPS Solo</span>'
+COMPLETE = '<span class="in in-complete">In NPS Complete</span>'
 
 # ---------------------------------------------------------------- words into HTML
 
@@ -90,12 +92,18 @@ def with_name(title: str) -> str:
 # ---------------------------------------------------------------- buttons and links
 
 
+def _known(plan: str) -> str:
+    if plan not in F.PLANS:
+        raise ValueError(f'no plan "{plan}": there are {", ".join(F.PLANS)}')
+    return plan
+
+
 def trial(loc: str, plan: str = "", look: str = "gold") -> str:
-    """The gold button. To pricing#plans; with plan="essentials" or "solo" straight to sign-up (plan cards and the two
+    """The gold button. To pricing#plans; with plan="lite", "solo" or "complete" straight to sign-up (plan cards and the three
     plan pages only). While sign-up is closed it is the demo button instead. loc names the place for the click counter."""
     if not F.SIGNUP_OPEN:
         return demo(loc, look, always=True)
-    return f'<a class="btn btn-{look}" href="{F.APP_SIGNUP_URL[plan] if plan else F.PRICING_URL}" data-cta-loc="{loc}">{F.TRIAL_LABEL}</a>'
+    return f'<a class="btn btn-{look}" href="{F.APP_SIGNUP_URL[_known(plan)] if plan else F.PRICING_URL}" data-cta-loc="{loc}">{F.TRIAL_LABEL}</a>'
 
 
 def demo(loc: str, look: str = "line", always: bool = False) -> str:
@@ -122,17 +130,19 @@ def both(loc: str, look: str = "gold", extra: str = "") -> str:
 
 # ---------------------------------------------------------------- the menu, the phone menu and the footer
 
-FEAT = [("Missed-call text-back", "NPS texts new callers back and sums up what they need.", "features/missed-call-text-back.html"),
-        ("Quote follow-ups", "NPS checks in on your quotes, so you don't have to chase.", "features/lead-follow-up.html"),
-        ("Google review requests", 'Tap "Job done" and your customer gets your Google link.', "features/review-automation.html"),
-        ("Managed website", "We build it and look after it.", "features/website.html")]
-SFEAT = [("Estimates and online approvals", "Your customer reads the price and says yes on their phone.", "features/estimates.html"),
-         ("Scheduling and visit reminders", F.REMINDER_MENU, "features/crm-and-booking.html"),
-         ("Invoices and payment tracking", "Send the invoice. See who still owes you.", "features/invoices.html"),
-         ("Job profit", "What you billed, less your costs and your time.", "features/invoices.html#what-it-made")]
-TRADES_MENU = [("Plumbing", "From the burst pipe to the paid invoice, with NPS Solo.", "trades/plumbing.html"),
+# What each plan brings, for the menu, the footer and rows of links: (name, line, address), each under the first plan that has it.
+EVERY_FEATS = [("Estimates and online approvals", "Your customer reads the price and says yes on their phone.", "features/estimates.html"),
+               ("Scheduling and visit reminders", F.REMINDER_MENU, "features/crm-and-booking.html"),
+               ("Invoices and payment tracking", "Send the invoice. See who still owes you.", "features/invoices.html"),
+               ("Quote follow-ups", "NPS checks in on your quotes, so you don't have to chase.", "features/lead-follow-up.html"),
+               ("Google review requests", "Your customer gets your Google link once the job is paid.", "features/review-automation.html")]
+SOLO_FEATS = [("Missed-call text-back", "NPS texts new callers back and sums up what they need.", "features/missed-call-text-back.html"),
+              ("Job profit", "What you billed, less your costs and your time.", "features/job-profit.html")]
+COMPLETE_FEATS = [("Managed website", "We build it and look after it.", "features/website.html")]
+ALL_FEATS = ("Everything NPS does", "The whole job, from the first call to the Google review.", "features/")
+TRADES_MENU = [("Plumbing", "From the burst pipe to the paid invoice.", "trades/plumbing.html"),
                ("HVAC", "No heat gets marked urgent. The furnace quote gets followed up.", "trades/hvac.html"),
-               ("Electrical", "With NPS Solo, they approve the panel upgrade on their phone.", "trades/electrical.html"),
+               ("Electrical", "They approve the panel upgrade on their phone.", "trades/electrical.html"),
                ("See all trades", "If your customers call you and you send the bill, it works for you too.", "trades/")]
 GUIDES_MENU = [("How it works", "Follow one job from the missed call to the Google review.", "how-it-works.html"),
                ("How it starts", "A short list from you. We do the setup.", "how.html"),
@@ -140,7 +150,7 @@ GUIDES_MENU = [("How it works", "Follow one job from the missed call to the Goog
                ("Questions", "Straight answers before you spend a dollar.", "faq.html"),
                ("Answering Service vs Text-Back", "A fair side-by-side for small trades businesses.",
                 "compare/answering-service-vs-missed-call-text-back.html"),
-               ("Where we work", f"Based in Edmonton, with both plans in {F.PROVINCE_COUNT}.", "locations.html")]
+               ("Where we work", f"Based in Edmonton, with all three plans in {F.PROVINCE_COUNT}.", "locations.html")]
 ABOUT_MENU = [("About us", "Who we are and why we built this.", "about.html"), ("Contact us", "Ask our team anything.", "contact.html")]
 CITIES = [("Edmonton", "locations/edmonton.html"), ("St. Albert", "locations/st-albert.html"), ("Sherwood Park", "locations/sherwood-park.html"),
           ("Spruce Grove", "locations/spruce-grove.html"), ("Leduc", "locations/leduc.html")]
@@ -167,17 +177,21 @@ def _list_panel(head: str, text: str, L) -> str:
             f'<ul>{_items(L)}</ul></div>')
 
 
-def _whole(amount: int) -> str:
-    return F.dollars(amount // 100)
-
-
 _logo = 'class="brand-logo" width="1432" height="312"'
-_row = lambda name, amount: f'<div class="app-row"><span>{name}</span><span>{F.cents(amount)}</span></div>'  # noqa: E731
+
+
+def _menu_plan(plan: str, tag: str, L, cls: str = "") -> str:
+    """One plan in the "What you get" panel: its name, its few words and price, then what it brings."""
+    p = F.PLANS[plan]
+    return (f'<div class="mp mp-{plan}"><a class="mp-top" href="{p["page"]}.html"><b>{p["label"]}</b><span>{p["tagline"]}</span><i>{p["monthly_line"]}</i></a>'
+            f'{tag}<ul>{_items(L)}</ul></div>')
+
+
 PLANS_PANEL = f'''<div class="mega-in mega-plans">
-<div>{IN}<ul>{_items(FEAT)}</ul><a class="link" href="essentials.html">Explore NPS Essentials, {F.MONTHLY_LINE}</a></div>
-<div>{SOLO}<ul>{_items(SFEAT)}</ul><a class="link" href="solo.html">Explore NPS Solo, {F.SOLO_MONTHLY_LINE}</a></div>
-<figure class="app app-card" aria-label="Example: a {_whole(E["billed"])} job with {_whole(E["left_after_costs"])} left after its costs. In NPS Solo." role="img" style="align-self:start"><div class="app-pad"><b style="font-size:16px">Job profit</b></div>
-{_row("Invoiced, before tax", E["billed"])}{_row("Parts and permit", E["parts"])}{_row("Concrete, gravel and a saw blade", E["bought"])}{_row("Your time, 14 h", E["time"])}<div class="app-row" style="font-size:18px"><b>Left</b><b>{F.cents(E["left_after_costs"])}</b></div></figure></div>'''
+{_menu_plan("lite", EVERY, EVERY_FEATS)}
+{_menu_plan("solo", FROM_SOLO, SOLO_FEATS)}
+{_menu_plan("complete", COMPLETE, COMPLETE_FEATS)}
+<p class="mp-all"><a class="link" href="{ALL_FEATS[2]}">{ALL_FEATS[0]}</a><a class="link" href="pricing.html">{F.COMPARE_LABEL}</a></p></div>'''
 HEADER = f'''<header class="nav" data-nosnippet>
 <div class="wrap nav-inner">
 <a href="/" class="brand" aria-label="Northern Peak Systems, home"><img src="img/nps-logo-white-notag.webp" alt="Northern Peak Systems" {_logo}></a>
@@ -199,26 +213,35 @@ MNAV = f'''<div class="mnav" id="mnav" role="dialog" aria-modal="true" aria-labe
 {trial("mnav")}
 {small_print()}
 {demo("mnav")}
-<h2>The plans</h2><ul>{_links([("NPS Essentials", "essentials.html"), ("NPS Solo", "solo.html"), ("Pricing", "pricing.html")])}</ul>
-<h2>In both plans</h2><ul>{_links(_names(FEAT))}</ul>
-<h2>In NPS Solo</h2><ul>{_links(_names(SFEAT))}</ul>
+<h2>The plans</h2><ul>{_links([(p["label"], p["page"] + ".html") for p in F.PLANS.values()] + [("Pricing", "pricing.html"), _names([ALL_FEATS])[0]])}</ul>
+<h2>In every plan</h2><ul>{_links(_names(EVERY_FEATS))}</ul>
+<h2>From NPS Solo</h2><ul>{_links(_names(SOLO_FEATS))}</ul>
+<h2>In NPS Complete</h2><ul>{_links(_names(COMPLETE_FEATS))}</ul>
 <h2>More</h2><ul>{_links([("Trades", "trades/"), ("How it works", "how-it-works.html"), ("How it starts", "how.html"), ("Guides", "blog/"), ("About us", "about.html"), ("Contact", "contact.html")])}<li><a class="signin" href="{F.APP_LOGIN_URL}">{LOGIN}Sign in</a></li></ul>
 </nav></div>'''
 
 # The click counter, on every page with the footer. The page's own places are named by data-cta-loc.
-_e, _s = F.ESSENTIALS, F.SOLO
+# The plan names in it are the app's sign-up codes, and the values are the plans' prices.
 CLICKS = (HERE / "clicks.html").read_text(encoding="utf-8").strip()
-for _k, _v in {"ESS_YEAR": _e["annual"], "ESS_MONTH": _e["monthly"], "SOLO_YEAR": _s["annual"], "SOLO_MONTH": _s["monthly"]}.items():
-    CLICKS = CLICKS.replace(f"%{_k}%", str(_v))
+CLICKS = CLICKS.replace("%PLANS%", json.dumps({p["code"]: [p["monthly"], p["annual"]] for p in F.PLANS.values()}, separators=(",", ":")))
+CLICKS = CLICKS.replace("%CODES%", "|".join(p["code"] for p in F.PLANS.values()))
 # The visit counters (Google, Clarity), before </body> on every page.
 COUNTERS = (HERE / "counters.html").read_text(encoding="utf-8").strip()
+
+
+def _priced(plan: str) -> tuple:
+    """A plan's name and price as one link: ("NPS Solo, $147 CAD a month", "solo.html")."""
+    p = F.PLANS[plan]
+    return f'{p["label"]}, {p["monthly_line"]}', p["page"] + ".html"
+
 
 FOOT = f'''<footer class="foot"><div class="wrap">
 <div class="foot-grid">
 <div class="foot-brand"><img src="img/nps-logo-white-notag.webp" alt="Northern Peak Systems" {_logo} loading="lazy"><p class="foot-copy">{F.FOOTER_LINE}</p></div>
-<nav aria-label="In both plans"><h2>In both plans</h2><ul>{_links([(f"NPS Essentials, {F.MONTHLY_LINE}", "essentials.html")] + _names(FEAT))}</ul></nav>
-<nav aria-label="In NPS Solo"><h2>In NPS Solo</h2><ul>{_links([(f"NPS Solo, {F.SOLO_MONTHLY_LINE}", "solo.html")] + _names(SFEAT))}</ul></nav>
-<nav aria-label="Company"><h2>Company</h2><ul>{_links([("About us", "about.html"), ("How it works", "how-it-works.html"), ("How it starts", "how.html"), ("Pricing", "pricing.html"), ("Guides", "blog/"), ("Contact", "contact.html")])}</ul></nav>
+<nav aria-label="In every plan"><h2>In every plan</h2><ul>{_links([_priced("lite")] + _names(EVERY_FEATS))}</ul></nav>
+<div><nav aria-label="From NPS Solo"><h2>From NPS Solo</h2><ul>{_links([_priced("solo")] + _names(SOLO_FEATS))}</ul></nav>
+<nav aria-label="In NPS Complete"><h2>In NPS Complete</h2><ul>{_links([_priced("complete")] + _names(COMPLETE_FEATS))}</ul></nav></div>
+<nav aria-label="Company"><h2>Company</h2><ul>{_links([("About us", "about.html"), _names([ALL_FEATS])[0], ("How it works", "how-it-works.html"), ("How it starts", "how.html"), ("Pricing", "pricing.html"), ("Guides", "blog/"), ("Contact", "contact.html")])}</ul></nav>
 <nav aria-label="Help"><h2>Help</h2><ul>{_links([("Questions", "faq.html"), ("Where we work", "locations.html")])}<li><a href="{F.PHONE_HREF}"><span class="nb">Call {F.PHONE}</span></a></li>{_links([("Email us", "mailto:" + F.EMAIL), ("Sign in", F.APP_LOGIN_URL), (F.DEMO_LABEL, F.BOOK_PAGE)])}</ul></nav>
 </div>
 <div class="foot-end"><span>&copy; <span id="yr">2026</span> Northern Peak Systems. {F.BASED_LINE}</span><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div>
@@ -370,11 +393,12 @@ def page_top(h1: str, lede: str, *, kind: str = "", plan: str = "", points=(), a
              pic: str = "", label: str = "", photo: str = "", pos: str = "50% 50%") -> str:
     """The dark top of an ordinary page, smaller than the homepage's. The breadcrumb goes in by itself (write(crumbs=...)).
 
-    plan: "solo" or "both" prints the plan line, which also explains the letters NPS.
+    plan: "every", "solo" or "complete" prints the plan line, which also explains the letters NPS.
     pic:  phone(...), pair(...) or shot(...) on the right; label is the line under it.
     photo: a picture behind the right half, e.g. "site/hvac" (960 wide or more). On a phone it stands behind the app's phone.
     On a phone the picture comes straight after the buttons and their small line; the points and the plan line follow it."""
-    who = {"": "", "solo": "In NPS Solo, from Northern Peak Systems (NPS)", "both": "In both plans from Northern Peak Systems (NPS)"}[plan]
+    who = {"": "", "every": "In every plan from Northern Peak Systems (NPS)", "solo": "In NPS Solo and NPS Complete, from Northern Peak Systems (NPS)",
+           "complete": "In NPS Complete, from Northern Peak Systems (NPS)"}[plan]
     band = f' band" style="--ph:url(/img/{photo}.webp);--pp:{pos}' if photo and 'class="phone' in pic else ""
     fig = f'<figure class="sub-pic{band}">{pic}{f"<figcaption>{label}</figcaption>" if label else ""}</figure>' if pic else ""
     bg = f'<div class="sub-bg"><img src="img/{photo}.webp" alt="" style="object-position:{pos}" fetchpriority="high"></div>' if photo else ""
@@ -416,35 +440,62 @@ def points() -> str:
     return '<ul class="points">' + "".join(f"<li>{p}</li>" for p in F.POINTS) + "</ul>"
 
 
-def plan_card(plan: str, loc: str, h: str = "h2") -> str:
-    """One plan's full card: every line, the sign-up button for that plan and the short line."""
-    p = F.PLANS[plan]
-    li = ul(p["lines"]).replace("<span>Everything in NPS Essentials</span>", "<span><b>Everything in NPS Essentials</b></span>")
+def _head(p, h: str) -> str:
+    return f'<header><{h} class="plan-n">{p["label"]}</{h}><p>{p["tagline"]}</p></header>'
+
+
+def plan_card(plan: str, loc: str, h: str = "h2", open: bool = False) -> str:
+    """One plan's full card: the few words, the price (it follows the Monthly / Yearly switch), the sign-up button for that plan, and
+    everything in it behind "See all that's included". open=True shows the whole list at once: for the one card on a plan's own page."""
+    p = F.PLANS[_known(plan)]
+    li = ul(p["lines"])
+    for q in F.PLANS.values():
+        li = li.replace(f'<span>Everything in {q["label"]}</span>', f'<span><b>Everything in {q["label"]}</b></span>')
     m, y = p["monthly_text"], p["annual_text"]
-    return f'''<article class="plan full {plan}" data-plan data-m="{m}" data-y="{y}"><header><{h} class="plan-n">{p["label"]}</{h}><p>{p["fit"]}</p></header><div><p class="plan-price"><span data-amt>{m}</span> <small><span data-per>CAD a month</span><br><span data-alt>or {y} CAD a year: {F.ANNUAL_NOTE}</span></small></p><h3 class="inc">What's included</h3><ul>{li}</ul>{trial(loc, plan)}{small_print()}</div></article>'''
+    price = (f'<p class="plan-price"><span data-amt>{m}</span> <small><span data-per>CAD a month</span><br>'
+             f'<span data-alt>or {y} CAD a year: {F.ANNUAL_NOTE}</span></small></p>')
+    whole = (f'<h3 class="inc">What\'s included</h3><ul>{li}</ul>{trial(loc, plan)}{small_print()}' if open else
+             f'<ul>{ul(p["ticks"])}</ul>{trial(loc, plan)}{small_print()}<details class="inc-all"><summary>See all that\'s included{PLUS}</summary><ul>{li}</ul></details>')
+    return (f'<article class="plan full {plan}" data-plan data-m="{m}" data-y="{y}">{_head(p, h)}'
+            f'<div>{price}<p>{p["sentence"]}</p>{whole}</div></article>')
+
+
+def plan_cards(loc: str) -> str:
+    """The three full cards side by side, for the pricing page."""
+    return f'<div class="plans three">{"".join(plan_card(k, loc) for k in F.SOLD_PLANS)}</div>'
 
 
 def _month(p) -> str:
-    return (f'<p class="plan-price"><span>{p["monthly_text"]}<i>/month</i></span> <small>CAD, or<br>{p["annual_text"]} CAD a year</small></p>')
+    return (f'<p class="plan-price"><span>{p["monthly_text"]}<i>/month</i></span> <small>CAD, or <br>{p["annual_text"]} CAD a year</small></p>')
 
 
 def short_cards(loc: str) -> str:
-    """Both plans, short: the pair on the homepage. For trade and city pages too; put under_cards() below them."""
-    e, s = F.ESSENTIALS, F.SOLO
-    return f'''<div class="plans">
-<article class="plan"><header><h3>{e["label"]}</h3><p>Keep quoting the way you do now.</p></header><div>{_month(e)}<p>Write quotes and invoices in the tools you already use. Mark a quote as sent in NPS to start automatic follow-ups.</p><ul>{ul(["Missed calls texted back and summed up", "Quotes followed up for you", "Google review requests after the job"])}</ul>{trial(loc)}<a class="link" href="essentials.html">Explore Essentials</a></div></article>
-<article class="plan solo"><header><h3>{s["label"]}</h3><p>Quote, schedule and invoice in NPS.</p></header><div>{_month(s)}<p>Everything in Essentials, plus the tools to build a quote, book the work and send the invoice from your phone.</p><ul>{ul(["Quotes your customer approves online", "Your schedule, with visit reminders", "Invoices, and who still owes you", "What each job made you"])}</ul>{trial(loc)}<a class="link" href="solo.html">Explore Solo</a></div></article>
-</div>'''
+    """The three plans, short: which one do I need, in five seconds. For the homepage, trade and city pages; put under_cards() below."""
+    cards = "".join(
+        f'<article class="plan {k}">{_head(p, "h3")}<div>{_month(p)}<p>{p["sentence"]}</p><ul>{ul(p["ticks"])}</ul>{trial(loc)}'
+        f'<a class="link" href="{p["page"]}.html">See {p["label"]}</a></div></article>' for k, p in F.PLANS.items())
+    return f'<div class="plans three">{cards}</div>'
 
 
 def under_cards() -> str:
-    """The short line and the way to the full comparison, under both cards."""
+    """The short line and the way to the full comparison, under the cards."""
     return f'<div class="under-row">{small_print()}<a class="link" href="pricing.html">See everything in each plan</a></div>'
 
 
 def plans_section(loc: str, head: str = "Which plan fits the way you work?", id: str = "pricing", tone: str = "") -> str:
     """The whole price section in one call."""
     return section(head, f"\n{short_cards(loc)}\n{under_cards()}\n", id=id, tone=tone)
+
+
+def calculator() -> str:
+    """The form of "Would one more job cover your plan?" with the three plans (js/site.js works out the answer)."""
+    pick = "".join(f'<label><input type="radio" name="mplan" value="{p["monthly"]}" data-name="{p["label"]}"{" checked" if n == 0 else ""}>'
+                   f'<span>{p["label"]}<br>{p["monthly_text"]} CAD</span></label>' for n, p in enumerate(F.PLANS.values()))
+    return ('<form class="math-form" onsubmit="return false" novalidate><fieldset><legend class="f-lab">Your plan</legend>'
+            f'<div class="pick three">{pick}</div></fieldset>'
+            '<div><label class="f-lab" for="keep">What you keep from a typical job</label><div class="money"><span aria-hidden="true">$</span>'
+            '<input id="keep" type="text" inputmode="decimal" autocomplete="off" maxlength="9"></div></div>'
+            '<output class="ans" id="ans" for="keep" aria-live="polite">Enter an amount to see the answer.</output></form>')
 
 
 # ---------------------------------------------------------------- comparison table
@@ -464,6 +515,27 @@ def table(caption: str, heads, groups, cls: str = "cmp") -> str:
     extra = "" if len(heads) == 2 else f" cols{len(heads)}"
     head = "".join(f'<th scope="col">{h}</th>' for h in heads)
     return f'<table class="{cls}{extra}"><caption class="vh">{caption}</caption><thead><tr><td></td>{head}</tr></thead>{body}</table>'
+
+
+_HAS = f'<span class="has">{MARK}<span class="vh">Included</span></span>'
+_HASNT = '<span class="hasnt"><span aria-hidden="true">&ndash;</span><span class="vh">Not in this plan</span></span>'
+
+
+def compare(id: str = "") -> str:
+    """The whole comparison of the three plans, from F.COMPARE. On a phone the plan names stay in view, and each row's name stands over
+    its three cells. The roles keep it a table for a screen reader when the phone layout takes its rows apart."""
+    P = list(F.PLANS.values())
+    cell = lambda c: _HAS if c is True else _HASNT if c is False else esc(c)  # noqa: E731
+    row = lambda name, cells, cls="": (f'<tr role="row"{cls}><th scope="row" role="rowheader">{name}</th>'  # noqa: E731
+                                       + "".join(f'<td role="cell">{c}</td>' for c in cells) + "</tr>")
+    price = lambda k: [f'<b>{p[k + "_text"]}</b> CAD' for p in P]  # noqa: E731
+    body = f'<tbody role="rowgroup">{row("Monthly", price("monthly"))}{row("Yearly", price("annual"))}</tbody>'
+    for name, rows in F.COMPARE:
+        body += (f'\n<tbody role="rowgroup"><tr class="grp" role="row"><th colspan="4" scope="colgroup" role="columnheader">{name}</th></tr>'
+                 + "".join(row(esc(r[0]), map(cell, r[1:])) for r in rows) + "</tbody>")
+    head = "".join(f'<th scope="col" role="columnheader" class="c-{p["key"]}"><span>NPS </span>{p["name"]}</th>' for p in P)
+    return (f'<table class="cmp3"{f" id={chr(34)}{id}{chr(34)}" if id else ""} role="table"><caption class="vh">NPS Lite, NPS Solo and NPS Complete side by side</caption>'
+            f'<thead role="rowgroup"><tr role="row"><td role="cell"></td>{head}</tr></thead>{body}</table>')
 
 
 # ---------------------------------------------------------------- questions
@@ -562,11 +634,20 @@ def areas() -> list:
 
 
 def service(plan: str, page: str, *, name: str = "", service_type: str = "", description: str = "") -> dict:
-    """One plan as a Service with its own two prices. Never put both plans in one: use sells=("essentials", "solo")."""
-    p = F.PLANS[plan]
+    """One plan as a Service with its own two prices. Never put two plans in one: use sells=F.SOLD_PLANS."""
+    p = F.PLANS[_known(plan)]
     return {"@type": "Service", "@id": f"{SITE}{page}#{plan}", "name": name or p["label"], "serviceType": service_type or p["service_type"],
             "description": description or p["summary"], "provider": {"@id": SITE + "#org"}, "areaServed": areas(), "url": SITE + page,
             "offers": F.ld_offers(plan, page)}
+
+
+def offers() -> list:
+    """The company's three offers, for the homepage's hidden data ("makesOffer"). Prices as on the pricing page."""
+    price = lambda amount, unit: {"@type": "UnitPriceSpecification", "price": str(amount), "priceCurrency": F.CURRENCY,  # noqa: E731
+                                  "referenceQuantity": {"@type": "QuantitativeValue", "value": "1", "unitCode": unit}}
+    return [{"@type": "Offer", "name": p["label"], "price": str(p["monthly"]), "priceCurrency": F.CURRENCY, "url": SITE + "pricing",
+             "priceSpecification": [price(p["monthly"], "MON"), price(p["annual"], "ANN")],
+             "itemOffered": {"@type": "Service", "name": p["label"], "description": p["summary"]}} for p in F.PLANS.values()]
 
 
 def ld_faq(Q) -> dict:
@@ -622,6 +703,7 @@ def put(path: Path, text: str) -> bool:
 
 CSS_FIRST, CSS_LAST = ("base", "plans", "kit"), ("foot",)
 CSS_GROUPS = ("cards", "estimates", "features-a", "features-b", "website", "company", "local-blog")
+CSS_GROUPS += tuple(f.stem for f in sorted((HERE / "css").glob("*.css")) if f.stem not in CSS_FIRST + CSS_GROUPS + CSS_LAST)  # a new css/x.css joins by itself
 
 
 def build_css() -> None:
@@ -699,7 +781,7 @@ def write(path: str, title: str, desc: str, main: str, *, ld=(), crumbs=(), faq=
     crumbs   [("NPS Solo", "solo"), ("Estimates and online approvals", "features/estimates")]: the line above the headline
              and its hidden data, from one list. The last is this page.
     faq      the same list given to qa() or questions(): the hidden question data.
-    sells    ("essentials", "solo"): one hidden price entry for each plan. Or service(...) dicts in ld.
+    sells    F.SOLD_PLANS, or ("lite",): one hidden price entry for each plan. Or service(...) dicts in ld.
     ld       more hidden data, or one whole dict of your own.
     current  a menu address to mark as the page you're on ("pricing.html").
     robots   "noindex" for pages Google should leave out.
@@ -794,3 +876,12 @@ def check_links() -> None:
             target = target / "index.html" if file.endswith("/") else target
             if not target.is_file() and not (OUT / target.relative_to(ROOT)).is_file():
                 _warn(path, f"leads to a file that isn't there yet: {target.relative_to(ROOT).as_posix()}")
+
+
+# Names that are gone. They sorted things under the wrong plan (follow-ups and missed calls were "in both plans"), so using one stops the build.
+_GONE = {"IN": "EVERY, or FROM_SOLO for missed calls and the inbox, or COMPLETE for the website", "SOLO": "EVERY (estimates, visits, invoices) or FROM_SOLO (job profit)",
+         "FEAT": "EVERY_FEATS, SOLO_FEATS or COMPLETE_FEATS", "SFEAT": "EVERY_FEATS or SOLO_FEATS"}
+
+
+def __getattr__(name: str):
+    raise AttributeError(f"kit.{name} is gone (three plans now). Use {_GONE[name]}." if name in _GONE else f"kit has no {name}")
