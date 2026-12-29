@@ -166,8 +166,8 @@ p{text-wrap:pretty}
 .man{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:52% 0}
 .phone{position:absolute;left:var(--gut);bottom:-210px;width:240px;border:9px solid #101114;border-radius:38px;overflow:hidden;background:#101114;box-shadow:0 30px 50px -18px rgba(60,38,0,.6)}
 .phone img{border-radius:29px;width:100%}
-.pay{display:none;position:absolute;width:196px;border:0;box-shadow:0 20px 40px -14px rgba(60,38,0,.55)}
-.pay .app-h{font-size:20px;margin:2px 0 10px}.pay .app-btn{width:100%}
+.pay{display:none;position:absolute;width:290px;border-radius:14px;box-shadow:0 20px 40px -14px rgba(60,38,0,.55)}
+.scr{width:100%;border-radius:14px;border:1px solid var(--line)}
 .cap{position:absolute;right:12px;top:12px;font-size:13px;font-weight:500;background:#fff;border-radius:6px;padding:4px 9px}
 @media (min-width:1000px){
   .hero{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr)}
@@ -176,8 +176,7 @@ p{text-wrap:pretty}
   .man{object-position:57% 0}
   .phone{left:-138px;top:36px;bottom:auto;width:262px;height:548px}
   .hero h1{font-size:clamp(40px,3.75vw,58px)}
-  .pay{display:block;right:max(28px,calc((100vw - var(--max))/2));bottom:72px;width:236px}
-  .pay .app-h{font-size:23px}
+  .pay{display:block;right:max(28px,calc((100vw - var(--max))/2));bottom:72px}
   .cap{right:max(28px,calc((100vw - var(--max))/2));top:auto;bottom:26px}
 }
 /* ---- Home: trades ---- */
