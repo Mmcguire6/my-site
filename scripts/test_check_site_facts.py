@@ -106,8 +106,9 @@ for name, (src, should_fail) in s9_cases.items():
 
 # ---------------------------------------------------------------- the rules of 2026-12-29
 L_URL, S_URL, C_URL = (F.APP_SIGNUP_URL[k] for k in ("lite", "solo", "complete"))
-SMALL, TRIAL = F.TRIAL_SMALL, F.TRIAL_LINE
-OTHER_PLACE = next(F.place_line(v) for v in F.SOLD_WHERE_VALUES if v != F.SOLD_WHERE)
+BOOKS, F.SIGNUP_OPEN, F.BOOKS_ON = F.BOOKS_ON, True, False  # the rules for an open sign-up first; the closed ones have their own part below
+SMALL, TRIAL = F.TRIAL_SMALL, F.TRIAL_START
+OTHER_PLACE = F.place_line("five")
 ALL = f"<footer>Northern Peak Systems. {F.NAMES_PRICES_LINE}</footer>"
 GO = f'<a class="btn" href="{F.PRICING_URL}">{F.TRIAL_LABEL}</a>'
 CARD, CARD2, CARD3 = (f'<article class="plan"><h3>{p["label"]}</h3><p>{p["monthly_text"]} <small>CAD a month</small></p><a class="btn" href="{F.APP_SIGNUP_URL[k]}">{F.TRIAL_LABEL}</a><p>{SMALL}</p></article>'
@@ -119,7 +120,7 @@ def page(main, head="", after=ALL, before=""):
 
 
 def ld(**entry):
-    base = {"@type": "Service", "name": "NPS Solo", "areaServed": [{"@type": "State", "name": n} for n in F.OPEN_PROVINCES],
+    base = {"@type": "Service", "name": "NPS Solo", "areaServed": [{"@type": kind, "name": n} for kind, n in F.AREAS],
             "offers": F.ld_offers("solo", "solo")}
     return f'<script type="application/ld+json">{chk.json.dumps({**base, **entry})}</script>'
 
@@ -142,8 +143,8 @@ NEW = {
         [page('<a class="btn" href="book.html">Book a free demo</a><a href="faq.html">How do I get started?</a>')]),
     "retired-lines": (
         [page(f"<p>{w}</p>") for w in ("Catch the next job.", "Get paid for the last one.", "NPS helps you land the work.",
-         "For Alberta businesses for now.", "NPS isn&rsquo;t for Quebec yet.", "One plan, one price.", "For trades across Canada.",
-         "Sold anywhere in Canada.", "In every province.", "For Atlantic Canada.", "You get the message and call back.", "TODO: words")],
+         "For Alberta businesses for now.", "NPS isn&rsquo;t for Quebec yet.", "One plan, one price.",
+         "In every province.", "For Atlantic Canada.", "You get the message and call back.", "TODO: words")],
         [page("<p>Three plans, no contract. Pick one plan and change later. For Canadian trades.</p>")]),
     "price-cad": (
         [page("<p>NPS Solo is $147 a month.</p>"), page("<p>From $69.</p>"), page("<ul><li>$147</li><li>CAD</li></ul>"),
@@ -156,8 +157,9 @@ NEW = {
         [page(PRICES)]),
     "where": (
         [page(PRICES + f"<p>{OTHER_PLACE}</p>"),
-         page(f"<p>Open in {'five' if F.SOLD_WHERE == 'eight' else 'eight'} provinces.</p>"), page(ld(areaServed={"@type": "Country", "name": "Canada"}))],
-        [page(PRICES), page(f"<p>Open in {F.PROVINCE_COUNT}.</p>"), page(ld())]),
+         page("<p>Open in five provinces.</p>"), page(ld(areaServed={"@type": "Country", "name": "Canada"})),
+         page("<p>For trades across Canada.</p>"), page("<p>Sold anywhere in Canada.</p>"), page("<p>Available everywhere in Canada.</p>")],
+        [page(PRICES), page(f"<p>{F.PLACE_SHORT} {F.PLACE_LINE} {F.BASED_LINE}</p>"), page(ld()), (page("<p>Trades across Canada quote by phone.</p>"), "blog/x.html")]),
     "example-names": (
         [page(f"<p>{w}</p>") for w in ("Anchor Plumbing", "Ridgeline Plumbing &amp; Heating", "Flow Right", "Northstar Heating", "Bright Line Electric",
          "Summit Yard", "Priya with Copperlark Electric", "it's Sam with Copperlark Heating", "Call (780) 555-2119", "Call (780) 555-0200")],
@@ -234,10 +236,12 @@ NEW = {
          page("<p>It stops when your customer answers the estimate online, or you tap They answered.</p>"), page(f"<p>{F.ANSWERS['follow_stop'][1]}</p>")]),
     "trial": (
         [page(f"<p>{w}</p>") for w in ("Pick a plan and save a card.", "We charge the card you saved.", "Your saved card.", "Your 14 days start when your office line goes live.",
-         "Your 14 free days start when your number works.", "Nothing to pay until your line is live.", "A 30-day trial.")],
-        [page(f"<p>{F.TRIAL_LINE} {F.TRIAL_CARD} {F.TRIAL_NUMBER} {F.TRIAL_EMAIL} {F.TRIAL_NO_CARD} {F.FIRST_EMAILS}</p>"), page("<p>Set up your office line.</p>")]),
+         "Your 14 free days start when you sign up.", "Your 14 free days begin today.", "The days start right away.", "A 30-day trial.")],
+        [page(f"<p>{F.TRIAL_START} {F.TRIAL_WHEN} {F.TRIAL_CARD} {F.TRIAL_CARD_NUMBER} {F.TRIAL_EMAIL} {F.TRIAL_NO_CARD} {F.FIRST_EMAILS}</p>"), page("<p>Set up your office line.</p>")]),
     "signup-closed": ([page('<a href="https://my.northernpeaksystems.ca/start?plan=team">x</a>'),
                        page('<a href="https://my.northernpeaksystems.ca/start?plan=essentials">x</a>'), page('<a href="https://my.northernpeaksystems.ca/start?plan=solo">x</a>')], [page(f'<a href="{L_URL}">x</a><a href="{S_URL}&amp;interval=annual">x</a>')]),
+    "deposit": ([page("<p>Ask for a deposit when they say yes.</p>")],
+                [page("<p>Ask for a deposit, where your province allows it.</p>"), page("<p>Ivy paid her deposit.</p>"), (page("<p>Ask for a deposit first.</p>"), "blog/x.html")]),
     "retired-price": ([page("<p>$297 a month</p>"), page("<p>$97</p>")], [page(PRICES)]),
     "period-price": ([page("<p>$199 CAD a month</p>"), page("<p>$247 CAD a year</p>")],
                      [page("<p>$2,470 CAD a year</p>"), page("<table><tr><th>Monthly</th><td>$247 CAD</td></tr><tr><th>Yearly</th><td>$1,470 CAD</td></tr></table>")]),
@@ -272,10 +276,36 @@ for rule, (bad, good) in NEW.items():
 # With sign-up closed the trial words may not be on a page at all.
 F.SIGNUP_OPEN = False
 closed = {"trial-button", "signup-closed"} <= rules_on(page(PRICES)) and not rules_on(page("<section><a class='btn' href='book.html'>Book a free demo</a></section>"))
+said = ("Sign up tonight.", "You're in the app the minute you sign up.", "Create your account now.", "14 days free. No card needed.", "Sign-up opens soon.")
+closed = closed and all("signup-closed" in rules_on(page(f"<p>{w}</p>")) for w in said)
 F.SIGNUP_OPEN = True
+closed = closed and not any("signup-closed" in rules_on(page(f"<p>{w}</p>")) for w in said)
 new_ok = new_ok and closed
+
+# "Everywhere in Canada" only when that is the setting, and only with "except Quebec".
+place, F.SOLD_WHERE = F.SOLD_WHERE, "canada_minus_quebec"
+where = "where" not in rules_on(page("<p>Everywhere in Canada except Quebec.</p>")) and "where" in rules_on(page("<p>Everywhere in Canada.</p>"))
+F.SOLD_WHERE = "opening"
+where = where and "where" in rules_on(page("<p>Everywhere in Canada except Quebec.</p>"))
+F.SOLD_WHERE = place
+new_ok = new_ok and where
+if not where:
+    print("MISSED where we sell")
+
+# The live Terms and Privacy Policy are let through while they are the live ones, and read by every rule after one changed word.
+legal = []
+for name in chk.LIVE_LEGAL:
+    src = (SITE / name).read_text(encoding="utf-8")
+    legal.append(not rules_on((src, name)) and bool(rules_on((src.replace("NPS Essentials", "NPS Essential"), name))))
+broken = (SITE / "terms.html").read_text(encoding="utf-8").replace("current provider", "phone company")
+legal.append("number" in rules_on((broken, "terms.html")))
+new_ok = new_ok and all(legal)
+if not all(legal):
+    print("MISSED the legal pages", legal)
 if not closed:
     print("MISSED sign-up closed")
+
+F.BOOKS_ON = BOOKS
 
 # The app comparison. What waits for the app's three plans is told apart from what is wrong today: (failures, waiting, notes).
 def app(**change):
@@ -293,7 +323,7 @@ def app(**change):
 
 app_ok = app() == ([], []) and all(not app(**c)[0] and app(**c)[1] for c in (
     {"solo": {"monthly": 24700}}, {"lite": {"sellable": False}}, {"complete": {"lines": ["Something else"]}}, {"solo": {"annual": 147100}},
-    {"without": ("nps_lite",)}, {"more": {"essentials": {"label": "NPS Essentials", "sellable": True}}}, {"provinces": ("AB", "ON")},
+    {"without": ("nps_lite",)}, {"more": {"essentials": {"label": "NPS Essentials", "sellable": True}}}, *([{"provinces": ("AB", "ON")}] if F.SOLD_WHERE != "opening" else []),
     {"line": "No charge today. Your 14 days start when your office line goes live."}))
 app_ok = app_ok and bool(app(days=(1, 2, 3))[0])
 # "The evening before" may only be on the site when the app no longer counts 24 hours back.

@@ -5,7 +5,7 @@ export PYTHONIOENCODING=utf-8
 python -B scripts/site/build.py                 every page and css/site.css
 python -B scripts/site/build.py features-a      one group and the stylesheet
 python -B scripts/site/build.py --list          the groups
-python -B scripts/site/build.py --out D:/tmp/try --where alberta --signup-closed --day-before    a trial copy with other settings
+python -B scripts/site/build.py --out D:/tmp/try --signup-open --where canada_minus_quebec --books    a trial copy with other settings (also --signup-closed, --day-before)
 python -I -B scripts/check_site_facts.py features/x.html          only this page; none means all
 python -I -B scripts/check_site_facts.py --release                before the site goes up: fails until the app sells the same three plans
 python -I -B scripts/test_check_site_facts.py
@@ -18,13 +18,26 @@ a page another group hasn't written yet is fine until the end.
 
 | File | What |
 | --- | --- |
-| `site_facts.py` (site root) | Every price, plan line, free-day rule, place, button name and shared answer. `SOLD_WHERE` (`eight`, `five`, `alberta`) and `SIGNUP_OPEN` change the whole site: set, build all, check. `EVENING_REMINDER` is `True`: D:/np-wt/solo-join sends the first reminder the evening before, and the site goes up after that version |
+| `site_facts.py` (site root) | Every price, plan line, free-day rule, place, button name and shared answer. Three settings change the whole site: see "The three switches" below. `EVENING_REMINDER` is `True`: D:/np-wt/solo-join sends the first reminder the evening before, and the site goes up after that version |
 | `kit.py` | The shared pieces, and `write()` |
 | `pages_<group>.py`, `css/<group>.css` | One group's pages and their own look |
 | `css/base.css plans.css kit.css foot.css` | Shared look. All css is joined into `css/site.css`: never edit that file |
 | `clicks.html`, `counters.html` | Click counter and visit counters, put on every page by `write()` |
 | `site_files.py` | Runs at the end of every build: `sitemap.xml`, the `.md` copies, `llms.txt`, and the made part of `netlify.toml` (one address per page, headers, where the old sign-up links go) |
 | `make_picture.py` | An app picture (`D:/np-wt/setup/website/shots/app`) into `img/site/*.webp` |
+
+## The three switches
+
+All in `site_facts.py`. Set, build all, check. To see one first: a trial copy with `--out`, then the checker with `--root` on it and the same
+settings as `NPS_TRY_SIGNUP=open`, `NPS_TRY_SOLD_WHERE=...`, `NPS_TRY_BOOKS=on`.
+
+| Switch | Today | Turn it when |
+| --- | --- | --- |
+| `SIGNUP_OPEN` | `False`: every trial button is "Book a free demo", and no page says anybody can sign up alone. Also none says it's closed | The app takes sign-ups for the three plans with no card. Buttons, small lines, answers and the click counter follow by themselves |
+| `SOLD_WHERE` | `opening`: "Built for Canadian trades", no list of provinces, and the answer "We're opening one group of provinces at a time" | `canada_minus_quebec` once all are open: "Available everywhere in Canada except Quebec." |
+| `BOOKS_ON` | `False`: QuickBooks is named nowhere | The QuickBooks connection works for customers, and the Privacy page names it |
+
+Deposits always stand with "where your province allows it" (`deposit` rule).
 
 ## Three plans (December 29, 2026)
 
@@ -44,7 +57,7 @@ things changed plan:
 | `F.LITE["monthly_line"]`, `["annual_line"]`, `["monthly_text"]` (same for `F.SOLO`, `F.COMPLETE`, `F.PLANS[key]`) | $69 CAD a month, $690 CAD a year, $69 |
 | `["label"]`, `["name"]`, `["tagline"]`, `["sentence"]`, `["fit"]`, `["ticks"]`, `["lines"]` | NPS Lite, Lite, "Quote, book and get paid.", ... |
 | `F.PRICES_LINE`, `F.FROM_LINE`, `F.NAMES_PRICES_LINE` | $69, $147 or $247 CAD a month; From $69 CAD a month; NPS Lite is $69 CAD a month. NPS Solo is ... |
-| `F.TRIAL_SMALL`, `TRIAL_START`, `TRIAL_CARD`, `TRIAL_NUMBER`, `TRIAL_EMAIL`, `TRIAL_NO_CARD`, `FIRST_EMAILS`, `WEBSITE_START`, `PAY_STEPS` | The free-day rules. The owner hasn't confirmed them: never type one, use the name |
+| `F.TRIAL_SMALL`, `TRIAL_START`, `TRIAL_WHEN`, `TRIAL_CARD`, `TRIAL_CARD_NUMBER`, `TRIAL_EMAIL`, `TRIAL_NO_CARD`, `FIRST_EMAILS`, `WEBSITE_START`, `PAY_STEPS` | The free-day rules: the days start when NPS can work for them, one trial each. Never type one, use the name |
 
 Lite, be exact: everything goes by email, one follow-up, one review request, replies land in the owner's own mailbox. Never "stops when they reply" (use
 `F.ANSWERS["follow_stop"]`), never a number, a missed call, an inbox or job profit, and an email in the picture, not a text bubble. The checker's
@@ -66,8 +79,9 @@ own 404 rule; put scripts in `scripts/` instead.
 | `plans` | pricing, lite, solo, complete |
 | `estimates`, `website` | features/estimates; features/website |
 | `features-a` | features/missed-call-text-back, lead-follow-up, review-automation |
-| `features-b` | features/crm-and-booking, invoices, marketing-campaigns; compare/answering-service-vs-missed-call-text-back; trades/index, plumbing, hvac, electrical |
+| `features-b` | features/crm-and-booking, invoices, job-profit, marketing-campaigns; compare/answering-service-vs-missed-call-text-back; trades/index, plumbing, hvac, electrical |
 | `company` | how, faq, about, contact, book, 404, welcome, client, terms, privacy |
+| `features-index` | features/index |
 | `local-blog` | locations and locations/edmonton, st-albert, sherwood-park, spruce-grove, leduc; blog/index and every article |
 
 A new group: write `pages_<name>.py` with a `build()`, and `css/<name>.css` if it needs its own look. Both join the build by themselves.
@@ -79,7 +93,7 @@ The old spot `features/invoices#what-it-made` is sent on to features/job-profit 
 1. Edit only your `pages_*.py` and your css. Need a change in the kit? Make the piece in your own file, or say so in your report. Another group is building at the same time.
 2. Start your css class names with your page (`.mc-...`, `.how-...`). Short names such as `yes`, `doc`, `two` are taken.
 3. Write addresses from the site root, with `.html`: `features/estimates.html`, `trades/`, `img/site/x.webp`. `write()` corrects them for the page's folder.
-4. Take prices, places, buttons and shared answers from `K.F` (site_facts), never by typing them. No "eight provinces" by hand: `F.PROVINCE_COUNT`.
+4. Take prices, places, buttons and shared answers from `K.F` (site_facts), never by typing them. No place by hand: `F.PLACE_SHORT`, `F.PLACE_ANSWER`.
 5. The first "NPS" on a page needs "Northern Peak Systems" beside it: `page_top(plan=...)` or `kind=`.
 6. A gold trial button always has the small line in its section. `K.both()`, `K.close()` and `K.trialbar()` do that for you.
 7. Vary the page: not three equal cards twice, one gold section besides the last, few words in a block.

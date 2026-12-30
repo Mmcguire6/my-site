@@ -59,18 +59,23 @@ Added 2026-12-29 (D:/np-wt/setup/website/11-build-changes.md, part 5):
   trial-button      "Start your free trial" that goes anywhere but pricing#plans or a sign-up link, that doesn't carry the plan on
                     /lite, /solo and /complete, or that appears at all while SIGNUP_OPEN is False
   button-names      "Get Started", "See the two plans", "Sign up, $0" or "Book a Demo" on a button
-  retired-lines     "Catch the next job", "One plan", "across Canada", "Atlantic Canada" and their like; TODO
+  retired-lines     "Catch the next job", "One plan", "Atlantic Canada" and their like; TODO
   price-cad         one of the six prices without CAD in its sentence, card or description (CA$ is fine)
   price-tax         "No GST added" or "the price you see is the full price"
   fine-print        a disclaimer outside terms.html and privacy.html ("Sell the vacation, not the headache", owner,
                     2026-12-29), or a pricing page that doesn't say we email before the first charge
-  where             the other SOLD_WHERE value's words anywhere, or hidden data
-                    that sells anywhere but the open provinces
+  where             the other SOLD_WHERE value's words anywhere, "across Canada" or "everywhere in Canada" (only with "except Quebec",
+                    and only when SOLD_WHERE is canada_minus_quebec), or hidden data that names other places than site_facts.AREAS
   example-names     old example businesses, or a made-up number outside 555-0100 to 555-0199
   nps-explained     the first "NPS" in the main part with no "Northern Peak Systems" before it or beside it
   own-phone         "on your own phone" beside try, test or call
   hours             "24/7" or "opens 24" about us, "business day", opening hours in the hidden data
-  trial-once        TRIAL_LINE twice in one section (each plan card may have its own)
+  trial             another number of free days; free days that start at sign-up or with an "office line" (they start when NPS can
+                    work for the customer); a card saved at sign-up (it is added later)
+  signup-closed     a link to the app's sign-up, "sign up tonight", "the minute you sign up", "No card needed" and their like while
+                    SIGNUP_OPEN is False, or a page that says sign-up is closed or coming
+  deposit           "ask for a deposit" on a page that never says "where your province allows it"
+  trial-once        TRIAL_START twice in one section (each plan card may have its own)
   voice             seamless, streamline, all-in-one, powerful
   all-plans         a page that sells and doesn't name the three plans with their prices
   missed-call       "every missed call": only new callers get the text
@@ -94,7 +99,8 @@ Pages in site_facts.RETIRED_PAGES (work.html, platform.html) are still in the fo
     python -I scripts/check_site_facts.py --root DIR       a trial copy made with scripts/site/build.py --out DIR
                                                            (set NPS_TRY_SOLD_WHERE / NPS_TRY_SIGNUP to match it)
 
-The legacy clause in terms.html is skipped when it sits between <!-- legacy-plans:start --> and
+terms.html and privacy.html hold the live versions word for word, and the rules skip them while they do (LIVE_LEGAL below); section 9 of
+the Terms is always read. The legacy clause in terms.html is skipped when it sits between <!-- legacy-plans:start --> and
 <!-- legacy-plans:end -->. A sentence a person has reviewed and kept goes in REVIEWED below (page, rule, phrase).
 
 App catalogue checks (northern-peak/packages/core/src, read only; by default D:/np-wt/solo-join while it's there, else the older copy
@@ -108,6 +114,7 @@ Exit code 1 when anything fails.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html as htmllib
 import json
 import re
@@ -133,6 +140,8 @@ REVIEWED = [
     ("index.html", "trial-button", r"Run your business"),
     # Advice to contractors about their OWN guarantee, not an NPS promise.
     ("blog/contractor-website-not-getting-leads.*", "guarantee", r"any guarantee right on the page"),
+    # The study on calling a new lead back fast, not our sign-up.
+    ("blog/contractor-website-not-getting-leads.*", "signup-closed", r"within a minute of receiving a lead"),
     # Warning about agencies that promise rankings, quoting Google.
     ("blog/why-isnt-my-business-on-google-maps.*", "guarantee", r"promises a guaranteed spot"),
     # A town's business licence fee, sourced; not an NPS price.
@@ -261,10 +270,10 @@ def check_app(cat: AppCatalog) -> tuple[list[str], list[str], list[str]]:
         if plan.get("sellable") and key not in codes:
             waiting.append(f"the app still sells '{key}' ({plan.get('label')}); the site sells {', '.join(p['label'] for p in codes.values())}")
     if cat.provinces is None:
-        waiting.append(f"no list of open provinces yet; the site sells in {F.PROVINCE_COUNT}")
-    elif set(cat.provinces) != set(F.OPEN_PROVINCE_CODES):
+        waiting.append(f"no list of open provinces yet; the site says: {F.PLACE_LINE}")
+    elif F.SOLD_WHERE != "opening" and set(cat.provinces) != set(F.OPEN_PROVINCE_CODES):
         waiting.append(f"open provinces: app {sorted(cat.provinces)}, site {sorted(F.OPEN_PROVINCE_CODES)} (SOLD_WHERE = {F.SOLD_WHERE!r})")
-    for what, theirs, ours in (("trial line", cat.reassurance, F.TRIAL_LINE), ("yearly note", cat.annual_note, F.ANNUAL_NOTE),
+    for what, theirs, ours in (("trial line", cat.reassurance, F.TRIAL_START), ("yearly note", cat.annual_note, F.ANNUAL_NOTE),
                                ("cancel line", cat.cancel_line, F.CANCEL_LINE)):
         if theirs is not None and theirs != ours:
             waiting.append(f"{what}: app {theirs!r}, site {ours!r}")
@@ -393,10 +402,17 @@ PLAN_NAMES = [
 ]
 TRIAL_LEN = re.compile(r"\b(\d+)\s*-?\s*days?\s+(?:free\s+)?trial\b|\btrial\s+(?:of|for)\s+(\d+)\s+days\b|\bfree\s+for\s+(\d+)\s+days\b", re.I)
 TRIAL_OLD = re.compile(r"charged\s+at\s+checkout|first\s+month(?:'s|\u2019s)?\s+(?:is\s+)?charged|pay\s+at\s+checkout", re.I)
-TRIAL_SENTENCE = re.compile(r"Your\s+\d+\s+(?:free\s+)?days\s+start[^.]*\.")
+TRIAL_SENTENCE = re.compile(r"Your\s+\d+\s+(?:free\s+)?days\s+(?:start|begin)[^.]*\.")
 CARD_AT_SIGNUP = re.compile(r"\bsav(?:e|es|ed|ing)\s+(?:a|your|the)\s+card\b|\bcard\s+(?:that\s+)?(?:you(?:['\u2019]ve)?\s+saved|is\s+saved)\b|\bsaved\s+card\b|\bcard\s+on\s+file\b", re.I)
-WAIT_FOR_LINE = re.compile(r"\boffice\s+line\b[^.\n]{0,30}\blive\b|\b(?:your|the|my)\s+line(?:['\u2019]s)?\s+(?:is\s+|goes\s+|went\s+)?live\b"
-                           r"|\bdays?\b[^.\n]{0,40}\b(?:start|begin)s?\b[^.\n]{0,40}\b(?:line|number)\b[^.\n]{0,20}\b(?:live|works?|ready)\b", re.I)
+DAYS_START = re.compile(r"\bdays?\b[^.\n]{0,40}\b(?:start|begin)s?\b[^.\n]{0,40}\b(?:sign[- ]?up|sign\s+up|right\s+away|today|tonight|the\s+minute|the\s+day\s+you)\b"
+                        r"|\bdays?\b[^.\n]{0,40}\b(?:start|begin)s?\b[^.\n]{0,40}\boffice\s+line\b", re.I)
+# While sign-up is closed nobody can do it alone, tonight or in a minute; and no page says that it is closed or coming.
+SIGNUP_WORDS = re.compile(r"\bsign(?:s|ing)?\s+up\s+(?:tonight|today|now|online|in\s+(?:a|one|two|five|\d+)\s+minutes?)\b|\bin\s+the\s+app\s+(?:the\s+minute|right\s+away|tonight)\b"
+                          r"|\b(?:the\s+minute|as\s+soon\s+as|the\s+moment)\s+you\s+sign\s+up\b|\bwithin\s+a\s+minute\b|\bcreate\s+your\s+(?:own\s+)?account\s+(?:now|today|tonight)\b"
+                          r"|\bsign-?up\s+(?:is\s+)?(?:closed|opens?\s+soon|isn['\u2019]t\s+open)\b|\bopening\s+soon\b|\bNo\s+card\s+needed\b", re.I)
+# Deposits: the provinces have their own rules, so the promise always has these words close by.
+DEPOSIT = re.compile(r"\b(?:ask\s+for|take|collect|request|set|add|get)s?\s+(?:a|your|the)\s+deposit\b", re.I)
+DEPOSIT_OK = re.compile(r"\bprovince\s+allows\b", re.I)
 GUARANTEE = re.compile(r"\bguarantee(?:d|s)?\b", re.I)
 INTEGRATIONS = re.compile(r"\bintegrat(?:ion|ions|es|ed|ing)\b", re.I)
 LIVE_IN_DAYS = re.compile(r"\b7\s*(?:-|\u2013|\u2014|to)\s*10\s+(?:business\s+)?days\b", re.I)
@@ -466,7 +482,34 @@ FOLLOWUP_OPEN = re.compile(
     r"|\bhandles?\s+the\s+chase\s+until\b", re.I)
 
 
+# The Terms (2.2.1) and the Privacy Policy (2.2) are the live ones, word for word. They describe NPS Essentials and a saved card until the owner
+# puts 3.0 up, so the rules for new pages don't read them. One changed word, and every rule does.
+#     python -I scripts/check_site_facts.py --legal     the two numbers, after new versions went in on purpose
+LIVE_LEGAL = {"terms.html": "633c07400d7803ea", "privacy.html": "84c9ca6e32d13d75"}
+LEGAL_BODY = re.compile(r"<main\b.*?</main>", re.S)
+
+
+def legal_print(src: str) -> str:
+    body = LEGAL_BODY.search(re.sub(r"<!--.*?-->|<(style|script|svg)\b.*?</\1>", " ", src, flags=re.S))
+    words = re.sub(r"\s+", "", htmllib.unescape(TAG.sub(" ", body.group() if body else src)))  # the words, not the spaces a tag leaves
+    return hashlib.sha256(words.encode("utf-8")).hexdigest()[:16]
+
+
+def check_section9(page: Page, add):
+    flat = _norm(page.text)
+    for para in F.TERMS_NUMBER_SECTION:
+        if _norm(para) not in flat:
+            add("number", 0, f"terms.html section 9 is missing Matt's wording: {para}")
+    for problem in terms_section9_problems(page.src):
+        add("number", 0, problem)
+
+
 def check_page(page: Page, retired: set[int], findings: list):
+    if LIVE_LEGAL.get(page.rel) == legal_print(page.src):
+        if page.rel == "terms.html":
+            check_section9(page, lambda rule, pos, words: findings.append((page.rel, 1, rule, words[:140])))
+        return
+
     def add(rule, pos, snippet, src=False):
         line = page.line_of_src(pos) if src else page.line_of(pos)
         for glob, r, phrase in REVIEWED:
@@ -506,12 +549,19 @@ def check_page(page: Page, retired: set[int], findings: list):
         add("trial", m.start(), context(m))
     for m in TRIAL_SENTENCE.finditer(t):
         sentence = re.sub(r"\s+", " ", m.group())
-        if sentence != F.TRIAL_START:
+        if sentence not in (F.TRIAL_START, f"Your {F.TRIAL_DAYS} free days start when it works."):  # "it": the business number, named just before
             add("trial", m.start(), f"not the approved line: {sentence}")
     for m in CARD_AT_SIGNUP.finditer(t):
         add("trial", m.start(), f"no card is saved at sign-up any more: {context(m)}")
-    for m in WAIT_FOR_LINE.finditer(t):
-        add("trial", m.start(), f"the free days start at sign-up, not with a line: {context(m)}")
+    for m in DAYS_START.finditer(t):
+        add("trial", m.start(), f"the free days start when NPS can work for them, not at sign-up: {context(m)}")
+    if not F.SIGNUP_OPEN:
+        for m in SIGNUP_WORDS.finditer(t):
+            add("signup-closed", m.start(), f"sign-up is closed (SIGNUP_OPEN): {context(m)}")
+    if not page.rel.startswith("blog/"):  # an article may talk about a contractor's own deposit
+        for m in DEPOSIT.finditer(t):
+            if not DEPOSIT_OK.search(t):
+                add("deposit", m.start(), f'"where your province allows it" is nowhere on the page: {context(m)}')
     for m in GUARANTEE.finditer(t):
         add("guarantee", m.start(), context(m))
     for m in INTEGRATIONS.finditer(t):
@@ -548,12 +598,7 @@ def check_page(page: Page, retired: set[int], findings: list):
         if NUMBER_WORD.search(sentence):
             add("number", m.start(), f"{m.group().lower()} beside a number: {sentence}")
     if page.rel == "terms.html":
-        flat = _norm(t)
-        for para in F.TERMS_NUMBER_SECTION:
-            if _norm(para) not in flat:
-                add("number", 0, f"terms.html section 9 is missing Matt's wording: {para}")
-        for problem in terms_section9_problems(page.src):
-            add("number", 0, problem)
+        check_section9(page, add)
     for m in WE_CALL_YOU.finditer(t):
         add("demo-format", m.start(), context(m))
     for m in DEMO_WORD.finditer(t):
@@ -692,6 +737,7 @@ PRICES = {p[k] for p in F.PLANS.values() for k in ("monthly", "annual")}
 PAIRS = [{float(p["monthly"]), float(p["annual"])} for p in F.PLANS.values()]
 CAD = re.compile(r"\bCAD\b|\bCA\$|\bCanadian dollars\b")
 # (Not the Alberta line: "For trades in Alberta" stays true wherever else we sell.)
+ALL_CANADA = re.compile(r"\b(?:across|(?:every|any)where\s+in|all\s+(?:of|over))\s+Canada\b[^.\n]{0,40}", re.I)
 WRONG_PLACES = [F.place_line(v) for v in F.SOLD_WHERE_VALUES if v not in (F.SOLD_WHERE, "alberta")]
 WRONG_COUNT = re.compile(r"\b(?:%s)\s+provinces\b" % "|".join(v for v in F.SOLD_WHERE_VALUES if v not in (F.SOLD_WHERE, "alberta")), re.I)
 OLD_BUTTONS = ("get started", "see the two plans", "sign up, $0", "book a demo")
@@ -705,7 +751,7 @@ VOICE = re.compile(r"\bseamless(?:ly)?\b|\bstreamlin(?:e|es|ed|ing)\b|\ball-in-o
 PRICE_TAX = re.compile(r"\bno GST added\b|\bthe price you see is the full price\b", re.I)
 RETIRED_LINES = re.compile(
     r"(?i:\bcatch the next job\b|\bget paid for the last one\b|\bland the work\b|\bfor Alberta businesses for now\b"
-    r"|\bisn['\u2019]t for Quebec\b|\bacross Canada\b|\banywhere in Canada\b|\bevery province\b|\bAtlantic Canada\b"
+    r"|\bisn['\u2019]t for Quebec\b|\bevery province\b|\bAtlantic Canada\b"
     r"|\byou get the message and call back\b)|\bOne plan\b|\bTODO\b")
 EVERY_MISSED = re.compile(r"\bevery missed call(?:er)?s?\b", re.I)
 CHECK_IN = re.compile(r"\bcheck-ins?\b", re.I)
@@ -788,6 +834,8 @@ def check_words(page: Page, add):
     if not F.BOOKS_ON and not blog:
         each(re.compile(r"\bQuickBooks\b", re.I), "books")
     each(WRONG_COUNT, "where")
+    if not blog:  # an article may speak of the whole country; a claim about where we sell may not
+        each(ALL_CANADA, "where", lambda m, s: F.SOLD_WHERE != "canada_minus_quebec" or "except quebec" not in s.lower())
     flat = _norm(t)
     for line in WRONG_PLACES:
         if line in flat:
@@ -847,7 +895,7 @@ def check_tree(page: Page, add_line):
     nodes = list(root.walk())
     main = next((n for n in nodes if n.tag == "main"), root)
     whole = root.text()
-    line = _norm(F.TRIAL_LINE)
+    line = _norm(F.TRIAL_START)
     top = Path(page.rel).with_suffix("").as_posix()
     part = lambda n: n.up(lambda x: x.tag in ("section", "header", "footer") or x.attrs.get("id") == "mnav" or x.parent is None)
 
@@ -966,8 +1014,8 @@ def check_tree(page: Page, add_line):
         for d in _dicts(data):
             if d.get("areaServed") and d.get("offers"):
                 served = [a.get("name") if isinstance(a, dict) else a for a in (d["areaServed"] if isinstance(d["areaServed"], list) else [d["areaServed"]])]
-                if served != list(F.OPEN_PROVINCES):
-                    add_line("where", at, f"hidden data sells in {served}, not the open provinces")
+                if served != [name for _, name in F.AREAS]:
+                    add_line("where", at, f"hidden data says {served}, not site_facts.AREAS")
             if "offers" not in d:
                 continue
             prices = {_number(o.get("price")) for o in _offers(d["offers"])}
@@ -1077,10 +1125,16 @@ def main(argv=None) -> int:
     ap.add_argument("--release", action="store_true", help="the site is about to go up: the app has to sell the same three plans")
     ap.add_argument("--summary", action="store_true", help="one line per failing page")
     ap.add_argument("--root", type=Path, default=ROOT, help="check the pages in this folder instead of the site")
+    ap.add_argument("--legal", action="store_true", help="print the numbers for LIVE_LEGAL and stop")
     args = ap.parse_args(argv)
     root = args.root.resolve()
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
+    if args.legal:
+        for name in LIVE_LEGAL:
+            print(name, legal_print((root / name).read_text(encoding="utf-8")))
+        return 0
 
     failed = False
     problems = F.self_test()

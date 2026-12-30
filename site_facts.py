@@ -5,11 +5,14 @@ This is the one place where a price, a plan name, a plan line, a free-day rule, 
 or a shared answer is written. The page kit (scripts/site/kit.py) and the page files import it. The plans and their words:
 D:/np-wt/setup/website/16-three-plans-brief.md (December 29, 2026) and the owner's own lines where they still hold.
 
-Three settings change the whole site at once:
+Four settings change the whole site at once (set one, build everything, run the checker):
 
-    SOLD_WHERE        "eight" (default), "five" or "alberta".
+    SIGNUP_OPEN       False (since December 29, 2026: the site goes up before sign-up opens). False: every gold button is "Book a free
+                      demo", and no page tells anybody to sign up. True: "Start your free trial" and the lines about signing up are back.
+    SOLD_WHERE        "opening" (default): we open one group of provinces at a time, and no page names where. The other values name the
+                      places: "canada_minus_quebec" (the owner's goal), "eight", "five", "alberta". Only with SIGNUP_OPEN = True.
+    BOOKS_ON          False. True: QuickBooks shows on Solo and Complete, in the comparison, on "Everything NPS does" and on the invoices page.
     EVENING_REMINDER  True: the app sends the first visit reminder the evening before (appointments.ts, REMINDER_EVENING_HOUR).
-    SIGNUP_OPEN       True or False. False: every gold button becomes "Book a free demo" and no page links to sign-up.
 
     python -I site_facts.py                    print the facts and run the self-test
     python -I scripts/check_site_facts.py      check every built page (and the app's plan list, when found)
@@ -23,15 +26,15 @@ import os
 # ---------------------------------------------------------------- the settings
 
 # The environment names below are only for trying the other values into a separate folder
-# (scripts/site/build.py --out DIR --where alberta --signup-closed --day-before). build.py refuses them for the real site.
-SOLD_WHERE = os.environ.get("NPS_TRY_SOLD_WHERE") or "eight"
-SIGNUP_OPEN = (os.environ.get("NPS_TRY_SIGNUP") or "open") == "open"
+# (scripts/site/build.py --out DIR --signup-open --where canada_minus_quebec --books). build.py refuses them for the real site.
+SOLD_WHERE = os.environ.get("NPS_TRY_SOLD_WHERE") or "opening"
+SIGNUP_OPEN = (os.environ.get("NPS_TRY_SIGNUP") or "closed") == "open"
 # The visit reminder. "The evening before" is what D:/np-wt/solo-join does since December 2026 (appointments.ts, eveningBefore: six
 # in the evening before the visit). The site goes up after that version does; the check script compares the two.
 EVENING_REMINDER = os.environ.get("NPS_TRY_EVENING") != "off"
 # QuickBooks lines are off until it is approved and proven with a real account. When it goes on, the Privacy page names
-# Intuit in the same change, and one more line is needed: "It isn't connected yet for businesses outside Alberta".
-BOOKS_ON = False
+# Intuit in the same change. NPS Lite doesn't have it. How it is connected is never said on a selling page, and no page names Zapier.
+BOOKS_ON = os.environ.get("NPS_TRY_BOOKS") == "on"
 # Reminders to past customers (the app's "reactivation") are off public pricing (Matt, 2026-12-22): no page may say a
 # plan includes them, no page may promise a date. The guide page stays, as advice that never says it's included.
 REACTIVATION_SOLD = False
@@ -61,13 +64,13 @@ def dollars(amount: int) -> str:
 # first plan that has it. The website is in NPS Complete only.
 LITE_LINES = (
     "Estimates your customers approve online",
-    "Add-ons, photos and deposits on your estimates",
+    "Add-ons and photos on your estimates",
     "Your schedule, with your customer told before each visit",
     "Every job, its notes and its photos in one place",
-    "Invoices, deposits and receipts, and a record of who has paid",
+    "Invoices and receipts, and a record of who has paid",
     "Reminders for invoices still owed",
     "A follow-up when a quote goes quiet",
-    "Happy customers get asked for a Google review",
+    "Customers get asked for a Google review once the job is paid",
     "This month's numbers whenever you want them",
     "Bring your past customers and open quotes with you",
 )
@@ -76,14 +79,15 @@ SOLO_LINES = (
     "A dedicated local business number for calls and texts",
     "New callers you miss get a text back",
     "Missed calls summed up, so you know what they need",
-    "Every customer conversation in one inbox",
+    "Every call, text and voicemail in one inbox",
     "Quotes, visits and invoices by text too",
     "Tell them you're on your way in one tap",
-    "Log a job by sending us a text",
+    "Log a job by texting your business number",
     "Requests from the website you already have",
     "More follow-ups on quotes, and reminders for reviews",
     "What each job made you",
     "A monthly report on your calls, quotes and reviews",
+    *(("Your invoices and payments in QuickBooks too",) if BOOKS_ON else ()),
 )
 COMPLETE_LINES = (
     "Everything in NPS Solo",
@@ -101,7 +105,7 @@ def _plan(key: str, name: str, monthly: int, **rest) -> dict:
     return {
         "key": key, "code": f"nps_{key}", "name": name, "label": f"NPS {name}", "page": key, "monthly": monthly, "annual": annual,
         "monthly_text": dollars(monthly), "annual_text": dollars(annual),
-        "monthly_line": f"{dollars(monthly)} {CURRENCY} a month", "annual_line": f"{dollars(annual)} {CURRENCY} a year",
+        "monthly_line": f"{dollars(monthly)} {CURRENCY} a month", "annual_line": f"{dollars(annual)} {CURRENCY} for the year",
         **rest,
     }
 
@@ -150,7 +154,8 @@ _MSG = ("By email", "By text or email", "By text or email")
 COMPARE = (
     ("Win the work", (
         ("Your customers, your price list and your logo on what you send", True, True, True),
-        ("Estimates approved online, with add-ons, photos and deposits", *_MSG),
+        ("Estimates approved online, with add-ons and photos", *_MSG),
+        ("A deposit on the estimate, where your province allows it", True, True, True),
         ("Follow-ups on your quotes, even ones you wrote elsewhere", "One, by email", "Up to three, by text or email", "Up to three, by text or email"),
         ("A business number that texts back the callers you miss", False, True, True),
         ("Calls, texts and voicemail in one inbox", False, True, True),
@@ -160,14 +165,15 @@ COMPARE = (
         ("Calendar, visits, jobs and photos", True, True, True),
         ("Booking messages and visit reminders", *_MSG),
         ("\u201cOn my way\u201d", "A text from your own phone", "One tap, from your business number", "One tap, from your business number"),
-        ("Log a job by sending us a text", False, True, True))),
+        ("Log a job by texting your business number", False, True, True))),
     ("Get paid", (
         ("Invoices, receipts and your e-transfer details", *_MSG),
         ("Reminders for unpaid invoices", *_MSG),
         ("What you invoiced, received and are owed this month", True, True, True),
-        ("What each job made you", False, True, True))),
+        ("What each job made you", False, True, True),
+        *((("Your invoices and payments in QuickBooks too", False, True, True),) if BOOKS_ON else ()))),
     ("Grow", (
-        ("Google review requests", "One, by email", "One and two reminders", "One and two reminders"),
+        ("Google review requests", "One, by email", "One plus two reminders, text or email", "One plus two reminders, text or email"),
         ("Monthly report", "Short", "Full", "Full"))),
     ("Getting started", (
         ("Setup", "On your own, with help pages", "We get your number working with you", "Our team sets it all up with you"),
@@ -178,8 +184,10 @@ COMPARE = (
 
 # ---------------------------------------------------------------- where the plans are sold (one setting, all three plans)
 
-# Never "across Canada", "anywhere in Canada" or "every province" (owner, 2026-12-29).
+# The owner, December 29, 2026: sold everywhere in Canada except Quebec, opened one group of provinces at a time. Until a place is open no
+# page says it is: "Built for Canadian trades" and "Based in Edmonton, Alberta" stay true. "Across Canada" only with "except Quebec" beside it.
 _PROVINCES = {  # short name, full name
+    "opening": (),
     "eight": (("B.C.", "British Columbia"), ("Alberta", "Alberta"), ("Saskatchewan", "Saskatchewan"),
               ("Manitoba", "Manitoba"), ("Ontario", "Ontario"), ("New Brunswick", "New Brunswick"),
               ("Nova Scotia", "Nova Scotia"), ("P.E.I.", "Prince Edward Island")),
@@ -187,6 +195,8 @@ _PROVINCES = {  # short name, full name
              ("Nova Scotia", "Nova Scotia"), ("P.E.I.", "Prince Edward Island")),
     "alberta": (("Alberta", "Alberta"),),
 }
+_PROVINCES["canada_minus_quebec"] = (*_PROVINCES["eight"], ("Newfoundland and Labrador", "Newfoundland and Labrador"), ("Yukon", "Yukon"),
+                                     ("the Northwest Territories", "Northwest Territories"), ("Nunavut", "Nunavut"))
 SOLD_WHERE_VALUES = tuple(_PROVINCES)
 
 
@@ -195,18 +205,28 @@ def _and(words) -> str:
 
 
 def place_line(where: str) -> str:
-    return f"For trades in {_and([s for s, _ in _PROVINCES[where]])}"
+    """One place's own words; the checker looks for the other values' lines, which may not be on a page."""
+    if where == "opening":
+        return "We're opening one group of provinces at a time."
+    return "Available everywhere in Canada except Quebec." if where == "canada_minus_quebec" else f"For trades in {_and([s for s, _ in _PROVINCES[where]])}"
 
 
 OPEN_PROVINCES = tuple(full for _, full in _PROVINCES[SOLD_WHERE])
 OPEN_PROVINCE_CODES = tuple({"British Columbia": "BC", "Alberta": "AB", "Saskatchewan": "SK", "Manitoba": "MB", "Ontario": "ON",
-                             "New Brunswick": "NB", "Nova Scotia": "NS", "Prince Edward Island": "PE"}[p] for p in OPEN_PROVINCES)
-PROVINCE_COUNT = "Alberta" if SOLD_WHERE == "alberta" else f"{SOLD_WHERE} provinces"  # after "in": "in eight provinces", "in Alberta"
-PST_OPEN = SOLD_WHERE == "eight"  # B.C., Saskatchewan and Manitoba are the three with provincial sales tax on our price
-PLACE_LINE = place_line(SOLD_WHERE)  # it ends with the full stop of "P.E.I."
-PLACE_FULL = f"All three plans are for businesses in {_and(OPEN_PROVINCES)}."
-PLACE_ELSEWHERE = "Somewhere else? Leave your email and we'll write to you if we open there."
+                             "New Brunswick": "NB", "Nova Scotia": "NS", "Prince Edward Island": "PE", "Newfoundland and Labrador": "NL", "Yukon": "YT",
+                             "Northwest Territories": "NT", "Nunavut": "NU"}[p] for p in OPEN_PROVINCES)
+PLACE_LINE = place_line(SOLD_WHERE)
 BASED_LINE = "Based in Edmonton, Alberta."
+# Said of the plans, where a page needs it: the menu, "Where we work" and llms.txt. Never a list of provinces on a selling page.
+PLACE_SHORT = {"opening": "Built for Canadian trades.", "canada_minus_quebec": "Available everywhere in Canada except Quebec.",
+               "alberta": "Available in Alberta."}.get(SOLD_WHERE, f"Available in {SOLD_WHERE} provinces.")
+# The answer to "Where can I use NPS?"
+PLACE_ANSWER = {
+    "opening": "We're opening one group of provinces at a time. Book a free demo and we'll tell you where yours stands. We don't sell in Quebec for now.",
+    "canada_minus_quebec": "Everywhere in Canada except Quebec.",
+}.get(SOLD_WHERE, f"In {_and(OPEN_PROVINCES or ('Alberta',))}. Somewhere else? Leave your email and we'll write to you if we open there.")
+# The hidden search data: (kind, name). While we open a group at a time it says where we are, not where we sell.
+AREAS = tuple(("AdministrativeArea", p) for p in OPEN_PROVINCES) or (("City", "Edmonton"),)
 
 # ---------------------------------------------------------------- prices, tax and shared lines (10-final-copy.md, part 1)
 
@@ -219,12 +239,12 @@ POSITIONING = (
 )
 PRICE_LINE = f"{NAMES_PRICES_LINE} No setup fee, no contract."
 YEARLY_LINE = (
-    f"Pay yearly and get two months free: {LITE['annual_text']} {CURRENCY} for Lite, {SOLO['annual_text']} {CURRENCY} for Solo, "
+    f"Pay the year up front and get two months free: {LITE['annual_text']} {CURRENCY} for Lite, {SOLO['annual_text']} {CURRENCY} for Solo, "
     f"{COMPLETE['annual_text']} {CURRENCY} for Complete."
 )
 FOOTER_LINE = "Field service software built for the person who does the work and runs the business."  # the owner's own line
 PRICE_NOTE = "Prices are in Canadian dollars."  # sales tax is explained on the Terms page and at the card step, not here
-POINTS = ("No card needed", "No setup fee", "No contract", "Cancel any time")
+POINTS = ("14 days free", "No setup fee", "No contract", "Cancel any time")
 
 # ---------------------------------------------------------------- the visit reminder (the words follow EVENING_REMINDER)
 
@@ -234,26 +254,29 @@ REMINDER_LINE = "Your customer gets a reminder " + ("the evening before." if EVE
 REMINDER_WHEN = "The evening before" if EVENING_REMINDER else "The day before"
 
 # ---------------------------------------------------------------- the free days and the buttons
-# Recommendations the owner hasn't confirmed yet (December 29, 2026). Each rule is one sentence and stands here once: the answers,
-# the pricing page and the how page are put together from these names. A different answer is a one-line change.
+# The owner's rules of December 29, 2026 (brief 16, section 8): the free days start when NPS can work for you. NPS Lite: when we've had a
+# look at the business and its customer emails can go out. NPS Solo and NPS Complete: when the business number is tested and switched on.
+# One trial each: moving up never starts a second one. Each rule stands here once; pages use the names and never type a rule themselves.
 
 TRIAL_DAYS = 14  # app: billing.ts TRIAL_DAYS
-TRIAL_SMALL = f"{TRIAL_DAYS} days free. No card needed. Cancel any time."  # under a gold button
-TRIAL_START = f"Your {TRIAL_DAYS} days start when you sign up."
-TRIAL_LINE = f"No card needed. {TRIAL_START}"
-TRIAL_NUMBER = f"Once your business number works, you get {TRIAL_DAYS} days to try it."  # its own days, once
-TRIAL_CARD = "Add a card when you want to keep going, or when you want a business number."
+# Under a gold button. It follows the switch, so it never promises something the button beside it doesn't do.
+TRIAL_SMALL = f"{TRIAL_DAYS} days free. No card needed. Cancel any time." if SIGNUP_OPEN else f"First {TRIAL_DAYS} days free. No setup fee. No contract."
+TRIAL_START = f"Your {TRIAL_DAYS} free days don't start until NPS can work for you."
+TRIAL_WHEN = "With NPS Lite, that's when your emails can go out. With NPS Solo or NPS Complete, it's when your business number works."
+TRIAL_CARD = "Add a card when you want to keep going."
+TRIAL_CARD_NUMBER = "We ask for a card before we order your number, and nothing is charged that day."  # Solo and Complete
 TRIAL_EMAIL = "We email you before your first charge, with the amount and the date."
-TRIAL_NO_CARD = "You pay nothing, and you can still read and download everything for 90 days."
+TRIAL_NO_CARD = "You pay nothing. For 90 days you can still read everything and download your records."
 # Said warmly, and only where the question comes up: "When you pay", How it starts and Questions.
 FIRST_EMAILS = "We take a quick look at your business, then your emails start going out."
-WEBSITE_START = "We start on your website as soon as your first NPS Complete payment is in."
+WEBSITE_START = "We start building once your free days are over and your plan begins."
 CANCEL_LINE = "To cancel, reply to any of our emails, or use Settings, then Billing."
 # "When you pay" on the pricing page: (heading, words). The first charge is explained here and nowhere else on a selling page.
 PAY_STEPS = (
-    ("Today: $0.", f"Pick a plan and you're in. {TRIAL_START} Set everything up right away. {FIRST_EMAILS}"),
-    ("When you want to keep it.", f"{TRIAL_CARD} {TRIAL_NUMBER}"),
-    (f"After {TRIAL_DAYS} days.", f"{TRIAL_EMAIL} Then it's every month, or once a year, until you cancel. No card? {TRIAL_NO_CARD}"),
+    ("Today: $0.", f"Pick a plan and you're in. Set everything up right away. {FIRST_EMAILS}") if SIGNUP_OPEN else
+    ("First, a free demo.", "We show you NPS on a 15-minute video call and help you pick a plan. Then we get you set up."),
+    (f"Your {TRIAL_DAYS} free days.", f"They don't start until NPS can work for you. {TRIAL_WHEN}"),
+    ("When you want to keep it.", f"Add a card, and pay by the month or once for the year. {TRIAL_EMAIL} No card? {TRIAL_NO_CARD}"),
 )
 
 TRIAL_LABEL = "Start your free trial"
@@ -311,15 +334,15 @@ WEBSITE_ANSWER = (
     "NPS Complete includes one: we build it with you and look after it, and its requests come straight to your inbox. On the other "
     "plans you keep the one you have, and with NPS Solo its requests can come to your inbox too."
 )
-CHARGED_ANSWER = f"Not today, and never without a card. {TRIAL_START} {TRIAL_CARD} {TRIAL_EMAIL}"
+CHARGED_ANSWER = f"After your {TRIAL_DAYS} free days, and never without a card. The days don't start until NPS can work for you. {TRIAL_WHEN} {TRIAL_EMAIL}"
 LIVE_ANSWER = (
-    "We set it up with you, and the timing depends on the phone companies, who check each new number first. You don't pay for it while "
-    f"you wait. {TRIAL_NUMBER}"
+    "We set it up with you, and the timing depends on the phone companies, who check each new number first. "
+    f"{TRIAL_CARD_NUMBER} Your {TRIAL_DAYS} free days start when it works."
 )
 SETUP_QUESTION = "How long does setup take?"
-SETUP_ANSWER = (
-    "You're in the app the minute you sign up, so you can add your prices and write your first estimate today. With NPS Solo, we get "
-    "your business number working with you. With NPS Complete, our team sets it all up with you."
+SETUP_ANSWER = ("You're in the app the minute you sign up, so you can add your prices and write your first estimate today. " if SIGNUP_OPEN else
+                "We start with a free demo, then get you into the app, where you add your prices and write your first estimate. ") + (
+    "With NPS Solo, we get your business number working with you. With NPS Complete, our team sets it all up with you."
 )
 
 # key: (question, answer). Plain text; kit.qa_items(*keys) turns them into the question list and its hidden data.
@@ -328,7 +351,7 @@ ANSWERS = {
     # the pricing page
     "which_plan": ("Which plan do I need?", "Want to quote, book and get paid from your phone? Take NPS Lite. Miss calls while you work? Take NPS Solo. Want your website handled too? Take NPS Complete."),
     "keep_number": ("Can I keep my current number?", "Yes. It stays with your phone company, just as it is. NPS Solo adds a dedicated local number for calls and texts."),
-    "who_answers": ("Does someone answer my calls?", "No, you do: with NPS Solo, your business line rings your phone. When you can't pick up, NPS texts new callers back in your name, and you see who called."),
+    "who_answers": ("Does someone answer my calls?", "You do: with NPS Solo, your business line rings your phone. When you can't pick up, NPS texts new callers back in your name, and you see who called."),
     "quoting_software": ("Can I keep using my current quoting software?", "Yes. Mark a quote as sent in NPS, and we follow up for you. Got a yes over the phone? Mark it won and that's the end of it."),
     "cards": ("Can my customers pay by card through NPS?", "No. They pay you by e-transfer, cash or cheque, straight to you, and we take nothing off your invoices. The invoice shows them how."),
     "employees": ("Can my employees sign in too?", "No. Each plan comes with one login, and it's yours. NPS is made for the person who does the work and runs the business."),
@@ -337,22 +360,23 @@ ANSWERS = {
     "live": ("How long until my business number works?", LIVE_ANSWER),
     "cancel": ("Can I cancel?", f"Yes, any time, with no contract and no cancellation fee. Reply to any of our emails, or use Settings, then Billing. Cancel before your {TRIAL_DAYS} days end and you pay nothing; after that, your plan runs to the end of what you've paid for."),
     "number_exit": ("What happens to my business number if I leave?", NUMBER_EXIT_ANSWER),
-    "move_plan": ("Can I move from one plan to another?", "Yes. Start on Lite and move up when you're ready: you see the exact amount before you say yes. Moving down happens at the end of what you've paid for."),
+    "move_plan": ("Can I move from one plan to another?", f"Yes, straight from Lite to Complete too. Before you say yes, you see the credit for what you've already paid, what you pay today, when it starts and what it renews at. Moving down happens at the end of what you've paid for. Your {TRIAL_DAYS} free days come once, so if you know you want the number, start with Solo."),
     "website": ("What about my website?", WEBSITE_ANSWER),
     "have_website": ("What if I already have a website?", "Keep it, on any plan. If you choose NPS Complete, it stays up until you've said yes to the new one, and you keep your web address."),
     "website_start": ("When do you start on my website?", f"{WEBSITE_START} We build it with you, and nothing goes up until you've said yes."),
-    "where": ("Where can I use NPS?", f"{PLACE_FULL} {PLACE_ELSEWHERE}"),
+    "where": ("Where can I use NPS?", PLACE_ANSWER),
     # the questions page
-    "yearly": ("Monthly or yearly?", f"Whichever suits you. Monthly, Lite is {LITE['monthly_text']} CAD, Solo is {SOLO['monthly_text']} CAD and Complete is {COMPLETE['monthly_text']} CAD. Pay the year up front and it's {LITE['annual_text']} CAD, {SOLO['annual_text']} CAD or {COMPLETE['annual_text']} CAD: two months free."),
-    "first_emails": ("Can I start sending right away?", f"You can set everything up the minute you sign up. {FIRST_EMAILS}"),
-    "solo_setup": ("Can I use NPS while you set up my business number?", "Yes. Your estimates, bookings and invoices go out by email from the start, and by text too once your number works."),
+    "yearly": ("Monthly or yearly?", f"Whichever suits you. Monthly, Lite is {LITE['monthly_text']} CAD, Solo is {SOLO['monthly_text']} CAD and Complete is {COMPLETE['monthly_text']} CAD. Pay for the whole year in one payment up front and it's {LITE['annual_text']} CAD, {SOLO['annual_text']} CAD or {COMPLETE['annual_text']} CAD: two months free."),
+    "first_emails": ("Can I start sending right away?", f"You can set everything up on your first day. {FIRST_EMAILS}"),
+    "solo_setup": ("Can I use NPS while you set up my business number?", "Yes. Once we've had a quick look at your business, your estimates, bookings and invoices go out by email. They go by text too as soon as your number works."),
     "number_exit_faq": ("What happens to my business number if I leave?", NUMBER_EXIT_ANSWER),
     "invoice_tax": ("Does it add tax to my invoices?", "Yes. Enter your GST/HST number and your rates once, and the tax is added up on every invoice."),
     "setup": (SETUP_QUESTION, SETUP_ANSWER),
-    "deposit": ("Can I ask for a deposit?", "Yes. Put it on the estimate, and your customer sees how much it is and how to send it. Record it when it lands, and it comes off the invoice by itself."),
+    "deposit": ("Can I ask for a deposit?", "Yes, where your province allows it. Put it on the estimate, and your customer sees how much it is and how to send it. Record it when it lands, and it comes off the invoice by itself."),
     # following up, and where the answers go
     "follow_stop": ("When do the follow-ups stop?", 'As soon as your customer answers the estimate online, or you tap "They answered". With NPS Solo, a text back stops them too.'),
-    "replies": ("Where do my customers' replies go?", "On NPS Lite, to your own email. On NPS Solo and NPS Complete, calls and texts land in one inbox in the app."),
+    "replies": ("Where do my customers' replies go?", "When they answer an email, it comes to your own email. With NPS Solo and NPS Complete, their calls and texts land in one inbox in the app."),
+    "who_followups": ("Who gets a follow-up?", "Customers who've said it's fine: they tick a box on the estimate, or you note it down. For anyone else, NPS fills in the words and you send it yourself, in one tap."),
     # calls and texts, from NPS Solo
     "new_number": ("Do I need a new phone number?", NUMBER_ANSWER),
     "everyone_text": ("Does everyone who calls get a text?", "New callers on a mobile do. People you already know get your voicemail instead. Either way, your phone tells you they called."),
@@ -370,10 +394,10 @@ ANSWERS = {
     "no_account": ("Do my customers need an account?", "No. Your estimate or invoice opens from a link you send them."),
     # job profit, from NPS Solo
     "job_made": ("How do you work out what a job made me?", "What you billed, less the parts, anything you bought for that job, and your hours at the rate you set. Nobody sees it but you."),
-    "reminder_when": ("When do the visit reminders go?", "The evening before, and again about two hours ahead when the visit is later in the day. They go at decent hours, never on Sundays or holidays." if EVENING_REMINDER else "Usually the day before, and again about two hours ahead when the visit is later in the day. They go at decent hours: Monday to Saturday, 9 to 8, never on a holiday."),
+    "reminder_when": ("When do the visit reminders go?", "The evening before, and again about two hours ahead when the visit is later in the day. For a Monday visit, they hear from you on Saturday evening: never on Sundays or holidays." if EVENING_REMINDER else "Usually the day before, and again about two hours ahead when the visit is later in the day. They go at decent hours: Monday to Saturday, 9 to 8, never on a holiday."),
     # signing up: the words follow SIGNUP_OPEN
-    "get_started": ("How do I get started?", f"Pick a plan on the pricing page and sign up. {TRIAL_LINE} Rather see it first? Book a free demo." if SIGNUP_OPEN else "Sign-up starts with a free demo. If it's a fit, we send you a sign-up link."),
-    "sign_up_online": ("Can I sign up online?", "Yes. Pick a plan on the pricing page, with nothing to pay today. Or book a free demo first." if SIGNUP_OPEN else "Sign-up starts with a free demo. If it's a fit, we send you a sign-up link."),
+    "get_started": ("How do I get started?", f"Pick a plan on the pricing page and sign up, no card needed. {TRIAL_START} Rather see it first? Book a free demo." if SIGNUP_OPEN else "With a free demo. We show you NPS, answer your questions and help you pick a plan. If it's a fit, we get you set up."),
+    "sign_up_online": ("Can I sign up online?", "Yes. Pick a plan on the pricing page, with nothing to pay today. Or book a free demo first." if SIGNUP_OPEN else "It starts with a free demo online. If it's a fit, we get you set up from there."),
 }
 
 # ---------------------------------------------------------------- the made-up business in every picture
@@ -416,7 +440,7 @@ def h(text: str) -> str:
 def ld_offers(plan: str, page: str) -> list[dict]:
     """The hidden price data of one plan: a monthly and a yearly Offer. Never two plans in one entry."""
     p = PLANS[plan]
-    after = TRIAL_SMALL
+    after = f"First {TRIAL_DAYS} days free."
 
     def offer(name: str, price: int, unit: str, description: str) -> dict:
         return {
@@ -430,7 +454,7 @@ def ld_offers(plan: str, page: str) -> list[dict]:
 
     return [
         offer("monthly", p["monthly"], "MON", f"{p['monthly_line']}, month to month. No setup fee, no contract. {after}"),
-        offer("yearly", p["annual"], "ANN", f"{p['annual_line']}: ten months' price for twelve, {ANNUAL_NOTE}. No setup fee. {after}"),
+        offer("yearly", p["annual"], "ANN", f"{p['annual_line']}, paid up front: ten months' price for twelve, {ANNUAL_NOTE}. No setup fee. {after}"),
     ]
 
 
@@ -445,8 +469,8 @@ RETIRED_PAGES = ("work.html", "platform.html", "essentials.html")  # not on the 
 
 def shared_lines() -> list[str]:
     """Every customer-facing line of this file, for the self-test and the check script."""
-    out = [PLAN_LINE, POSITIONING, PRICE_LINE, YEARLY_LINE, FOOTER_LINE, PRICE_NOTE, PLACE_LINE, PLACE_FULL,
-           PLACE_ELSEWHERE, PRICES_LINE, FROM_LINE, TRIAL_LINE, TRIAL_SMALL, TRIAL_NUMBER, TRIAL_CARD, TRIAL_EMAIL, TRIAL_NO_CARD,
+    out = [PLAN_LINE, POSITIONING, PRICE_LINE, YEARLY_LINE, FOOTER_LINE, PRICE_NOTE, PLACE_LINE, PLACE_SHORT,
+           PLACE_ANSWER, PRICES_LINE, FROM_LINE, TRIAL_START, TRIAL_WHEN, TRIAL_SMALL, TRIAL_CARD_NUMBER, TRIAL_CARD, TRIAL_EMAIL, TRIAL_NO_CARD,
            FIRST_EMAILS, WEBSITE_START, CANCEL_LINE, DEMO_LINE, FOLLOWUP_LINE, FOLLOWUP_LITE, NUMBER_LINE, NUMBER_EXIT_ANSWER,
            REMINDER_MENU, REMINDER_HEAD, REMINDER_LINE]
     out += list(POINTS)
@@ -464,6 +488,8 @@ def self_test() -> list[str]:
     problems = []
     if SOLD_WHERE not in SOLD_WHERE_VALUES:
         problems.append(f"SOLD_WHERE must be one of {SOLD_WHERE_VALUES}")
+    if not SIGNUP_OPEN and SOLD_WHERE != "opening":
+        problems.append('while SIGNUP_OPEN is False, SOLD_WHERE stays "opening": no page may say a place is open that nobody can sign up from')
     if SOLD_PLANS != ("lite", "solo", "complete"):
         problems.append("three plans are sold, in this order: lite, solo, complete")
     for key, want in (("lite", (69, 690)), ("solo", (147, 1470)), ("complete", (247, 2470))):
@@ -509,8 +535,7 @@ def self_test() -> list[str]:
     if e["billed"] != e["rough_in"] + e["permit"] + e["valve"]:
         problems.append("the example job was billed for something else than its three lines")
     closed = tuple({x for names in _PROVINCES["eight"] for x in names} - {x for names in _PROVINCES[SOLD_WHERE] for x in names})
-    banned = ("integration", "guarantee", "automat", " ai ", "crm", "zapier", "across canada", "anywhere in canada",
-              "every province", "quebec", "one plan,", "every missed call", "check-in", "coming soon", "essentials", "both plans",
+    banned = ("integration", "guarantee", "automat", " ai ", "crm", "zapier", "every province", "one plan,", "every missed call", "check-in", "coming soon", "essentials", "both plans",
               "two plans", "save a card", "office line", "line goes live", "line is live")
     old_number = (" port ", "ported", "porting", " transfer", "own the number", "keep the number", "yours to keep",
                   "stays with us")
@@ -521,6 +546,9 @@ def self_test() -> list[str]:
             hits.append("quickbooks")
         if hits:
             problems.append(f"customer copy uses {hits}: {line!r}")
+        if any(w in low for w in ("across canada", "anywhere in canada", "everywhere in canada")) and not (
+                SOLD_WHERE == "canada_minus_quebec" and "except quebec" in low):
+            problems.append(f"said of the whole country: {line!r}")
         if any(w in line for w in closed):
             problems.append(f"SOLD_WHERE is {SOLD_WHERE}, but a closed province is named: {line!r}")
         if not REACTIVATION_SOLD and "past customers" in low and ("remind" in low or "book again" in low):
@@ -532,7 +560,8 @@ def self_test() -> list[str]:
 _GONE = {
     "ESSENTIALS": "LITE, SOLO or COMPLETE", "MONTHLY_LINE": 'LITE["monthly_line"], FROM_LINE or PRICES_LINE', "ANNUAL_LINE": 'LITE["annual_line"]',
     "SOLO_MONTHLY_LINE": 'SOLO["monthly_line"] (now $147)', "SOLO_ANNUAL_LINE": 'SOLO["annual_line"]', "SOLO_LABEL": 'SOLO["label"]',
-    "BOTH_PRICES_LINE": "PRICES_LINE", "MONTHLY_PRICE": 'LITE["monthly"]', "ANNUAL_PRICE": 'LITE["annual"]', "PLAN_KEY": "SOLD_PLANS",
+    "TRIAL_LINE": "TRIAL_START", "TRIAL_NUMBER": "TRIAL_WHEN (one trial each)", "PROVINCE_COUNT": "PLACE_SHORT", "PLACE_FULL": "PLACE_ANSWER",
+    "PLACE_ELSEWHERE": "PLACE_ANSWER", "BOTH_PRICES_LINE": "PRICES_LINE", "MONTHLY_PRICE": 'LITE["monthly"]', "ANNUAL_PRICE": 'LITE["annual"]', "PLAN_KEY": "SOLD_PLANS",
     "PLAN_LABEL": 'LITE["label"], or name the plan you mean', "PLAN_LINES": "LITE_LINES", "TOP_STRIP": "TRIAL_SMALL", "WEBSITE_LINE": "COMPLETE_LINES",
 }
 
@@ -548,7 +577,7 @@ if __name__ == "__main__":
         print(f"{plan['label']}: {plan['monthly_line']} or {plan['annual_line']} ({ANNUAL_NOTE})")
         for line in plan["lines"]:
             print(f"  - {line}")
-    print(f"Sold in: {PROVINCE_COUNT} ({', '.join(OPEN_PROVINCES)})")
+    print(f"Where: {SOLD_WHERE} ({PLACE_SHORT})")
     print(f"Sign-up: {'open' if SIGNUP_OPEN else 'closed'}   QuickBooks lines: {'on' if BOOKS_ON else 'off'}")
     print(f"Visit reminder: {'the evening before' if EVENING_REMINDER else 'usually the day before'}")
     print(f"Trial: {TRIAL_SMALL}")

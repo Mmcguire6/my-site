@@ -8,7 +8,7 @@
                                                      see site_files.py)
     python scripts/site/build.py --list              the groups
 
-    python scripts/site/build.py --out D:/tmp/try --where alberta --signup-closed --day-before
+    python scripts/site/build.py --out D:/tmp/try --signup-open --where canada_minus_quebec --books
                                                      the same pages with the other settings, into another folder
 
 Nothing is published. Several groups can be built at the same time.
@@ -32,8 +32,10 @@ def main() -> int:
     ap.add_argument("groups", nargs="*", help="groups to build; none means all")
     ap.add_argument("--list", action="store_true", help="show the groups")
     ap.add_argument("--out", type=Path, help="write into this folder instead of the site")
-    ap.add_argument("--where", choices=("eight", "five", "alberta"), help="try SOLD_WHERE (needs --out)")
+    ap.add_argument("--where", choices=("opening", "canada_minus_quebec", "eight", "five", "alberta"), help="try SOLD_WHERE (needs --out)")
+    ap.add_argument("--signup-open", action="store_true", help="try SIGNUP_OPEN = True (needs --out)")
     ap.add_argument("--signup-closed", action="store_true", help="try SIGNUP_OPEN = False (needs --out)")
+    ap.add_argument("--books", action="store_true", help="try BOOKS_ON = True (needs --out)")
     ap.add_argument("--day-before", action="store_true", help="try EVENING_REMINDER = False (needs --out)")
     a = ap.parse_args()
     if hasattr(sys.stdout, "reconfigure"):
@@ -41,16 +43,18 @@ def main() -> int:
     if a.list:
         print("\n".join(GROUPS))
         return 0
-    if (a.where or a.signup_closed or a.day_before) and not a.out:
-        ap.error("--where, --signup-closed and --day-before only work with --out. For the real site, change site_facts.py.")
-    if not a.out and (os.environ.get("NPS_TRY_SOLD_WHERE") or os.environ.get("NPS_TRY_SIGNUP") or os.environ.get("NPS_TRY_EVENING") or os.environ.get("NPS_SITE_OUT")):
+    if (a.where or a.signup_open or a.signup_closed or a.books or a.day_before) and not a.out:
+        ap.error("--where, --signup-open, --signup-closed, --books and --day-before only work with --out. For the real site, change site_facts.py.")
+    if not a.out and any(os.environ.get(n) for n in ("NPS_TRY_SOLD_WHERE", "NPS_TRY_SIGNUP", "NPS_TRY_BOOKS", "NPS_TRY_EVENING", "NPS_SITE_OUT")):
         ap.error("NPS_TRY_... is set in this window: clear it, the real site is built from site_facts.py alone.")
     if a.out:
         os.environ["NPS_SITE_OUT"] = str(a.out.resolve())
         if a.where:
             os.environ["NPS_TRY_SOLD_WHERE"] = a.where
-        if a.signup_closed:
-            os.environ["NPS_TRY_SIGNUP"] = "closed"
+        if a.signup_open or a.signup_closed:
+            os.environ["NPS_TRY_SIGNUP"] = "closed" if a.signup_closed else "open"
+        if a.books:
+            os.environ["NPS_TRY_BOOKS"] = "on"
         if a.day_before:
             os.environ["NPS_TRY_EVENING"] = "off"
     unknown = [g for g in a.groups if g not in GROUPS + ("css",)]

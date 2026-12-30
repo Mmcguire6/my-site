@@ -28,7 +28,7 @@ WARNINGS: list[str] = []
 # Pages with a plain-text copy beside them (written by site_files.py); only these get the hidden link to it.
 MD_PAGES = (
     "index", "pricing", "lite", "solo", "complete", "how", "faq", "about", "contact", "locations", "features/index", "features/estimates",
-    "features/crm-and-booking", "features/invoices", "features/lead-follow-up", "features/missed-call-text-back", "features/job-profit",
+    "features/crm-and-booking", "features/invoices", "features/lead-follow-up", "features/missed-call-text-back", "features/job-profit", "features/review-automation",
     "trades/plumbing", "trades/hvac", "trades/electrical", "compare/answering-service-vs-missed-call-text-back",
     "blog/stop-losing-jobs-to-missed-calls", "blog/why-isnt-my-business-on-google-maps",
 )
@@ -99,8 +99,8 @@ def _known(plan: str) -> str:
 
 
 def trial(loc: str, plan: str = "", look: str = "gold") -> str:
-    """The gold button. To pricing#plans; with plan="lite", "solo" or "complete" straight to sign-up (plan cards and the three
-    plan pages only). While sign-up is closed it is the demo button instead. loc names the place for the click counter."""
+    """The gold button. To pricing#plans; with plan="lite", "solo" or "complete" straight to sign-up (every plan card and the
+    three plan pages). While sign-up is closed it is the demo button instead. loc names the place for the click counter."""
     if not F.SIGNUP_OPEN:
         return demo(loc, look, always=True)
     return f'<a class="btn btn-{look}" href="{F.APP_SIGNUP_URL[_known(plan)] if plan else F.PRICING_URL}" data-cta-loc="{loc}">{F.TRIAL_LABEL}</a>'
@@ -118,9 +118,11 @@ def link(words: str, to: str) -> str:
     return f'<a class="link" href="{to}">{words}</a>'
 
 
-def small_print(extra: str = "") -> str:
-    """The short line under a gold button. Leave it out where the ticks already say the same."""
-    return f'<p class="small">{esc(F.TRIAL_SMALL)}{" " + extra if extra else ""}</p>'
+def small_print(extra: str = "", plan: str = "") -> str:
+    """The short line under a gold button. Leave it out where the ticks already say the same. plan: under one plan's own button; with a
+    business number a card is asked for before the number is ordered, so there it says "to start"."""
+    words = F.TRIAL_SMALL.replace("No card needed.", "No card needed to start.") if plan in ("solo", "complete") else F.TRIAL_SMALL
+    return f'<p class="small">{esc(words)}{" " + extra if extra else ""}</p>'
 
 
 def both(loc: str, look: str = "gold", extra: str = "") -> str:
@@ -145,12 +147,12 @@ TRADES_MENU = [("Plumbing", "From the burst pipe to the paid invoice.", "trades/
                ("Electrical", "They approve the panel upgrade on their phone.", "trades/electrical.html"),
                ("See all trades", "If your customers call you and you send the bill, it works for you too.", "trades/")]
 GUIDES_MENU = [("How it works", "Follow one job from the missed call to the Google review.", "how-it-works.html"),
-               ("How it starts", "A short list from you. We do the setup.", "how.html"),
+               ("How it starts", "Start with one estimate. Add the rest when you want it." if F.SIGNUP_OPEN else "A free demo first. Then we get you set up.", "how.html"),
                ("Articles", "Short reads for owners.", "blog/"),
                ("Questions", "Straight answers before you spend a dollar.", "faq.html"),
                ("Answering Service vs Text-Back", "A fair side-by-side for small trades businesses.",
                 "compare/answering-service-vs-missed-call-text-back.html"),
-               ("Where we work", f"Based in Edmonton, with all three plans in {F.PROVINCE_COUNT}.", "locations.html")]
+               ("Where we work", f"{F.BASED_LINE} {F.PLACE_SHORT}", "locations.html")]
 ABOUT_MENU = [("About us", "Who we are and why we built this.", "about.html"), ("Contact us", "Ask our team anything.", "contact.html")]
 CITIES = [("Edmonton", "locations/edmonton.html"), ("St. Albert", "locations/st-albert.html"), ("Sherwood Park", "locations/sherwood-park.html"),
           ("Spruce Grove", "locations/spruce-grove.html"), ("Leduc", "locations/leduc.html")]
@@ -213,7 +215,7 @@ MNAV = f'''<div class="mnav" id="mnav" role="dialog" aria-modal="true" aria-labe
 {trial("mnav")}
 {small_print()}
 {demo("mnav")}
-<h2>The plans</h2><ul>{_links([(p["label"], p["page"] + ".html") for p in F.PLANS.values()] + [("Pricing", "pricing.html"), _names([ALL_FEATS])[0]])}</ul>
+<h2>The plans</h2><ul class="mnav-plans">{"".join(f'<li><a href="{p["page"]}.html"><b>{p["label"]}</b><i>{p["monthly_line"]}</i><span>{p["tagline"]}</span></a></li>' for p in F.PLANS.values())}</ul><ul>{_links([("Pricing", "pricing.html"), _names([ALL_FEATS])[0]])}</ul>
 <h2>In every plan</h2><ul>{_links(_names(EVERY_FEATS))}</ul>
 <h2>From NPS Solo</h2><ul>{_links(_names(SOLO_FEATS))}</ul>
 <h2>In NPS Complete</h2><ul>{_links(_names(COMPLETE_FEATS))}</ul>
@@ -393,12 +395,13 @@ def page_top(h1: str, lede: str, *, kind: str = "", plan: str = "", points=(), a
              pic: str = "", label: str = "", photo: str = "", pos: str = "50% 50%") -> str:
     """The dark top of an ordinary page, smaller than the homepage's. The breadcrumb goes in by itself (write(crumbs=...)).
 
-    plan: "every", "solo" or "complete" prints the plan line, which also explains the letters NPS.
+    plan: "every", "solo" or "complete" puts the plan's name beside the small line and prints the plan line, which also explains the letters NPS.
     pic:  phone(...), pair(...) or shot(...) on the right; label is the line under it.
     photo: a picture behind the right half, e.g. "site/hvac" (960 wide or more). On a phone it stands behind the app's phone.
     On a phone the picture comes straight after the buttons and their small line; the points and the plan line follow it."""
     who = {"": "", "every": "In every plan from Northern Peak Systems (NPS)", "solo": "In NPS Solo and NPS Complete, from Northern Peak Systems (NPS)",
            "complete": "In NPS Complete, from Northern Peak Systems (NPS)"}[plan]
+    kind += {"": "", "every": EVERY, "solo": FROM_SOLO, "complete": COMPLETE}[plan] if kind else ""
     band = f' band" style="--ph:url(/img/{photo}.webp);--pp:{pos}' if photo and 'class="phone' in pic else ""
     fig = f'<figure class="sub-pic{band}">{pic}{f"<figcaption>{label}</figcaption>" if label else ""}</figure>' if pic else ""
     bg = f'<div class="sub-bg"><img src="img/{photo}.webp" alt="" style="object-position:{pos}" fetchpriority="high"></div>' if photo else ""
@@ -453,9 +456,9 @@ def plan_card(plan: str, loc: str, h: str = "h2", open: bool = False) -> str:
         li = li.replace(f'<span>Everything in {q["label"]}</span>', f'<span><b>Everything in {q["label"]}</b></span>')
     m, y = p["monthly_text"], p["annual_text"]
     price = (f'<p class="plan-price"><span data-amt>{m}</span> <small><span data-per>CAD a month</span><br>'
-             f'<span data-alt>or {y} CAD a year: {F.ANNUAL_NOTE}</span></small></p>')
-    whole = (f'<h3 class="inc">What\'s included</h3><ul>{li}</ul>{trial(loc, plan)}{small_print()}' if open else
-             f'<ul>{ul(p["ticks"])}</ul>{trial(loc, plan)}{small_print()}<details class="inc-all"><summary>See all that\'s included{PLUS}</summary><ul>{li}</ul></details>')
+             f'<span data-alt>or {y} CAD for the year, paid up front: {F.ANNUAL_NOTE}</span></small></p>')
+    whole = (f'<h3 class="inc">What\'s included</h3><ul>{li}</ul>{trial(loc, plan)}{small_print(plan=plan)}' if open else
+             f'<ul>{ul(p["ticks"])}</ul>{trial(loc, plan)}{small_print(plan=plan)}<details class="inc-all"><summary>See all that\'s included{PLUS}</summary><ul>{li}</ul></details>')
     return (f'<article class="plan full {plan}" data-plan data-m="{m}" data-y="{y}">{_head(p, h)}'
             f'<div>{price}<p>{p["sentence"]}</p>{whole}</div></article>')
 
@@ -466,13 +469,13 @@ def plan_cards(loc: str) -> str:
 
 
 def _month(p) -> str:
-    return (f'<p class="plan-price"><span>{p["monthly_text"]}<i>/month</i></span> <small>CAD, or <br>{p["annual_text"]} CAD a year</small></p>')
+    return (f'<p class="plan-price"><span>{p["monthly_text"]}<i>/month</i></span> <small>CAD, or <br>{p["annual_text"]} CAD a year, paid up front</small></p>')
 
 
 def short_cards(loc: str) -> str:
     """The three plans, short: which one do I need, in five seconds. For the homepage, trade and city pages; put under_cards() below."""
     cards = "".join(
-        f'<article class="plan {k}">{_head(p, "h3")}<div>{_month(p)}<p>{p["sentence"]}</p><ul>{ul(p["ticks"])}</ul>{trial(loc)}'
+        f'<article class="plan {k}">{_head(p, "h3")}<div>{_month(p)}<p>{p["sentence"]}</p><ul>{ul(p["ticks"])}</ul>{trial(loc, k)}'
         f'<a class="link" href="{p["page"]}.html">See {p["label"]}</a></div></article>' for k, p in F.PLANS.items())
     return f'<div class="plans three">{cards}</div>'
 
@@ -630,7 +633,7 @@ def graph(*nodes) -> dict:
 
 
 def areas() -> list:
-    return [{"@type": "AdministrativeArea", "name": p} for p in F.OPEN_PROVINCES]
+    return [{"@type": kind, "name": name} for kind, name in F.AREAS]
 
 
 def service(plan: str, page: str, *, name: str = "", service_type: str = "", description: str = "") -> dict:

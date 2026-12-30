@@ -39,15 +39,16 @@ NOTES = (
         ("solo", "NPS Solo", f"everything in Lite plus a business number, missed-call texts, one inbox, texting and job profit, {F.SOLO['monthly_line']}"),
         ("complete", "NPS Complete", f"everything in Solo plus a website we build and look after, {F.COMPLETE['monthly_line']}"),
         ("features/index", "Everything NPS does", "the whole list in the order of a job: win the work, do the work, get paid, grow; with the plan for each"),
-        ("how", "How it starts", f"pick a plan with no card, or see a free demo first; the {F.TRIAL_DAYS} days start at sign-up"),
+        ("how", "How it starts", f"{'pick a plan with no card, or see a free demo first' if F.SIGNUP_OPEN else 'a free demo first, then we get you set up'}; the {F.TRIAL_DAYS} free days start when NPS can work for you"),
         ("features/estimates", "Estimates and online approvals", "estimates customers open, change and approve on their phone; every plan"),
         ("features/crm-and-booking", "Scheduling and visit reminders", "the owner's schedule and jobs, with reminders to the customer; every plan; not online booking"),
         ("features/invoices", "Invoices and payment tracking", "invoices, deposits, receipts and reminders; paid by e-transfer, cash or cheque; every plan"),
         ("features/lead-follow-up", "Quote follow-ups", f"one by email on NPS Lite; {F.FOLLOWUP_SHORT} from NPS Solo, stopping when the customer answers"),
+        ("features/review-automation", "Google review requests", "one by email on NPS Lite once the job is paid; from NPS Solo a text or email with two reminders at most"),
         ("features/missed-call-text-back", "Missed-call text-back", "what a new caller gets when you can't pick up, and who doesn't get a text; from NPS Solo"),
         ("features/job-profit", "Job profit", "what was billed, less parts, costs and hours, for each job; from NPS Solo"),
         ("faq", "Questions", "plans, calls and texts, getting paid, your website, starting and leaving"),
-        ("locations", "Service areas", f"based in Edmonton, with pages for Edmonton, St. Albert, Sherwood Park, Spruce Grove and Leduc; all three plans in {F.PROVINCE_COUNT}"),
+        ("locations", "Service areas", f"based in Edmonton, with pages for Edmonton, St. Albert, Sherwood Park, Spruce Grove and Leduc"),
         ("about", "About", "who we are and where"),
         ("contact", "Contact", "ask a question or book a free demo"),
     )),
@@ -85,19 +86,20 @@ NOT_FOR = (
 def _plan(key: str) -> str:
     p = F.PLANS[key]
     lines = "; ".join(x[0].lower() + x[1:] for x in p["lines"])
-    return f'{p["label"]}: {p["monthly_line"]} or {p["annual_line"]} ({F.ANNUAL_NOTE}). It includes: {lines}.'
+    return f'{p["label"]}: {p["monthly_line"]} or {p["annual_line"]} paid up front ({F.ANNUAL_NOTE}). It includes: {lines}.'
 
 
 PLANS = (
     *(_plan(k) for k in F.SOLD_PLANS),
     "On every plan: no setup fee, no per-call fees, no contract. Cancel any time; the plan runs to the end of what's been paid for.",
-    F.PLACE_FULL,
+    f"Where: {F.PLACE_ANSWER}",
     "On NPS Lite everything NPS sends reaches the customer by email, and their replies go to the owner's own email. The website we build is in NPS Complete only.",
     "Who gets the text, from NPS Solo: new callers on a Canadian mobile. People the business already knows get its voicemail, and the owner sees who called.",
     f"{F.FOLLOWUP_LITE} {F.FOLLOWUP_LINE}",
-    f"{F.TRIAL_SMALL} {F.TRIAL_START} {F.TRIAL_CARD} {F.TRIAL_NUMBER} {F.TRIAL_EMAIL}",
+    f"The first {F.TRIAL_DAYS} days are free. {F.TRIAL_START} {F.TRIAL_WHEN} {F.TRIAL_CARD} {F.TRIAL_EMAIL}",
     f"No card by the end of the free days: {F.TRIAL_NO_CARD[0].lower()}{F.TRIAL_NO_CARD[1:]}",
     f"How customers pay the business, on every plan: by e-transfer, cash or cheque, straight to the owner. {F.BRAND} never holds the money and takes nothing off invoices.",
+    "Follow-ups and review requests go by themselves to customers who have said yes to them; for anyone else NPS fills in the words and the owner sends the email.",
     "What a job made, from NPS Solo: billed amount before tax, less the parts, costs and hours the owner enters.",
     "Customers on older plans keep their current price and terms until they move.",
 )
@@ -105,7 +107,7 @@ _REST = f"{F.FIRST_EMAILS} With NPS Solo we get the business number working with
 STARTS = (
     f"Pick a plan on the pricing page and sign up, no card needed, or see a free {F.DEMO_MINUTES}-minute demo over Google Meet first ({F.BOOK_URL_ABSOLUTE}). {_REST}"
     if F.SIGNUP_OPEN else
-    f"Start with a free {F.DEMO_MINUTES}-minute demo over Google Meet ({F.BOOK_URL_ABSOLUTE}). If it's a fit, we send you a sign-up link. {_REST}")
+    f"Start with a free {F.DEMO_MINUTES}-minute demo over Google Meet ({F.BOOK_URL_ABSOLUTE}). If it's a fit, we get you set up. {_REST}")
 
 
 # ---------------------------------------------------------------- a page as plain text
