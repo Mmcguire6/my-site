@@ -11,7 +11,7 @@ read_time: 8
 topic: Websites
 image: site/trade-concrete
 cta_title: Get a website that <em>brings in more work.</em>
-cta_lead: A website built and looked after for you comes with both of our plans, from $147 CAD a month.
+cta_lead: With NPS Complete, a website built and looked after for you is part of the $247 CAD a month.
 ---
 
 Ask what a small-business website costs and you'll get a range so wide it's useless: anywhere from free to tens of thousands of dollars. Technically true, and completely unhelpful when you're just trying to figure out what's fair to pay for your shop, trade, or clinic here in Alberta.
@@ -25,7 +25,7 @@ There are really four ways to get a website, and they land at very different pri
 - **Do it yourself on a builder (Wix, Squarespace, GoDaddy):** a monthly or yearly subscription, and the cheapest route on paper. You supply all the time, the design, and the copy, and these platforms are often slow and hard to rank.
 - **Hire a freelancer:** usually a one-time fee of a few thousand dollars and up for a custom small-business site. Quality swings wildly with the person.
 - **Hire an agency:** usually the priciest route, with strategy, custom design, and development rolled into a bill that can run well past what a freelancer charges. Great work at the top end; a lot of markup and bloat at the low end.
-- **Managed monthly (design-build-host on a subscription):** one predictable monthly bill that rolls hosting, updates, and support together instead of a big upfront hit. That's how we work: [both of our plans](../pricing.html) include the website, from **$147 CAD a month**.
+- **Managed monthly (design-build-host on a subscription):** one predictable monthly bill that rolls hosting, updates, and support together instead of a big upfront hit. That's how we work: [NPS Complete](../complete.html) includes the website, at **$247 CAD a month**.
 
 If you're paying upfront for a professional build, the number swings hard based on what's actually in the site.
 
@@ -63,13 +63,13 @@ The goal isn't the lowest price or the highest. It's the best **return:** a fast
 
 For most local businesses (a trade, a clinic, a shop) you don't need a big agency build or a slow DIY template. You need a fast site with real pages for your services and towns, built to convert and easy to keep current.
 
-That's the idea behind [our two plans](../pricing.html#plans). Each one covers a website built and looked after for you: we build it with you and keep it running, and when something needs changing, you just ask. NPS Essentials ($147 CAD a month) also [texts back new callers you miss](../features/missed-call-text-back.html), follows up on your quotes and asks for reviews. NPS Solo ($247 CAD a month) adds estimates, visits and invoices. No setup fee and no contract.
+That's the idea behind [NPS Complete](../complete.html), at $247 CAD a month. We build your website with you and keep it running, and when something needs changing, you just ask. The same plan [texts back new callers you miss](../features/missed-call-text-back.html), follows up on your quotes, asks for reviews, and runs your estimates, visits and invoices. No setup fee and no contract. Happy with the website you have? Keep it, and take [NPS Lite or NPS Solo](../pricing.html#plans).
 
 ## Frequently asked questions
 
 ### How much does a small-business website cost in 2026?
 
-It ranges from a cheap DIY subscription to a big agency invoice, and most of the difference comes down to custom design, number of pages, functionality, and whether speed and SEO are done properly. Freelancers typically charge a few thousand dollars and up for a custom site, and agencies usually charge more. Managed monthly plans spread the cost instead: ours start at **$147 CAD a month**, website included.
+It ranges from a cheap DIY subscription to a big agency invoice, and most of the difference comes down to custom design, number of pages, functionality, and whether speed and SEO are done properly. Freelancers typically charge a few thousand dollars and up for a custom site, and agencies usually charge more. Managed monthly plans spread the cost instead: NPS Complete, ours, is **$247 CAD a month**, website included.
 
 ### Why are website quotes so different for the same thing?
 
@@ -85,4 +85,4 @@ It can work for a very simple presence, but for a business that needs leads it u
 
 ### How much should an Alberta contractor or small business pay?
 
-Enough for a fast, clear, well-ranked site, and not a dollar for bloat. For most local Alberta businesses that means either a well-done custom build (typically a few thousand dollars and up) or a monthly plan with the website included, like ours from **$147 CAD a month**, that avoids the big upfront bill. The right number is whatever brings in more work than it costs; the wrong one is a bargain site that pulls in nothing.
+Enough for a fast, clear, well-ranked site, and not a dollar for bloat. For most local Alberta businesses that means either a well-done custom build (typically a few thousand dollars and up) or a monthly plan with the website included, like NPS Complete at **$247 CAD a month**, that avoids the big upfront bill. The right number is whatever brings in more work than it costs; the wrong one is a bargain site that pulls in nothing.

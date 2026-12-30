@@ -11,7 +11,7 @@ read_time: 10
 topic: Google Maps
 image: site/trade-hvac
 cta_title: Want to get found by the customers <em>closest to you?</em>
-cta_lead: We build your website with your services and your towns on it, new callers you miss get a text back, and one tap asks a happy customer for a Google review.
+cta_lead: Every plan asks your customer for a Google review once the job is paid. With NPS Complete, we also build your website, with your services and your towns on it.
 ---
 
 When someone in your town searches "roofer near me" or "furnace repair Edmonton," Google shows a map with a few businesses pinned on it. That map pack is often the first thing a homeowner sees, and the businesses in it are the first ones they call.
@@ -93,7 +93,7 @@ Ranking on Google Maps isn't luck. It's a checklist most local businesses never 
 
 ## How Northern Peak Systems helps trades get found
 
-Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan. Both plans include a website with your services and the towns you serve on it, and [one tap that asks a happy customer for a Google review](../features/review-automation.html). When Maps sends you a new caller and you can't pick up, they get [a text back](../features/missed-call-text-back.html). Here's how to [stop losing jobs from missed calls](stop-losing-jobs-to-missed-calls.html). See [what's in each plan](../pricing.html).
+Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. On every plan, your customer [gets asked for a Google review](../features/review-automation.html) once the job is paid. With [NPS Solo](../solo.html), when Maps sends you a new caller and you can't pick up, they get [a text back](../features/missed-call-text-back.html). With [NPS Complete](../complete.html), we build your website with your services and the towns you serve on it. Here's how to [stop losing jobs from missed calls](stop-losing-jobs-to-missed-calls.html). See [what's in each plan](../pricing.html).
 
 ## Frequently asked questions
 

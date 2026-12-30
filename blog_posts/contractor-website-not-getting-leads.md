@@ -11,7 +11,7 @@ read_time: 9
 topic: Websites
 image: site/trade-carpentry
 cta_title: Want a site that <em>turns visitors into customers?</em>
-cta_lead: We build your website and look after it, and new callers you miss get a text back.
+cta_lead: With NPS Complete, we build your website and look after it, and new callers you miss get a text back.
 ---
 
 Most people who land on a contractor website look once and leave, and you never even know they were there.
@@ -70,7 +70,7 @@ Fix those seven and the calls start coming, which exposes the last, most expensi
 
 A website that generates leads you never answer is only half a system.
 
-**The fix:** On either of [our plans](../pricing.html#plans), a new caller you can't pick up for gets [a text asking what they need](../features/missed-call-text-back.html), and a quote that goes quiet gets [up to three follow-ups](../features/lead-follow-up.html). The website brings them to the door. This is what happens when you're up a ladder and they knock.
+**The fix:** With [NPS Solo](../solo.html), a new caller you can't pick up for gets [a text asking what they need](../features/missed-call-text-back.html), and a quote that goes quiet gets [up to three follow-ups](../features/lead-follow-up.html). The website brings them to the door. This is what happens when you're up a ladder and they knock.
 
 ## Where to start
 

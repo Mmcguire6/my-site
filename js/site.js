@@ -58,11 +58,11 @@
       $$("[data-iv]", bill).forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-iv") === iv ? "true" : "false"); });
       $$("[data-plan]").forEach(function (c) {
         var m = c.getAttribute("data-m"), yr = c.getAttribute("data-y");
-        $("[data-amt]", c).textContent = y ? yr : m; $("[data-per]", c).textContent = y ? "CAD a year" : "CAD a month";
-        $("[data-alt]", c).textContent = y ? "or " + m + " CAD a month" : "or " + yr + " CAD a year: two months free";
+        $("[data-amt]", c).textContent = y ? yr : m; $("[data-per]", c).textContent = y ? "CAD for the year" : "CAD a month";
+        $("[data-alt]", c).textContent = y ? "or " + m + " CAD a month" : "or " + yr + " CAD for the year, paid up front: two months free";
       });
       $$('a[href*="/start?plan="]').forEach(function (a) { var u = new URL(a.href); if (y) u.searchParams.set("interval", "annual"); else u.searchParams.delete("interval"); a.href = u.href; });
-      $("#bill-note").textContent = y ? "Yearly is paid once a year, up front. Unused months aren't refunded." : "";
+      $("#bill-note").textContent = y ? "One payment up front, and two months free." : "";
     };
     $$("[data-iv]", bill).forEach(function (b) { b.addEventListener("click", function () { pick(b.getAttribute("data-iv")); }); });
     bill.hidden = false; if (/[?&]interval=(annual|yearly)\b/.test(location.search)) pick("annual");

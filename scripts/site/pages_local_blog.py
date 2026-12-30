@@ -27,7 +27,7 @@ import kit as K
 
 F, E = K.F, K.E
 BY = f"{F.BRAND} (NPS)"
-OUR_NUMBERS = f'<span class="loc-one">NPS Essentials {F.MONTHLY_LINE} ·</span> <span class="loc-one">NPS Solo {F.SOLO_MONTHLY_LINE}</span>'
+OUR_NUMBERS = " ".join(f'<span class="loc-one">{p["label"]} {p["monthly_text"]}{end}</span>' for p, end in zip(F.PLANS.values(), (" ·", " ·", f" {F.CURRENCY} a month")))
 
 
 def build():
@@ -54,7 +54,7 @@ def _census(code: str) -> str:
 CITIES = [
     {
         "slug": "edmonton", "name": "Edmonton",
-        "intro": "Edmonton is home: we're based here. It's a city with a lot of older houses, and its weather sends homeowners to the phone in waves. A new caller you can't pick up for gets a text from you, and with NPS Solo you can price the job and send the invoice from the driveway.",
+        "intro": "Edmonton is home: we're based here. It's a city with a lot of older houses, and its weather sends homeowners to the phone in waves. Price the job and send the invoice from the driveway. With NPS Solo, a new caller you can't pick up for gets a text from you.",
         "photo": "hvac", "pos": "46% 50%", "close": "trade-roofing", "trade": "electrical", "tone": "dark",
         "pic": lambda: K.shot("locations-urgent", "A missed call in the app. Needs: our basement is flooding. Where: 42 Birch Ave, Sherwood Park. Urgent: yes, call them now. Buttons: Call back, Text back", "loc-shot"),
         "h": "Floods, deep freezes and a building boom. <em>The phone rings through all of it.</em>",
@@ -65,14 +65,14 @@ CITIES = [
             ("15,902", "housing starts in the city in 2025, up from 13,484 in 2024", ["cmhc"]),
         ],
         "cards": [
-            ("Storm season fills basements", "Record rain in June and July 2026 overwhelmed Edmonton's sewers again and again. The Insurance Bureau of Canada put the May 31–June 2 flooding alone at more than $80 million in insured losses in the Edmonton area. When basements flood, homeowners start calling plumbers. A new caller who writes \"flood\" reaches you marked urgent.", ["ibc26"]),
-            ("Deep freezes mean after-hours calls", "In January 2024, Edmonton spent four straight days between -40 and -45°C. The Insurance Bureau of Canada says that cold snap caused more than $180 million in insured damage across Western Canada, much of it from frozen and burst pipes. No-heat and burst-pipe calls don't wait for business hours. A new caller gets your text at any hour, and \"no heat\" reaches you marked urgent.", ["freeze"]),
+            ("Storm season fills basements", "Record rain in June and July 2026 overwhelmed Edmonton's sewers again and again. The Insurance Bureau of Canada put the May 31–June 2 flooding alone at more than $80 million in insured losses in the Edmonton area. When basements flood, homeowners start calling plumbers. With NPS Solo, a new caller who writes \"flood\" reaches you marked urgent.", ["ibc26"]),
+            ("Deep freezes mean after-hours calls", "In January 2024, Edmonton spent four straight days between -40 and -45°C. The Insurance Bureau of Canada says that cold snap caused more than $180 million in insured damage across Western Canada, much of it from frozen and burst pipes. No-heat and burst-pipe calls don't wait for business hours. With NPS Solo, a new caller gets your text at any hour, and \"no heat\" reaches you marked urgent.", ["freeze"]),
         ],
         "areas": "the mature neighbourhoods around downtown, newer districts like West Henday, Ellerslie and Horse Hill, and the rest of the capital region",
         "faq": [
-            ("Can my website explain EPCOR's backwater valve subsidy?", "Yes. We can add a page that explains the program in plain language, links to EPCOR's details and makes it easy to reach you. When the program changes, tell us and we update the page.", ["epcor"]),
+            ("Can my website explain EPCOR's backwater valve subsidy?", "Yes. With NPS Complete, we can add a page that explains the program in plain language, links to EPCOR's details and makes it easy to reach you. When the program changes, tell us and we update the page.", ["epcor"]),
         ],
-        "shared": ("who_answers", "which_plan"),
+        "shared": ("which_plan", "keep_number"),
         "src": {
             "census": ("Statistics Canada, 2021 Census Profile: Edmonton", _census("2021A00054811061")),
             "cmhc": ("CMHC Housing Market Information Portal", "https://www03.cmhc-schl.gc.ca/hmip-pimh/en/TableMapChart/Table?TableId=1.1.1.9&amp;GeographyId=0340&amp;GeographyTypeId=3&amp;DisplayAs=Table&amp;GeograghyName=Edmonton"),
@@ -83,9 +83,9 @@ CITIES = [
     },
     {
         "slug": "st-albert", "name": "St. Albert",
-        "intro": "St. Albert is a city of homeowners, in a lot of houses built in the 1960s and '70s. Older houses keep plumbers busy, and the next one calls while you're still in the last one. A new caller gets a text from your business, you keep working, and NPS Solo adds the estimate, the visit and the invoice.",
+        "intro": "St. Albert is a city of homeowners, in a lot of houses built in the 1960s and '70s. Older houses keep the trades busy. Quote, book and invoice from your phone, and with NPS Solo, the next caller gets a text from you while you're still in the last house.",
         "photo": "electrician", "pos": "50% 62%", "close": "hvac", "trade": "plumbing", "tone": "gold",
-        "pic": lambda: K.phone("app-ess-call", "A missed call on the phone: a new caller wants to add a bathroom in the basement, at 6 Regency Dr, Sherwood Park, with buttons to call or text back"),
+        "pic": lambda: K.phone("locations-missed-call", "A missed call on the phone: a new caller wants to add a bathroom in the basement, at 6 Regency Dr, Sherwood Park, with buttons to call or text back"),
         "h": "A city of homeowners, <em>in houses that keep the trades busy.</em>",
         "lede": "St. Albert is a city of owner-occupied houses, a lot of them built in the 1960s and '70s.",
         "numbers": [
@@ -94,11 +94,11 @@ CITIES = [
             ("8,345", "homes built from 1961 to 1980, the city's biggest building period", ["census"]),
         ],
         "cards": [
-            ("June 2026: sewers at capacity", "On June 21, 2026, heavy rain pushed St. Albert's wastewater system to capacity. With local flooding and sewer backups reported, the City sent an Alberta Emergency Alert asking every resident to stop non-essential water use until the next afternoon. On a day like that, a text back while you're on the job gives the homeowner a reason to wait for you.", ["aea", "ban"]),
+            ("June 2026: sewers at capacity", "On June 21, 2026, heavy rain pushed St. Albert's wastewater system to capacity. With local flooding and sewer backups reported, the City sent an Alberta Emergency Alert asking every resident to stop non-essential water use until the next afternoon. On a day like that, the text back in NPS Solo gives the homeowner a reason to wait for you.", ["aea", "ban"]),
         ],
         "areas": "Mission, Braeside along the Sturgeon River, Akinsdale, Erin Ridge, Jensen Lakes, downtown, and the Sturgeon County edge",
         "faq": [],
-        "shared": ("keep_number", "who_answers", "which_plan"),
+        "shared": ("which_plan", "keep_number", "who_answers"),
         "src": {
             "census": ("Statistics Canada, 2021 Census Profile: St. Albert", _census("2021A00054811062")),
             "aea": ("Alberta Emergency Alert, Jun 21, 2026", "https://www.alberta.ca/aea/cap/2026/06/21/2026-06-21T13_56_15-06_00=CityofSt.Albert=EE0F1336-A979-4E49-AA2D-755F589CA1B8.htm"),
@@ -107,7 +107,7 @@ CITIES = [
     },
     {
         "slug": "sherwood-park", "name": "Sherwood Park",
-        "intro": "Sherwood Park work runs from homes in town to acreages out in Strathcona County and the industrial areas. The phone rings while you're driving between them. Quotes get followed up without you, and with NPS Solo your customer is told before you make the drive.",
+        "intro": "Sherwood Park work runs from homes in town to acreages out in Strathcona County and the industrial areas. The phone rings while you're driving between them. Your quotes get followed up without you, and your customer is told before you make the drive. With NPS Solo, new callers hear from you while you're on the road.",
         "photo": "", "pos": "", "close": "electrician", "trade": "hvac", "tone": "dark",
         "pic": lambda: K.shot("app-on-my-way", "On my way, with 20 min picked, and the text that goes out: Hi Ivy, Mike from Copperlark Plumbing is on the way, about 20 minutes out. See you shortly.", "loc-shot"),
         "h": "A lot of older houses, <em>and a county that keeps growing.</em>",
@@ -122,7 +122,7 @@ CITIES = [
         "faq": [
             ("Is Sherwood Park a city?", "Not officially. It's the urban part of Strathcona County, and the Province treats it as equivalent to a city.", ["status"]),
         ],
-        "shared": ("quoting_software", "employees"),
+        "shared": ("quoting_software", "employees", "no_card"),
         "src": {
             "census": ("Statistics Canada, 2021 Census Profile: Strathcona County", _census("2021A00054811052")),
             "census24": ("Strathcona County, 2024 municipal census", "https://www.strathcona.ca/council-county/news/news/2024/9/17/census-24-3"),
@@ -131,7 +131,7 @@ CITIES = [
     },
     {
         "slug": "spruce-grove", "name": "Spruce Grove",
-        "intro": "Spruce Grove, Stony Plain and Parkland County are a lot of driving, and a lot of new houses. You can't write to people from behind the wheel. A new caller hears from your business anyway, and with NPS Solo the last customer has the invoice before you pull out.",
+        "intro": "Spruce Grove, Stony Plain and Parkland County are a lot of driving, and a lot of new houses. The last customer has the invoice before you pull out. You can't write to people from behind the wheel, and with NPS Solo a new caller hears from your business anyway.",
         "photo": "trade-concrete", "pos": "", "close": "hero-van-m", "trade": "plumbing", "tone": "gold",
         "pic": lambda: K.phone("app-send-invoice", "Mike's invoice INV-0023 for Ivy Chen on his phone, $3,410.00 of $4,410.00 left to pay, with a Send invoice button"),
         "h": "Young homes, <em>and a city still building fast.</em>",
@@ -142,11 +142,11 @@ CITIES = [
             ("4,517", "electrical, plumbing and gas permits issued January to September 2026", ["permits"]),
         ],
         "cards": [
-            ("Houses spread wide", "About 89% of Parkland County's homes are single-detached houses, spread over 2,375 square kilometres. That's a lot of time behind the wheel, and a new caller still hears from your business.", ["parkland_census"]),
+            ("Houses spread wide", "About 89% of Parkland County's homes are single-detached houses, spread over 2,375 square kilometres. That's a lot of time behind the wheel, and with NPS Solo a new caller still hears from your business.", ["parkland_census"]),
         ],
         "areas": "Spruce Grove, Stony Plain, rural Parkland County, and the Acheson area along Highway 16",
         "faq": [],
-        "shared": ("keep_number", "which_plan", "no_account"),
+        "shared": ("which_plan", "keep_number", "no_account"),
         "src": {
             "mcensus": ("City of Spruce Grove, Census", "https://www.sprucegrove.org/government/census/"),
             "permits": ("City of Spruce Grove, Safety Codes Permits Summary, Sep 2026", "https://www.sprucegrove.org/media/10065/safety-codes-permits-summary-september-2026.pdf"),
@@ -155,7 +155,7 @@ CITIES = [
     },
     {
         "slug": "leduc", "name": "Leduc",
-        "intro": "Leduc trades work a busy stretch south of Edmonton: the airport, Nisku and nearby Beaumont. 2025 was the city's biggest building year yet. When everybody calls at once, new callers get a text back, and with NPS Solo you can see which finished jobs still have to be billed.",
+        "intro": "Leduc trades work a busy stretch south of Edmonton: the airport, Nisku and nearby Beaumont. 2025 was the city's biggest building year yet. You see who still owes you and which finished jobs still have to be billed. When everybody calls at once, NPS Solo texts new callers back.",
         "photo": "trade-roofing", "pos": "", "close": "trade-landscaping", "trade": "electrical", "tone": "dark", "figures": True,
         "pic": lambda: K.phone("locations-owed", "The Invoices screen: $6,602.00 owed, $844.20 of it late, and a list of who owes you, oldest first"),
         "h": "A record building year <em>next door to the airport.</em>",
@@ -171,7 +171,7 @@ CITIES = [
         ],
         "areas": "downtown Leduc, Woodbend, West Creek Estates, Black Stone, Meadowview Park and Southfork, plus Beaumont, Nisku and the airport corridor",
         "faq": [],
-        "shared": ("keep_number", "cards", "move_plan"),
+        "shared": ("which_plan", "cards", "move_plan"),
         "src": {
             "census": ("Statistics Canada, 2021 Census Profile: Leduc", _census("2021A00054811016")),
             "amr": ("City of Leduc, 2025 Annual Monitoring Report", "https://www.leduc.ca/wp-content/uploads/2026/05/Leduc-2025-Annual-Monitoring-Report.pdf"),
@@ -184,19 +184,19 @@ CITIES = [
 # Three more, on the areas page only. Old addresses such as /locations/red-deer lead to these ids (netlify.toml).
 TOWNS = [
     ("red-deer", "Red Deer", "About 1.5 hours south of Edmonton",
-     "Red Deer trades drive a long way, from Olds to Lacombe. New callers you miss on the road get a text back, and your quotes get followed up. With NPS Solo the invoice is sent before you drive home. We do it all online: a free 15-minute demo over Google Meet, then a short list. Nobody has to drive Highway 2.",
+     "Red Deer trades drive a long way, from Olds to Lacombe. The invoice is sent before you drive home, and your quotes get followed up. With NPS Solo, new callers you miss on the road get a text back. It's all online, so nobody has to drive Highway 2.",
      [("100,844", "people in Red Deer at the 2021 Census; the province estimates 115,409 for 2025", ["census", "dash"]),
       ("34%", "of Red Deer's homes were built in 1980 or earlier", ["census"])],
      {"census": ("Statistics Canada, 2021 Census Profile: Red Deer", _census("2021A00054808011")),
       "dash": ("Government of Alberta, Regional Dashboard: Red Deer", "https://regionaldashboard.alberta.ca/region/red-deer/population/")}),
     ("fort-saskatchewan", "Fort Saskatchewan", "About 25 km northeast of Edmonton",
-     "Fort Saskatchewan sits on the south bank of the North Saskatchewan River, about 25 km northeast of Edmonton, in the heart of Alberta's Industrial Heartland. For the trades who work there, new callers you miss get a text back, quotes get followed up, and a website comes with both plans.",
+     "Fort Saskatchewan sits on the south bank of the North Saskatchewan River, about 25 km northeast of Edmonton, in the heart of Alberta's Industrial Heartland. The trades who work there quote, book and invoice from their phone with NPS. NPS Solo texts back the new callers you miss, and NPS Complete adds a website.",
      [("30,575", "people in Fort Saskatchewan in 2025 by the Province's estimate, up 11.0% in five years", ["dash"]),
       ("$306M", "in building permits issued in 2025, up 44% from 2024", ["permits"])],
      {"dash": ("Government of Alberta, Regional Dashboard: Fort Saskatchewan", "https://regionaldashboard.alberta.ca/region/fort-saskatchewan/population/"),
       "permits": ("Government of Alberta, Regional Dashboard: Value of Building Permits", "https://regionaldashboard.alberta.ca/region/fort-saskatchewan/value-of-building-permits/")}),
     ("beaumont", "Beaumont", "Just south of Edmonton",
-     "Beaumont sits just minutes south of Edmonton, close to the QE2 Highway and Edmonton International Airport, and the City calls it the third-fastest-growing city in Alberta. For the trades who work there, new callers you miss get a text back, quotes get followed up, and a website comes with both plans.",
+     "Beaumont sits just minutes south of Edmonton, close to the QE2 Highway and Edmonton International Airport, and the City calls it the third-fastest-growing city in Alberta. The trades who work there quote, book and invoice from their phone with NPS. NPS Solo texts back the new callers you miss, and NPS Complete adds a website.",
      [("26,305", "people in Beaumont in 2025 by the Province's estimate, up 6.32% in one year", ["dash"]),
       ("587", "housing starts in 2025, up from 168 in 2020", ["profile"])],
      {"dash": ("Government of Alberta, Regional Dashboard: Beaumont", "https://regionaldashboard.alberta.ca/region/beaumont/population/"),
@@ -231,20 +231,20 @@ def city(c: dict) -> None:
     name, page = c["name"], f'locations/{c["slug"]}'
     head = name.replace(". ", ".&nbsp;")  # "St. Albert" stays on one line in a headline
     top = K.page_top(
-        f"<span class='nb'>Missed-call</span> <span class='nb'>text-back,</span> invoices and websites <em>for {head} trades.</em>", K.esc(c["intro"]),
-        kind=f"{name}, Alberta · Now taking new customers", acts=K.trial(f'{c["slug"]}-top') + K.demo(f'{c["slug"]}-top'),
-        small=F.TRIAL_SMALL, fine=f"<b>{OUR_NUMBERS}</b><br>Two plans from {BY}", **city_picture(c), label=E["label"] if c.get("figures") else "")
+        f"Quotes, <span class='nb'>missed calls</span> and websites <em>for {head} trades.</em>", K.esc(c["intro"]),
+        kind=f"{name}, Alberta · Built for Canadian trades", acts=K.trial(f'{c["slug"]}-top') + K.demo(f'{c["slug"]}-top'),
+        small=F.TRIAL_SMALL, fine=f"<b>{OUR_NUMBERS}</b><br>Three plans from {BY}", **city_picture(c), label=E["label"] if c.get("figures") else "")
     top = top.replace('<section class="sub', '<section id="top" class="loc-top sub', 1)
 
     who, asks = E["owner"], CALLS[c["trade"]]
     calls = f'''<section class="sec" aria-labelledby="h-calls"><div class="wrap">
-<div class="split"><div class="split-txt"><h2 id="h-calls">Miss a call in {head}? <em>New callers get a text back.</em></h2><p class="lede">When you can't pick up, a new caller gets a text from your business asking what they need, and their answer comes to your phone. You get a local business number that rings the cell you already carry, and you keep the number you have.</p>{K.link("How missed-call text-back works", "features/missed-call-text-back.html")}</div>
+<div class="split"><div class="split-txt">{K.FROM_SOLO}<h2 id="h-calls">Miss a call in {head}? <em>New callers get a text back.</em></h2><p class="lede">You get a local business number that rings the cell you already carry. When you can't pick up, a new caller gets a text asking what they need, and their answer comes to your phone.</p>{K.link("How missed-call text-back works", "features/missed-call-text-back.html")}</div>
 <div class="split-pic">{K.photo("site/trade-" + c["trade"], over=K.bubbles([("me", f"Hey, it's {who} with {E[c['trade']]}. Sorry I missed your call. What can I help you with?"), ("them", asks)]))}</div></div>
-<div class="loc-do"><div>{K.IN}<ul class="names">
-<li><h3>You hear about every call you miss.</h3><p>Voicemails, texts and hidden numbers too.</p></li>
-<li><h3><a href="features/lead-follow-up.html">Quote follow-ups</a></h3><p>Up to three texts in your name over 10 days, and they stop when your customer answers.</p></li>
-<li><h3><a href="features/website.html">Managed website</a></h3><p>We build it and look after it.</p></li></ul></div>
-<div class="loc-solo">{K.SOLO}<h3>Estimates, visits and invoices</h3><p>Your customer says yes to the price on their phone, gets a reminder before you come, and gets the invoice before you start the truck.</p>{K.link("Explore NPS Solo", "solo.html")}<figure>{K.shot("est-approve", f"The button on the customer's phone that says Approve version 1, {F.cents(E['total'])}")}</figure></div></div></div></section>'''
+<div class="loc-do"><div class="loc-every{" night" if c["tone"] == "gold" else ""}"><div>{K.EVERY}<h3>Estimates, visits and invoices</h3><p>Your customer says yes to the price on their phone, gets a reminder {"the evening before" if F.EVENING_REMINDER else "before you come"}, and gets the invoice before you start the truck.</p>{K.link("See NPS Lite", "lite.html")}</div><figure>{K.shot("feat-approve", f"What the customer sees on their phone: the total, and a button that says Approve version 1, {F.cents(E['total'])}")}</figure></div>
+<div class="loc-more"><ul class="names">
+<li>{K.EVERY}<h3><a href="features/lead-follow-up.html">Quote follow-ups</a></h3><p>NPS checks in on your quotes, so you don't have to chase.</p></li>
+<li>{K.FROM_SOLO}<h3><a href="features/job-profit.html">Job profit</a></h3><p>What you billed, less your costs and your time.</p></li>
+<li>{K.COMPLETE}<h3><a href="features/website.html">Managed website</a></h3><p>We build it and look after it.</p></li></ul>{K.link(K.ALL_FEATS[0], K.ALL_FEATS[2])}</div></div></div></section>'''
 
     cards = "".join(f'<li><h3>{K.esc(a)}</h3><p>{K.esc(b)}</p>{sources(c["src"], s)}</li>' for a, b, s in c["cards"])
     near = K.chips([(f"Trades in {n}", u) for n, u in K.CITIES if n != name] + [("All service areas", "locations.html")])
@@ -254,14 +254,7 @@ def city(c: dict) -> None:
     work = f'<section class="sec grey" aria-label="Working in {name}"><div class="wrap{side}"><ul class="loc-cards">{cards}</ul>{where}</div></section>' if cards else ""
     facts = K.section(c["h"], numbers(c["numbers"], c["src"]) + ("" if cards else where), tone=c["tone"], id="local", lede=K.esc(c["lede"]), cls="loc-local")
 
-    ess, solo = F.PLAN_LINE.split(". ", 1)
-    half = lambda p, line, tag: (f'<div class="{tag}"><h3>{p["label"]}</h3><p class="loc-price">{p["monthly_text"]} <small>CAD a month<br>or {p["annual_text"]} CAD a year</small></p>'  # noqa: E731
-                                 f'<p>{line}</p>{K.link("Explore " + p["label"].replace("NPS ", ""), p["page"] + ".html")}</div>')
-    plans = K.section(
-        f"Two plans. {F.BOTH_PRICES_LINE}.",
-        f'<div class="loc-two">{half(F.ESSENTIALS, ess + ".", "loc-e")}{half(F.SOLO, solo, "loc-s")}</div>'
-        f'<div class="loc-under"><p>Both come with a local business number and a website. No setup fee, no contract.</p>'
-        f'<p class="loc-go">{K.link(F.COMPARE_LABEL, F.PRICING_URL)}{K.link("How it starts", "how.html")}</p></div>', id="plans")
+    plans = K.plans_section(f'{c["slug"]}-plans', id="plans")
 
     local = [(q, K.esc(a), sources(c["src"], s, "span")) for q, a, s in c["faq"]]
     shared = K.qa_items(*c["shared"])
@@ -269,12 +262,12 @@ def city(c: dict) -> None:
     last = K.close(f"See it on <em>a {head} job.</em>".replace("a Edmonton", "an Edmonton"),
                    "A free 15-minute demo over Google Meet, and we'll show you which plan fits.", f'{c["slug"]}-close', img=c["close"], more=K.FAQ_LINK)
 
-    K.write(page, f"{name} Websites & Missed-Call Text-Back for Trades | {F.BRAND}",
-            f"Websites and missed-call text-back for {name} trades: NPS Essentials, {F.MONTHLY_LINE}. NPS Solo, {F.SOLO_MONTHLY_LINE}, adds estimates, visits and invoices.",
+    K.write(page, f"Field Service Software in {name} | {F.BRAND}",
+            f"For {name} trades: quote, book and invoice with NPS Lite, {F.LITE['monthly_line']}. NPS Solo adds missed-call texts, NPS Complete a website.",
             "\n".join(["", top, calls, facts, work, plans, ask, last, ""]),
             crumbs=[("Where we work", "locations"), (name, page)], faq=[(q, a, "") for q, a, _ in local] + shared,
-            ld=[K.service("essentials", page, name=f"NPS Essentials for trades in {name}", service_type=f"Missed-call text-back, quote follow-up, review requests and a website for trades in {name}"),
-                K.service("solo", page, name=f"NPS Solo for trades in {name}", service_type=f"All of NPS Essentials, plus online estimates, scheduling and invoicing for trades in {name}")])
+            ld=[K.service(k, page, name=f'{p["label"]} for trades in {name}', service_type=p["service_type"].replace("for trades", f"for trades in {name}"))
+                for k, p in F.PLANS.items()])
 
 
 # ---------------------------------------------------------------- the areas page
@@ -296,7 +289,7 @@ def area_map() -> str:
 
 def hub() -> None:
     top = K.page_top(
-        f"Based in Edmonton. <em>Working with trades in {F.PROVINCE_COUNT}.</em>",
+        "Based in Edmonton. <em>Built for Canadian trades.</em>",
         "We're based in Edmonton, Alberta. Close to home that means Sherwood Park, St. Albert, Spruce Grove, Leduc, Beaumont, Fort Saskatchewan and Red Deer. Everything happens online and by phone.",
         kind=f"Service areas · {BY}", acts=K.trial("areas-top") + K.demo("areas-top"), small=F.TRIAL_SMALL,
         fine=f"<b>{OUR_NUMBERS}</b>", pic=area_map())
@@ -316,22 +309,22 @@ def hub() -> None:
 
     trades = K.section("See one of your own jobs, <em>step by step.</em>", "", tone="dark", id="trades", cls="loc-trades") + K.trades_strip()
 
-    base = K.split("Based in Edmonton. Built for Canadian trades.", K.prose(
+    base = K.split("Wherever you park the truck", K.prose(
         F.POSITIONING,
-        "You need new callers to hear from you when you can't pick up, and your quotes followed up. With NPS Solo, the invoice goes while you still remember the job.") + K.link("How it starts", "how.html"),
+        "Sign up from wherever you are, and write your first estimate the same evening." if F.SIGNUP_OPEN else F.PLACE_ANSWER) + K.link("How it starts", "how.html"),
         K.photo("site/trade-landscaping"), id="based")
 
-    last = K.close("Don't see your city?", f"We work with trades in {F.PROVINCE_COUNT}, online and by phone. Book a free demo and we'll show you which plan fits.",
+    last = K.close("Don't see your city?", "It all happens online and by phone. Book a free demo and we'll show you which plan fits.",
                    "areas-close", img="contractor", more=K.link("Where can I use NPS?", "faq.html#where-can-i-use-nps"))
-    K.write("locations", K.with_name(f"Service Areas: Edmonton-Based, {F.PROVINCE_COUNT.title()}"),
-            f"Based in Edmonton. Two plans in {F.PROVINCE_COUNT}: NPS Essentials, {F.MONTHLY_LINE}, and NPS Solo, {F.SOLO['monthly_text']} CAD. Pages for five Edmonton-area cities.",
-            "\n".join(["", top, cities, towns, trades, base, last, ""]), crumbs=[("Where we work", "locations")], sells=("essentials", "solo"))
+    K.write("locations", K.with_name("Service Areas Around Edmonton, Alberta"),
+            f"{F.BASED_LINE} {F.PLACE_SHORT} Three plans, {F.FROM_LINE[0].lower()}{F.FROM_LINE[1:]}, and pages for Edmonton, St. Albert, Sherwood Park, Spruce Grove and Leduc.",
+            "\n".join(["", top, cities, towns, trades, base, last, ""]), crumbs=[("Where we work", "locations")], sells=F.SOLD_PLANS)
 
 
 # ================================================================ the blog
 
-OFFER = (f"NPS Essentials, {F.MONTHLY_LINE}, texts new callers back and follows up on your quotes. NPS Solo, {F.SOLO_MONTHLY_LINE}, adds estimates, "
-         "scheduling, invoicing and job profit tracking. Book a free demo and we'll show you which one fits.")
+OFFER = (f"NPS Lite, {F.LITE['monthly_line']}, quotes, books and invoices by email. NPS Solo, {F.SOLO['monthly_line']}, adds a business number that texts back the "
+         f"callers you miss. NPS Complete, {F.COMPLETE['monthly_line']}, adds a website we build and look after.")
 MONTHS = "January February March April May June July August September October November December".split()
 
 
@@ -432,7 +425,7 @@ def write_post(p: dict, others: list) -> None:
     page = f'blog/{p["slug"]}'
     url, org = K.SITE + page, K.SITE + "#org"
     meta = [f'Published {day(p["date"])}'] + ([f'Updated {day(p["modified"])}'] if p["modified"] != p["date"] else []) + [x for x in (_reading(p), "By " + BY) if x]
-    side = (f'<div class="blog-side"><p><b>NPS Essentials</b><br>{F.MONTHLY_LINE}</p><p><b>NPS Solo</b><br>{F.SOLO_MONTHLY_LINE}</p>'
+    side = ('<div class="blog-side">' + "".join(f'<p><b>{p_["label"]}</b><br>{p_["monthly_line"]}</p>' for p_ in F.PLANS.values()) +
             f'{K.link(F.COMPARE_LABEL, F.PRICING_URL)}{K.demo(p["slug"] + "-side", always=True)}</div>')
     text = K.article(K.esc(p["title"]), p["body"], kind=K.esc(p["topic"]), meta=meta, side=side)
     if p.get("image"):
@@ -469,7 +462,7 @@ def blog_index(posts: list) -> None:
                    f'<p>{K.esc(p["description"])}</p><p class="small">{info(p)}</p></div></li>' for p in posts if p is not first)
     listed = f'<section class="sec grey" aria-label="Guides"><div class="wrap">{big}<ul class="blog-list">{rows}</ul></div></section>'
     also = K.section("Plain answers, no sales talk.", '<ul class="names blog-also">' + "".join(
-        f'<li><h3><a href="{u}">{n}</a></h3><p>{w}</p></li>' for n, w, u in K.GUIDES_MENU if u != "blog/") + "</ul>", id="also")
+        f'<li><h3><a href="{u}">{n}</a></h3><p>{w}</p></li>' for n, w, u in [K.ALL_FEATS] + [g for g in K.GUIDES_MENU if g[2] != "blog/"]) + "</ul>", id="also")
     last = K.close("Off your lunch break? <em>See it on a job like yours.</em>", OFFER, "guides-close", img="electrician")
     blog = {"@type": "Blog", "@id": K.SITE + "blog/#blog", "url": K.SITE + "blog/", "name": f"{F.BRAND} Blog", "description": desc,
             "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "url": f'{K.SITE}blog/{p["slug"]}', "datePublished": p["date"]} for p in posts]}

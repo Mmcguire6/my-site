@@ -92,6 +92,7 @@ p{text-wrap:pretty}
 .mnav-top{display:flex;align-items:center;justify-content:space-between;min-height:68px;position:sticky;top:0;background:var(--night)}
 .mnav h2{font:600 15px/1.4 var(--sans);letter-spacing:0;color:var(--mist);margin:22px 0 4px}
 .mnav li a{display:flex;align-items:center;min-height:48px;border-bottom:1px solid var(--night-line);text-decoration:none;font-weight:600;font-size:18px}
+.mnav-plans li a{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:11px 0}.mnav-plans i{font:600 15px/1.4 var(--sans);color:var(--gold-hi)}.mnav-plans span{grid-column:1/-1;font-weight:400;font-size:15px;color:var(--mist)}
 .mnav .btn{width:100%;margin-top:14px}
 .mnav .small{margin-top:12px}
 

@@ -11,7 +11,7 @@ read_time: 8
 topic: Booking
 image: site/hero-van-m
 cta_title: Ready to catch <em>after-hours customers?</em>
-cta_lead: Start with the request. A form on your website takes it at 9 p.m. on a Sunday, it's on your phone, and they get a text saying you got it. You pick the time.
+cta_lead: Start with the request. With NPS Solo, a form on the website you already have takes it at 9 p.m. on a Sunday, it's on your phone, and they get a text saying you got it. You pick the time.
 ---
 
 A lot of booking requests for a local business happen after that business is closed for the day: evenings, weekends, the one quiet hour a homeowner finally gets around to dealing with their furnace or their fence. If the only way to book you is a phone call during business hours, you're not in the running for any of them.

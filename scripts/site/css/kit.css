@@ -25,7 +25,7 @@
 /* on a phone: the headline, the buttons and the small line, then the app at once; the points and the plan line come after it */
 @media (max-width:599px){.crumbs{font-size:13px;margin-bottom:10px}.sub-in{padding-top:12px}
   .sub .kind,.top .kind,.duo .kind{font-size:12.5px;line-height:1.35;letter-spacing:.07em}.sub .kind + h1{margin-top:8px}.sub h1{font-size:clamp(34px,10.4vw,50px)}.sub .lede{margin-top:12px;font-size:16px;line-height:1.5}
-  .sub .acts,.hero.duo .acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}.sub .acts > :only-child{grid-column:1/-1}.sub .acts .btn{padding:12px 6px;font-size:clamp(14.5px,4.1vw,16px)}.sub .small{margin-top:10px;font-size:13.5px;line-height:1.42}
+  .sub .acts,.hero.duo .acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}.sub .acts > :only-child,.hero.duo .acts > :only-child{grid-column:1/-1}.sub .acts .btn{padding:12px 6px;font-size:clamp(14.5px,4.1vw,16px)}.sub .small{margin-top:10px;font-size:13.5px;line-height:1.42}
   .with-pic .sub-in,.duo .hero-in{display:flex;flex-direction:column}.with-pic .sub-txt,.duo .hero-txt{display:contents}.sub-pic,.duo .hero-app{order:1}.with-pic .ticks{order:2}.with-pic .fineprint,.duo .fineprint{order:3}.with-pic .who-plan{order:4}
   .with-pic .sub-in{padding-bottom:36px}.sub-pic{margin:22px auto 0;padding-bottom:0}.with-pic .fineprint,.with-pic .who-plan{margin-top:14px}.with-pic.with-photo .sub-bg{display:none}
   .sub-pic.band{align-self:stretch;width:auto;max-width:none;margin:22px calc(-1*var(--gut)) 0;padding-top:26px;background:linear-gradient(180deg,#0d1315 0,rgba(10,15,17,.25) 26%,rgba(10,15,17,.4) 100%),var(--ph) var(--pp)/cover}
@@ -83,3 +83,5 @@
 .wrap > h2 + .names,.wrap > h2 + .also,.names + .also{margin-top:clamp(22px,2.6vw,34px)}.split h2 + p{margin-top:16px}.dark .when,.sub .when{color:#b4babb}.facts + .chips{margin-top:22px}
 @media (max-width:699px){.cmp.cols3 td{grid-template-columns:8.5em 1fr}}
 .feat figure img[src*="home-website"]{border:0;border-radius:0;box-shadow:none;background:none;margin:auto}.feat figure:has(img[src*="home-website"]){display:grid;align-items:center}
+/* the plan's name beside the small line at the top of a page */
+.sub .kind .in{letter-spacing:0;text-transform:none;font-size:14px;background:#fff;color:var(--ink)}.sub .kind .in-solo{background:var(--gold)}
