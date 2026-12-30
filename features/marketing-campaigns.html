@@ -100,7 +100,7 @@
       "name": "What is NPS Essentials?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It’s missed-call text-back, quote follow-up and review requests, with a dedicated local business number and a website built and looked after for you, in one plan for $147 a month. Most businesses run these as separate apps that don’t talk to each other; with us they’re all in one place."
+        "text": "It’s missed-call text-back, quote follow-up and review requests, with a dedicated local business number and a website built and looked after for you, in one plan. Most businesses run these as separate apps that don’t talk to each other; with us they’re all in one place."
       }
     }
   ]
@@ -874,7 +874,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
             <details><summary>How often should I check in with past customers?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>When the work comes due: before the season for seasonal work, or about a year after an install for an annual check. Reaching out with a reason gives the customer something easy to say yes to.</p></details>
             <details><summary>Can I text past customers in Canada?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Under Canada&rsquo;s anti-spam law (CASL), you can generally message people who bought from you in the last two years, or who have told you they want to hear from you. Name your business in every text, and stop texting anyone who asks you to.</p></details>
             <details><summary>What should the text say?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Keep it short: who you are, why you&rsquo;re reaching out now, and a simple question they can answer with a yes. For example: &ldquo;Hi Mike, it&rsquo;s Flow Right Plumbing. Spring melt is a few weeks out. Want us to check the sump pump we put in last year?&rdquo;</p></details>
-            <details><summary>What is NPS Essentials?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>It&rsquo;s missed-call text-back, quote follow-up and review requests, with a dedicated local business number and a website built and looked after for you, in one plan for $147 a month. Most businesses run these as separate apps that don&rsquo;t talk to each other; with us they&rsquo;re all in one place.</p></details>
+            <details><summary>What is NPS Essentials?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>It&rsquo;s missed-call text-back, quote follow-up and review requests, with a dedicated local business number and a website built and looked after for you, in one plan. Most businesses run these as separate apps that don&rsquo;t talk to each other; with us they&rsquo;re all in one place.</p></details>
         </div>
     </div>
 </section>
@@ -884,7 +884,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
         <div class="fp-cta-copy">
             <span class="fp-kick">Your next customer</span>
             <h2 class="fp-h2">Don&rsquo;t let the next call <span class="gold">go cold either.</span></h2>
-            <p class="fp-p">Book a free demo to see how NPS Essentials texts back the calls you miss and follows up on your quotes, so new customers don&rsquo;t slip away. <a href="../pricing.html">See what&rsquo;s included for $147 a month</a>.</p>
+            <p class="fp-p">Book a free demo to see how NPS Essentials texts back the calls you miss and follows up on your quotes, so new customers don&rsquo;t slip away. <a href="../pricing.html">See what&rsquo;s included</a>.</p>
             <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="feature-cta">Book a free demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="feature-cta">See pricing</a></div>
         </div>
     </div>
@@ -951,7 +951,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
     var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
     var h=a.getAttribute('href')||'',where=a.getAttribute('data-cta-loc')||((a.closest('section[id],header,footer,.mnav')||{}).id||(a.closest('header')?'nav':location.pathname));
     var m=h.match(/my\.northernpeaksystems\.ca\/start\?(?:[^#]*&)?plan=(essentials)/);
-    if(m){var yr=/[?&]interval=(?:annual|yearly)\b/.test(h);ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where,currency:'CAD',value:yr?1470:147});
+    if(m){ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where});
       try{var at=JSON.parse(store(A)||'null');if(at){var u=new URL(a.href,location.href);KEYS.forEach(function(k){if(at[k]&&!u.searchParams.has(k))u.searchParams.set(k,at[k]);});a.href=u.href;}}catch(x){}
       return;}
     if(/pricing(\.html)?#plans/.test(h)&&/get started/i.test(a.textContent)){ev('get_started_click',{cta_location:where});return;}

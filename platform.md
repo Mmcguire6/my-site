@@ -1,6 +1,6 @@
 # Missed calls, follow-ups and reviews, handled in one app.
 
-> NPS Essentials brings your website, calls, texts, quotes, follow-ups and reviews into one place for home service businesses. $147 a month, no setup fee, no contract.
+> NPS Essentials brings your website, calls, texts, quotes, follow-ups and reviews into one place for home service businesses. No setup fee, no contract.
 
 Northern Peak Systems · https://northernpeaksystems.ca/platform · Markdown copy of the page · Updated 2026-12-22
 

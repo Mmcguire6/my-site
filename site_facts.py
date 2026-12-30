@@ -10,6 +10,9 @@ signup.ts SIGNUP_REASSURANCE, send-window.ts FOLLOWUP_OFFSETS_DAYS), so the webs
     python -I site_facts.py                    print the facts and run the self-test
     python -I scripts/check_site_facts.py      check every built page (and the app catalogue, when found)
 
+PRICE HIDDEN (Matt, 2026-12-29): the price below was taken off every public page by hand, because the plans are changing.
+The generators still write it, so do not run any gen_*.py on this version of the site; the new site (branch new-website) replaces them.
+
 The forced-404 rule for /site_facts.py in netlify.toml keeps this file off the public site.
 """
 from __future__ import annotations

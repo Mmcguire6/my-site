@@ -337,3 +337,9 @@ After the push: URL Inspection and Request indexing for /, /pricing, /terms, /pr
 | Date | Page | Change | Why | Result |
 |---|---|---|---|---|
 | 2026-12-26 | every page (header, phone menu, footer), /client.html, site_facts.py, scripts/check_site_facts.py | "Client Login" to the old GoHighLevel login is now "Sign in" to https://my.northernpeaksystems.ca/login. The check fails if a page links to the old login again. | Matt: nobody uses the old login. | |
+
+## 2026-12-29: Old price taken down
+
+| Date | Page | Change | Why | Result |
+|---|---|---|---|---|
+| 2026-12-29 | every page, llms.txt, *.md copies, JSON-LD | The $147 a month / $1,470 a year price is gone. Pages say one flat price, gone over on the free 15-minute demo. The homepage payback calculator is removed and the missed-call calculator shows what the owner keeps from a job. Terms 2.2.1: the price is the one shown at sign-up, before a card is saved. Generators still hold the old price: don't run them on this version. | Matt: take the old pricing off the live site (the plans are changing). | — |

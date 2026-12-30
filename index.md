@@ -104,9 +104,9 @@ Ask us anything on a free demo before you commit.
 
 Check out [our FAQ](https://northernpeaksystems.ca/faq) for answers to the most common questions.
 
-**What do I actually get for $147?**
+**What do I actually get with NPS Essentials?**
 
-Missed calls texted back, quotes followed up, Google review requests, website inquiries straight to your phone, a dedicated local business number, a monthly report, and a website built and looked after for you. That’s NPS Essentials: $147 a month, or $1,470 a year. No setup fee, no contract, cancel any time. [See pricing](https://northernpeaksystems.ca/pricing).
+Missed calls texted back, quotes followed up, Google review requests, website inquiries straight to your phone, a dedicated local business number, a monthly report, and a website built and looked after for you. That’s NPS Essentials. No setup fee, no contract, cancel any time. [See what’s included](https://northernpeaksystems.ca/pricing).
 
 **When am I charged?**
 
@@ -137,11 +137,11 @@ No per-call fees, no surprise invoices, no long-term contract — just one flat 
 - Local business number included
 - Cancel any time
 
-Prefer yearly? **$1,470 a year**, two months free. [See pricing →](https://northernpeaksystems.ca/pricing#plans)
+We go over the price with you on a free 15-minute demo. [Book a free demo →](https://northernpeaksystems.ca/book)
 
 NPS Essentials
 
-**$147** /month
+**One flat price**
 
 Missed calls texted back, quotes followed up, review requests, website inquiries to your phone, and a website built and looked after for you.
 

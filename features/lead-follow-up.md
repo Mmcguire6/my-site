@@ -59,4 +59,4 @@ No. Each quote gets three friendly check-ins at most, and they stop as soon as t
 
 ## You’ve already done the hard part. Let us handle the follow‑up.
 
-Book a free demo and we’ll answer your questions about closing more of the estimates you send. Estimate follow-up is [included in NPS Essentials at $147 a month](https://northernpeaksystems.ca/pricing).
+Book a free demo and we’ll answer your questions about closing more of the estimates you send. Estimate follow-up is [included in NPS Essentials](https://northernpeaksystems.ca/pricing).

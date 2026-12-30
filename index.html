@@ -41,7 +41,7 @@
       "priceRange": "$$",
       "founder": { "@type": "Person", "name": "Matthew McGuire", "url": "https://northernpeaksystems.ca/about" },
       "makesOffer": [
-        { "@type": "Offer", "name": "NPS Essentials", "price": "147", "priceCurrency": "CAD", "url": "https://northernpeaksystems.ca/pricing", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "147", "priceCurrency": "CAD", "referenceQuantity": { "@type": "QuantitativeValue", "value": "1", "unitCode": "MON" } }, "itemOffered": { "@type": "Service", "name": "NPS Essentials", "description": "Missed calls get a text back, quotes get followed up, happy customers get asked for a Google review, website inquiries come straight to your phone, you get a dedicated local business number for calls and texts, and a website is built and looked after for you. $147 a month, or $1,470 a year." } }
+        { "@type": "Offer", "name": "NPS Essentials", "url": "https://northernpeaksystems.ca/pricing", "itemOffered": { "@type": "Service", "name": "NPS Essentials", "description": "Missed calls get a text back, quotes get followed up, happy customers get asked for a Google review, website inquiries come straight to your phone, you get a dedicated local business number for calls and texts, and a website is built and looked after for you." } }
       ],
       "address": { "@type": "PostalAddress", "addressLocality": "Edmonton", "addressRegion": "AB", "addressCountry": "CA" },
       "openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59" },
@@ -2032,8 +2032,8 @@ main > section{position:relative;z-index:1;}
             </div>
             <div class="faq-list">
                 <details>
-                    <summary>What do I actually get for $147?</summary>
-                    <p>Missed calls texted back, quotes followed up, Google review requests, website inquiries straight to your phone, a dedicated local business number, a monthly report, and a website built and looked after for you. That&rsquo;s NPS Essentials: $147 a month, or $1,470 a year. No setup fee, no contract, cancel any time. <a href="pricing.html">See pricing</a>.</p>
+                    <summary>What do I actually get with NPS Essentials?</summary>
+                    <p>Missed calls texted back, quotes followed up, Google review requests, website inquiries straight to your phone, a dedicated local business number, a monthly report, and a website built and looked after for you. That&rsquo;s NPS Essentials. No setup fee, no contract, cancel any time. <a href="pricing.html">See what&rsquo;s included</a>.</p>
                 </details>
                 <details>
                     <summary>When am I charged?</summary>
@@ -2074,119 +2074,19 @@ main > section{position:relative;z-index:1;}
                     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5 5-5.5"/></svg>Local business number included</li>
                     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5 5-5.5"/></svg>Cancel any time</li>
                 </ul>
-                <p style="margin-top:22px;font-size:13.5px;color:var(--mist);">Prefer yearly? <b style="color:var(--white);font-weight:600;">$1,470 a year</b>, two months free. <a href="pricing.html#plans" style="color:var(--gold);">See&nbsp;pricing&nbsp;&rarr;</a></p>
+                <p style="margin-top:22px;font-size:13.5px;color:var(--mist);">We go over the price with you on a free 15-minute demo. <a href="book.html" style="color:var(--gold);">Book&nbsp;a&nbsp;free&nbsp;demo&nbsp;&rarr;</a></p>
             </div>
             <div class="price-card">
                 <span class="plabel">NPS Essentials</span>
-                <div class="price-num"><b>$147</b><span>/month</span></div>
+                <div class="price-num"><b style="font-size:clamp(30px,3vw,40px);line-height:1.1;">One flat price</b></div>
                 <p class="price-sub">Missed calls texted back, quotes followed up, review requests, website inquiries to your phone, and a website built and looked after for you.</p>
                 <p class="ptrial"><b>No charge today.</b> Your 14 days start when your office line goes live.</p>
                 <!-- SIGN-UP SPOT: closed today. When site_facts.APP_SIGNUP_URL is set, a "Sign up" btn-gold to
                      https://my.northernpeaksystems.ca/start?plan=essentials goes first, and the demo button becomes btn-line. -->
                 <a href="book.html" class="btn btn-gold" data-cta-loc="home-pricing">Book a free demo <span class="arr">&rarr;</span></a>
-                <a href="pricing.html#plans" class="btn btn-line" data-cta-loc="home-pricing">See pricing</a>
+                <a href="pricing.html#plans" class="btn btn-line" data-cta-loc="home-pricing">See what&rsquo;s included</a>
                 <p class="pnote">In CAD, no GST added &middot; No setup fee &middot; No contract</p>
             </div>
-        </div>
-    </div>
-</section>
-
-<!-- ROI CALCULATOR -->
-<section class="light sec reveal" id="math">
-    <div class="wrap">
-        <div class="roi-top">
-            <div>
-                <span class="eyebrow">The math</span>
-                <h2 class="h-lg">How many jobs it takes <span class="gold">to cover $147 a month.</span></h2>
-                <p class="lede">Move the sliders and see how many jobs it takes to pay for everything.</p>
-                <div class="roi-slider">
-                    <label for="roi-job">Typical Job Value</label>
-                    <div class="roi-val">$<span id="rv">850</span></div>
-                    <input type="range" id="roi-job" min="100" max="10000" step="50" value="850">
-                    <div class="roi-minmax"><span>$100</span><span>$10,000</span></div>
-                </div>
-                <div class="roi-slider">
-                    <label for="roi-margin">Your Profit Margin</label>
-                    <div class="roi-val roi-val-sm"><span id="rmv">40</span>%</div>
-                    <input type="range" id="roi-margin" min="10" max="80" step="5" value="40">
-                    <div class="roi-minmax"><span>10%</span><span>80%</span></div>
-                </div>
-                <div class="roi-tip">
-                    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 1 3.6 10.8c-.6.5-.6 1.2-.6 2.2H9c0-1-.0-1.7-.6-2.2A6 6 0 0 1 12 3z"/></svg></span>
-                    <p>Back-of-napkin math: $147 a month, divided by what you actually keep from a job (the job value times your margin), rounded up. <b>No funny business.</b></p>
-                </div>
-            </div>
-            <div class="roi-flow" aria-hidden="true">
-                <div class="rf-node">
-                    <span class="rf-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 6 0v2M3 13h18"/></svg></span>
-                    <b>$<span id="fv">850</span></b>
-                    <span>Job Value</span>
-                </div>
-                <div class="rf-link"></div>
-                <div class="rf-node">
-                    <span class="rf-ic dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
-                    <b>$<span id="fk">340</span></b>
-                    <span>You keep at <span id="fm">40</span>% margin</span>
-                </div>
-                <div class="rf-link"></div>
-                <div class="rf-node">
-                    <span class="rf-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.14-1.4l2.1-1.6-2-3.5-2.5 1a7 7 0 0 0-2.4-1.4L13.5 2h-3l-.56 2.6a7 7 0 0 0-2.4 1.4l-2.5-1-2 3.5 2.1 1.6A7 7 0 0 0 5 12c0 .48.05.94.14 1.4l-2.1 1.6 2 3.5 2.5-1a7 7 0 0 0 2.4 1.4l.56 2.6h3l.56-2.6a7 7 0 0 0 2.4-1.4l2.5 1 2-3.5-2.1-1.6c.09-.46.14-.92.14-1.4z"/></svg></span>
-                    <b>NPS<br>Essentials</b>
-                </div>
-                <div class="rf-link"></div>
-                <div class="rf-node">
-                    <span class="rf-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19l5.5-5.5 3 3L20 9"/><path d="M15 9h5v5"/></svg></span>
-                    <b class="pos" id="fp">+$193</b>
-                    <span>Profit after NPS Essentials</span>
-                </div>
-            </div>
-            <div class="roi-right">
-                <div class="roi-out">
-                    <span class="rlabel">To pay for NPS Essentials</span>
-                    <div class="ro-need">You only need</div>
-                    <div class="ro-big" id="rn">1</div>
-                    <div class="ro-cust" id="rc">new customer</div>
-                    <div class="ro-per">per month</div>
-                    <div class="ro-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5 5-5.5"/></svg><span id="rline">One new customer pays for NPS Essentials.</span></div>
-                    <div class="ro-stats">
-                        <div class="ro-stat"><b id="rs1">+$193</b><i>Profit</i><span>from customer #1</span></div>
-                        <div class="ro-stat"><b id="rs2">+$533</b><i>Profit</i><span>after customer #2</span></div>
-                        <div class="ro-stat"><b id="rs3">+$873</b><i>Profit</i><span>after customer #3</span></div>
-                    </div>
-                </div>
-                <div class="roi-mini">
-                    <div class="mini-card">
-                        <h4>Where your money goes</h4>
-                        <div class="mrow"><span>NPS Essentials</span><b>$147/mo</b></div>
-                        <div class="mbar"><i id="mb1" style="width:43%"></i></div>
-                        <div class="mrow"><span>Profit You Keep</span><b id="mv2">$340/job</b></div>
-                        <div class="mbar"><i style="width:100%"></i></div>
-                        <div class="roi-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 5H4v2a3 3 0 0 0 3 3M17 5h3v2a3 3 0 0 1-3 3"/></svg><span id="mroi"><b>131% ROI</b> from the very first job.</span></div>
-                    </div>
-                    <div class="mini-card mini-chart">
-                        <h4>Profit Over Time, One Job a Month</h4>
-                        <svg viewBox="0 0 300 150" aria-hidden="true">
-                            <polyline id="ch-line" points="30,101.3 110,77.5 190,53.8 270,30.0" fill="none" stroke="#c2903c" stroke-width="2.5" stroke-linecap="round"/>
-                            <circle id="ch-d1" cx="30" cy="101.3" r="4" fill="#c2903c"/>
-                            <circle id="ch-d2" cx="110" cy="77.5" r="4" fill="#c2903c"/>
-                            <circle id="ch-d3" cx="190" cy="53.8" r="4" fill="#c2903c"/>
-                            <circle id="ch-d4" cx="270" cy="30.0" r="4" fill="#c2903c"/>
-                            <text id="ch-t1" x="30" y="88.3" text-anchor="middle" font-size="10" fill="#1d8a4b" font-weight="700">+$193</text>
-                            <text id="ch-t2" x="110" y="64.5" text-anchor="middle" font-size="10" fill="#1d8a4b" font-weight="700">+$386</text>
-                            <text id="ch-t3" x="190" y="40.8" text-anchor="middle" font-size="10" fill="#1d8a4b" font-weight="700">+$579</text>
-                            <text id="ch-t4" x="270" y="17.0" text-anchor="middle" font-size="10" fill="#1d8a4b" font-weight="700">+$772</text>
-                            <text x="30" y="143" text-anchor="middle" font-size="9.5" fill="#8a8478">Month 1</text>
-                            <text x="110" y="143" text-anchor="middle" font-size="9.5" fill="#8a8478">Month 2</text>
-                            <text x="190" y="143" text-anchor="middle" font-size="9.5" fill="#8a8478">Month 3</text>
-                            <text x="270" y="143" text-anchor="middle" font-size="9.5" fill="#8a8478">Month 4</text>
-                        </svg>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="roi-bottom">
-            <a href="book.html" class="btn btn-gold">Book a Demo <span class="arr">&rarr;</span></a>
-            <div class="roi-risk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V5z"/><path d="M9 12l2 2 4-4"/></svg><span>No setup fees. No contracts.<br>Cancel any time.</span></div>
         </div>
     </div>
 </section>
@@ -2295,7 +2195,7 @@ main > section{position:relative;z-index:1;}
     var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
     var h=a.getAttribute('href')||'',where=a.getAttribute('data-cta-loc')||((a.closest('section[id],header,footer,.mnav')||{}).id||(a.closest('header')?'nav':location.pathname));
     var m=h.match(/my\.northernpeaksystems\.ca\/start\?(?:[^#]*&)?plan=(essentials)/);
-    if(m){var yr=/[?&]interval=(?:annual|yearly)\b/.test(h);ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where,currency:'CAD',value:yr?1470:147});
+    if(m){ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where});
       try{var at=JSON.parse(store(A)||'null');if(at){var u=new URL(a.href,location.href);KEYS.forEach(function(k){if(at[k]&&!u.searchParams.has(k))u.searchParams.set(k,at[k]);});a.href=u.href;}}catch(x){}
       return;}
     if(/pricing(\.html)?#plans/.test(h)&&/get started/i.test(a.textContent)){ev('get_started_click',{cta_location:where});return;}
@@ -2320,55 +2220,6 @@ mnav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeM
   var w=document.getElementById('wave');if(!w)return;
   var hs=[14,26,38,22,34,18,42,30,20,36,44,26,16,32,40,22,34,18,28,42,24,14,30,20];
   for(var i=0;i<hs.length;i++){var b=document.createElement('i');b.style.height=hs[i]+'px';b.style.animationDelay=(i*0.07)+'s';w.appendChild(b);}
-})();
-// payback calculator (per month)
-(function(){
-  var job=document.getElementById('roi-job');
-  var mar=document.getElementById('roi-margin');
-  if(!job||!mar)return;
-  var MONTH=147; // NPS Essentials, monthly (site_facts.MONTHLY_PRICE)
-  var el=function(id){return document.getElementById(id);};
-  function money(n){return Math.round(n).toLocaleString('en-CA');}
-  function signed(n){return (n>=0?'+$':'\u2212$')+money(Math.abs(n));}
-  function calc(){
-    var v=Math.max(1,parseFloat(job.value)||1);
-    var pct=Math.min(80,Math.max(10,parseFloat(mar.value)||40));
-    job.style.setProperty('--fill',((v-100)/(10000-100)*100)+'%');
-    mar.style.setProperty('--fill',((pct-10)/(80-10)*100)+'%');
-    el('rv').textContent=money(v);
-    el('fv').textContent=money(v);
-    el('rmv').textContent=pct;
-    el('fm').textContent=pct;
-    // what the owner keeps from a job after their own costs; the job's full price is not profit
-    var kept=v*pct/100;
-    el('fk').textContent=money(kept);
-    var profit=kept-MONTH;
-    el('fp').textContent=signed(profit);
-    el('fp').className=profit>=0?'pos':'';
-    var n=Math.max(1,Math.ceil(MONTH/kept));
-    el('rn').textContent=n;
-    el('rc').textContent=(n===1?'new customer':'new customers');
-    el('rline').textContent=(n===1?'One new customer pays for NPS Essentials.':n+' new customers pay for NPS Essentials.');
-    for(var k=1;k<=3;k++){el('rs'+k).textContent=signed(k*kept-MONTH);}
-    el('mb1').style.width=Math.max(6,Math.min(100,MONTH/kept*100))+'%';
-    el('mv2').textContent='$'+money(kept)+'/job';
-    el('mroi').innerHTML=profit>0?'<b>'+Math.round(profit/MONTH*100)+'% ROI</b> from the very first job.':'Covered once you land <b>'+n+(n===1?' job':' jobs')+'</b> a month.';
-    var vals=[1,2,3,4].map(function(m){return m*(kept-MONTH);});
-    var max=Math.max.apply(null,vals.map(Math.abs).concat([1]));
-    var xs=[30,110,190,270],pts=[];
-    for(var i=0;i<4;i++){
-      var y=125-Math.max(0,vals[i])/max*95;
-      pts.push(xs[i]+','+y.toFixed(1));
-      el('ch-d'+(i+1)).setAttribute('cy',y.toFixed(1));
-      var t=el('ch-t'+(i+1));
-      t.setAttribute('y',(y-13).toFixed(1));
-      t.textContent=signed(vals[i]);
-    }
-    el('ch-line').setAttribute('points',pts.join(' '));
-  }
-  job.addEventListener('input',calc);
-  mar.addEventListener('input',calc);
-  calc();
 })();
 // reveal on scroll
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.12});

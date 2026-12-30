@@ -1,6 +1,6 @@
 # Miss the call. *Keep the customer.*
 
-> Miss the call, keep the customer. NPS Essentials texts back the calls you miss and follows up on the quotes you send, so customers wait for you instead of calling the next plumber. $147 a month, no contract.
+> Miss the call, keep the customer. NPS Essentials texts back the calls you miss and follows up on the quotes you send, so customers wait for you instead of calling the next plumber. No contract.
 
 Northern Peak Systems · https://northernpeaksystems.ca/trades/plumbing · Markdown copy of the page · Updated 2026-12-22
 
@@ -37,7 +37,7 @@ Every finished job asks for a review. Drains, water heaters, sump pumps. You don
 
 No callbacks from the truck. No quotes to chase at the kitchen table. Every call, text and quote is in one place when you want it, and handled when you don’t.
 
-## $147 a month. One water heater job pays for months of it.
+## One flat price. One water heater job pays for months of it.
 
 No per-call fees. No setup fee. No contract. One flat price for everything in NPS Essentials, in Canadian dollars, with no GST added.
 
@@ -47,11 +47,11 @@ No per-call fees. No setup fee. No contract. One flat price for everything in NP
 - A dedicated local business number for calls and texts
 - A website built and looked after for you
 
-Prefer yearly? **$1,470 a year**, two months free. [See pricing →](https://northernpeaksystems.ca/pricing#plans)
+We go over the price with you on a free 15-minute demo. [Book a free demo →](https://northernpeaksystems.ca/book)
 
 NPS Essentials
 
-**$147** /month
+**One flat price**
 
 Missed calls texted back, quotes followed up, review requests, website inquiries to your phone, and a website built and looked after for you.
 

@@ -33,7 +33,7 @@ Pricing & plans
 
 **How much does it cost?**
 
-One plan: NPS Essentials, $147 a month, or $1,470 a year (two months free). It covers missed-call text-back, quote follow-up, review requests, website inquiries straight to your phone, a monthly report, a dedicated local business number and a website built and looked after for you. No setup fee, no contract, no GST. [See pricing](https://northernpeaksystems.ca/pricing).
+One plan: NPS Essentials, at one flat price. We go over it with you on a free 15-minute demo. The plan covers missed-call text-back, quote follow-up, review requests, website inquiries straight to your phone, a monthly report, a dedicated local business number and a website built and looked after for you. No setup fee, no contract, no GST. [See pricing](https://northernpeaksystems.ca/pricing).
 
 **When am I charged?**
 
@@ -49,7 +49,7 @@ Sign-up starts with a free demo for now. If it’s a fit, we send you a sign-up 
 
 **Monthly or yearly?**
 
-Monthly is $147 a month, month to month. Yearly is $1,470 paid once for the year: ten months’ price for twelve, so two months free. Both include everything in NPS Essentials and both start with the same 14 days. Either one can be cancelled any time and runs to the end of the period you’ve paid for; unused months on a yearly plan aren’t refunded. If we ever charge you by mistake, or twice, we refund it in full.
+Monthly is month to month. Yearly is one payment for the whole year. Both include everything in NPS Essentials and both start with the same 14 days. Either one can be cancelled any time and runs to the end of the period you’ve paid for; unused months on a yearly plan aren’t refunded. If we ever charge you by mistake, or twice, we refund it in full.
 
 **Are there long-term contracts?**
 
@@ -61,13 +61,13 @@ Everything in NPS Essentials, for one flat price: missed calls get a text back, 
 
 **Do you charge GST?**
 
-No. Northern Peak Systems isn’t registered for GST, so the price you see is the full price, in Canadian dollars. If we register, we’ll give you 30 days’ notice before tax is added.
+No. Northern Peak Systems isn’t registered for GST, so the price we give you is the full price, in Canadian dollars. If we register, we’ll give you 30 days’ notice before tax is added.
 
 What we build
 
 **What is NPS Essentials?**
 
-It’s missed-call text-back, quote follow-up and review requests, with a dedicated local business number and a website built and looked after for you, in one plan for $147 a month. Most businesses run these as separate apps that don’t talk to each other; with us they’re all in one place.
+It’s missed-call text-back, quote follow-up and review requests, with a dedicated local business number and a website built and looked after for you, in one plan. Most businesses run these as separate apps that don’t talk to each other; with us they’re all in one place.
 
 **What is missed call text-back?**
 

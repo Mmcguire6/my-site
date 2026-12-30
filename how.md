@@ -63,7 +63,7 @@ Your office line goes live, so no lead slips through the cracks. Your 14 days st
 
 ## What do I get with *NPS Essentials?*
 
-[NPS Essentials](https://northernpeaksystems.ca/platform) includes all of it for one flat $147 a month (or $1,470 a year), and every piece works together.
+[NPS Essentials](https://northernpeaksystems.ca/platform) includes all of it for one flat price, and every piece works together.
 
 **Missed-call text-back** Every call you miss gets a text back in seconds, so the caller waits for you instead of calling the next name.
 
@@ -83,7 +83,7 @@ Your office line goes live, so no lead slips through the cracks. Your 14 days st
 
 ## One flat plan. *No surprises.*
 
-- **No setup fee.** NPS Essentials is one flat $147 a month for everything, or $1,470 a year. No GST added.
+- **No setup fee.** NPS Essentials is one flat price for everything. No GST added.
 - **No contracts.** Cancel any time — stay because it works, not because you’re locked in.
 - **No charge today.** Your 14 days start when your office line goes live. We handle the setup with you.
 - **Direct support.** You work directly with the team building it — no call centres, no runaround.

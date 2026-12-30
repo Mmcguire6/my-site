@@ -579,7 +579,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
     <div class="wrap">
         <span class="eyebrow">Legal</span>
         <h1>Terms of <em>Service.</em></h1>
-        <p class="legal-meta">Version 2.2 &middot; Last updated December 27, 2026</p>
+        <p class="legal-meta">Version 2.2.1 &middot; Last updated December 29, 2026</p>
     </div>
 </section>
 
@@ -592,7 +592,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                 <h2 id="summary">The plain-English <em>summary.</em></h2>
                 <p>These terms are our agreement with your business when you sign up for NPS Essentials, and they also cover using this website. Here&rsquo;s what matters most. The full terms below say exactly how each part works, and they&rsquo;re what counts.</p>
                 <ul>
-                    <li><strong>One plan, NPS Essentials:</strong> $147 a month, or $1,470 a year (ten months&rsquo; price for twelve), in Canadian dollars. No GST is charged, no setup fee, no contract.</li>
+                    <li><strong>One plan, NPS Essentials:</strong> one flat price, monthly or yearly, in Canadian dollars. You see it before you save a card. No GST is charged, no setup fee, no contract.</li>
                     <li><strong>No charge today. Your 14 days start when your office line goes live.</strong> You save a card when you sign up, and nothing is charged until 14 days after your office line goes live. We email you the day it goes live, and again before your first charge.</li>
                     <li><strong>Cancel any time.</strong> Your plan runs to the end of the period you&rsquo;ve paid for, then stops. Cancel before your line goes live and we remove the card you saved; cancel before your 14 days end and you pay nothing. Time already billed isn&rsquo;t refunded, yearly plans included; a charge made by mistake, or twice, is refunded in full.</li>
                     <li><strong>Your business number:</strong> NPS Essentials includes a dedicated local business number for calls and texts. Any number you already have stays with your current provider. Access to the business number ends when your subscription ends (section 9).</li>
@@ -670,7 +670,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
             <p>Each login is for one person and one business. The details you give us must be true and kept up to date, including the cell number your calls forward to.</p>
 
             <h2 id="price">4. Price, GST and <em>payment.</em></h2>
-            <p><strong>The price.</strong> NPS Essentials is $147 a month, or $1,470 a year (ten months&rsquo; price for twelve, so two months free), in Canadian dollars. There&rsquo;s no setup fee and no per-call fee: one flat price.</p>
+            <p><strong>The price.</strong> NPS Essentials has one flat price, billed monthly or yearly, in Canadian dollars. It&rsquo;s the price shown to you when you sign up, before you save a card. There&rsquo;s no setup fee and no per-call fee: one flat price.</p>
             <p><strong>GST.</strong> No GST is charged. Northern Peak Systems isn&rsquo;t registered for GST, so the price you see is the full price, in Canadian dollars. If we register, you get 30 days&rsquo; notice before tax is added.</p>
             <p><strong>Your card.</strong> Payments are processed by Stripe, our payment processor. Your card details go straight to Stripe; we never see or store your full card number. By saving a card, you authorize us to charge it for NPS Essentials when your 14 days end and at each renewal after that, at the price and billing period you chose, until you cancel. You can change your card any time in the app under Settings, then Billing.</p>
             <p><strong>Monthly or yearly.</strong> To switch between monthly and yearly billing, reply to any of our emails. We&rsquo;ll confirm the price and the date the change takes effect before we make it.</p>
@@ -680,7 +680,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
             <ul>
                 <li><strong>Go-live.</strong> Your office line goes live on the day we switch your business number on for your customers, after your setup is done and tested. We email you that day.</li>
                 <li><strong>Nothing before go-live.</strong> Nothing is charged before your line goes live, however long setup takes. If your line never goes live, you&rsquo;re never charged.</li>
-                <li><strong>After the 14 days.</strong> The 14 days run from the day your line goes live. When they end, your first charge is made on the card you saved: $147 on monthly billing, or $1,470 on yearly billing.</li>
+                <li><strong>After the 14 days.</strong> The 14 days run from the day your line goes live. When they end, your first charge is made on the card you saved, at the price and billing period you chose when you signed up.</li>
                 <li><strong>A reminder first.</strong> We email you again before your first charge.</li>
                 <li><strong>Stopping before you&rsquo;re charged.</strong> To cancel before you&rsquo;re charged: before go-live, reply to any of our emails; after go-live, use Settings, then Billing. You can also reply to any of our emails after go-live. Cancel before your line goes live and nothing is ever charged, and we&rsquo;ll remove the card you saved. Cancel before your 14 days end and you pay nothing.</li>
                 <li><strong>Once per business.</strong> The 14 days happen once. They don&rsquo;t start again if your line is set up again later.</li>
@@ -894,7 +894,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
     var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
     var h=a.getAttribute('href')||'',where=a.getAttribute('data-cta-loc')||((a.closest('section[id],header,footer,.mnav')||{}).id||(a.closest('header')?'nav':location.pathname));
     var m=h.match(/my\.northernpeaksystems\.ca\/start\?(?:[^#]*&)?plan=(essentials)/);
-    if(m){var yr=/[?&]interval=(?:annual|yearly)\b/.test(h);ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where,currency:'CAD',value:yr?1470:147});
+    if(m){ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where});
       try{var at=JSON.parse(store(A)||'null');if(at){var u=new URL(a.href,location.href);KEYS.forEach(function(k){if(at[k]&&!u.searchParams.has(k))u.searchParams.set(k,at[k]);});a.href=u.href;}}catch(x){}
       return;}
     if(/pricing(\.html)?#plans/.test(h)&&/get started/i.test(a.textContent)){ev('get_started_click',{cta_location:where});return;}

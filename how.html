@@ -659,7 +659,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
         <p class="hhero-sub">No long sales process and no complicated onboarding. Book a free demo, sign up with nothing to pay today, and we set up your line, build your website with you, get you live, and keep it sharp.</p>
         <div class="hhero-actions">
             <a href="book.html" class="btn btn-gold">Book a free demo <span class="arr">→</span></a>
-            <a href="pricing.html" class="btn btn-line">See pricing</a>
+            <a href="pricing.html" class="btn btn-line">See what&rsquo;s included</a>
         </div>
     </div>
 </section>
@@ -766,7 +766,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
         <header class="incl-head reveal">
             <span class="eyebrow">What you get</span>
             <h2>What do I get with <em>NPS Essentials?</em></h2>
-            <p><a href="platform.html">NPS Essentials</a> includes all of it for one flat $147 a month (or $1,470 a year), and every piece works together.</p>
+            <p><a href="platform.html">NPS Essentials</a> includes all of it for one flat price, and every piece works together.</p>
         </header>
         <div class="incl-grid reveal">
             <div class="icard">
@@ -814,7 +814,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
                 <h2>One flat plan. <em>No surprises.</em></h2>
             </div>
             <ul class="model-list reveal">
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg><span><b>No setup fee.</b> NPS Essentials is one flat $147 a month for everything, or $1,470 a year. No GST added.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg><span><b>No setup fee.</b> NPS Essentials is one flat price for everything. No GST added.</span></li>
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg><span><b>No contracts.</b> Cancel any time &mdash; stay because it works, not because you&rsquo;re locked in.</span></li>
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg><span><b>No charge today.</b> Your 14 days start when your office line goes live. We handle the setup with you.</span></li>
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg><span><b>Direct support.</b> You work directly with the team building it &mdash; no call centres, no runaround.</span></li>
@@ -831,7 +831,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
         <p>Book a free demo and we&rsquo;ll answer your questions and tell you straight if it fits your business. <a href="faq.html">The FAQ</a> covers the most common ones.</p>
         <div class="hcta-actions">
             <a href="book.html" class="btn btn-gold">Book a free demo <span class="arr">→</span></a>
-            <a href="pricing.html" class="btn btn-dark">See pricing</a>
+            <a href="pricing.html" class="btn btn-dark">See what&rsquo;s included</a>
         </div>
     </div>
 </section>
@@ -899,7 +899,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
     var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
     var h=a.getAttribute('href')||'',where=a.getAttribute('data-cta-loc')||((a.closest('section[id],header,footer,.mnav')||{}).id||(a.closest('header')?'nav':location.pathname));
     var m=h.match(/my\.northernpeaksystems\.ca\/start\?(?:[^#]*&)?plan=(essentials)/);
-    if(m){var yr=/[?&]interval=(?:annual|yearly)\b/.test(h);ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where,currency:'CAD',value:yr?1470:147});
+    if(m){ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where});
       try{var at=JSON.parse(store(A)||'null');if(at){var u=new URL(a.href,location.href);KEYS.forEach(function(k){if(at[k]&&!u.searchParams.has(k))u.searchParams.set(k,at[k]);});a.href=u.href;}}catch(x){}
       return;}
     if(/pricing(\.html)?#plans/.test(h)&&/get started/i.test(a.textContent)){ev('get_started_click',{cta_location:where});return;}

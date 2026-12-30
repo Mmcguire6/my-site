@@ -30,7 +30,7 @@ The honest trade-off is a person versus speed and ownership. A live agent can ca
 | Who can book or quote the job | The agent takes details and may book into a calendar you share. Quoting stays with you, after a callback. | You do, by text or when you call back. The caller tells you what they need in their reply. | Either way, booking and quoting stay with you. |
 | After-hours coverage | Usually offered, often as a separate plan or a surcharge. | Automatic, 24 hours a day, at the same price at 2 a.m. as at 2 p.m. | A live voice when you pay for it; the text-back whenever the live line is missed. |
 | Emergency calls | A live voice can triage and dispatch on the spot. | Not a live answer. The caller is waiting on your reply, so the text can ask whether it’s an emergency and the reply alerts your phone. Gas smells go to the gas utility or 911 either way. | Live for true emergencies, text-back for everything else. |
-| Monthly cost model | Per-minute or per-call plans, usually with a monthly minimum; the bill rises with call volume. | $147 a month flat in NPS Essentials, no per-call fees. | The two added together. |
+| Monthly cost model | Per-minute or per-call plans, usually with a monthly minimum; the bill rises with call volume. | One flat monthly price in NPS Essentials, no per-call fees. | The two added together. |
 | Contract terms | Varies by provider: check minimums, setup fees and the notice period. | No contract, no setup fee, cancel any time. | Each on its own terms. |
 | Who owns the customer conversation | The agent, relayed to you as a message. The transcript lives in the service’s system. | You. The call and the texts sit together in your own inbox. | You own the text side; messages from the service have to be entered into your records. |
 | Setup time | Varies by provider; the service needs your script, FAQs and calendar access before it can go live. | We set up your line and build your website with you; how long it takes depends on the phone companies’ checks on your new number. | Both, in parallel. |
@@ -47,7 +47,7 @@ The honest trade-off is a person versus speed and ownership. A live agent can ca
 - **Owner-operators and one-to-three-truck shops.** You answer the phone yourself between jobs and miss calls because you’re working, not because you’re closed. A text-back catches those calls without a monthly bill that grows with volume. See how it runs for [plumbing companies](https://northernpeaksystems.ca/trades/plumbing).
 - **Callers who hang up before voicemail.** Many people won’t leave a message, and they rarely call back once they’ve reached the next company. A text in seconds gives them a reason to stay.
 - **Keeping the conversation and the record in your hands.** Every text and the original call sit together in your own inbox, so you’re never waiting on a relayed message or reading someone else’s notes.
-- **Cost.** A flat $147 a month covers text-back and the rest of NPS Essentials, with no per-call or per-minute fees. An answering service bills by usage, so a busy month costs more.
+- **Cost.** One flat monthly price covers text-back and the rest of NPS Essentials, with no per-call or per-minute fees. An answering service bills by usage, so a busy month costs more.
 
 ## Using both.
 
@@ -57,7 +57,7 @@ How the two work together depends on how your calls are routed today, and it’s
 
 ## What Northern Peak does.
 
-Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies. Missed-call text-back is part of [NPS Essentials](https://northernpeaksystems.ca/pricing) at $147 a month flat (or $1,470 a year), with no contract and no setup fee; cancel any time. We’re based in Edmonton, Alberta, and work with trades across Canada. The demo is free: 15 minutes over Google Meet.
+Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies. Missed-call text-back is part of [NPS Essentials](https://northernpeaksystems.ca/pricing), at one flat monthly price, with no contract and no setup fee; cancel any time. We’re based in Edmonton, Alberta, and work with trades across Canada. The demo is free: 15 minutes over Google Meet.
 
 ## Questions about the two options.
 

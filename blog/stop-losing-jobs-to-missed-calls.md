@@ -63,7 +63,7 @@ The research on waiting is blunt, though dated. In the same 2011 article, Harvar
 
 ## What is a missed call costing you?
 
-Do the math on your own business: take what an average job is worth to you and multiply it by the calls you miss in a month. Then check how many of those jobs it takes to cover the cost of fixing the problem; the [calculator on our homepage](https://northernpeaksystems.ca/#math) does it with your own job value and margin. Everything you win back after that is work you were already losing.
+Do the math on your own business: take what an average job is worth to you and multiply it by the calls you miss in a month. Then check how many of those jobs it takes to cover the cost of fixing the problem. Everything you win back after that is work you were already losing.
 
 ## How Northern Peak Systems handles missed calls
 
@@ -97,4 +97,4 @@ Yes. Any trade that gets new work by phone can use it, because the text goes out
 
 ### How much does missed-call text-back cost?
 
-Missed-call text-back is part of [NPS Essentials](https://northernpeaksystems.ca/pricing) at $147 a month (or $1,470 a year), in Canadian dollars with no GST added, no setup fee and no contract (cancel any time). That price also covers quote follow-up, review requests, a dedicated local business number and a website built and looked after for you.
+Missed-call text-back is part of [NPS Essentials](https://northernpeaksystems.ca/pricing), with no setup fee and no contract (cancel any time). We go over the price with you on a free demo. The plan also covers quote follow-up, review requests, a dedicated local business number and a website built and looked after for you.

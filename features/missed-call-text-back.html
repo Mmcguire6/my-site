@@ -981,8 +981,8 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
             </div>
             <div class="sc-r">
                 <div class="sc-out"><b id="sc-miss">27</b><span>calls a month could be going unanswered right now.</span></div>
-                <div class="sc-out sc-out-gold"><b id="sc-jobs">1 job</b><span id="sc-jobs-t">a month pays for NPS Essentials &mdash; and leaves you <strong id="sc-ahead">$193</strong> ahead.</span></div>
-                <ul class="sc-offer"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>$147 a month flat</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No setup fees</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No contracts</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No charge today</li></ul>
+                <div class="sc-out sc-out-gold"><b id="sc-jobs">$340</b><span>is about what you keep from each of those jobs you win.</span></div>
+                <ul class="sc-offer"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>One flat price</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No setup fees</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No contracts</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No charge today</li></ul>
                 <a href="../book.html" class="btn btn-gold fp-btn">Book a free demo <span class="arr">&rarr;</span></a>
             </div>
         </div>
@@ -1020,7 +1020,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
             <span class="fp-kick">See missed-call text-back at work</span>
             <h2 class="fp-h2">Stop losing jobs. <span class="gold">Book a free demo.</span></h2>
             <p class="fp-p">Book a free demo and we&rsquo;ll answer your questions about how NPS Essentials fits your business.</p>
-            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="feature-cta">Book a free demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="feature-cta">See pricing</a></div>
+            <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="feature-cta">Book a free demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="feature-cta">See what&rsquo;s included</a></div>
         </div>
     </div>
 </section>
@@ -1086,7 +1086,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
     var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
     var h=a.getAttribute('href')||'',where=a.getAttribute('data-cta-loc')||((a.closest('section[id],header,footer,.mnav')||{}).id||(a.closest('header')?'nav':location.pathname));
     var m=h.match(/my\.northernpeaksystems\.ca\/start\?(?:[^#]*&)?plan=(essentials)/);
-    if(m){var yr=/[?&]interval=(?:annual|yearly)\b/.test(h);ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where,currency:'CAD',value:yr?1470:147});
+    if(m){ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where});
       try{var at=JSON.parse(store(A)||'null');if(at){var u=new URL(a.href,location.href);KEYS.forEach(function(k){if(at[k]&&!u.searchParams.has(k))u.searchParams.set(k,at[k]);});a.href=u.href;}}catch(x){}
       return;}
     if(/pricing(\.html)?#plans/.test(h)&&/get started/i.test(a.textContent)){ev('get_started_click',{cta_location:where});return;}
@@ -1173,11 +1173,10 @@ if(sc){
   function money(n){return '$'+Math.round(n).toLocaleString('en-US');}
   function upd(){
     // what the owner keeps from a job after their own costs; the whole invoice is not profit (same math as the homepage calculator)
-    var c=+calls.value,v=+val.value,m=+mar.value,kept=v*m/100,jobs=Math.max(1,Math.ceil(147/kept));
+    var c=+calls.value,v=+val.value,m=+mar.value,kept=v*m/100;
     q('sc-c').textContent=c;q('sc-v').textContent=money(v);q('sc-m').textContent=m+'%';
     q('sc-miss').textContent=Math.round(c*0.25*52/12);
-    q('sc-jobs').textContent=jobs+(jobs===1?' job':' jobs');
-    q('sc-jobs-t').innerHTML='a month '+(jobs===1?'pays':'pay')+' for NPS Essentials &mdash; and '+(jobs===1?'it leaves':'they leave')+' you <strong id="sc-ahead">'+money(jobs*kept-147)+'</strong> ahead.';
+    q('sc-jobs').textContent=money(kept);
     [calls,val,mar].forEach(function(r){r.style.setProperty('--p',((r.value-r.min)/(r.max-r.min)*100)+'%');});
   }
   [calls,val,mar].forEach(function(r){r.addEventListener('input',upd);});upd();

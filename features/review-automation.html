@@ -8,13 +8,13 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=3">
 
 <title>Reputation Management | Northern Peak Systems</title>
-<meta name="description" content="After every job, each customer gets the same friendly text with your Google review link, plus a reminder. More reviews, more trust. Part of NPS Essentials, $147 a month.">
+<meta name="description" content="After every job, each customer gets the same friendly text with your Google review link, plus a reminder. More reviews, more trust. Part of NPS Essentials.">
 
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://northernpeaksystems.ca/features/review-automation">
 <meta property="og:url" content="https://northernpeaksystems.ca/features/review-automation">
 <meta property="og:title" content="Reputation Management | Northern Peak Systems">
-<meta property="og:description" content="After every job, each customer gets the same friendly text with your Google review link, plus a reminder. More reviews, more trust. Part of NPS Essentials, $147 a month.">
+<meta property="og:description" content="After every job, each customer gets the same friendly text with your Google review link, plus a reminder. More reviews, more trust. Part of NPS Essentials.">
 <meta property="og:site_name" content="Northern Peak Systems">
 <meta property="og:image" content="https://northernpeaksystems.ca/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -31,7 +31,7 @@
       "@id": "https://northernpeaksystems.ca/features/review-automation#service",
       "name": "Reputation Management",
       "serviceType": "Google review requests for home service businesses",
-      "description": "After every job, each customer gets the same friendly text with your Google review link, plus a reminder. More reviews, more trust. Part of NPS Essentials, $147 a month.",
+      "description": "After every job, each customer gets the same friendly text with your Google review link, plus a reminder. More reviews, more trust. Part of NPS Essentials.",
       "provider": {
         "@id": "https://northernpeaksystems.ca/#org"
       },
@@ -39,43 +39,7 @@
         "@type": "Country",
         "name": "Canada"
       },
-      "url": "https://northernpeaksystems.ca/features/review-automation",
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "NPS Essentials, monthly",
-          "price": "147",
-          "priceCurrency": "CAD",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "147",
-            "priceCurrency": "CAD",
-            "referenceQuantity": {
-              "@type": "QuantitativeValue",
-              "value": "1",
-              "unitCode": "MON"
-            }
-          },
-          "description": "$147 a month, month to month. No setup fee, no contract, no GST. Nothing is charged until 14 days after your office line goes live."
-        },
-        {
-          "@type": "Offer",
-          "name": "NPS Essentials, yearly",
-          "price": "1470",
-          "priceCurrency": "CAD",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "1470",
-            "priceCurrency": "CAD",
-            "referenceQuantity": {
-              "@type": "QuantitativeValue",
-              "value": "1",
-              "unitCode": "ANN"
-            }
-          },
-          "description": "$1,470 a year: ten months' price for twelve, two months free. No setup fee, no GST. Nothing is charged until 14 days after your office line goes live."
-        }
-      ]
+      "url": "https://northernpeaksystems.ca/features/review-automation"
     },
     {
       "@type": "BreadcrumbList",
@@ -992,7 +956,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
         <div class="fp-cta-copy">
             <span class="fp-kick">Reviews on every job</span>
             <h2 class="fp-h2">Build trust after <span class="gold">every job.</span></h2>
-            <p class="fp-p">Every customer gets asked, every time, automatically &mdash; so your Google profile keeps showing future customers why they can trust you. Review requests are <a href="../pricing.html">included in NPS Essentials at $147 a month</a>.</p>
+            <p class="fp-p">Every customer gets asked, every time, automatically &mdash; so your Google profile keeps showing future customers why they can trust you. Review requests are <a href="../pricing.html">included in NPS Essentials</a>.</p>
             <div class="fp-actions"><a href="../book.html" class="btn btn-gold fp-btn" data-cta-loc="feature-cta">Book a free demo <span class="arr">&rarr;</span></a><a href="../pricing.html#plans" class="btn btn-line fp-btn" data-cta-loc="feature-cta">See pricing</a></div>
         </div>
     </div>
@@ -1059,7 +1023,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
     var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
     var h=a.getAttribute('href')||'',where=a.getAttribute('data-cta-loc')||((a.closest('section[id],header,footer,.mnav')||{}).id||(a.closest('header')?'nav':location.pathname));
     var m=h.match(/my\.northernpeaksystems\.ca\/start\?(?:[^#]*&)?plan=(essentials)/);
-    if(m){var yr=/[?&]interval=(?:annual|yearly)\b/.test(h);ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where,currency:'CAD',value:yr?1470:147});
+    if(m){ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where});
       try{var at=JSON.parse(store(A)||'null');if(at){var u=new URL(a.href,location.href);KEYS.forEach(function(k){if(at[k]&&!u.searchParams.has(k))u.searchParams.set(k,at[k]);});a.href=u.href;}}catch(x){}
       return;}
     if(/pricing(\.html)?#plans/.test(h)&&/get started/i.test(a.textContent)){ev('get_started_click',{cta_location:where});return;}

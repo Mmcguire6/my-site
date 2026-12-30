@@ -1,6 +1,6 @@
-# One plan. $147 a month.
+# One plan. One flat price.
 
-> NPS Essentials is $147 a month, or $1,470 a year (two months free). No setup fee, no contract, no GST. No charge today: your 14 days start when your office line goes live.
+> NPS Essentials is one plan at one flat price, and we go over it with you on a free demo. No setup fee, no contract, no GST. No charge today: your 14 days start when your office line goes live.
 
 Northern Peak Systems · https://northernpeaksystems.ca/pricing · Markdown copy of the page · Updated 2026-12-27
 
@@ -9,9 +9,9 @@ NPS Essentials texts back your missed calls, follows up your quotes, asks happy 
 
 ### NPS Essentials
 
-**$147** /month
+**One flat price**
 
-or $1,470 a year: two months free
+We go over the price with you on a free 15-minute demo.
 
 Everything included, for one flat price. In Canadian dollars, with no GST added.
 
@@ -33,7 +33,7 @@ What’s included
 - A website built and looked after for you
 1. **Today: $0** You save a card when you sign up. Nothing is charged.
 2. **Your line goes live** That’s day 1 of your 14 days. We email you that day, and again before your first charge.
-3. **After 14 days** $147 a month, or $1,470 a year if you chose yearly, on the card you saved.
+3. **After 14 days** Your first payment, monthly or yearly as you chose, on the card you saved.
 
 Questions first? [Book a free demo](https://northernpeaksystems.ca/book) and we’ll tell you straight whether it fits, or see [everything it does →](https://northernpeaksystems.ca/#features)
 
@@ -54,7 +54,7 @@ More in [the full FAQ](https://northernpeaksystems.ca/faq).
 
 **When am I charged?**
 
-Not when you sign up. You save a card, and nothing is charged until 14 days after your office line goes live. Then NPS Essentials is $147 a month, or $1,470 a year if you chose yearly, on the card you saved. We email you the day your line goes live, and again before your first charge.
+Not when you sign up. You save a card, and nothing is charged until 14 days after your office line goes live. Then your first payment is taken, monthly or yearly as you chose, on the card you saved. We email you the day your line goes live, and again before your first charge.
 
 **Why do you need my card when I sign up?**
 
@@ -70,7 +70,7 @@ Cancel before your 14 days end and you pay nothing: open Settings, then Billing,
 
 **Monthly or yearly?**
 
-Monthly is $147 a month, month to month. Yearly is $1,470 paid once for the year: ten months’ price for twelve, so two months free. Both include everything in NPS Essentials and both start with the same 14 days. Either one can be cancelled any time and runs to the end of the period you’ve paid for; unused months on a yearly plan aren’t refunded. If we ever charge you by mistake, or twice, we refund it in full.
+Monthly is month to month. Yearly is one payment for the whole year. Both include everything in NPS Essentials and both start with the same 14 days. Either one can be cancelled any time and runs to the end of the period you’ve paid for; unused months on a yearly plan aren’t refunded. If we ever charge you by mistake, or twice, we refund it in full.
 
 **What happens to my business number if I leave?**
 
@@ -78,7 +78,7 @@ Your business number comes with your NPS Essentials subscription, and your exist
 
 **Do you charge GST?**
 
-No. Northern Peak Systems isn’t registered for GST, so the price you see is the full price, in Canadian dollars. If we register, we’ll give you 30 days’ notice before tax is added.
+No. Northern Peak Systems isn’t registered for GST, so the price we give you is the full price, in Canadian dollars. If we register, we’ll give you 30 days’ notice before tax is added.
 
 **Is there a setup fee, or per-call fees?**
 
@@ -92,6 +92,6 @@ NPS Essentials includes [a website built and looked after for you](https://north
 
 If you’re on an older plan, nothing changes: you keep your current price and terms. When you’d like to move to NPS Essentials, reply to any of our emails or [book a free demo](https://northernpeaksystems.ca/book).
 
-## One plan, $147 a month, no contract.
+## One plan, one flat price, no contract.
 
 Book a free demo and we’ll show you how it works for your business. No charge today. Your 14 days start when your office line goes live.

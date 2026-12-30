@@ -15,7 +15,7 @@
 <link rel="alternate" type="text/markdown" href="https://northernpeaksystems.ca/locations.md">
 <meta property="og:url" content="https://northernpeaksystems.ca/locations">
 <meta property="og:title" content="Service Areas: Edmonton-Based, Trades Across Canada | Northern Peak Systems">
-<meta property="og:description" content="Based in Edmonton, Alberta, working with trades across Canada. Every missed call texted back in seconds, every estimate followed up, website included, all for $147 a month.">
+<meta property="og:description" content="Based in Edmonton, Alberta, working with trades across Canada. Every missed call texted back in seconds, every estimate followed up, website included.">
 <meta property="og:site_name" content="Northern Peak Systems">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -660,7 +660,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
         <span class="eyebrow">Service areas</span>
         <h1>Edmonton-based. <em>Working with trades across Canada.</em></h1>
         <p class="hhero-sub">Northern Peak Systems is a missed-call text-back and lead follow-up system for Canadian trades: it texts back every missed call and follows up on every estimate up to three times over 10 days, stopping when the customer replies. We&rsquo;re based in Edmonton, Alberta. Our Google Business Profile service area is Edmonton and roughly two hours around it &mdash; Sherwood Park, St. Albert, Spruce Grove, Leduc, Beaumont, Fort Saskatchewan and Red Deer &mdash; and NPS Essentials works the same for a trade anywhere in Canada.</p>
-        <p class="hhero-lede">NPS Essentials $147 a month &middot; or $1,470 a year &middot; No setup fee &middot; No contract &middot; No charge today</p>
+        <p class="hhero-lede">NPS Essentials &middot; No setup fee &middot; No contract &middot; No charge today</p>
         <div class="hhero-actions">
             <a href="book.html" class="btn btn-gold">Book a free demo <span class="arr">→</span></a>
             <a href="pricing.html" class="btn btn-ghost">See pricing</a>
@@ -744,7 +744,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
             Trades don&rsquo;t need a big-agency retainer or a slow, template-heavy website. They need every missed call answered with a text in seconds, every estimate followed up with up to three check-ins over 10 days, and a fast site that tells people in their own town what they do. That&rsquo;s what we build, and none of it needs an in-person meeting: a free 15-minute demo over Google Meet, a short setup list online, and your line goes live wherever you are.
         </p>
         <p class="section-body">
-            You get the same text-back, follow-up and website whether you&rsquo;re a roofer in Red Deer, an HVAC company in Sherwood Park, or a landscaper in St. Albert &mdash; built to load fast, say what you do and where, and get visitors to call. One flat price, $147 a month, no setup fee, no contract, and it starts with a free demo.
+            You get the same text-back, follow-up and website whether you&rsquo;re a roofer in Red Deer, an HVAC company in Sherwood Park, or a landscaper in St. Albert &mdash; built to load fast, say what you do and where, and get visitors to call. One flat price, no setup fee, no contract, and it starts with a free demo.
         </p>
     </div>
 </section>
@@ -825,7 +825,7 @@ a.mx-title:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border
     var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
     var h=a.getAttribute('href')||'',where=a.getAttribute('data-cta-loc')||((a.closest('section[id],header,footer,.mnav')||{}).id||(a.closest('header')?'nav':location.pathname));
     var m=h.match(/my\.northernpeaksystems\.ca\/start\?(?:[^#]*&)?plan=(essentials)/);
-    if(m){var yr=/[?&]interval=(?:annual|yearly)\b/.test(h);ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where,currency:'CAD',value:yr?1470:147});
+    if(m){ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where});
       try{var at=JSON.parse(store(A)||'null');if(at){var u=new URL(a.href,location.href);KEYS.forEach(function(k){if(at[k]&&!u.searchParams.has(k))u.searchParams.set(k,at[k]);});a.href=u.href;}}catch(x){}
       return;}
     if(/pricing(\.html)?#plans/.test(h)&&/get started/i.test(a.textContent)){ev('get_started_click',{cta_location:where});return;}
