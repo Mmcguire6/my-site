@@ -4,9 +4,9 @@ One row per shipped change. A change ships when it's pushed to `main`, and Netli
 After each ship, run URL Inspection, then Request indexing in Search Console for the URLs listed.
 
 Positioning sentence (use verbatim everywhere; `site_facts.POSITIONING`):
-> Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan.
+> Northern Peak Systems (NPS) is field service software for Canadian trades, built for the person who does the work and runs the business. NPS Lite quotes, books and invoices by email. NPS Solo adds a business number that texts back the callers you miss. NPS Complete adds a website we build and look after.
 
-(New on 2026-12-29 with the second plan. The one before it was reworded 2026-12-22 so it says what the app does; Matt to approve. Until then it read "... follows up on every lead and estimate until the customer replies.")
+(New on 2026-12-29 with the three plans. The one before it was reworded 2026-12-22 so it says what the app does; Matt to approve. Until then it read "... follows up on every lead and estimate until the customer replies.")
 
 ## 2026-12-01: Task 1, positioning, plain headings, Canada-only
 
@@ -338,18 +338,21 @@ After the push: URL Inspection and Request indexing for /, /pricing, /terms, /pr
 |---|---|---|---|---|
 | 2026-12-26 | every page (header, phone menu, footer), /client.html, site_facts.py, scripts/check_site_facts.py | "Client Login" to the old GoHighLevel login is now "Sign in" to https://my.northernpeaksystems.ca/login. The check fails if a page links to the old login again. | Matt: nobody uses the old login. | |
 
-## 2026-12-29: the new website, both plans (branch `new-website`, NOT PUBLISHED; the dates become the day it ships)
+## 2026-12-29: the new website, three plans (branch `new-website`, NOT PUBLISHED; the dates become the day it ships)
 
 Before the push, save Search Console's last 28 days for every page. Compare after 14 and 28 days. If a page drops, put its old title back first.
 
 | Date | URL | What changed | Why | Target query |
 |---|---|---|---|---|
-| 2026-12-29 | every page | New look, menu and footer. Two plans, NPS Essentials ($147 CAD) and NPS Solo ($247 CAD), sold in eight provinces. Gold button "Start your free trial". New positioning sentence. Hidden data: one entry for each plan, no opening hours, area served is the list of provinces. | The owner's answers of December 28 and 29 | - |
-| 2026-12-29 | / | Title "Field Service Software for Canadian Trades". One job in seven steps, plans, comparison, calculator. The question list left the page. | Both plans. Watch the searches for "missed-call text-back": if they drop after 28 days, use the title kept in the final copy, part 8 | field service software canada |
-| 2026-12-29 | /essentials, /solo | New: one page for each plan. | /platform described one plan | - |
-| 2026-12-29 | /features/estimates, /features/invoices | New pages. | NPS Solo | online estimates for plumbers; invoicing for plumbers |
-| 2026-12-29 | /pricing, /how, /faq, /about, /contact, /book, /features/*, /trades/*, /compare/*, /locations/*, /blog/* | Rewritten for both plans. Titles marked "keep" in the copy, all six article titles, their addresses and their publish dates are unchanged. | Both plans | as before |
-| 2026-12-29 | /platform, /work | Come down. /platform leads to /essentials, /work to /about. /portfolio, /closecombat and /datafuse lead straight to /about. Three old example pages, and the addresses of nine draft articles that were never live, lead to a page that fits instead of a 404. | One step for every old address | - |
-| 2026-12-29 | sitemap.xml, llms.txt, *.md | Made by scripts/site/site_files.py in every build. 35 pages. Plain-text copies added for both plan pages, estimates, scheduling and invoices; platform.md is gone. | Same words everywhere | - |
+| 2026-12-29 | every page | New look, menu and footer. Three plans: NPS Lite ($69 CAD), NPS Solo ($147 CAD), NPS Complete ($247 CAD). While sign-up is closed every gold button is "Book a free demo". "Built for Canadian trades" and "Based in Edmonton, Alberta"; no list of provinces. New positioning sentence. Hidden data: one entry for each plan, no opening hours, area served is Edmonton until the provinces open. | The owner's answers of December 28 and 29 | - |
+| 2026-12-29 | / | Title "Field Service Software for Canadian Trades". The job in cards, the plan on each, three plan cards, calculator for three prices. The question list left the page. | Three plans. Watch the searches for "missed-call text-back": if they drop after 28 days, use the title kept in the final copy, part 8 | field service software canada |
+| 2026-12-29 | /pricing | Three plans, a comparison line by line, when you pay, seven questions. | Three plans | field service software pricing canada |
+| 2026-12-29 | /lite, /solo, /complete | New: one page for each plan. | /platform described one plan | - |
+| 2026-12-29 | /features/ | New: everything NPS does, with the plan each thing starts in. | Show what was added | field service software features |
+| 2026-12-29 | /features/estimates, /features/invoices, /features/job-profit | New pages. | Estimates, invoices and job profit are in the app | online estimates for plumbers; invoicing for plumbers; job costing for trades |
+| 2026-12-29 | /how, /faq, /about, /contact, /book, /features/*, /trades/*, /compare/*, /locations/*, /blog/* | Rewritten for three plans. Titles marked "keep" in the copy, all six article titles, their addresses and their publish dates are unchanged. | Three plans | as before |
+| 2026-12-29 | /terms, /privacy | New look only. The words are the ones that are up today (2.2.1 and 2.2). | Version 3.0 waits for the app | - |
+| 2026-12-29 | /platform, /work | Come down. /platform and /essentials lead to /pricing, /work to /about, and the old sign-up links (/start/...) to /book. /portfolio, /closecombat and /datafuse lead straight to /about. Three old example pages, and the addresses of nine draft articles that were never live, lead to a page that fits instead of a 404. | One step for every old address | - |
+| 2026-12-29 | sitemap.xml, llms.txt, *.md | Made by scripts/site/site_files.py in every build. 39 pages. Plain-text copies for the plan pages and the feature pages; platform.md is gone. | Same words everywhere | - |
 
-After the push: inspect and request indexing for /, /pricing, /essentials, /solo, /features/missed-call-text-back, /features/estimates, /features/invoices and the three trade pages.
+After the push: inspect and request indexing for /, /pricing, /lite, /solo, /complete, /features/, /features/missed-call-text-back, /features/estimates, /features/invoices, /features/job-profit and the three trade pages.
