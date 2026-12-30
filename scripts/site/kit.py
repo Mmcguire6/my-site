@@ -22,6 +22,10 @@ import site_facts as F  # noqa: E402
 
 OUT = Path(os.environ.get("NPS_SITE_OUT") or ROOT)  # build.py --out DIR writes a trial copy somewhere else
 SITE = F.SITE_URL + "/"
+# The tab icons, in the head of every page. New pictures: raise ?v= so browsers fetch them.
+ICONS = ('<link rel="icon" href="favicon.ico?v=4" sizes="any">', '<link rel="icon" type="image/svg+xml" href="favicon.svg?v=4">',
+         '<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=4">', '<link rel="apple-touch-icon" href="apple-touch-icon.png?v=4">')
+LOGO_MARK = SITE + "img/nps-logo-mark.png"  # the company's logo in the hidden search data; not the tab icon
 E = F.EXAMPLE
 WARNINGS: list[str] = []
 
@@ -806,8 +810,7 @@ def write(path: str, title: str, desc: str, main: str, *, ld=(), crumbs=(), faq=
         f'<meta name="description" content="{attr(desc)}">']
     if robots:
         head.append(f'<meta name="robots" content="{robots}">')
-    head += ['<link rel="icon" href="favicon.ico?v=3" sizes="any">', '<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=3">',
-             '<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">', '<meta name="theme-color" content="#111617">']
+    head += [*ICONS, '<meta name="theme-color" content="#111617">']
     if "noindex" not in robots:
         head.append(f'<link rel="canonical" href="{url}">')
     if path in MD_PAGES:

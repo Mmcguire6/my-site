@@ -15,7 +15,7 @@ import kit as K
 F, E = K.F, K.E
 NAME = "Northern Peak Systems (NPS)"
 ORG = {"@type": ["ProfessionalService", "LocalBusiness"], "@id": K.SITE + "#org", "name": F.BRAND, "url": K.SITE,
-       "logo": K.SITE + "favicon.png", "email": F.EMAIL, "telephone": "+1-587-200-5649", "priceRange": "$$",
+       "logo": K.LOGO_MARK, "email": F.EMAIL, "telephone": "+1-587-200-5649", "priceRange": "$$",
        "founder": {"@type": "Person", "name": "Matthew McGuire", "url": K.SITE + "about"},
        "address": {"@type": "PostalAddress", "addressLocality": "Edmonton", "addressRegion": "AB", "addressCountry": "CA"},
        "areaServed": K.areas()}
@@ -484,9 +484,7 @@ def client():
 <meta name="description" content="Your Northern Peak Systems subscription is confirmed. Here's what happens next.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<link rel="icon" href="favicon.ico?v=3" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=3">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
+{chr(10).join(K.ICONS)}
 <meta name="theme-color" content="#111617">
 <link rel="stylesheet" href="css/site.css">
 {K.COUNTERS}

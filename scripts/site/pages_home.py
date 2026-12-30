@@ -10,7 +10,7 @@ def money(name):
 
 
 ORG = {"@type": ["ProfessionalService", "LocalBusiness"], "@id": K.SITE + "#org", "name": F.BRAND, "url": K.SITE,
-       "logo": K.SITE + "favicon.png", "image": K.SITE + "favicon.png", "description": F.POSITIONING, "email": F.EMAIL,
+       "logo": K.LOGO_MARK, "image": K.LOGO_MARK, "description": F.POSITIONING, "email": F.EMAIL,
        "telephone": "+1-587-200-5649", "priceRange": "$$",
        "founder": {"@type": "Person", "name": "Matthew McGuire", "url": K.SITE + "about"},
        "makesOffer": K.offers(),

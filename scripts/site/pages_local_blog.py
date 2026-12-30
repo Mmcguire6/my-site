@@ -439,7 +439,7 @@ def write_post(p: dict, others: list) -> None:
                    more=(f'<p class="small">{K.esc(p["cta_small"])}</p>' if p.get("cta_small") else "") + K.link("All guides", "blog/"))
     post = {"@type": "BlogPosting", "@id": url + "#post", "headline": p["title"], "description": p["description"], "url": url,
             "datePublished": p["date"], "dateModified": p["modified"], "author": {"@type": "Organization", "name": F.BRAND, "url": K.SITE},
-            "publisher": {"@type": "Organization", "@id": org, "name": F.BRAND, "logo": {"@type": "ImageObject", "url": K.SITE + "favicon.png"}},
+            "publisher": {"@type": "Organization", "@id": org, "name": F.BRAND, "logo": {"@type": "ImageObject", "url": K.LOGO_MARK}},
             "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "image": {"@type": "ImageObject", "url": K.SITE + "img/og-image.jpg", "width": 1200, "height": 630},
             "articleSection": p.get("category", "Articles"), "keywords": p.get("keyword", ""), "inLanguage": "en-CA"}
     main = "\n".join(["", text, ask, more, last, ""]).replace("<p></p>", "")
