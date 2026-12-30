@@ -31,20 +31,19 @@
     <!-- paid -->
     <div data-state="ok" hidden>
       <p class="kind">Subscription confirmed</p>
-      <h1>You&rsquo;re in<span data-name></span>. <em>We take it from here.</em></h1>
+      <h1>You&rsquo;re all set<span data-name></span>. <em>Back to work.</em></h1>
       <p class="lede">Thanks for subscribing to <b data-plan>Northern Peak Systems</b>. Your receipt is on its way from Stripe, our payment processor.</p>
       <dl class="cu-plan">
         <div><dt>Your plan</dt><dd data-plan>&nbsp;</dd></div>
-        <div><dt>Price</dt><dd><span data-amount></span> <small>CAD / month</small></dd></div>
+        <div><dt>Price</dt><dd><span data-amount></span> <small>CAD / <span data-per>month</span></small></dd></div>
       </dl>
       <h2>What happens next</h2>
       <ol class="steps down">
-        <li><i aria-hidden="true">1</i><div><h3>Watch your inbox</h3><p>We email you a short setup list as soon as we can: a few questions about your business and a place to share your logo and photos. If your plan comes with a login, those details come by email too.</p></div></li>
-        <li><i aria-hidden="true">2</i><div><h3>We build</h3><p>Our team builds your website and sets up your line. No technical work on your side.</p></div></li>
-        <li><i aria-hidden="true">3</i><div><h3>Review and launch</h3><p>We walk you through everything, make your changes, and go live.</p></div></li>
+        <li><i aria-hidden="true">1</i><div><h3>Carry on where you left off</h3><p>Your customers, your quotes and your jobs are all where you left them.</p></div></li>
+        <li><i aria-hidden="true">2</i><div><h3>Want a business number?</h3><p>With NPS Solo and NPS Complete, we get it working with you, and it rings the cell you already carry.</p></div></li>
+        <li><i aria-hidden="true">3</i><div><h3>Waiting for your website?</h3><p>With NPS Complete, we email you for your logo and photos, then build it with you. Nothing goes up until you've said yes.</p></div></li>
       </ol>
       <div class="acts"><a class="btn btn-gold" href="https://my.northernpeaksystems.ca/login">Sign in</a></div>
-      <p class="small">Use this once your sign-in details arrive.</p>
       <p class="cu-help">Questions in the meantime? Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a class="nb" href="tel:+15872005649">(587) 200-5649</a>. Replies come straight to our team.</p>
     </div>
 
@@ -52,7 +51,7 @@
     <div data-state="pending" hidden>
       <p class="kind">Payment processing</p>
       <h1>Almost there.</h1>
-      <p class="lede">Your bank is still clearing the payment. That can take a day or two. As soon as it clears we email your confirmation and your setup list. Nothing else to do right now.</p>
+      <p class="lede">Your bank is still clearing the payment. That can take a day or two. As soon as it clears, we email you. Nothing else to do right now.</p>
       <p class="cu-help">Questions? Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a class="nb" href="tel:+15872005649">(587) 200-5649</a>.</p>
     </div>
 
@@ -82,7 +81,7 @@
     <div data-state="unavailable" hidden>
       <p class="kind">One moment</p>
       <h1>We couldn&rsquo;t confirm your payment just now.</h1>
-      <p class="lede">If Stripe emailed you a receipt, your subscription went through and your welcome email is on its way. Try again in a minute, or get in touch and we&rsquo;ll check for you.</p>
+      <p class="lede">If Stripe emailed you a receipt, your payment went through. Try again in a minute, or get in touch and we&rsquo;ll check for you.</p>
       <div class="acts"><button type="button" class="btn btn-gold" data-retry>Try again</button></div>
       <p class="cu-help">Email <a href="mailto:matt@northernpeaksystems.ca">matt@northernpeaksystems.ca</a> or call <a class="nb" href="tel:+15872005649">(587) 200-5649</a>.</p>
     </div>
@@ -113,7 +112,8 @@
     var first=String(c.name||'').trim().split(/\s+/)[0]||'';
     $('[data-name]').textContent=first?', '+first:'';
     all('[data-plan]').forEach(function(el){el.textContent=c.plan_label||'Northern Peak Systems';});
-    $('[data-amount]').textContent=amount!=null?'$'+String(Math.round(amount)):'';
+    $('[data-amount]').textContent=amount!=null?'$'+Math.round(amount).toLocaleString('en-CA'):'';
+    $('[data-per]').textContent=[690,1470,2470].indexOf(Math.round(amount))<0?'month':'year';
     show('ok');
   }
 

@@ -1,79 +1,78 @@
-# You fill in a short list. *We do the setup.*
+# It starts with a free demo. *Then we get you set up.*
 
-> Pick a plan, or see a free 15-minute demo first. You fill in a short list. We set up your line and build your website with you.
+> See it on a free 15-minute demo and price your first job in an evening. Add a business number with NPS Solo, or a website with NPS Complete, when you want one.
 
 Northern Peak Systems · https://northernpeaksystems.ca/how · Plain-text copy of the page · Updated 2026-12-29
 
 ---
 
-Pick a plan, or book a free demo first. We set up your line and build your website with you.
+See NPS on a job like yours. Then price your first one, and add a business number or a website when you want one.
 
-14 days free. No setup fee. Cancel any time.
+First 14 days free. No setup fee. No contract.
 
-## Five steps *to your line going live.*
+## Start small. *Add the rest when you want it.*
 
-You do the short list. We do the rest with you.
+With NPS Lite you're done after step three.
 
-1. **Pick a plan, $0 today.** Choose NPS Essentials or NPS Solo and save a card. Nothing is charged. Want to see it first? [Book a free 15-minute demo](https://northernpeaksystems.ca/book) over Google Meet (a video call, on your phone or computer). [**NPS Essentials** $147 CAD a month](https://northernpeaksystems.ca/essentials) [**NPS Solo** $247 CAD a month](https://northernpeaksystems.ca/solo)
-2. **Tell us about the business.** A short list, from your phone: your details, your hours, your services and your Google listing. For your website, send us your logo and photos.
-  - Your details
-  - Your hours
-  - Your services
-  - Your Google listing
-  - Your logo and photos
+1. · In every plan **See it first.** [Book a free 15-minute demo](https://northernpeaksystems.ca/book) over Google Meet. If you like it, we get you set up from there.
+  - Your email
+  - Your trade
+  - Your cell
+  - Your province
 
-· In NPS Solo **On Solo, bring these too**
+**That's all we need to start.** The rest can wait until you need it.
 
-  - Your price list
-  - Your GST number
-  - The email or mobile your customers send e-transfers to
-
-Get your first estimates ready while we set you up.
-
-3. **We set it up with you.** You say yes to your local business number. We set up the texts your customers get and build your website, then walk you through it and make your changes. Example website
-4. **Your office line goes live.** That's the local business number we set up for you. It rings your cell. Going live is day 1 of your 14 free days.
-5. **Try it with a friend's phone.** Once your line is live, have a friend ring it and don't pick up. You'll see the text they get and their reply on your phone.
+2. **Set it up in an evening.** Add your prices, your logo and how your customers pay you. Then write your first estimate.
+3. **Send your first estimate.** We take a quick look at your business, then your emails start going out. Your customer opens the price and says yes on their phone.
+4. · From NPS Solo **Want your missed calls handled? Add a number.** You get a local business number that rings your cell and texts back the new callers you miss. We get it working with you.
 
 > Your text: Hey, it's Mike with Copperlark Plumbing. Sorry I missed your call. What can I help you with?  
 > Their text: We want to add a bathroom in the basement. Can I send you a picture?  
 
-## What do I have *on day one?*
+5. · In NPS Complete **Want your website handled? We build it.** Send us your logo and a few photos. We do the building, and nothing goes up until you've said yes. Example website
 
-NPS Essentials is $147 CAD a month. NPS Solo is $247 CAD a month.
+## What you can do *the first evening*
 
-*In both plans*
+*In every plan*
 
-- **New callers hear from you anyway:** A text in your name when you can't pick up.
-- **The follow-ups go out for you:** Up to three texts in your name over 10 days, and they stop when your customer answers.
-- **One tap when the job's done:** Your customer gets your Google link.
-- **Calls, texts and website messages in one list:** On your phone or computer.
-- **A local number that rings your cell:** You keep the number you have.
-- **A website built for you:** We build it, keep it running and make your changes.
-- **Our team is there after setup:** Reply to any of our emails.
+- **Price a job:** From your own price list, with your logo on it.
+- **Bring your customers with you:** Your open quotes too.
+- **Fill your calendar:** Your day, your week or your month.
+- **Open your first job:** Its address, notes and photos in one place.
+- **Get an invoice ready:** Your e-transfer details are on it.
+- **See your month:** What came in, and what's still coming.
 
-*In NPS Solo*
+[Everything NPS does](https://northernpeaksystems.ca/features/)
 
-### Estimates and invoices from your phone
+### Your week, on your phone
 
-They say yes on theirs, and you see who still owes you.
+Every visit, and who it's for.
+
+## Your first *14 days*
+
+- **Free, on every plan.** Your 14 free days don't start until NPS can work for you.
+- **When do they start?** With NPS Lite, that's when your emails can go out. With NPS Solo or NPS Complete, it's when your business number works.
+- **Like it? Keep going.** Add a card when you want to keep going. We email you before your first charge, with the amount and the date.
+- **Not for you? Do nothing.** You pay nothing. For 90 days you can still read everything and download your records.
+
+## Three plans. *No surprises.*
+
+- **No setup fee.** NPS Lite is $69 CAD a month. NPS Solo is $147 CAD a month. NPS Complete is $247 CAD a month.
+- **No contract.** Cancel any time. Stay because it works.
+- **One team.** The people who help you start are the people who answer your emails.
+
+[Compare plans](https://northernpeaksystems.ca/pricing#plans)
 
 ## What happens *on the free demo?*
 
-- **See one job, step by step.** A free 15-minute demo over Google Meet, from the first call to what the job left you.
-- **Ask us anything.** We show you which plan fits.
+We take one job from the first call to what it left you, in 15 minutes over Google Meet.
 
-## Two plans. *No surprises.*
-
-- **No setup fee.** NPS Essentials is $147 CAD a month. NPS Solo is $247 CAD a month.
-- **No contract.** Cancel any time. Stay because it works.
-- **One team.** The people who set you up are the people who answer your emails.
-
-[Compare plans](https://northernpeaksystems.ca/pricing#plans)
+Ask us anything, and we'll show you which plan fits.
 
 ## Questions first? *Ask us.*
 
 Book a free demo, or read the short answers.
 
-14 days free. No setup fee. Cancel any time.
+First 14 days free. No setup fee. No contract.
 
 [Read the short answers](https://northernpeaksystems.ca/faq)

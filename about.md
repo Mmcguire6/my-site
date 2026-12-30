@@ -6,9 +6,9 @@ Northern Peak Systems · https://northernpeaksystems.ca/about · Plain-text copy
 
 ---
 
-Northern Peak Systems (NPS) is field service software for Canadian trades, built for the person who does the work and runs the business. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan. Based in Edmonton, Alberta.
+Northern Peak Systems (NPS) is field service software for Canadian trades, built for the person who does the work and runs the business. Based in Edmonton, Alberta.
 
-14 days free. No setup fee. Cancel any time.
+First 14 days free. No setup fee. No contract.
 
 ## You did the work. *The money slips away between the call and the cheque.*
 
@@ -17,41 +17,42 @@ Northern Peak Systems (NPS) is field service software for Canadian trades, built
 - The hour you forgot to bill.
 - The invoice you meant to send on Sunday.
 
-So we built two plans.
+So we built three plans.
 
-NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking.
+For the owner whose office is the truck and the phone in their pocket. NPS Lite quotes, books and invoices by email. NPS Solo adds a business number that texts back the callers you miss. NPS Complete adds a website we build and look after.
 
 [Compare plans](https://northernpeaksystems.ca/pricing#plans)
 
 ## What you get
 
-### In both plans
-
-- [**Missed-call text-back** NPS texts new callers back and sums up what they need.](https://northernpeaksystems.ca/features/missed-call-text-back)
-- [**Quote follow-ups** NPS checks in on your quotes, so you don't have to chase.](https://northernpeaksystems.ca/features/lead-follow-up)
-- [**Google review requests** Tap "Job done" and your customer gets your Google link.](https://northernpeaksystems.ca/features/review-automation)
-- [**Managed website** We build it and look after it.](https://northernpeaksystems.ca/features/website)
-
-### In NPS Solo
+### In every plan
 
 - [**Estimates and online approvals** Your customer reads the price and says yes on their phone.](https://northernpeaksystems.ca/features/estimates)
-- [**Scheduling and visit reminders** Book the visit. They get a reminder before you come.](https://northernpeaksystems.ca/features/crm-and-booking)
+- [**Scheduling and visit reminders** Book the visit. They get a reminder the evening before.](https://northernpeaksystems.ca/features/crm-and-booking)
 - [**Invoices and payment tracking** Send the invoice. See who still owes you.](https://northernpeaksystems.ca/features/invoices)
-- [**Job profit** What you billed, less your costs and your time.](https://northernpeaksystems.ca/features/invoices#what-it-made)
+- [**Quote follow-ups** NPS checks in on your quotes, so you don't have to chase.](https://northernpeaksystems.ca/features/lead-follow-up)
+- [**Google review requests** Your customer gets your Google link once the job is paid.](https://northernpeaksystems.ca/features/review-automation)
 
-## Five steps, *and we do the hard ones.*
+### From NPS Solo
 
-1. **Pick a plan, $0 today.**
-2. **Tell us about the business.**
-3. **We set it up with you.**
-4. **Your office line goes live.**
-5. **Try it with a friend's phone.**
+- [**Missed-call text-back** NPS texts new callers back and sums up what they need.](https://northernpeaksystems.ca/features/missed-call-text-back)
+- [**Job profit** What you billed, less your costs and your time.](https://northernpeaksystems.ca/features/job-profit)
+
+### In NPS Complete
+
+- [**Managed website** We build it and look after it.](https://northernpeaksystems.ca/features/website)
+
+[Everything NPS does](https://northernpeaksystems.ca/features/)
+
+## Five steps, *and you can stop at three.*
+
+1. **See it first.**
+2. **Set it up in an evening.**
+3. **Send your first estimate.**
+4. **Want your missed calls handled? Add a number.**
+5. **Want your website handled? We build it.**
 
 [How it starts, step by step](https://northernpeaksystems.ca/how)
-
-## Why we built *Northern Peak Systems.*
-
-We build for the owner whose office is the truck and the phone in their pocket.
 
 ## What we believe
 
@@ -63,7 +64,7 @@ The quote, the review, the unpaid invoice. You have enough to remember.
 
 Paperwork should fit in the minute before you drive off.
 
-*In NPS Solo*
+*From NPS Solo*
 
 ### You should know what a job made you.
 
@@ -77,4 +78,4 @@ No contract. Your web address, your words, your photos and your customer list go
 
 Book a free demo and we'll show you which plan fits.
 
-14 days free. No setup fee. Cancel any time.
+First 14 days free. No setup fee. No contract.

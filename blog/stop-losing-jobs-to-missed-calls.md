@@ -19,7 +19,7 @@ You're not missing calls because you're careless. You're missing them because yo
 - **Your hands are full.** Loud site, gloves on, halfway through a repair. The time a customer calls is often the time you can't talk.
 - **Everyone calls at once.** A storm rolls through, ten roofs need looking at, and the calls stack up faster than one person can answer.
 
-That's the reality of running a trade. What matters is what happens to the call you miss. With a text-back in place, a new caller hears from you: *"Sorry I missed your call. What can I help you with?"* Some callers who won't leave a voicemail will answer a text. That's what our [missed-call text-back](https://northernpeaksystems.ca/features/missed-call-text-back) does, on both plans.
+That's the reality of running a trade. What matters is what happens to the call you miss. With a text-back in place, a new caller hears from you: *"Sorry I missed your call. What can I help you with?"* Some callers who won't leave a voicemail will answer a text. That's what our [missed-call text-back](https://northernpeaksystems.ca/features/missed-call-text-back) does, from NPS Solo up.
 
 ## How can service businesses book jobs after a missed phone call?
 
@@ -54,7 +54,7 @@ The five that work without new hires are a text-back, a 5-minute callback habit,
 4. **Follow-up on callers who go quiet.** If someone doesn't reply, a couple of friendly follow-ups keep you in the running. The same idea works for quotes; see [quote follow-ups](https://northernpeaksystems.ca/features/lead-follow-up).
 5. **Track your missed calls.** If you don't know how many calls you miss, you can't see what they cost. A simple count by day and time shows you the size of the leak.
 
-Text-back and follow-up are both in NPS Essentials and in NPS Solo (see [pricing](https://northernpeaksystems.ca/pricing)).
+Text-back and follow-up both come with [NPS Solo](https://northernpeaksystems.ca/solo). You can compare all three plans on the [pricing page](https://northernpeaksystems.ca/pricing).
 
 ## Why doesn't voicemail catch these jobs?
 
@@ -68,7 +68,7 @@ Do the math on your own business: take what an average job is worth to you and m
 
 ## How Northern Peak Systems handles missed calls
 
-Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan. When a new caller can't reach you, they get a text asking what they need, and their answer comes to your phone. [Compare plans](https://northernpeaksystems.ca/pricing#plans), or see [how missed-call text-back works](https://northernpeaksystems.ca/features/missed-call-text-back).
+Northern Peak Systems (NPS) makes field service software for Canadian tradespeople who run their own businesses. With NPS Solo, a new caller who can't reach you gets a text asking what they need, and their answer comes to your phone. Your estimates, visits and invoices are on the same phone, and so is [what each job made you](https://northernpeaksystems.ca/features/job-profit). [Compare plans](https://northernpeaksystems.ca/pricing#plans), or see [how missed-call text-back works](https://northernpeaksystems.ca/features/missed-call-text-back).
 
 A good website brings the lead to your door (that's [half the job](https://northernpeaksystems.ca/blog/contractor-website-not-getting-leads)). Answering the call is the other half. Do both, and the leads you work hard to earn turn into work.
 
@@ -98,4 +98,4 @@ Yes. Any trade that gets new work by phone can use it, because the text goes to 
 
 ### How much does missed-call text-back cost?
 
-Missed-call text-back is in [both of our plans](https://northernpeaksystems.ca/pricing#plans): NPS Essentials at $147 CAD a month and NPS Solo at $247 CAD a month, with no setup fee and no contract. Both also cover quote follow-ups, review requests, a local business number and a website.
+Missed-call text-back comes with [NPS Solo](https://northernpeaksystems.ca/solo) at $147 CAD a month, with no setup fee and no contract. The local business number is part of it, and so are your estimates, visits, invoices, quote follow-ups and review requests. NPS Complete, at $247 CAD a month, adds a website we build and look after.

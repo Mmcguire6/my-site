@@ -891,13 +891,13 @@
 # demo when it isn't. force: nothing reaches netlify/functions/checkout.js, which stays as dead code.
 [[redirects]]
   from = "/api/checkout"
-  to = "/pricing#plans"
+  to = "/book"
   status = 302
   force = true
 
 [[redirects]]
   from = "/start/*"
-  to = "/pricing#plans"
+  to = "/book"
   status = 302
   force = true
 
@@ -964,6 +964,12 @@
   force = true
 
 [[redirects]]
+  from = "/complete.html"
+  to = "/complete"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/contact.html"
   to = "/contact"
   status = 301
@@ -988,8 +994,20 @@
   force = true
 
 [[redirects]]
+  from = "/features/index.html"
+  to = "/features/"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/features/invoices.html"
   to = "/features/invoices"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/features/job-profit.html"
+  to = "/features/job-profit"
   status = 301
   force = true
 
@@ -1038,6 +1056,12 @@
 [[redirects]]
   from = "/index.html"
   to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/lite.html"
+  to = "/lite"
   status = 301
   force = true
 
@@ -1229,6 +1253,12 @@
 
 [[headers]]
   for = "/features/job-profit.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/features/review-automation.md"
   [headers.values]
     Content-Type = "text/markdown; charset=utf-8"
     X-Robots-Tag = "noindex"

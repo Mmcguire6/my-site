@@ -1,6 +1,6 @@
 # Can't pick up? *New callers get a text back from you.*
 
-> Can't pick up? New callers get a text from your business asking what they need, and their answer comes to your phone. In both plans, from $147 CAD a month.
+> Can't pick up? New callers get a text from your business asking what they need, and you see it summed up on your phone. In NPS Solo, $147 CAD a month.
 
 Northern Peak Systems · https://northernpeaksystems.ca/features/missed-call-text-back · Plain-text copy of the page · Updated 2026-12-29
 
@@ -12,9 +12,9 @@ You're under a sink and somebody new calls. The text asks what they need, in you
 - Their answer on your phone
 - You keep the number you have
 
-14 days free. No setup fee. Cancel any time.
+First 14 days free. No setup fee. No contract.
 
-In both plans from Northern Peak Systems (NPS)
+In NPS Solo and NPS Complete, from Northern Peak Systems (NPS)
 
 ## How does missed-call text-back work?
 
@@ -22,7 +22,7 @@ When a new caller can't reach you, they get a text from your business asking wha
 
 1. **You can't pick up.** They hear a voicemail greeting in your business's name.
 2. **They get a text.** It's in your name, and it asks what they need.
-3. **They tell you.** What they need, where, and how urgent, in their own words. They can send a photo too.
+3. **They tell you.** What they need, where, and how urgent, in their own words.
 4. **You call back ready.** You already know what the job is.
 
 You miss the call…
@@ -33,17 +33,23 @@ You miss the call…
 
 …they hear from you anyway.
 
-## The flood *stands out*
+## The call you missed, *summed up*
 
-Somebody with a flood, a burst pipe or no heat gets the same text. Their answer reaches you marked urgent, and we tell you again after 10 minutes if you haven't looked.
+### Know the job before you call back
+
+What they need, where, and if it can't wait.
+
+### The flood stands out
+
+It's marked urgent, and we tell you again after 10 minutes if you haven't looked.
 
 ## You hear about *every call you miss.*
 
-Voicemails, texts and hidden numbers too. Whoever is waiting on you stays at the top of your list until you answer.
+Calls, texts and voicemails in one inbox. Whoever is waiting on you stays at the top until you answer.
 
 - Play the voicemail on your phone
+- They can send a photo of the problem
 - Text back from your phone or computer
-- Calls, texts and photos with one customer, together
 
 ## of calls to home services businesses go unanswered
 
@@ -54,8 +60,8 @@ You're not the only one under a sink.
 ## What changes *for you*
 
 - **New callers hear from you anyway.** Even at 2 a.m.
-- **You call back ready.** You know what they need and where.
 - **You're not checking all day.** Your phone tells you when somebody needs you.
+- **Mum calls? Just Mum.** Tap "Not a customer" and she never gets a text.
 
 [Read: how to stop losing jobs to missed calls](https://northernpeaksystems.ca/blog/stop-losing-jobs-to-missed-calls) [Answering service vs text-back](https://northernpeaksystems.ca/compare/answering-service-vs-missed-call-text-back)
 
@@ -71,13 +77,13 @@ It says who you are and asks what they need. For example: "Hey, it's Mike with C
 
 Yes. Tell us how you talk, and we change the words for you.
 
-### What if the customer replies?
-
-It comes to your phone, and you text back or call. The call, the texts and any photos stay together.
-
 ### Do I need to answer the texts myself?
 
-The first one goes for you. After that it's you, from your phone or a computer.
+The first one goes for you. After that it's you, by text or by calling back, from your phone or a computer.
+
+### What about family and friends?
+
+They get your voicemail, like always, once you've tapped "Not a customer" on their number. Changed your mind? One tap undoes it.
 
 ### Does everyone who calls get a text?
 
@@ -87,10 +93,18 @@ New callers on a mobile do. People you already know get your voicemail instead. 
 
 If a caller writes back about a flood, a burst pipe or no heat, it reaches you marked urgent, and we tell you again after 10 minutes if you haven't looked.
 
+### Do I need a new phone number?
+
+Not with NPS Lite. With NPS Solo you get a dedicated local business number for calls and texts, and you keep your existing phone number. The new one rings your own cell, and new callers you miss get a text.
+
+### How long until my business number works?
+
+We set it up with you, and the timing depends on the phone companies, who check each new number first. We ask for a card before we order your number, and nothing is charged that day. Your 14 free days start when it works.
+
 ## See what your callers *would get.*
 
-Book a free demo and we'll show you on the screen. It's in both plans: NPS Essentials is $147 CAD a month, NPS Solo is $247 CAD a month.
+Book a free demo and we'll show you on the screen. It starts with NPS Solo, $147 CAD a month.
 
-14 days free. No setup fee. Cancel any time.
+First 14 days free. No setup fee. No contract.
 
-[Questions first? Read the short answers.](https://northernpeaksystems.ca/faq)
+[Everything in NPS Solo](https://northernpeaksystems.ca/solo)

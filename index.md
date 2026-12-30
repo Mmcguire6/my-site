@@ -8,31 +8,27 @@ Northern Peak Systems · https://northernpeaksystems.ca · Plain-text copy of th
 
 Everything you need to win more work, manage your jobs and grow your trades business.
 
-- 14-day free trial
+- First 14 days free
 - No setup fee
-- Cancel any time
+- No contract
 
-**Essentials $147 CAD a month · Solo $247 CAD a month**
+**Plans from $69 CAD a month**
 
 ## From a missed call to a finished job
 
 See how NPS keeps customers in the loop while you're on the tools.
 
-Included in both plans
+From NPS Solo
 
 ### Recover missed calls
 
 NPS texts new callers back when you can't pick up.
 
-### Follow up on quotes
+### Track job costs
 
-NPS checks in for you, and stops when they reply.
+Compare what you billed with the job costs you recorded.
 
-### Ask for reviews
-
-Send your Google review link while the job is still fresh.
-
-Added with NPS Solo
+In every plan
 
 ### Quote and book jobs
 
@@ -42,60 +38,84 @@ Send a quote for approval, then put the job on your calendar.
 
 Send the invoice before you start the truck.
 
-### Track job costs
+### Follow up on quotes
 
-Compare what you billed with the job costs you recorded.
+NPS checks in for you, so you don't have to.
+
+### Ask for reviews
+
+They get your Google review link once the job is paid.
+
+### And everything else
+
+Photos on the estimate. This month's money. And with NPS Solo, one text writes down the job you just finished.
 
 ## Which plan fits the way you work?
 
-Both plans include a local business number, a customer inbox and a website we build and manage.
+Each plan has everything in the one before it.
 
-### NPS Essentials
+### NPS Lite
 
-Keep quoting the way you do now.
+Quote, book and get paid.
 
-$147/month CAD, or $1,470 CAD a year
+$69/month CAD, or $690 CAD a year, paid up front
 
-Write quotes and invoices in the tools you already use. Mark a quote as sent in NPS to start automatic follow-ups.
+Everything goes to your customer by email.
 
-- Missed calls texted back and summed up
-- Quotes followed up for you
-- Google review requests after the job
+- Estimates they approve online
+- Your calendar, jobs and photos
+- Invoices, and who still owes you
+- Follow-ups and review requests
 
-[Explore Essentials](https://northernpeaksystems.ca/essentials)
+[See NPS Lite](https://northernpeaksystems.ca/lite)
 
 ### NPS Solo
 
-Quote, schedule and invoice in NPS.
+Win the calls you miss.
 
-$247/month CAD, or $2,470 CAD a year
+$147/month CAD, or $1,470 CAD a year, paid up front
 
-Everything in Essentials, plus the tools to build a quote, book the work and send the invoice from your phone.
+Everything in Lite, plus a business number that texts callers back.
 
-- Quotes your customer approves online
-- Your schedule, with visit reminders
-- Invoices, and who still owes you
+- Missed calls texted back and summed up
+- Calls, texts and voicemail in one inbox
+- Quotes, visits and invoices by text
 - What each job made you
 
-[Explore Solo](https://northernpeaksystems.ca/solo)
+[See NPS Solo](https://northernpeaksystems.ca/solo)
 
-14 days free. No setup fee. Cancel any time.
+### NPS Complete
+
+Have your website handled.
+
+$247/month CAD, or $2,470 CAD a year, paid up front
+
+Everything in Solo, plus a website our team builds and looks after.
+
+- A website built around your work
+- Changes made for you
+- Website requests straight to your inbox
+- Set up with you by our team
+
+[See NPS Complete](https://northernpeaksystems.ca/complete)
+
+First 14 days free. No setup fee. No contract.
 
 [See everything in each plan](https://northernpeaksystems.ca/pricing)
 
 ## Your website, built and managed for you.
 
-**Included with every plan.**
+**Included with NPS Complete.**
 
 We build your site and keep it up to date. When someone asks for a quote through your website, their request goes straight to your NPS inbox.
 
 [See example websites](https://northernpeaksystems.ca/features/website)
 
-## We'll set it up with you
+## Start with what you have
 
-1. **Tell us where your calls go.** We'll help set up your local business number and choose which phone rings.
-2. **Bring your customers and open quotes.** We'll help you import your contacts and choose which quotes need a follow-up.
-3. **See it work on your phone.** We'll test a missed call together so you can see the text your customer gets and where their reply lands.
+1. **Bring your customers and open quotes.** Add your contacts, and choose which quotes need a follow-up.
+2. **See it work on your phone.** Send yourself an estimate and see just what your customer gets.
+3. **Tell us where your calls go.** With NPS Solo, we set up your business number with you. With NPS Complete, our team sets it all up with you.
 
 [How it starts, step by step](https://northernpeaksystems.ca/how)
 
@@ -103,6 +123,6 @@ We build your site and keep it up to date. When someone asks for a quote through
 
 Bring an example of a job you do often. In 15 minutes over Google Meet (a video call, on your phone or computer), we'll show you what the customer sees and what lands on your phone.
 
-14 days free. No setup fee. Cancel any time.
+First 14 days free. No setup fee. No contract.
 
 [Questions first? Read the short answers.](https://northernpeaksystems.ca/faq)

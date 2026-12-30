@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Service Areas: Edmonton-Based, Eight Provinces</title>
-<meta name="description" content="Based in Edmonton. Two plans in eight provinces: NPS Essentials, $147 CAD a month, and NPS Solo, $247 CAD. Pages for five Edmonton-area cities.">
+<title>Service Areas Around Edmonton, Alberta | Northern Peak Systems</title>
+<meta name="description" content="Based in Edmonton, Alberta. Built for Canadian trades. Three plans, from $69 CAD a month, and pages for Edmonton, St. Albert, Sherwood Park, Spruce Grove and Leduc.">
 <link rel="icon" href="favicon.ico?v=3" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=3">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
@@ -13,8 +13,8 @@
 <link rel="alternate" type="text/markdown" href="https://northernpeaksystems.ca/locations.md">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://northernpeaksystems.ca/locations">
-<meta property="og:title" content="Service Areas: Edmonton-Based, Eight Provinces">
-<meta property="og:description" content="Based in Edmonton. Two plans in eight provinces: NPS Essentials, $147 CAD a month, and NPS Solo, $247 CAD. Pages for five Edmonton-area cities.">
+<meta property="og:title" content="Service Areas Around Edmonton, Alberta | Northern Peak Systems">
+<meta property="og:description" content="Based in Edmonton, Alberta. Built for Canadian trades. Three plans, from $69 CAD a month, and pages for Edmonton, St. Albert, Sherwood Park, Spruce Grove and Leduc.">
 <meta property="og:site_name" content="Northern Peak Systems">
 <meta property="og:image" content="https://northernpeaksystems.ca/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -29,52 +29,79 @@
   "@graph": [
     {
       "@type": "Service",
-      "@id": "https://northernpeaksystems.ca/locations#essentials",
-      "name": "NPS Essentials",
-      "serviceType": "Missed-call text-back, quote follow-up, review requests and websites for trades",
-      "description": "New callers you miss get a text back, quotes get followed up, happy customers get asked for a Google review, and a website is built and looked after for you.",
+      "@id": "https://northernpeaksystems.ca/locations#lite",
+      "name": "NPS Lite",
+      "serviceType": "Estimates, scheduling, jobs and invoicing for trades",
+      "description": "Estimates customers approve online, a schedule, jobs, invoices, follow-ups and review requests, all by email.",
       "provider": {
         "@id": "https://northernpeaksystems.ca/#org"
       },
       "areaServed": [
         {
-          "@type": "AdministrativeArea",
-          "name": "British Columbia"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Alberta"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Saskatchewan"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Manitoba"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Ontario"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "New Brunswick"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Nova Scotia"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Prince Edward Island"
+          "@type": "City",
+          "name": "Edmonton"
         }
       ],
       "url": "https://northernpeaksystems.ca/locations",
       "offers": [
         {
           "@type": "Offer",
-          "name": "NPS Essentials, monthly",
+          "name": "NPS Lite, monthly",
+          "price": "69",
+          "priceCurrency": "CAD",
+          "url": "https://northernpeaksystems.ca/locations",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "69",
+            "priceCurrency": "CAD",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": "1",
+              "unitCode": "MON"
+            }
+          },
+          "description": "$69 CAD a month, month to month. No setup fee, no contract. First 14 days free."
+        },
+        {
+          "@type": "Offer",
+          "name": "NPS Lite, yearly",
+          "price": "690",
+          "priceCurrency": "CAD",
+          "url": "https://northernpeaksystems.ca/locations",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "690",
+            "priceCurrency": "CAD",
+            "referenceQuantity": {
+              "@type": "QuantitativeValue",
+              "value": "1",
+              "unitCode": "ANN"
+            }
+          },
+          "description": "$690 CAD for the year, paid up front: ten months' price for twelve, two months free. No setup fee. First 14 days free."
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://northernpeaksystems.ca/locations#solo",
+      "name": "NPS Solo",
+      "serviceType": "Business number, missed-call text-back, estimates, scheduling and invoicing for trades",
+      "description": "Everything in NPS Lite, plus a local business number that texts back the callers you miss, one inbox, texting and what each job made you.",
+      "provider": {
+        "@id": "https://northernpeaksystems.ca/#org"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Edmonton"
+        }
+      ],
+      "url": "https://northernpeaksystems.ca/locations",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "NPS Solo, monthly",
           "price": "147",
           "priceCurrency": "CAD",
           "url": "https://northernpeaksystems.ca/locations",
@@ -88,11 +115,11 @@
               "unitCode": "MON"
             }
           },
-          "description": "$147 CAD a month, month to month. No setup fee, no contract. Nothing is charged until 14 days after your office line goes live."
+          "description": "$147 CAD a month, month to month. No setup fee, no contract. First 14 days free."
         },
         {
           "@type": "Offer",
-          "name": "NPS Essentials, yearly",
+          "name": "NPS Solo, yearly",
           "price": "1470",
           "priceCurrency": "CAD",
           "url": "https://northernpeaksystems.ca/locations",
@@ -106,58 +133,30 @@
               "unitCode": "ANN"
             }
           },
-          "description": "$1,470 CAD a year: ten months' price for twelve, two months free. No setup fee. Nothing is charged until 14 days after your office line goes live."
+          "description": "$1,470 CAD for the year, paid up front: ten months' price for twelve, two months free. No setup fee. First 14 days free."
         }
       ]
     },
     {
       "@type": "Service",
-      "@id": "https://northernpeaksystems.ca/locations#solo",
-      "name": "NPS Solo",
-      "serviceType": "Estimates, scheduling, jobs and invoicing for trades",
-      "description": "Everything in NPS Essentials, plus estimates customers approve online, scheduling, invoices and what each job made you.",
+      "@id": "https://northernpeaksystems.ca/locations#complete",
+      "name": "NPS Complete",
+      "serviceType": "Business number, field service software and a managed website for trades",
+      "description": "Everything in NPS Solo, plus a website our team builds and looks after, and setup done with you.",
       "provider": {
         "@id": "https://northernpeaksystems.ca/#org"
       },
       "areaServed": [
         {
-          "@type": "AdministrativeArea",
-          "name": "British Columbia"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Alberta"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Saskatchewan"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Manitoba"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Ontario"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "New Brunswick"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Nova Scotia"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Prince Edward Island"
+          "@type": "City",
+          "name": "Edmonton"
         }
       ],
       "url": "https://northernpeaksystems.ca/locations",
       "offers": [
         {
           "@type": "Offer",
-          "name": "NPS Solo, monthly",
+          "name": "NPS Complete, monthly",
           "price": "247",
           "priceCurrency": "CAD",
           "url": "https://northernpeaksystems.ca/locations",
@@ -171,11 +170,11 @@
               "unitCode": "MON"
             }
           },
-          "description": "$247 CAD a month, month to month. No setup fee, no contract. Nothing is charged until 14 days after your office line goes live."
+          "description": "$247 CAD a month, month to month. No setup fee, no contract. First 14 days free."
         },
         {
           "@type": "Offer",
-          "name": "NPS Solo, yearly",
+          "name": "NPS Complete, yearly",
           "price": "2470",
           "priceCurrency": "CAD",
           "url": "https://northernpeaksystems.ca/locations",
@@ -189,7 +188,7 @@
               "unitCode": "ANN"
             }
           },
-          "description": "$2,470 CAD a year: ten months' price for twelve, two months free. No setup fee. Nothing is charged until 14 days after your office line goes live."
+          "description": "$2,470 CAD for the year, paid up front: ten months' price for twelve, two months free. No setup fee. First 14 days free."
         }
       ]
     },
@@ -221,14 +220,14 @@
 <a href="/" class="brand" aria-label="Northern Peak Systems, home"><img src="img/nps-logo-white-notag.webp" alt="Northern Peak Systems" class="brand-logo" width="1432" height="312"></a>
 <nav class="nav-links" aria-label="Main">
 <div class="dd"><button type="button" aria-expanded="false">What you get <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="mega"><div class="wrap"><div class="mega-in mega-plans">
-<div><span class="in">In both plans</span><ul><li><a href="features/missed-call-text-back.html"><b>Missed-call text-back</b><span>NPS texts new callers back and sums up what they need.</span></a></li><li><a href="features/lead-follow-up.html"><b>Quote follow-ups</b><span>NPS checks in on your quotes, so you don't have to chase.</span></a></li><li><a href="features/review-automation.html"><b>Google review requests</b><span>Tap "Job done" and your customer gets your Google link.</span></a></li><li><a href="features/website.html"><b>Managed website</b><span>We build it and look after it.</span></a></li></ul><a class="link" href="essentials.html">Explore NPS Essentials, $147 CAD a month</a></div>
-<div><span class="in in-solo">In NPS Solo</span><ul><li><a href="features/estimates.html"><b>Estimates and online approvals</b><span>Your customer reads the price and says yes on their phone.</span></a></li><li><a href="features/crm-and-booking.html"><b>Scheduling and visit reminders</b><span>Book the visit. They get a reminder before you come.</span></a></li><li><a href="features/invoices.html"><b>Invoices and payment tracking</b><span>Send the invoice. See who still owes you.</span></a></li><li><a href="features/invoices.html#what-it-made"><b>Job profit</b><span>What you billed, less your costs and your time.</span></a></li></ul><a class="link" href="solo.html">Explore NPS Solo, $247 CAD a month</a></div>
-<figure class="app app-card" aria-label="Example: a $4,200 job with $2,006 left after its costs. In NPS Solo." role="img" style="align-self:start"><div class="app-pad"><b style="font-size:16px">Job profit</b></div>
-<div class="app-row"><span>Invoiced, before tax</span><span>$4,200.00</span></div><div class="app-row"><span>Parts and permit</span><span>$1,070.00</span></div><div class="app-row"><span>Concrete, gravel and a saw blade</span><span>$214.00</span></div><div class="app-row"><span>Your time, 14 h</span><span>$910.00</span></div><div class="app-row" style="font-size:18px"><b>Left</b><b>$2,006.00</b></div></figure></div></div></div></div>
-<div class="dd"><button type="button" aria-expanded="false">Trades <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="mega"><div class="wrap"><div class="mega-in mega-list"><div><p class="mega-h">Built for the owner who still does the work.</p><p>If you price the job, do the job and send the bill yourself, this was made for you.</p></div><ul><li><a href="trades/plumbing.html"><b>Plumbing</b><span>From the burst pipe to the paid invoice, with NPS Solo.</span></a></li><li><a href="trades/hvac.html"><b>HVAC</b><span>No heat gets marked urgent. The furnace quote gets followed up.</span></a></li><li><a href="trades/electrical.html"><b>Electrical</b><span>With NPS Solo, they approve the panel upgrade on their phone.</span></a></li><li><a href="trades/"><b>See all trades</b><span>If your customers call you and you send the bill, it works for you too.</span></a></li></ul></div></div></div></div>
+<div class="mp mp-lite"><a class="mp-top" href="lite.html"><b>NPS Lite</b><span>Quote, book and get paid.</span><i>$69 CAD a month</i></a><span class="in">In every plan</span><ul><li><a href="features/estimates.html"><b>Estimates and online approvals</b><span>Your customer reads the price and says yes on their phone.</span></a></li><li><a href="features/crm-and-booking.html"><b>Scheduling and visit reminders</b><span>Book the visit. They get a reminder the evening before.</span></a></li><li><a href="features/invoices.html"><b>Invoices and payment tracking</b><span>Send the invoice. See who still owes you.</span></a></li><li><a href="features/lead-follow-up.html"><b>Quote follow-ups</b><span>NPS checks in on your quotes, so you don't have to chase.</span></a></li><li><a href="features/review-automation.html"><b>Google review requests</b><span>Your customer gets your Google link once the job is paid.</span></a></li></ul></div>
+<div class="mp mp-solo"><a class="mp-top" href="solo.html"><b>NPS Solo</b><span>Win the calls you miss.</span><i>$147 CAD a month</i></a><span class="in in-solo">From NPS Solo</span><ul><li><a href="features/missed-call-text-back.html"><b>Missed-call text-back</b><span>NPS texts new callers back and sums up what they need.</span></a></li><li><a href="features/job-profit.html"><b>Job profit</b><span>What you billed, less your costs and your time.</span></a></li></ul></div>
+<div class="mp mp-complete"><a class="mp-top" href="complete.html"><b>NPS Complete</b><span>Have your website handled.</span><i>$247 CAD a month</i></a><span class="in in-complete">In NPS Complete</span><ul><li><a href="features/website.html"><b>Managed website</b><span>We build it and look after it.</span></a></li></ul></div>
+<p class="mp-all"><a class="link" href="features/">Everything NPS does</a><a class="link" href="pricing.html">Compare plans</a></p></div></div></div></div>
+<div class="dd"><button type="button" aria-expanded="false">Trades <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="mega"><div class="wrap"><div class="mega-in mega-list"><div><p class="mega-h">Built for the owner who still does the work.</p><p>If you price the job, do the job and send the bill yourself, this was made for you.</p></div><ul><li><a href="trades/plumbing.html"><b>Plumbing</b><span>From the burst pipe to the paid invoice.</span></a></li><li><a href="trades/hvac.html"><b>HVAC</b><span>No heat gets marked urgent. The furnace quote gets followed up.</span></a></li><li><a href="trades/electrical.html"><b>Electrical</b><span>They approve the panel upgrade on their phone.</span></a></li><li><a href="trades/"><b>See all trades</b><span>If your customers call you and you send the bill, it works for you too.</span></a></li></ul></div></div></div></div>
 <a href="pricing.html">Pricing</a>
-<div class="dd"><button type="button" aria-expanded="false">Guides <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="mega"><div class="wrap"><div class="mega-in mega-list"><div><p class="mega-h">Plain answers, no sales talk.</p><p>Missed calls, quotes, Google Maps and websites.</p></div><ul><li><a href="how-it-works.html"><b>How it works</b><span>Follow one job from the missed call to the Google review.</span></a></li><li><a href="how.html"><b>How it starts</b><span>A short list from you. We do the setup.</span></a></li><li><a href="blog/"><b>Articles</b><span>Short reads for owners.</span></a></li><li><a href="faq.html"><b>Questions</b><span>Straight answers before you spend a dollar.</span></a></li><li><a href="compare/answering-service-vs-missed-call-text-back.html"><b>Answering Service vs Text-Back</b><span>A fair side-by-side for small trades businesses.</span></a></li><li><a href="locations.html"><b>Where we work</b><span>Based in Edmonton, with both plans in eight provinces.</span></a></li></ul></div></div></div></div>
-<div class="dd"><button type="button" aria-expanded="false">About us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="mega"><div class="wrap"><div class="mega-in mega-list"><div><p class="mega-h">Built for the businesses that build everything else.</p><p>Northern Peak Systems (NPS) is field service software for Canadian trades, built for the person who does the work and runs the business. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan.</p></div><ul><li><a href="about.html"><b>About us</b><span>Who we are and why we built this.</span></a></li><li><a href="contact.html"><b>Contact us</b><span>Ask our team anything.</span></a></li></ul></div></div></div></div>
+<div class="dd"><button type="button" aria-expanded="false">Guides <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="mega"><div class="wrap"><div class="mega-in mega-list"><div><p class="mega-h">Plain answers, no sales talk.</p><p>Missed calls, quotes, Google Maps and websites.</p></div><ul><li><a href="how-it-works.html"><b>How it works</b><span>Follow one job from the missed call to the Google review.</span></a></li><li><a href="how.html"><b>How it starts</b><span>A free demo first. Then we get you set up.</span></a></li><li><a href="blog/"><b>Articles</b><span>Short reads for owners.</span></a></li><li><a href="faq.html"><b>Questions</b><span>Straight answers before you spend a dollar.</span></a></li><li><a href="compare/answering-service-vs-missed-call-text-back.html"><b>Answering Service vs Text-Back</b><span>A fair side-by-side for small trades businesses.</span></a></li><li><a href="locations.html"><b>Where we work</b><span>Based in Edmonton, Alberta. Built for Canadian trades.</span></a></li></ul></div></div></div></div>
+<div class="dd"><button type="button" aria-expanded="false">About us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="mega"><div class="wrap"><div class="mega-in mega-list"><div><p class="mega-h">Built for the businesses that build everything else.</p><p>Northern Peak Systems (NPS) is field service software for Canadian trades, built for the person who does the work and runs the business. NPS Lite quotes, books and invoices by email. NPS Solo adds a business number that texts back the callers you miss. NPS Complete adds a website we build and look after.</p></div><ul><li><a href="about.html"><b>About us</b><span>Who we are and why we built this.</span></a></li><li><a href="contact.html"><b>Contact us</b><span>Ask our team anything.</span></a></li></ul></div></div></div></div>
 </nav>
 <div class="nav-cta"><a class="plain" href="https://my.northernpeaksystems.ca/login"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="m10 17 5-5-5-5"/><path d="M15 12H3"/></svg>Sign in</a><a class="btn btn-gold btn-sm" href="book.html" data-cta-loc="nav">Book a free demo</a></div>
 <a class="btn btn-gold btn-sm nav-start" href="book.html" data-cta-loc="nav">Book a free demo</a>
@@ -238,30 +237,32 @@
 <div class="mnav" id="mnav" role="dialog" aria-modal="true" aria-label="Menu" inert>
 <div class="mnav-top"><img src="img/nps-logo-white-notag.webp" alt="" class="brand-logo" width="1432" height="312"><button class="burger" id="mclose" type="button" aria-label="Close the menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
 <nav aria-label="Menu">
-<a class="btn btn-gold" href="pricing.html#plans" data-cta-loc="mnav">Start your free trial</a>
-<p class="small">14 days free. No setup fee. Cancel any time.</p>
-<a class="btn btn-line" href="book.html" data-cta-loc="mnav">Book a free demo</a>
-<h2>The plans</h2><ul><li><a href="essentials.html">NPS Essentials</a></li><li><a href="solo.html">NPS Solo</a></li><li><a href="pricing.html">Pricing</a></li></ul>
-<h2>In both plans</h2><ul><li><a href="features/missed-call-text-back.html">Missed-call text-back</a></li><li><a href="features/lead-follow-up.html">Quote follow-ups</a></li><li><a href="features/review-automation.html">Google review requests</a></li><li><a href="features/website.html">Managed website</a></li></ul>
-<h2>In NPS Solo</h2><ul><li><a href="features/estimates.html">Estimates and online approvals</a></li><li><a href="features/crm-and-booking.html">Scheduling and visit reminders</a></li><li><a href="features/invoices.html">Invoices and payment tracking</a></li><li><a href="features/invoices.html#what-it-made">Job profit</a></li></ul>
+<a class="btn btn-gold" href="book.html" data-cta-loc="mnav">Book a free demo</a>
+<p class="small">First 14 days free. No setup fee. No contract.</p>
+
+<h2>The plans</h2><ul class="mnav-plans"><li><a href="lite.html"><b>NPS Lite</b><i>$69 CAD a month</i><span>Quote, book and get paid.</span></a></li><li><a href="solo.html"><b>NPS Solo</b><i>$147 CAD a month</i><span>Win the calls you miss.</span></a></li><li><a href="complete.html"><b>NPS Complete</b><i>$247 CAD a month</i><span>Have your website handled.</span></a></li></ul><ul><li><a href="pricing.html">Pricing</a></li><li><a href="features/">Everything NPS does</a></li></ul>
+<h2>In every plan</h2><ul><li><a href="features/estimates.html">Estimates and online approvals</a></li><li><a href="features/crm-and-booking.html">Scheduling and visit reminders</a></li><li><a href="features/invoices.html">Invoices and payment tracking</a></li><li><a href="features/lead-follow-up.html">Quote follow-ups</a></li><li><a href="features/review-automation.html">Google review requests</a></li></ul>
+<h2>From NPS Solo</h2><ul><li><a href="features/missed-call-text-back.html">Missed-call text-back</a></li><li><a href="features/job-profit.html">Job profit</a></li></ul>
+<h2>In NPS Complete</h2><ul><li><a href="features/website.html">Managed website</a></li></ul>
 <h2>More</h2><ul><li><a href="trades/">Trades</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="how.html">How it starts</a></li><li><a href="blog/">Guides</a></li><li><a href="about.html">About us</a></li><li><a href="contact.html">Contact</a></li><li><a class="signin" href="https://my.northernpeaksystems.ca/login"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="m10 17 5-5-5-5"/><path d="M15 12H3"/></svg>Sign in</a></li></ul>
 </nav></div>
 <main id="main">
-<section class="loc-hub sub with-pic"><div class="wrap sub-in"><div class="sub-txt"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page"><span>Where we work</span></li></ol></nav><p class="kind">Service areas · Northern Peak Systems (NPS)</p><h1>Based in Edmonton. <em>Working with trades in eight provinces.</em></h1><p class="lede">We're based in Edmonton, Alberta. Close to home that means Sherwood Park, St. Albert, Spruce Grove, Leduc, Beaumont, Fort Saskatchewan and Red Deer. Everything happens online and by phone.</p><div class="acts"><a class="btn btn-gold" href="pricing.html#plans" data-cta-loc="areas-top">Start your free trial</a><a class="btn btn-line" href="book.html" data-cta-loc="areas-top">Book a free demo</a></div><p class="small">14 days free. No setup fee. Cancel any time.</p><p class="small fineprint"><b><span class="loc-one">NPS Essentials $147 CAD a month ·</span> <span class="loc-one">NPS Solo $247 CAD a month</span></b></p></div><figure class="sub-pic"><div class="loc-map"><svg viewBox="0 0 68 76" aria-hidden="true"><circle cx="34" cy="28" r="11"/><circle cx="34" cy="28" r="22"/><circle cx="34" cy="28" r="33"/><circle cx="34" cy="28" r="44"/><path d="M30.4 62V69"/></svg><ul><li class="home below" style="left:50.0%;top:36.8%"><a href="locations/edmonton.html">Edmonton</a></li><li class="above" style="left:37.2%;top:24.6%"><a href="locations/st-albert.html">St. Albert</a></li><li class="above" style="left:69.3%;top:37.6%"><a href="locations/sherwood-park.html">Sherwood Park</a></li><li class="below start" style="left:10.4%;top:36.8%"><a href="locations/spruce-grove.html">Spruce Grove</a></li><li class="left" style="left:44.7%;top:78.8%"><a href="locations/leduc.html">Leduc</a></li><li class="right" style="left:57.6%;top:64.5%"><a href="#beaumont">Beaumont</a></li><li class="above" style="left:77.4%;top:12.4%"><a href="#fort-saskatchewan">Fort Saskatchewan</a></li><li class="far"><a href="#red-deer">Red Deer</a><span>about 1.5 hours south</span></li></ul></div></figure></div></section>
+<section class="loc-hub sub with-pic"><div class="wrap sub-in"><div class="sub-txt"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page"><span>Where we work</span></li></ol></nav><p class="kind">Service areas · Northern Peak Systems (NPS)</p><h1>Based in Edmonton. <em>Built for Canadian trades.</em></h1><p class="lede">We're based in Edmonton, Alberta. Close to home that means Sherwood Park, St. Albert, Spruce Grove, Leduc, Beaumont, Fort Saskatchewan and Red Deer. Everything happens online and by phone.</p><div class="acts"><a class="btn btn-gold" href="book.html" data-cta-loc="areas-top">Book a free demo</a></div><p class="small">First 14 days free. No setup fee. No contract.</p><p class="small fineprint"><b><span class="loc-one">NPS Lite $69 ·</span> <span class="loc-one">NPS Solo $147 ·</span> <span class="loc-one">NPS Complete $247 CAD a month</span></b></p></div><figure class="sub-pic"><div class="loc-map"><svg viewBox="0 0 68 76" aria-hidden="true"><circle cx="34" cy="28" r="11"/><circle cx="34" cy="28" r="22"/><circle cx="34" cy="28" r="33"/><circle cx="34" cy="28" r="44"/><path d="M30.4 62V69"/></svg><ul><li class="home below" style="left:50.0%;top:36.8%"><a href="locations/edmonton.html">Edmonton</a></li><li class="above" style="left:37.2%;top:24.6%"><a href="locations/st-albert.html">St. Albert</a></li><li class="above" style="left:69.3%;top:37.6%"><a href="locations/sherwood-park.html">Sherwood Park</a></li><li class="below start" style="left:10.4%;top:36.8%"><a href="locations/spruce-grove.html">Spruce Grove</a></li><li class="left" style="left:44.7%;top:78.8%"><a href="locations/leduc.html">Leduc</a></li><li class="right" style="left:57.6%;top:64.5%"><a href="#beaumont">Beaumont</a></li><li class="above" style="left:77.4%;top:12.4%"><a href="#fort-saskatchewan">Fort Saskatchewan</a></li><li class="far"><a href="#red-deer">Red Deer</a><span>about 1.5 hours south</span></li></ul></div></figure></div></section>
 <section class="sec" id="ab" aria-labelledby="h-ab"><div class="wrap"><h2 id="h-ab">Cities with their own page</h2><ul class="loc-cities"><li class="edmonton"><img src="img/site/contractor.webp" alt="" loading="lazy" width="960" height="640"><div><h3>Edmonton</h3><p>Home base. Floods, deep freezes and a building boom keep the phone ringing.</p><a class="link" href="locations/edmonton.html">Trades in Edmonton</a></div></li><li class="st-albert"><img src="img/site/trade-plumbing.webp" alt="" loading="lazy" width="552" height="345"><div><h3>St. Albert</h3><p>A city of homeowners, in a lot of older houses.</p><a class="link" href="locations/st-albert.html">Trades in St. Albert</a></div></li><li class="sherwood-park"><img src="img/site/trade-hvac.webp" alt="" loading="lazy" width="552" height="345"><div><h3>Sherwood Park</h3><p>Homes in town, rural county properties and the industrial areas.</p><a class="link" href="locations/sherwood-park.html">Trades in Sherwood Park</a></div></li><li class="spruce-grove"><img src="img/site/trade-concrete.webp" alt="" loading="lazy" width="552" height="345"><div><h3>Spruce Grove</h3><p>Spread-out work across Spruce Grove, Stony Plain and Parkland County.</p><a class="link" href="locations/spruce-grove.html">Trades in Spruce Grove</a></div></li><li class="leduc"><img src="img/site/trade-carpentry.webp" alt="" loading="lazy" width="552" height="345"><div><h3>Leduc</h3><p>The airport, Nisku and the corridor south of Edmonton.</p><a class="link" href="locations/leduc.html">Trades in Leduc</a></div></li></ul></div></section>
-<section class="sec grey" id="in-the-service-area" aria-labelledby="h-in-the-service-area"><div class="wrap"><h2 id="h-in-the-service-area">Also in the service area</h2><p class="lede">Three more cities we work in.</p><div class="loc-towns"><article id="red-deer"><div><h3>Red Deer</h3><p class="loc-far">About 1.5 hours south of Edmonton</p></div><p class="loc-say">Red Deer trades drive a long way, from Olds to Lacombe. New callers you miss on the road get a text back, and your quotes get followed up. With NPS Solo the invoice is sent before you drive home. We do it all online: a free 15-minute demo over Google Meet, then a short list. Nobody has to drive Highway 2.</p><ul class="loc-nums small-nums"><li><b>100,844</b><p>people in Red Deer at the 2021 Census; the province estimates 115,409 for 2025</p><p class="loc-src">Sources: <a href="https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&amp;DGUIDlist=2021A00054808011&amp;GENDERlist=1&amp;STATISTIClist=1&amp;HEADERlist=0">Statistics Canada, 2021 Census Profile: Red Deer</a> · <a href="https://regionaldashboard.alberta.ca/region/red-deer/population/">Government of Alberta, Regional Dashboard: Red Deer</a></p></li><li><b>34%</b><p>of Red Deer's homes were built in 1980 or earlier</p><p class="loc-src">Source: <a href="https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&amp;DGUIDlist=2021A00054808011&amp;GENDERlist=1&amp;STATISTIClist=1&amp;HEADERlist=0">Statistics Canada, 2021 Census Profile: Red Deer</a></p></li></ul></article><article id="fort-saskatchewan"><div><h3>Fort Saskatchewan</h3><p class="loc-far">About 25 km northeast of Edmonton</p></div><p class="loc-say">Fort Saskatchewan sits on the south bank of the North Saskatchewan River, about 25 km northeast of Edmonton, in the heart of Alberta's Industrial Heartland. For the trades who work there, new callers you miss get a text back, quotes get followed up, and a website comes with both plans.</p><ul class="loc-nums small-nums"><li><b>30,575</b><p>people in Fort Saskatchewan in 2025 by the Province's estimate, up 11.0% in five years</p><p class="loc-src">Source: <a href="https://regionaldashboard.alberta.ca/region/fort-saskatchewan/population/">Government of Alberta, Regional Dashboard: Fort Saskatchewan</a></p></li><li><b>$306M</b><p>in building permits issued in 2025, up 44% from 2024</p><p class="loc-src">Source: <a href="https://regionaldashboard.alberta.ca/region/fort-saskatchewan/value-of-building-permits/">Government of Alberta, Regional Dashboard: Value of Building Permits</a></p></li></ul></article><article id="beaumont"><div><h3>Beaumont</h3><p class="loc-far">Just south of Edmonton</p></div><p class="loc-say">Beaumont sits just minutes south of Edmonton, close to the QE2 Highway and Edmonton International Airport, and the City calls it the third-fastest-growing city in Alberta. For the trades who work there, new callers you miss get a text back, quotes get followed up, and a website comes with both plans.</p><ul class="loc-nums small-nums"><li><b>26,305</b><p>people in Beaumont in 2025 by the Province's estimate, up 6.32% in one year</p><p class="loc-src">Source: <a href="https://regionaldashboard.alberta.ca/region/beaumont/population/">Government of Alberta, Regional Dashboard: Beaumont</a></p></li><li><b>587</b><p>housing starts in 2025, up from 168 in 2020</p><p class="loc-src">Source: <a href="https://www.beaumont.ab.ca/business-economy/economic-development/community-profile/">City of Beaumont, Community Economic Profile</a></p></li></ul></article></div></div></section>
+<section class="sec grey" id="in-the-service-area" aria-labelledby="h-in-the-service-area"><div class="wrap"><h2 id="h-in-the-service-area">Also in the service area</h2><p class="lede">Three more cities we work in.</p><div class="loc-towns"><article id="red-deer"><div><h3>Red Deer</h3><p class="loc-far">About 1.5 hours south of Edmonton</p></div><p class="loc-say">Red Deer trades drive a long way, from Olds to Lacombe. The invoice is sent before you drive home, and your quotes get followed up. With NPS Solo, new callers you miss on the road get a text back. It's all online, so nobody has to drive Highway 2.</p><ul class="loc-nums small-nums"><li><b>100,844</b><p>people in Red Deer at the 2021 Census; the province estimates 115,409 for 2025</p><p class="loc-src">Sources: <a href="https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&amp;DGUIDlist=2021A00054808011&amp;GENDERlist=1&amp;STATISTIClist=1&amp;HEADERlist=0">Statistics Canada, 2021 Census Profile: Red Deer</a> · <a href="https://regionaldashboard.alberta.ca/region/red-deer/population/">Government of Alberta, Regional Dashboard: Red Deer</a></p></li><li><b>34%</b><p>of Red Deer's homes were built in 1980 or earlier</p><p class="loc-src">Source: <a href="https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&amp;DGUIDlist=2021A00054808011&amp;GENDERlist=1&amp;STATISTIClist=1&amp;HEADERlist=0">Statistics Canada, 2021 Census Profile: Red Deer</a></p></li></ul></article><article id="fort-saskatchewan"><div><h3>Fort Saskatchewan</h3><p class="loc-far">About 25 km northeast of Edmonton</p></div><p class="loc-say">Fort Saskatchewan sits on the south bank of the North Saskatchewan River, about 25 km northeast of Edmonton, in the heart of Alberta's Industrial Heartland. The trades who work there quote, book and invoice from their phone with NPS. NPS Solo texts back the new callers you miss, and NPS Complete adds a website.</p><ul class="loc-nums small-nums"><li><b>30,575</b><p>people in Fort Saskatchewan in 2025 by the Province's estimate, up 11.0% in five years</p><p class="loc-src">Source: <a href="https://regionaldashboard.alberta.ca/region/fort-saskatchewan/population/">Government of Alberta, Regional Dashboard: Fort Saskatchewan</a></p></li><li><b>$306M</b><p>in building permits issued in 2025, up 44% from 2024</p><p class="loc-src">Source: <a href="https://regionaldashboard.alberta.ca/region/fort-saskatchewan/value-of-building-permits/">Government of Alberta, Regional Dashboard: Value of Building Permits</a></p></li></ul></article><article id="beaumont"><div><h3>Beaumont</h3><p class="loc-far">Just south of Edmonton</p></div><p class="loc-say">Beaumont sits just minutes south of Edmonton, close to the QE2 Highway and Edmonton International Airport, and the City calls it the third-fastest-growing city in Alberta. The trades who work there quote, book and invoice from their phone with NPS. NPS Solo texts back the new callers you miss, and NPS Complete adds a website.</p><ul class="loc-nums small-nums"><li><b>26,305</b><p>people in Beaumont in 2025 by the Province's estimate, up 6.32% in one year</p><p class="loc-src">Source: <a href="https://regionaldashboard.alberta.ca/region/beaumont/population/">Government of Alberta, Regional Dashboard: Beaumont</a></p></li><li><b>587</b><p>housing starts in 2025, up from 168 in 2020</p><p class="loc-src">Source: <a href="https://www.beaumont.ab.ca/business-economy/economic-development/community-profile/">City of Beaumont, Community Economic Profile</a></p></li></ul></article></div></div></section>
 <section class="sec dark loc-trades" id="trades" aria-labelledby="h-trades"><div class="wrap"><h2 id="h-trades">See one of your own jobs, <em>step by step.</em></h2></div></section><section class="tr" aria-label="Trades"><div class="tr-in"><button type="button" class="tr-go" data-go="-1" aria-label="Earlier trades" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><ul tabindex="-1">
 <li><a href="trades/plumbing.html"><img src="img/site/trade-plumbing.webp" alt="" loading="lazy" style="object-position:50% 50%" width="552" height="345"><b>Plumbing</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12.5 8.5 16 12l-3.5 3.5"/></svg></a></li><li><a href="trades/hvac.html"><img src="img/site/trade-hvac.webp" alt="" loading="lazy" style="object-position:50% 50%" width="552" height="345"><b>HVAC</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12.5 8.5 16 12l-3.5 3.5"/></svg></a></li><li><a href="trades/electrical.html"><img src="img/site/trade-electrical.webp" alt="" loading="lazy" style="object-position:50% 50%" width="552" height="345"><b>Electrical</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12.5 8.5 16 12l-3.5 3.5"/></svg></a></li><li><a href="trades/"><img src="img/site/trade-roofing.webp" alt="" loading="lazy" style="object-position:50% 50%" width="552" height="345"><b>Roofing</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12.5 8.5 16 12l-3.5 3.5"/></svg></a></li><li><a href="trades/"><img src="img/site/trade-landscaping.webp" alt="" loading="lazy" style="object-position:50% 50%" width="552" height="345"><b>Landscaping</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12.5 8.5 16 12l-3.5 3.5"/></svg></a></li><li><a href="trades/"><img src="img/site/trade-painting.webp" alt="" loading="lazy" style="object-position:50% 50%" width="552" height="345"><b>Painting</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12.5 8.5 16 12l-3.5 3.5"/></svg></a></li><li><a href="trades/"><img src="img/site/trade-concrete.webp" alt="" loading="lazy" style="object-position:50% 50%" width="552" height="345"><b>Concrete</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12.5 8.5 16 12l-3.5 3.5"/></svg></a></li><li><a href="trades/"><img src="img/site/trade-carpentry.webp" alt="" loading="lazy" style="object-position:50% 50%" width="552" height="345"><b>Carpentry</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12.5 8.5 16 12l-3.5 3.5"/></svg></a></li><li><a href="trades/"><img src="img/site/contractor.webp" alt="" loading="lazy" style="object-position:50% 30%" width="960" height="640"><b>See all trades</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12.5 8.5 16 12l-3.5 3.5"/></svg></a></li>
 </ul><button type="button" class="tr-go" data-go="1" aria-label="More trades"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div></section>
-<section class="sec" id="based" aria-labelledby="h-based"><div class="wrap split"><div class="split-txt"><h2 id="h-based">Based in Edmonton. Built for Canadian trades.</h2><div class="prose"><p>Northern Peak Systems (NPS) is field service software for Canadian trades, built for the person who does the work and runs the business. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan.</p><p>You need new callers to hear from you when you can't pick up, and your quotes followed up. With NPS Solo, the invoice goes while you still remember the job.</p></div><a class="link" href="how.html">How it starts</a></div><div class="split-pic"><div class="photo"><img src="img/site/trade-landscaping.webp" alt="" loading="lazy" style="object-position:50% 50%" width="552" height="345"></div></div></div></section>
-<section class="close" aria-labelledby="h-close"><div class="close-txt"><div><h2 id="h-close">Don't see your city?</h2><p class="lede">We work with trades in eight provinces, online and by phone. Book a free demo and we'll show you which plan fits.</p><div class="acts"><a class="btn btn-ink" href="pricing.html#plans" data-cta-loc="areas-close">Start your free trial</a><a class="btn btn-line" href="book.html" data-cta-loc="areas-close">Book a free demo</a></div><p class="small">14 days free. No setup fee. Cancel any time.</p><a class="link" href="faq.html#where-can-i-use-nps">Where can I use NPS?</a></div></div><img src="img/site/contractor.webp" alt="" loading="lazy" width="960" height="640"></section>
+<section class="sec" id="based" aria-labelledby="h-based"><div class="wrap split"><div class="split-txt"><h2 id="h-based">Wherever you park the truck</h2><div class="prose"><p>Northern Peak Systems (NPS) is field service software for Canadian trades, built for the person who does the work and runs the business. NPS Lite quotes, books and invoices by email. NPS Solo adds a business number that texts back the callers you miss. NPS Complete adds a website we build and look after.</p><p>We're opening one group of provinces at a time. Book a free demo and we'll tell you where yours stands. We don't sell in Quebec for now.</p></div><a class="link" href="how.html">How it starts</a></div><div class="split-pic"><div class="photo"><img src="img/site/trade-landscaping.webp" alt="" loading="lazy" style="object-position:50% 50%" width="552" height="345"></div></div></div></section>
+<section class="close" aria-labelledby="h-close"><div class="close-txt"><div><h2 id="h-close">Don't see your city?</h2><p class="lede">It all happens online and by phone. Book a free demo and we'll show you which plan fits.</p><div class="acts"><a class="btn btn-ink" href="book.html" data-cta-loc="areas-close">Book a free demo</a></div><p class="small">First 14 days free. No setup fee. No contract.</p><a class="link" href="faq.html#where-can-i-use-nps">Where can I use NPS?</a></div></div><img src="img/site/contractor.webp" alt="" loading="lazy" width="960" height="640"></section>
 </main>
 <footer class="foot"><div class="wrap">
 <div class="foot-grid">
 <div class="foot-brand"><img src="img/nps-logo-white-notag.webp" alt="Northern Peak Systems" class="brand-logo" width="1432" height="312" loading="lazy"><p class="foot-copy">Field service software built for the person who does the work and runs the business.</p></div>
-<nav aria-label="In both plans"><h2>In both plans</h2><ul><li><a href="essentials.html">NPS Essentials, $147 CAD a month</a></li><li><a href="features/missed-call-text-back.html">Missed-call text-back</a></li><li><a href="features/lead-follow-up.html">Quote follow-ups</a></li><li><a href="features/review-automation.html">Google review requests</a></li><li><a href="features/website.html">Managed website</a></li></ul></nav>
-<nav aria-label="In NPS Solo"><h2>In NPS Solo</h2><ul><li><a href="solo.html">NPS Solo, $247 CAD a month</a></li><li><a href="features/estimates.html">Estimates and online approvals</a></li><li><a href="features/crm-and-booking.html">Scheduling and visit reminders</a></li><li><a href="features/invoices.html">Invoices and payment tracking</a></li><li><a href="features/invoices.html#what-it-made">Job profit</a></li></ul></nav>
-<nav aria-label="Company"><h2>Company</h2><ul><li><a href="about.html">About us</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="how.html">How it starts</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="blog/">Guides</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+<nav aria-label="In every plan"><h2>In every plan</h2><ul><li><a href="lite.html">NPS Lite, $69 CAD a month</a></li><li><a href="features/estimates.html">Estimates and online approvals</a></li><li><a href="features/crm-and-booking.html">Scheduling and visit reminders</a></li><li><a href="features/invoices.html">Invoices and payment tracking</a></li><li><a href="features/lead-follow-up.html">Quote follow-ups</a></li><li><a href="features/review-automation.html">Google review requests</a></li></ul></nav>
+<div><nav aria-label="From NPS Solo"><h2>From NPS Solo</h2><ul><li><a href="solo.html">NPS Solo, $147 CAD a month</a></li><li><a href="features/missed-call-text-back.html">Missed-call text-back</a></li><li><a href="features/job-profit.html">Job profit</a></li></ul></nav>
+<nav aria-label="In NPS Complete"><h2>In NPS Complete</h2><ul><li><a href="complete.html">NPS Complete, $247 CAD a month</a></li><li><a href="features/website.html">Managed website</a></li></ul></nav></div>
+<nav aria-label="Company"><h2>Company</h2><ul><li><a href="about.html">About us</a></li><li><a href="features/">Everything NPS does</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="how.html">How it starts</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="blog/">Guides</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
 <nav aria-label="Help"><h2>Help</h2><ul><li><a href="faq.html">Questions</a></li><li><a href="locations.html">Where we work</a></li><li><a href="tel:+15872005649"><span class="nb">Call (587) 200-5649</span></a></li><li><a href="mailto:matt@northernpeaksystems.ca">Email us</a></li><li><a href="https://my.northernpeaksystems.ca/login">Sign in</a></li><li><a href="book.html">Book a free demo</a></li></ul></nav>
 </div>
 <div class="foot-end"><span>&copy; <span id="yr">2026</span> Northern Peak Systems. Based in Edmonton, Alberta.</span><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div>
@@ -269,10 +270,11 @@
 <script>
 /* Conversion tracking (synced into every page with the footer): free trial, sign-up and Book a Demo clicks
    go to GA4 + Clarity, and first-touch campaign tags (utm_*, ref, gclid) are carried into sign-up links to
-   the NPS app (my.northernpeaksystems.ca/start, none while the public sign-up is closed) so we know where a
-   customer came from. Values are the two plans' prices (site_facts.py). No personal or payment data is sent. */
+   the NPS app (my.northernpeaksystems.ca/start) so we know where a customer came from. Plan names and values: the three
+   plans' sign-up codes and prices (site_facts.py). No personal or payment data is sent. */
 (function(){
-  var KEYS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','ref','gclid','fbclid'],A='nps_attr';
+  var KEYS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','ref','gclid','fbclid'],A='nps_attr',
+    PRICE={"nps_lite":[69,690],"nps_solo":[147,1470],"nps_complete":[247,2470]}; /* sign-up code: [a month, a year] */
   function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
   try{var q=new URLSearchParams(location.search),a={},any=false;KEYS.forEach(function(k){var v=q.get(k);if(v){a[k]=v.slice(0,100);any=true;}});
     if(any&&!store(A)){a.landing=location.pathname;store(A,JSON.stringify(a));}}catch(e){}
@@ -280,8 +282,8 @@
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
     var h=a.getAttribute('href')||'',where=a.getAttribute('data-cta-loc')||((a.closest('section[id],header,footer,.mnav')||{}).id||(a.closest('header')?'nav':location.pathname));
-    var m=h.match(/my\.northernpeaksystems\.ca\/start\?(?:[^#]*&)?plan=(essentials|solo)/);
-    if(m){var yr=/[?&]interval=(?:annual|yearly)\b/.test(h);ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where,currency:'CAD',value:m[1]==="solo"?(yr?2470:247):(yr?1470:147)});
+    var m=h.match(/my\.northernpeaksystems\.ca\/start\?(?:[^#]*&)?plan=(nps_lite|nps_solo|nps_complete)(?![a-z_])/);
+    if(m){var yr=/[?&]interval=(?:annual|yearly)\b/.test(h);ev('get_started_click',{cta_location:where,plan:m[1]});ev('begin_checkout',{plan:m[1],cta_location:where,currency:'CAD',value:PRICE[m[1]][yr?1:0]});
       try{var at=JSON.parse(store(A)||'null');if(at){var u=new URL(a.href,location.href);KEYS.forEach(function(k){if(at[k]&&!u.searchParams.has(k))u.searchParams.set(k,at[k]);});a.href=u.href;}}catch(x){}
       return;}
     if(/pricing(\.html)?#plans/.test(h)&&/free trial/i.test(a.textContent)){ev('get_started_click',{cta_location:where});return;}

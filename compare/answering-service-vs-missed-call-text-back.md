@@ -10,9 +10,9 @@ A fair comparison for small trades businesses: what your caller gets, who books 
 
 - Written for owners who answer their own phone
 
-14 days free. No setup fee. Cancel any time.
+First 14 days free. No setup fee. No contract.
 
-In both plans from Northern Peak Systems (NPS)
+In NPS Solo and NPS Complete, from Northern Peak Systems (NPS)
 
 ## Which is better for a small trades business?
 
@@ -44,10 +44,10 @@ Your business number rings your own cell. If you can't pick up, the caller hears
 | Who can book or quote the job | The agent takes details and may book into a calendar you share. Quoting stays with you, after a callback. | You do, by text or when you call back. The caller tells you what they need in their reply. | Either way, booking and quoting stay with you. |
 | After-hours coverage | Usually offered, often as a separate plan or a surcharge. | New callers get the text at any hour, at the same price at 2 a.m. as at 2 p.m. | A live voice when you pay for it. The text for a new caller when nobody answers. |
 | Emergency calls | A live voice can triage and dispatch on the spot. | "Burst pipe" or "no heat" reaches you marked urgent, and we tell you again after 10 minutes if you haven't looked. You call them back. | Live for true emergencies, text-back for everything else. |
-| Monthly cost model | Per-minute or per-call plans, usually with a monthly minimum; the bill rises with call volume. | In both plans: $147 CAD a month (NPS Essentials) or $247 CAD a month (NPS Solo). No per-call fees. | The two added together. |
+| Monthly cost model | Per-minute or per-call plans, usually with a monthly minimum; the bill rises with call volume. | One flat price: $147 CAD a month with NPS Solo. No per-call fees. | The two added together. |
 | Contract | Depends on the service. | No contract, no setup fee, cancel any time. | None with NPS. |
 | Who owns the customer conversation | The agent, relayed to you as a message. The transcript lives in the service's system. | You do. The call and the texts stay together on your phone. | You own the text side; messages from the service have to be entered into your records. |
-| Setup time | Varies by provider; the service needs your script, FAQs and calendar access before it can go live. | You fill in a short list. We set up your line and build your website with you. | Both, in parallel. |
+| Setup time | Varies by provider; the service needs your script, FAQs and calendar access before it can go live. | We show you the app on a free demo, and get your business number working with you. | Both, in parallel. |
 
 ## When an answering service *is the better choice*
 
@@ -59,7 +59,7 @@ Your business number rings your own cell. If you can't pick up, the caller hears
 - **You answer your own phone.** You miss calls because you're working, not because you're closed. The price doesn't grow when you're busy. See how it runs for [plumbing companies](https://northernpeaksystems.ca/trades/plumbing).
 - **Callers who won't leave a message.** Some people would rather write. A text gives them a way to.
 - **Keeping the conversation and the record in your hands.** Every text and the original call sit together on your phone, so you're never waiting on a relayed message or reading someone else's notes.
-- **Cost.** $147 CAD a month covers the text-back and the rest of NPS Essentials: quote follow-ups, review requests and your website. An answering service bills by use, so a busy month costs more.
+- **Cost.** $147 CAD a month covers the text-back and the rest of NPS Solo: estimates, your schedule, invoices, quote follow-ups and review requests. An answering service bills by use, so a busy month costs more.
 
 ## Using both
 
@@ -72,9 +72,9 @@ If you're weighing the whole missed-call problem, not just this choice, start wi
 
 ## What Northern Peak does
 
-Northern Peak Systems (NPS) is field service software for Canadian trades, built for the person who does the work and runs the business. NPS Essentials texts new callers back and follows up on your quotes. NPS Solo adds estimates, scheduling, invoicing and job profit tracking. We build and manage your website with either plan.
+Northern Peak Systems (NPS) is field service software for Canadian trades, built for the person who does the work and runs the business. NPS Lite quotes, books and invoices by email. NPS Solo adds a business number that texts back the callers you miss. NPS Complete adds a website we build and look after.
 
-Missed-call text-back is in both plans. NPS Essentials is $147 CAD a month and NPS Solo is $247 CAD a month, with no contract and no setup fee. Based in Edmonton, Alberta. The demo is free: 15 minutes over Google Meet.
+Missed-call text-back comes with NPS Solo, $147 CAD a month, and with NPS Complete. No contract and no setup fee. Based in Edmonton, Alberta.
 
 [Compare plans](https://northernpeaksystems.ca/pricing#plans) [See what your callers get](https://northernpeaksystems.ca/features/missed-call-text-back)
 
@@ -104,8 +104,8 @@ It says who you are and asks what they need: "Hey, it's Mike with Copperlark Plu
 
 ## See it *on a job like yours*
 
-Bring an example of a job you do often. In 15 minutes over Google Meet (a video call, on your phone or computer), we'll show you what the customer sees, what lands on your phone and how each plan handles the work.
+Bring an example of a job you do often. In 15 minutes over Google Meet (a video call, on your phone or computer), we'll show you what your customer sees and what lands on your phone.
 
-14 days free. No setup fee. Cancel any time.
+First 14 days free. No setup fee. No contract.
 
 [Questions first? Read the short answers.](https://northernpeaksystems.ca/faq)

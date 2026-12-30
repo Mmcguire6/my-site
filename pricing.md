@@ -1,138 +1,174 @@
-# How do you handle quotes *and invoices today?*
+# Which plan fits *the way you work?*
 
-> NPS Essentials, $147 CAD a month: calls, quotes, reviews and a website. NPS Solo, $247 CAD: plus estimates, visits and invoices. No setup fee, no contract.
+> NPS Lite, $69 CAD a month: quote, book and get paid. NPS Solo, $147 CAD: win the calls you miss. NPS Complete, $247 CAD: website handled.
 
 Northern Peak Systems · https://northernpeaksystems.ca/pricing · Plain-text copy of the page · Updated 2026-12-29
 
 ---
 
-Northern Peak Systems (NPS) has two plans. If you like your current system, NPS Essentials does the following up for you. If you'd rather do the quoting, scheduling and invoicing in the same place, choose NPS Solo. Both plans include a website we build and manage.
+Three plans from Northern Peak Systems (NPS). Each one has everything in the plan before it.
 
-## NPS Essentials
+## NPS Lite
 
-You already have a way to quote and invoice.
+Quote, book and get paid.
 
-$147 CAD a month or $1,470 CAD a year: two months free
+$69 CAD a month or $690 CAD for the year, paid up front: two months free
 
-### What's included
+Everything goes to your customer by email.
 
-- New callers you miss get a text back
-- Quotes get followed up
-- Happy customers get asked for a Google review
-- Website inquiries come straight to your phone
-- A monthly report on your calls, quotes and reviews
-- A dedicated local business number for calls and texts
-- Every customer conversation in one inbox
+- Estimates they approve online
+- Your calendar, jobs and photos
+- Invoices, and who still owes you
+- Follow-ups and review requests
+
+First 14 days free. No setup fee. No contract.
+
+**See all that's included**
+
+- Estimates your customers approve online
+- Add-ons and photos on your estimates
+- Your schedule, with your customer told before each visit
+- Every job, its notes and its photos in one place
+- Invoices and receipts, and a record of who has paid
+- Reminders for invoices still owed
+- A follow-up when a quote goes quiet
+- Customers get asked for a Google review once the job is paid
 - This month's numbers whenever you want them
 - Bring your past customers and open quotes with you
-- A website built and looked after for you
-
-14 days free. No setup fee. Cancel any time.
 
 ## NPS Solo
 
-You want to quote, book and invoice from your phone.
+Win the calls you miss.
 
-$247 CAD a month or $2,470 CAD a year: two months free
+$147 CAD a month or $1,470 CAD for the year, paid up front: two months free
 
-### What's included
+Everything in Lite, plus a business number that texts callers back.
 
-- **Everything in NPS Essentials**
-- Estimates your customers approve online
-- Your schedule, with your customer told before each visit
-- Every job from first call to paid
-- Invoices, deposits and receipts, and a record of who has paid
-- Reminders for invoices still owed
+- Missed calls texted back and summed up
+- Calls, texts and voicemail in one inbox
+- Quotes, visits and invoices by text
 - What each job made you
 
-14 days free. No setup fee. Cancel any time.
+First 14 days free. No setup fee. No contract.
 
-**Not sure which one?** In 15 minutes we'll show you which plan fits.
+**See all that's included**
 
-- No setup fee
-- No per-call fees
-- No contract
-- Cancel any time
+- **Everything in NPS Lite**
+- A dedicated local business number for calls and texts
+- New callers you miss get a text back
+- Missed calls summed up, so you know what they need
+- Every call, text and voicemail in one inbox
+- Quotes, visits and invoices by text too
+- Tell them you're on your way in one tap
+- Log a job by texting your business number
+- Requests from the website you already have
+- More follow-ups on quotes, and reminders for reviews
+- What each job made you
+- A monthly report on your calls, quotes and reviews
+
+## NPS Complete
+
+Have your website handled.
+
+$247 CAD a month or $2,470 CAD for the year, paid up front: two months free
+
+Everything in Solo, plus a website our team builds and looks after.
+
+- A website built around your work
+- Changes made for you
+- Website requests straight to your inbox
+- Set up with you by our team
+
+First 14 days free. No setup fee. No contract.
+
+**See all that's included**
+
+- **Everything in NPS Solo**
+- A website built and looked after for you
+- Changes made for you
+- Website requests straight to your inbox
+- Set up with you by our team
+
+**Not sure which one?** See them line by line, or bring it to the demo.
 
 ## Compare plans and pricing
 
-|  | NPS Essentials | NPS Solo |
-|---|---|---|
-| Monthly | **$147 CAD** | **$247 CAD** |
-| Yearly | **$1,470 CAD** | **$2,470 CAD** |
-| Best fit | You already have a way to quote and invoice. | You want to quote, book and invoice from your phone. |
-| In both plans |  |  |
-| Website, local business number (your office line) and inbox | Included | Included |
-| Missed-call texts for new callers, quote follow-ups and review requests | Included | Included |
-| In NPS Solo |  |  |
-| Estimates | Track quotes you send elsewhere | Build it, send it, get a yes online |
-| Schedule and job records | Keep your own calendar | Visits, reminders, notes and photos |
-| Invoices and job costs | Keep what you use now | Send invoices, record payments and track job profit |
+|  | NPS Lite | NPS Solo | NPS Complete |
+|---|---|---|---|
+| Monthly | **$69** CAD | **$147** CAD | **$247** CAD |
+| Yearly | **$690** CAD | **$1,470** CAD | **$2,470** CAD |
+| Win the work |  |  |  |
+| Your customers, your price list and your logo on what you send |  |  |  |
+| Estimates approved online, with add-ons and photos | By email | By text or email | By text or email |
+| A deposit on the estimate, where your province allows it |  |  |  |
+| Follow-ups on your quotes, even ones you wrote elsewhere | One, by email | Up to three, by text or email | Up to three, by text or email |
+| A business number that texts back the callers you miss |  |  |  |
+| Calls, texts and voicemail in one inbox |  |  |  |
+| Requests from the website you already have |  |  |  |
+| A website we build and look after |  |  |  |
+| Do the work |  |  |  |
+| Calendar, visits, jobs and photos |  |  |  |
+| Booking messages and visit reminders | By email | By text or email | By text or email |
+| “On my way” | A text from your own phone | One tap, from your business number | One tap, from your business number |
+| Log a job by texting your business number |  |  |  |
+| Get paid |  |  |  |
+| Invoices, receipts and your e-transfer details | By email | By text or email | By text or email |
+| Reminders for unpaid invoices | By email | By text or email | By text or email |
+| What you invoiced, received and are owed this month |  |  |  |
+| What each job made you |  |  |  |
+| Grow |  |  |  |
+| Google review requests | One, by email | One plus two reminders, text or email | One plus two reminders, text or email |
+| Monthly report | Short | Full | Full |
+| Getting started |  |  |  |
+| Setup | On your own, with help pages | We get your number working with you | Our team sets it all up with you |
+| Help from our team | By email | By phone, text or email | By phone, text or email |
+| Room for photos and files | 2 GB | 10 GB | 10 GB |
+| Your records, to download any time |  |  |  |
 
-No setup fee. Pay yearly and get two months free.
+No setup fee. Yearly is one payment up front, and you get two months free.
 
 ## When you pay
 
-1. **Today: $0.** Pick a plan and save a card. Nothing is charged.
-2. **Your office line goes live.** That's the local business number we set up for you. It rings your cell, and that's day 1 of your 14 free days. We email you that day, and again before your first charge.
-3. **After 14 days.** We charge the card you saved, every month or once a year, until you cancel. Cancel before the 14 days end and you pay nothing.
+1. **First, a free demo.** We show you NPS on a 15-minute video call and help you pick a plan. Then we get you set up.
+2. **Your 14 free days.** They don't start until NPS can work for you. With NPS Lite, that's when your emails can go out. With NPS Solo or NPS Complete, it's when your business number works.
+3. **When you want to keep it.** Add a card, and pay by the month or once for the year. We email you before your first charge, with the amount and the date. No card? You pay nothing. For 90 days you can still read everything and download your records.
 
 ## Pricing questions
 
 [More on the questions page](https://northernpeaksystems.ca/faq)
 
+### When will I be charged?
+
+After your 14 free days, and never without a card. The days don't start until NPS can work for you. With NPS Lite, that's when your emails can go out. With NPS Solo or NPS Complete, it's when your business number works. We email you before your first charge, with the amount and the date.
+
+### What if I don't add a card?
+
+You pay nothing. For 90 days you can still read everything and download your records.
+
+### Can I cancel?
+
+Yes, any time, with no contract and no cancellation fee. Reply to any of our emails, or use Settings, then Billing. Cancel before your 14 days end and you pay nothing; after that, your plan runs to the end of what you've paid for.
+
+### Can I move from one plan to another?
+
+Yes, straight from Lite to Complete too. Before you say yes, you see the credit for what you've already paid, what you pay today, when it starts and what it renews at. Moving down happens at the end of what you've paid for. Your 14 free days come once, so if you know you want the number, start with Solo.
+
 ### Can I keep my current number?
 
-Yes. It stays with your phone company, just as it is. NPS adds a dedicated local number for calls and texts.
-
-### Does someone answer my calls?
-
-No, you do: your business line rings your phone. When you can't pick up, NPS texts new callers back in your name, and you see who called.
-
-### Can I keep using my current quoting software?
-
-Yes. Mark a quote as sent in NPS, and the follow-up texts go out for you. Got a yes over the phone? Mark it won and they stop.
-
-### Can my customers pay by card through NPS?
-
-No. They pay you by e-transfer, cash or cheque, straight to you, and we take nothing off your invoices. With Solo, the invoice shows them how.
+Yes. It stays with your phone company, just as it is. NPS Solo adds a dedicated local number for calls and texts.
 
 ### Can my employees sign in too?
 
 No. Each plan comes with one login, and it's yours. NPS is made for the person who does the work and runs the business.
 
-### When will I be charged?
-
-Not today. You save a card when you sign up, and your first charge comes 14 days after your office line goes live. We email you before it does, and if you cancel before then you pay nothing.
-
-### How long until my line is live?
-
-You pay nothing while you wait: your 14 days don't start until your line is live. We set it up for you, and the timing depends on the phone companies, who check each new number first.
-
-### Can I cancel?
-
-Yes, any time, with no contract and no cancellation fee. Reply to any of our emails, or use Settings, then Billing, once your line is live. Cancel before your 14 days end and you pay nothing; after that, your plan runs to the end of what you've paid for.
-
-### What happens to my business number if I leave?
-
-It ends with your plan. The number you have now stays with your phone company the whole time.
-
-### Can I move from one plan to the other?
-
-Yes. Start on Essentials and move up when you're ready: you see the exact amount before you say yes. Moving down happens at the end of what you've paid for.
-
-### What about my website?
-
-Both plans include one. We build it with you and look after it, and its inquiries come straight to your phone. Already have a website? It stays up until you've said yes to the new one, and you keep your web address.
-
 ### Where can I use NPS?
 
-Both plans are for businesses in British Columbia, Alberta, Saskatchewan, Manitoba, Ontario, New Brunswick, Nova Scotia and Prince Edward Island. Somewhere else? [Leave your email](https://northernpeaksystems.ca/contact) and we'll write to you if we open there.
+We're opening one group of provinces at a time. [Book a free demo](https://northernpeaksystems.ca/book) and we'll tell you where yours stands. We don't sell in Quebec for now.
 
 ## See it on a job like yours.
 
-In 15 minutes over Google Meet, we'll show you both plans on a job you do often.
+In 15 minutes over Google Meet, we'll show you all three plans on a job you do often.
 
-14 days free. No setup fee. Cancel any time.
+First 14 days free. No setup fee. No contract.
 
-[See both plans again](https://northernpeaksystems.ca/pricing#plans)
+[See the plans again](https://northernpeaksystems.ca/pricing#plans)

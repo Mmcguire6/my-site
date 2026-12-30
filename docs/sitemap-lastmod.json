@@ -1,114 +1,130 @@
 {
  "/": {
   "date": "2026-12-29",
-  "key": "e179bea93084e8f43b91daf3ae5f3c1cdee728c6"
+  "key": "aea3a86539b7315d9b3fb4573c113b513000c5fe"
  },
  "/about": {
   "date": "2026-12-29",
-  "key": "9bd01eac0c0ddecc02553d6b5a349029b585648d"
+  "key": "1c3142539e98219e800a1864450c330edf942136"
  },
  "/book": {
   "date": "2026-12-29",
-  "key": "d85a4fb65660a5e776ca96fcea7815291ff56724"
+  "key": "6ac1a34c27ffb7e63b17cddd0d87c6c9dc081236"
  },
  "/compare/answering-service-vs-missed-call-text-back": {
   "date": "2026-12-29",
-  "key": "a092059744a25c3c2ac1e1010b0ec7b7058c72d1"
+  "key": "e71a25a9935f0c448d2e291303d7cec9d5df1303"
+ },
+ "/complete": {
+  "date": "2026-12-29",
+  "key": "95a66b96a30cf911db13c42717ec3ebb52cf7da4"
  },
  "/contact": {
   "date": "2026-12-29",
-  "key": "13a61683abe1b4f16fedf3a7347300fda726ac4c"
+  "key": "01c4d2843bac4fb8a1200da9832b9158161c468b"
  },
  "/faq": {
   "date": "2026-12-29",
-  "key": "e379418e2651372911517855845d0a8804903064"
+  "key": "2dd735ecbe67ce873238945d9cac6c4a2a3fd6b2"
+ },
+ "/features/": {
+  "date": "2026-12-29",
+  "key": "45a0e4721395c71ff9ed27e86b4b9fa07a204a1a"
  },
  "/features/crm-and-booking": {
   "date": "2026-12-29",
-  "key": "7ccdb0928203716e03fcf0aba35f8627e26d62e6"
+  "key": "2552c49cc16f90c8da5a5514ec5b48cc5a765655"
  },
  "/features/estimates": {
   "date": "2026-12-29",
-  "key": "208048ff929db2e6892b0757e9d48efb21c50304"
+  "key": "fde528c09dcec9407ec47512453d85a9ba63edd9"
  },
  "/features/invoices": {
   "date": "2026-12-29",
-  "key": "3d5ce70472d1e3ba5f73b055bb410c579f2f6191"
+  "key": "b744159a3920a1ce2d01f01c3f524e875b0c8785"
+ },
+ "/features/job-profit": {
+  "date": "2026-12-29",
+  "key": "4ef2c8164bd5d3e748d75b7421d6437310e77ef8"
  },
  "/features/lead-follow-up": {
   "date": "2026-12-29",
-  "key": "5246d7a3e97bf1574eb5535aaf59b11bd2fa8ac2"
+  "key": "b4ae31b092aa6489305675bc62a5d1c0668b69f3"
  },
  "/features/marketing-campaigns": {
   "date": "2026-12-29",
-  "key": "dcb213ec9f6243e3d5a020111b72fe64473128da"
+  "key": "410d22c60d4a1687b9f49d03a3d79719c87bc793"
  },
  "/features/missed-call-text-back": {
   "date": "2026-12-29",
-  "key": "4686076b8d3bba4777267d8f0389eb3b08d41413"
+  "key": "91232aa3dd0483c37e920fe4b2e77ce288b39110"
  },
  "/features/review-automation": {
   "date": "2026-12-29",
-  "key": "bf83446397d57905da3eb6017c7ca346be88f6dc"
+  "key": "2c4584fca2723e3787b76cac0a828a96fa2885ac"
  },
  "/features/website": {
   "date": "2026-12-29",
-  "key": "4dda6152403046b4943a62a99515ec7c34fc9d94"
+  "key": "1aff76276d04f4b0c20448e8bc4ce7f7f796e16a"
  },
  "/how": {
   "date": "2026-12-29",
-  "key": "1a580d84655b2e39a936b3103095e978cd8d675d"
+  "key": "19e171816b46cbac2234c65fecf06447099e6a31"
  },
  "/how-it-works": {
   "date": "2026-12-29",
-  "key": "d1b6e29bcfd1524e3daabffca87fc82113045a1f"
+  "key": "4c1a6019d899e62860bee3ccaca3358888c934f0"
+ },
+ "/lite": {
+  "date": "2026-12-29",
+  "key": "6b6b97eb81d467f35ec74666348fb26e9fd6ddc2"
  },
  "/locations": {
   "date": "2026-12-29",
-  "key": "592d5f50aabd834cda7f2233552a4d31be8baed5"
+  "key": "f6740b80b647606534df6ebd86e48937edc2931c"
  },
  "/locations/edmonton": {
   "date": "2026-12-29",
-  "key": "6f28c2b458775dda1c18f0b8c2efda3fde185d5e"
+  "key": "862fe73bc175ddd2c08bb4d82fa02eb34201c855"
  },
  "/locations/leduc": {
   "date": "2026-12-29",
-  "key": "66c1ea17d6fdcb06f5ae602fbf9ea1c9f4735cfd"
+  "key": "f4f38fb95b4da11adbf1e3460a723ef165f7b56f"
  },
  "/locations/sherwood-park": {
   "date": "2026-12-29",
-  "key": "09b72c9016c2cfb134732a9fef52bfaeaaf5302d"
+  "key": "4cd3c70beb46734a8f419a6d7551736356fbcdc2"
  },
  "/locations/spruce-grove": {
   "date": "2026-12-29",
-  "key": "7b8ab9b4606dc7696065d66d66f89ce9939f562a"
+  "key": "c2ea163bf3fa0b8eb628168ee98349f091cdad07"
  },
  "/locations/st-albert": {
   "date": "2026-12-29",
-  "key": "a5ff52bc1b26c468c33a88039332dec185f361ab"
+  "key": "99cbcef7cc1e3cdae1dd93df5d351dff90b24e95"
  },
  "/pricing": {
   "date": "2026-12-29",
-  "key": "c84f46049766a166fd9abfdc966471343e4f3b3a"
+  "key": "19448fd0c403da55d5f54e58264e0d5ee4c58760"
  },
  "/solo": {
   "date": "2026-12-29",
-  "key": "33f654a819e87ac38408f98b6fe5f28766fc0ecf"
+  "key": "24a4d7f97fdf04c2e963c76928d29fa26b200e65"
  },
  "/trades/": {
   "date": "2026-12-29",
-  "key": "00412653750c4eb56f2b1ee1f8bcda38f849ef6b"
+  "key": "a0bf3c2f64c023c7b12624ba122ec3437156dc61"
  },
  "/trades/electrical": {
   "date": "2026-12-29",
-  "key": "659e2ed0f267d468b2764dedaef352afb2f7bb5e"
+  "key": "b88f435c5c1b0d7b3982d5345e772f0ef5ae7885"
  },
  "/trades/hvac": {
   "date": "2026-12-29",
-  "key": "d557f53c9fb6c89eb64008049ae5eea0a3d7147f"
+  "key": "a560e72676690b2cf77ba560668f3ec52ae9f2b8"
  },
  "/trades/plumbing": {
   "date": "2026-12-29",
-  "key": "da6ebb70ceb1b2dd60bb641fef9dbe404552323f"
+  "key": "8e2ef0aa5a4bcaf38f360607c2517fe2e22962b0"
  }
 }
